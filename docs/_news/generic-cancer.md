@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ มะเร็ง (generic_cancer)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง (generic_cancer) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 39 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง (generic_cancer) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 39 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-01
 ---
 
 # ข่าวเกี่ยวกับ มะเร็ง (generic_cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง (generic_cancer) บ้าง">
-ขณะนี้ <strong>มะเร็ง (generic_cancer)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 39 รายการ
+ขณะนี้ <strong>มะเร็ง (generic_cancer)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 39 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -66,7 +66,15 @@ last_modified_at: 2026-11-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [ประธานกรรมการบริหารของบริษัท Cuu Long Pharmaceutical กล่าวว่า: คนเวียดนามจะผลิตยารักษามะเร็งตามมาตรฐาน EU-GMP ได้ที่นี่ในเวียดนาม](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
+
+2026-11-30
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
+
+---
 
 ### [กำลังทดสอบยาตัวใหม่เพื่อรักษาโรคมะเร็งตับ](https://news.google.com/rss/articles/CBMidkFVX3lxTE15RGhHcnJVTnVWbUtncW1ZUVNyRl9jWmVzdHJMZjYteFNWckUzcXkzeFBaZlR2ZkVna2l6OGhxQ1FjQ2pXbEZILVhGTVZHNUl0UXJLelJORkRpM2NRMUc5aGFZbVdfUXROV3FQYmNFNjdVZUVXUmc?oc=5)
 

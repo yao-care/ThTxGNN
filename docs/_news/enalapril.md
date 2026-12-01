@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Enalapril ข้อบ่งใช้ที่คาดการณ์ 0 รายการ"
 permalink: /news/enalapril/
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 ---
 
 # ข่าวเกี่ยวกับ Enalapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-11-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Enalapril บ้าง">
-ขณะนี้ <strong>Enalapril</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 0 รายการ
+ขณะนี้ <strong>Enalapril</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 0 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-11-27
 <p><a href="{{ '/drugs/enalapril/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [ประธานกรรมการบริหารของบริษัท Cuu Long Pharmaceutical กล่าวว่า: คนเวียดนามจะผลิตยารักษามะเร็งตามมาตรฐาน EU-GMP ได้ที่นี่ในเวียดนาม](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">มะเร็ง</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
+
+---
 
 ### [FM91 Trafficpro. . 'ไต' กับการทานวิตามิน อาหารเสริม : สุขภาพดีมีสุขกับ สวพ.FM91 : 27 พ.ย. 2569 สุขภาพดีมีสุขกับ สวพ.FM91 : DJ ลัดดาวัลย์ คัชชาพงษ์ ทุกวันศุกร์ เวลา 10.30 น. - 10.45 น. สัมภาษณ์ นพ.ปรัชญา พุมอุทัยวิรัตน์ แพทย์ผู้เชี่ยวชาญสาขาอายุรศาสตร์โรคไตรพ.จุฬาภรณ์ #จุ](https://news.google.com/rss/articles/CBMi1gVBVV95cUxNUlBWRlZxakNSV2lvb2FhVlU0NUpJbVE2WUlHVHNGQURQYVNIWmhON05Qc0hvMGNZTzAwUkdNNGdiVFV1X0VSNG5QS2M4aTJ3MEFaSGFGenlWNGxOSmZRaVhVV0E3b3BVZUg5eW9vNjc1NV9jZHBWem5kQkpRUG03RnZkN05tRVE5SENQM2xQS2U0Z2FUWUxNUUNveElZczBfUkY3N2FvcFNlS1NXUnBfMms0RnpNcDZSQzVBMlBFQjFwT1NlcDdDRVQwVTg5UDg3WTBfME13QnVVZG5NVkFyS2gxbUJYNXJwbFZ0VFlFLUc5eFVBcUtzenBiOFVob3FkVWwzN3ZVVHVXZFR5MExBQTJHNm5lUUVfQzFqUk0zUldfVGhseWY5QWpuYnBPWWY5ajJLN0lrUnBtd1hkSmRiMW0zam9yV1lQa0lVQ296UnAzTVFsRGxGcTdFTUdoTkxVS285MndfbjBYb0gwSkY3TG1tNGFvZWtUblpYRTM0OFdQOWhYSnpRemIxci1naUpLS3F4a0VTX0FYQlp2aXdQSzlPRXJLdXBSY0s0YjdUN2FXaXdWV01WOU1ldnczRU9HNF9DRzBQS2tfemV2NkM2U2JsWHlCWk90Y3BrQ2hCeUdnSGlwWmlmUEs4NkZybmVHeEtDTzI1YkZlZXZFNkJ4eDhCTnBoRnp0Z0I0a2pDWlRCOUtLYm5KbEJ0Ql90cmhhMjk0S2pBUEJwYnh1RlVabXZNOEtMNEJTRmVmUWl1UmVNR25vWHl6ZU5BcEhoQlRnZVduTDBIWXczblhZbXFNSjg5a2dXN3NNLVNoUFdpTzRPNWUtVjZGRWlBWWtITFRoVzc5TXVKbU1PaGxqbkV6VmJFU1Z4X2ZBZkYzeXZUU3I1Y2NLS0wtTVc5R2Z0U1dsbHRSbGFwdVozaHB3b25qVmxkeHEyYXBYZGUwLTdMUFQzTnJoNGc?oc=5)
 
