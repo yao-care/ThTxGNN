@@ -616,3 +616,12 @@ gate（`src/thtxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
   正文張數改寫 2 行（表下總數句）。已知用途頁第二張概覽表的「สถานะตลาดในประเทศไทย」列（10-31 重建時寫的、跟狀態列同一句）每週排程不認，一直停在舊數字：同類全量掃 23 頁、3 頁不一致（acetaminophen、dabigatran、testosterone），
   `scripts/sync_license_tables.py` 加 sync_known_row（照同頁狀態列同步，run() 每次都跑）、gate（licenses.page_problems）加 known_row_problems 擋兩列不一致。正文沒有跟新事實矛盾的句子（6 頁逐句看許可證、劑型、全稱字樣），沒有新查核紀錄。
 - 驗證：checker 全量前後都是 0、--row-status 0；gate exit 0；apply --check、rewrite_license_counts --check 0；add_current_licenses 第二次跑 0 張。證據包、data/raw 經 data-overlay 推進 Release。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `th-lic-20261201s-*` 12 筆、既有紀錄同 id 重發約 15 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。ranitidine 待辦的更正文字原本含「วางจำหน่าย」被 M3 當成在市說法、條目前空白也被吃掉，同 id 重發修正。
+- 部分收錄頁：本站沒有部分收錄頁要改的句子。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；full_check.sh 通過。本機排程兩次沒跑成（pertento 翻頁失敗、補收成分明細超過 50 分鐘），跟頁面無關，這次只以 full_check 驗收。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
