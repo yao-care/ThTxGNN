@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "Magnesium sulfate"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคลิ่มเลือดอุดตัน (thrombotic disease) (ระดับหลักฐาน L3) ทะเบียนตำรับยาในระบบของ อย.: 126 รายการ (ยังมีผล 25)"
 ---
 
@@ -54,7 +54,7 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
 
-ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดของยานี้ในข้อมูลที่รวบรวมไว้ อย่างไรก็ตาม แมกนีเซียมเป็นไอออนที่ออกฤทธิ์ต้านแคลเซียมตามที่ทราบกันทั่วไป
+ตามหัวข้อ “Mechanism of Action” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Magnesium Sulfate (คำแปลอย่างไม่เป็นทางการ): “แมกนีเซียมป้องกันการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะก่อนชัก (preeclampsia) และควบคุมการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะชัก (eclampsia) โดยการปิดกั้นการส่งสัญญาณประสาทสู่กล้ามเนื้อ และลดปริมาณ acetylcholine ที่ถูกปลดปล่อยที่แผ่นปลายประสาทสั่งการ (end plate) จากกระแสประสาทของเส้นประสาทสั่งการ แมกนีเซียมมีฤทธิ์กดระบบประสาทส่วนกลาง” ต้นฉบับภาษาอังกฤษ: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) ฉบับวันที่ 2026-09-30 เข้าถึงเมื่อ 2026-12-01) อย่างไรก็ตาม แมกนีเซียมเป็นไอออนที่ออกฤทธิ์ต้านแคลเซียมตามที่ทราบกันทั่วไป
 
 ในเชิงกลไก แคลเซียมมีบทบาทสำคัญต่อการกระตุ้นและการจับกลุ่มของเกล็ดเลือด แมกนีเซียมจึงอาจลดการเกิดลิ่มเลือดได้ ทั้งจากการยับยั้งการกระตุ้นเกล็ดเลือดที่ขึ้นกับแคลเซียม และจากการขยายหลอดเลือด การศึกษาในสัตว์ทดลองสนับสนุนแนวคิดนี้ โดยพบว่าการให้แมกนีเซียมซัลเฟตลดการเกิดลิ่มเลือดและการสะสมของเกล็ดเลือดบริเวณหลอดเลือดที่ได้รับบาดเจ็บ
 
@@ -163,7 +163,7 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 
 ## บันทึกการตรวจสอบ
 
-ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่
+ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่ ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกจากเอกสารกำกับยาทางการที่อ้างถึง (พร้อมคำแปลอย่างไม่เป็นทางการ)
 
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
@@ -171,6 +171,7 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 | 2026-11-12 | ลบออก: “ทะเบียนยาเลขที่ 1A 155/67” | แก้ไข (แก้ไขเมื่อ 2026-12-01 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-12-01 | จำนวนทะเบียนที่ยกเลิก: 101 → 99 รายการ (อีก 2 รายการมีสถานะ “รอตรวจสอบสถานะ”) | แก้ไข (แก้ไขเมื่อ 2026-12-01 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-12-01 | “ยานี้มีใบอนุญาตทั้งหมด … ยังใช้งานได้ …” → ชี้ไปที่ตาราง | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
+| 2026-12-01 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 
 <!-- review:end log -->
 

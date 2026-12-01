@@ -5,7 +5,7 @@ parent: หลักฐานระดับกลาง (L3-L4)
 nav_order: 125
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Chloride: ข้อบ่งใช้ใหม่ที่คาดการณ์ ภาวะกรดในท่อไต (Renal Tubular Acidosis) (ระดับหลักฐาน L4) ข้อบ่งใช้เดิม: โพแทสเซียมต่ำ"
 monitor_inn: "Potassium chloride"
 predicted_indications: ["renal tubular acidosis"]
@@ -54,7 +54,7 @@ Potassium chloride เดิมใช้รักษาภาวะโพแท�
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
 
-ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดในข้อมูลที่รวบรวมสำหรับรายงานนี้ ตามข้อมูลที่ทราบ Potassium chloride เป็นเกลือโพแทสเซียมที่ใช้ทดแทนโพแทสเซียมในร่างกาย ประสิทธิผลในการแก้ภาวะโพแทสเซียมต่ำได้รับการยอมรับแล้ว
+ตามหัวข้อ “Mechanism of Action” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Potassium Chloride (คำแปลอย่างไม่เป็นทางการ): “โพแทสเซียมไอออน (K + ) เป็นแคตไอออนหลักภายในเซลล์ของเนื้อเยื่อส่วนใหญ่ในร่างกาย โพแทสเซียมไอออนมีส่วนร่วมในกระบวนการทางสรีรวิทยาที่สำคัญหลายกระบวนการ ได้แก่ การรักษาความตึงตัวภายในเซลล์ การส่งกระแสประสาท การหดตัวของกล้ามเนื้อหัวใจ กล้ามเนื้อลาย และกล้ามเนื้อเรียบ และการรักษาการทำงานของไตให้เป็นปกติ” ต้นฉบับภาษาอังกฤษ: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) ฉบับวันที่ 2026-11-03 เข้าถึงเมื่อ 2026-12-01) ตามข้อมูลที่ทราบ Potassium chloride เป็นเกลือโพแทสเซียมที่ใช้ทดแทนโพแทสเซียมในร่างกาย ประสิทธิผลในการแก้ภาวะโพแทสเซียมต่ำได้รับการยอมรับแล้ว
 
 ในภาวะกรดในท่อไตส่วนปลาย (distal RTA) ไตสูญเสียโพแทสเซียมจนเกิดภาวะโพแทสเซียมต่ำ บางรายรุนแรงถึงอ่อนแรงหรืออัมพาต รายงานผู้ป่วยหลายฉบับระบุว่าให้ potassium chloride ทั้งทางหลอดเลือดดำและทางปากเพื่อแก้ภาวะนี้ เช่น กรณีที่เกี่ยวข้องกับโรค Sjögren
 
@@ -171,12 +171,13 @@ Potassium chloride เดิมใช้รักษาภาวะโพแท�
 
 ## บันทึกการตรวจสอบ
 
-ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่
+ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่ ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกจากเอกสารกำกับยาทางการที่อ้างถึง (พร้อมคำแปลอย่างไม่เป็นทางการ)
 
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ใบอนุญาตในไทยถูกยกเลิกแล้ว และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-01 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

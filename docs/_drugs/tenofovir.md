@@ -5,7 +5,7 @@ parent: หลักฐานระดับกลาง (L3-L4)
 nav_order: 148
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tenofovir: ข้อบ่งใช้ใหม่ที่คาดการณ์ การติดเชื้อไวรัสภูมิคุ้มกันบกพร่องในลิง (Simian Immunodeficiency Viru… (ระดับหลักฐาน L4) ข้อบ่งใช้เดิม: ไวรัสตับอักเสบบี, เอชไอวี"
 monitor_inn: "Tenofovir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
@@ -59,7 +59,7 @@ Tenofovir เป็นยาต้านไวรัสกลุ่มนิว�
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
 
-ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดในข้อมูลที่รวบรวมสำหรับรายงานนี้ ตามความรู้ทางเภสัชวิทยา Tenofovir เป็นยากลุ่มนิวคลีโอไทด์ยับยั้งเอนไซม์ reverse transcriptase ที่ยับยั้งการสร้างสายดีเอ็นเอของไวรัส ประสิทธิผลต่อเอชไอวีและไวรัสตับอักเสบบีได้รับการพิสูจน์แล้ว
+ตามหัวข้อ “Mechanism of Action” และ “Microbiology” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Tenofovir (คำแปลอย่างไม่เป็นทางการ): “ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นยาต้านไวรัสที่ออกฤทธิ์ต่อไวรัสตับอักเสบบี […] ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นโปรดรักชนิดฟอสโฟนามิเดตของทีโนโฟเวียร์ (สารอะนาล็อกของ 2'-deoxyadenosine monophosphate) ทีโนโฟเวียร์ อะลาฟีนาไมด์ซึ่งเป็นสารที่ละลายในไขมันและสามารถซึมผ่านเซลล์ได้ เข้าสู่เซลล์ตับปฐมภูมิโดยการแพร่แบบพาสซีฟและโดยตัวขนส่งนำเข้าสู่ตับ OATP1B1 และ OATP1B3” ต้นฉบับภาษาอังกฤษ: "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3." ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) ฉบับวันที่ 2025-07-14 เข้าถึงเมื่อ 2026-12-01) ตามความรู้ทางเภสัชวิทยา Tenofovir เป็นยากลุ่มนิวคลีโอไทด์ยับยั้งเอนไซม์ reverse transcriptase ที่ยับยั้งการสร้างสายดีเอ็นเอของไวรัส ประสิทธิผลต่อเอชไอวีและไวรัสตับอักเสบบีได้รับการพิสูจน์แล้ว
 
 SIV เป็นไวรัสกลุ่มเลนติไวรัสที่เป็นต้นกำเนิดของเอชไอวี และใช้เอนไซม์ชนิดเดียวกันในการเพิ่มจำนวน กลไกของยาจึงน่าจะใช้ได้กับ SIV ด้วย ลิงที่ติดเชื้อ SIV หรือ SHIV ยังเป็นโมเดลมาตรฐานทางพรีคลินิกสำหรับทดสอบยาต้านเอชไอวีและการป้องกันก่อนสัมผัสเชื้อ (PrEP)
 
@@ -194,7 +194,7 @@ SIV เป็นไวรัสกลุ่มเลนติไวรัสท�
 
 ## บันทึกการตรวจสอบ
 
-ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่
+ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่ ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกจากเอกสารกำกับยาทางการที่อ้างถึง (พร้อมคำแปลอย่างไม่เป็นทางการ)
 
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
@@ -202,6 +202,7 @@ SIV เป็นไวรัสกลุ่มเลนติไวรัสท�
 | 2026-11-06 | ลบออก: “ทะเบียนนี้มีสถานะ **ยกเลิกแล้ว** ปัจจุบันจึงไม่มีทะเบียนยาเดี่ยวที่ยังใช้ได้ในประเทศไทยตามข้อมูลที่รวบรวมไว้” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยถูกยกเลิก และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “หากจะพิจารณาการวางจำหน่าย ควรตรวจสอบสถานะและเหตุผลการยกเลิกทะเบียน และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-01 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 
 <!-- review:end log -->
 

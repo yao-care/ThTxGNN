@@ -18646,6 +18646,114 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "th-moa-20261201-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "mechanism",
+   "claim": "ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดในข้อมูลที่รวบรวมไว้",
+   "replacement": "ตามหัวข้อ “Mechanism of Action” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Calcipotriol (คำแปลอย่างไม่เป็นทางการ): “แคลซิโพทรีนเป็นสารอะนาล็อกสังเคราะห์ของวิตามินดี3 ที่มีความสามารถในการจับกับตัวรับใกล้เคียงกับวิตามินดี3 ตามธรรมชาติ อย่างไรก็ตาม ยังไม่ทราบกลไกการออกฤทธิ์ที่แน่ชัดซึ่งทำให้เกิดประสิทธิผลทางคลินิกในการรักษาโรคสะเก็ดเงิน” ต้นฉบับภาษาอังกฤษ: \"Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.\" ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) ฉบับวันที่ 2024-05-09 เข้าถึงเมื่อ 2026-12-01)",
+   "summary": "ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.",
+     "label_version": "2024-05-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "translation": "แคลซิโพทรีนเป็นสารอะนาล็อกสังเคราะห์ของวิตามินดี3 ที่มีความสามารถในการจับกับตัวรับใกล้เคียงกับวิตามินดี3 ตามธรรมชาติ อย่างไรก็ตาม ยังไม่ทราบกลไกการออกฤทธิ์ที่แน่ชัดซึ่งทำให้เกิดประสิทธิผลทางคลินิกในการรักษาโรคสะเก็ดเงิน",
+     "translation_lang": "th",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "th-moa-20261201-magnesium_sulfate-1",
+   "drug": "magnesium_sulfate",
+   "file": "magnesium_sulfate.md",
+   "action": "mechanism",
+   "claim": "ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดของยานี้ในข้อมูลที่รวบรวมไว้",
+   "replacement": "ตามหัวข้อ “Mechanism of Action” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Magnesium Sulfate (คำแปลอย่างไม่เป็นทางการ): “แมกนีเซียมป้องกันการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะก่อนชัก (preeclampsia) และควบคุมการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะชัก (eclampsia) โดยการปิดกั้นการส่งสัญญาณประสาทสู่กล้ามเนื้อ และลดปริมาณ acetylcholine ที่ถูกปลดปล่อยที่แผ่นปลายประสาทสั่งการ (end plate) จากกระแสประสาทของเส้นประสาทสั่งการ แมกนีเซียมมีฤทธิ์กดระบบประสาทส่วนกลาง” ต้นฉบับภาษาอังกฤษ: \"Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.\" ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) ฉบับวันที่ 2026-09-30 เข้าถึงเมื่อ 2026-12-01)",
+   "summary": "ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "accessed": "2026-12-01",
+     "excerpt": "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.",
+     "label_version": "2026-09-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "translation": "แมกนีเซียมป้องกันการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะก่อนชัก (preeclampsia) และควบคุมการชักในผู้ป่วยที่มีภาวะครรภ์เป็นพิษระยะชัก (eclampsia) โดยการปิดกั้นการส่งสัญญาณประสาทสู่กล้ามเนื้อ และลดปริมาณ acetylcholine ที่ถูกปลดปล่อยที่แผ่นปลายประสาทสั่งการ (end plate) จากกระแสประสาทของเส้นประสาทสั่งการ แมกนีเซียมมีฤทธิ์กดระบบประสาทส่วนกลาง",
+     "translation_lang": "th",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "th-moa-20261201-potassium_chloride-1",
+   "drug": "potassium_chloride",
+   "file": "potassium_chloride.md",
+   "action": "mechanism",
+   "claim": "ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดในข้อมูลที่รวบรวมสำหรับรายงานนี้",
+   "replacement": "ตามหัวข้อ “Mechanism of Action” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Potassium Chloride (คำแปลอย่างไม่เป็นทางการ): “โพแทสเซียมไอออน (K + ) เป็นแคตไอออนหลักภายในเซลล์ของเนื้อเยื่อส่วนใหญ่ในร่างกาย โพแทสเซียมไอออนมีส่วนร่วมในกระบวนการทางสรีรวิทยาที่สำคัญหลายกระบวนการ ได้แก่ การรักษาความตึงตัวภายในเซลล์ การส่งกระแสประสาท การหดตัวของกล้ามเนื้อหัวใจ กล้ามเนื้อลาย และกล้ามเนื้อเรียบ และการรักษาการทำงานของไตให้เป็นปกติ” ต้นฉบับภาษาอังกฤษ: \"The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.\" ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) ฉบับวันที่ 2026-11-03 เข้าถึงเมื่อ 2026-12-01)",
+   "summary": "ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "accessed": "2026-12-01",
+     "excerpt": "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.",
+     "label_version": "2026-11-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "translation": "โพแทสเซียมไอออน (K + ) เป็นแคตไอออนหลักภายในเซลล์ของเนื้อเยื่อส่วนใหญ่ในร่างกาย โพแทสเซียมไอออนมีส่วนร่วมในกระบวนการทางสรีรวิทยาที่สำคัญหลายกระบวนการ ได้แก่ การรักษาความตึงตัวภายในเซลล์ การส่งกระแสประสาท การหดตัวของกล้ามเนื้อหัวใจ กล้ามเนื้อลาย และกล้ามเนื้อเรียบ และการรักษาการทำงานของไตให้เป็นปกติ",
+     "translation_lang": "th",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "th-moa-20261201-tenofovir-1",
+   "drug": "tenofovir",
+   "file": "tenofovir.md",
+   "action": "mechanism",
+   "claim": "ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดในข้อมูลที่รวบรวมสำหรับรายงานนี้",
+   "replacement": "ตามหัวข้อ “Mechanism of Action” และ “Microbiology” ในเอกสารกำกับยาที่ได้รับอนุมัติจาก FDA สหรัฐอเมริกา (Prescribing Information) ของ Tenofovir (คำแปลอย่างไม่เป็นทางการ): “ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นยาต้านไวรัสที่ออกฤทธิ์ต่อไวรัสตับอักเสบบี […] ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นโปรดรักชนิดฟอสโฟนามิเดตของทีโนโฟเวียร์ (สารอะนาล็อกของ 2'-deoxyadenosine monophosphate) ทีโนโฟเวียร์ อะลาฟีนาไมด์ซึ่งเป็นสารที่ละลายในไขมันและสามารถซึมผ่านเซลล์ได้ เข้าสู่เซลล์ตับปฐมภูมิโดยการแพร่แบบพาสซีฟและโดยตัวขนส่งนำเข้าสู่ตับ OATP1B1 และ OATP1B3” ต้นฉบับภาษาอังกฤษ: \"Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.\" ([DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) ฉบับวันที่ 2025-07-14 เข้าถึงเมื่อ 2026-12-01)",
+   "summary": "ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action; 12.4 Microbiology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2",
+     "accessed": "2026-12-01",
+     "excerpt": "Tenofovir alafenamide is an antiviral drug against the hepatitis B virus. […] Tenofovir alafenamide is a phosphonamidate prodrug of tenofovir (2'-deoxyadenosine monophosphate analog). Tenofovir alafenamide as a lipophilic cell-permeant compound enters primary hepatocytes by passive diffusion and by the hepatic uptake transporters OATP1B1 and OATP1B3.",
+     "label_version": "2025-07-14",
+     "section": "12.1 Mechanism of Action; 12.4 Microbiology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "72e6b33c-0351-4070-9172-eeaa186c01d2",
+     "translation": "ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นยาต้านไวรัสที่ออกฤทธิ์ต่อไวรัสตับอักเสบบี […] ทีโนโฟเวียร์ อะลาฟีนาไมด์เป็นโปรดรักชนิดฟอสโฟนามิเดตของทีโนโฟเวียร์ (สารอะนาล็อกของ 2'-deoxyadenosine monophosphate) ทีโนโฟเวียร์ อะลาฟีนาไมด์ซึ่งเป็นสารที่ละลายในไขมันและสามารถซึมผ่านเซลล์ได้ เข้าสู่เซลล์ตับปฐมภูมิโดยการแพร่แบบพาสซีฟและโดยตัวขนส่งนำเข้าสู่ตับ OATP1B1 และ OATP1B3",
+     "translation_lang": "th",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
