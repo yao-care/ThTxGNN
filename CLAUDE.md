@@ -625,3 +625,10 @@ gate（`src/thtxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - 部分收錄頁：本站沒有部分收錄頁要改的句子。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；full_check.sh 通過。本機排程兩次沒跑成（pertento 翻頁失敗、補收成分明細超過 50 分鐘），跟頁面無關，這次只以 full_check 驗收。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：145 個藥中 77 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 20 個）。頁面沒有改。
