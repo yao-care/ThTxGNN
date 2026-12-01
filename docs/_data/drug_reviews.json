@@ -18754,6 +18754,32 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "th-moa-20261201-ethambutol-1",
+   "drug": "ethambutol",
+   "file": "ethambutol.md",
+   "action": "mechanism",
+   "claim": "ปัจจุบันยังขาดข้อมูลกลไกการออกฤทธิ์โดยละเอียดจากฐานข้อมูลยา",
+   "replacement": "ตามฐานข้อมูล ChEMBL (EMBL-EBI) กลไกการออกฤทธิ์ที่บันทึกไว้ของ Ethambutol (คำแปลอย่างไม่เป็นทางการ): “สารยับยั้งเอนไซม์อะราบิโนซิลทรานสเฟอเรส A” ต้นฉบับภาษาอังกฤษ: \"Arabinosyltransferase A inhibitor\" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361) CC BY-SA 3.0 เข้าถึงเมื่อ 2026-12-01)",
+   "summary": "ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากฐานข้อมูล ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-01",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance",
+     "translation": "สารยับยั้งเอนไซม์อะราบิโนซิลทรานสเฟอเรส A",
+     "translation_lang": "th",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
