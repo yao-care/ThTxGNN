@@ -1,16 +1,97 @@
 ---
-layout: id_redirect
-permalink: /news/tretinoin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ข่าวเกี่ยวกับ Tretinoin"
+parent: ข่าวสุขภาพ
 nav_exclude: true
+description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
+permalink: /news/tretinoin/
+last_modified_at: 2026-12-02
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tretinoin/">
-<meta http-equiv="refresh" content="0; url=/drugs/tretinoin/">
-<script>location="/drugs/tretinoin/"</script>
-<a href="/drugs/tretinoin/">/drugs/tretinoin/</a>
-</html>
+
+# ข่าวเกี่ยวกับ Tretinoin
+
+[← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+</p>
+
+<div class="key-takeaway">
+หน้านี้รวมข้อบ่งใช้ที่คาดการณ์โดย AI ของ Tretinoin เข้ากับข่าวสุขภาพล่าสุด ข้อบ่งใช้ที่เน้นสีส้มคือรายการที่มีข่าวรายงานเมื่อเร็ว ๆ นี้
+</div>
+
+<div class="drug-info-card">
+<strong>ข้อมูลยา</strong>
+<ul>
+<li><strong>ระดับหลักฐาน</strong>: L5</li>
+<li><strong>ข้อบ่งใช้ที่คาดการณ์ (9 รายการ)</strong>:<ul>
+<li>rheumatoid nodulosis</li>
+<li>ข้ออักเสบไอดิโอพาทิกในเด็กชนิดหลายข้อที่มีรูมาตอยด์แฟคเตอร์เป็นบวก (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis)</li>
+<li>โรคข้ออักเสบไอดิโอพาติกในเด็ก (juvenile idiopathic arthritis)</li>
+<li>juvenile chronic polyarthritis</li>
+<li>juvenile arthritis due to defect in LACC1</li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 ข้อเสื่อม</span></li>
+<li>pseudoachondroplasia</li>
+<li>acromesomelic dysplasia ชนิด Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)</li>
+<li>Quinquaud's folliculitis decalvans</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+
+### [‘ATMPs’ (ผลิตภัณฑ์ยาเพื่อการบำบัดรักษาขั้นสูง) พลิกโฉมการรักษาคนไข้ อย.เผยอยู่ไปป์ไลน์กว่า 10 โรค
+.
+อย. เผยว่า ATMPs หรือผลิตภัณฑ์ยาเพื่อการบำบัดรักษาขั้นสูง เช่น เซลล์และยีนบำบัด กำลังถูกพัฒนาเพื่อรักษาโรคที่รักษายากซึ่งมีอยู่ในไปป์ไลน์กว่า 10 โรค อาทิ ธาลัสซีเมีย ข้อเสื่อม และมะเร็ง ทั้งนี้ประเทศไทยได้อนุมัติทะเบียนยา ATMP ที่ผลิตในประเทศสำเร็จแล้วเป็นรายการแรก คือ ยีนบำบัดสำหรับรักษามะเร็งเม็ดเลือดขาวเฉียบพลัน และอย. เดินหน้าผลักดันให้ไทยเป็นศูนย์กลาง (Hub) ด้าน ATMPs ในระดับเอเชียและขับเคลื่อนเศรษฐกิจสุขภาพ และหารือร่วมกับหน่วยงานที่เกี่ยวข้องเพื่อผลักดันยา ATMPs เข้าสู่ชุดสิทธิประโยชน์ เพื่อเพิ่มโอกาสให้ผู้ป่วยเข้าถึงการรักษาที่มีราคาสูงได้
+.
+เมื่อวันที่ 9 พ.ย.2569 ที่สำนักงานคณะกรรมการอาหารและยา(อย.) มีการแถลงข่าวการจัดงาน “Thailand ATMP Regulatory Connect 2026” ระหว่างวันที่ 26-27 พ.ย.2569 ที่อิมแพ็ค ฟอรั่ม เมืองทองธานี  ภายใต้แนวคิด “Building the Next ATMP Investment Hub” ภญ.สุภัทรา บุญเสริม เลขาธิการคณะกรรมการอาหารและยา กล่าวว่า ATMPs (Advanced Therapy Medicinal Products) หรือ](https://news.google.com/rss/articles/CBMi3AdBVV95cUxOM0JVZEtuR1JqZFhLbkxjS01BTWY3b0ZBUldzWFhuLTdxV2ZNX1RXVnlOMXJNODVOSHh0WU1FWWhuTVdsNW1IRlBnZjZDZUVhdFBTQUY0RDdLaE1yZjB1MUZVSUlNbWlSWWxCUTZQNkp6M2ZVTnRxb1V2b3U5VmdTaHJkTnBsdnd3b1p0Tk00cnJtRDkxUnlqc0FZY18yUnFkTkJIY2dCbnBBeWt1UVJuZ2NfM3pBMEZWdGtwT3dwU2Z4ZUpkejRxay04d2YyeXJ5bEtZS0R3eFZLNGpGSkEwWl9ITzg4RFdhT2QwSm9qUDlFdGF5TS1Od19OS0lySDJ5cU9JZG1JVm81R25fLWpqak9UejMxNTNhVW1aS2Y3LU5wSmZtTUowMTI3YUxSclBvUkpQcWQ0TmdwTjVoWThTTkxoTzdxbjFWbUg2Mi1LVTdLWmJSM1ZiVWl1Z0ItOUNhbFZ6bjRMc2JlZHdRY3hCOWNPU3V5aWI1X2ZNR3VqRE5NeHdYVVhyQnNDVFJUeDZEdFYyWkpCcndvUEtnUU9qcGVGbEJDaDZNdUxHay1fdzZlR3hQcFE5QmZ5cnptLXotVDM2a1VXMlFxaXU2ejdzNUdvUFFySmw4LVdpVTc4ZUFxbHNUbDZmekhBVE00VHJDRG84RF9WakJIR2RlbEY3TElnbFpJQnZmenlzSHFmdjQ0YTdlVTNWZWpxcm5adkV1c2U3ejV0VGNHOGdJeS1UVDhMeVBYaHNkU25NbXRSTmpTYkNQQUdaaEJSVXFqNnFWQmRhUW04MzJIaWNfQ0Ffb1U2Zi01aFJhSUZfVXZXckgyclZWUGp0Smx6Q3BRb0pwRVFlUWczMXpfenJWTmc2d19EcE9aVm9PaWRNVXZETk5qR1lseWx1ckFXZHpGUjhEaGdfcDI3djZFMFoxQk5EN0lZZzlrN3dwRzJESFVDWm9ONUVVdkFOWGRac01OYW44b3Yxc09mTUFKR0JWcm9QOS1XM1UzdmVpUWViOEw0S2ZVUVBpSGtKSk5tOHBtMkhrMFpWZ080VnZadENhaTgtbm52VWJidVZMOWl5VVZSMXNWZ1dSbHpiUVd4aTk2cFFQVEJYdWVUMVlWaVhJV0VfOEpvNUU2MUF6RGdCeGswZlNDSTBIdVh1aTNpdDJybmhNWl9GN2RVamNvS3g2LW5MbXVPRGh0cnhSU242bThNRml5WFNfOEhXc2ZDSlkwc3lOMHZuRWZGQnNpdDZDUXhQOGUwMFZUNnBZOXRhOXNUd2lvbFBaTldxT1lCeEdqbzRVSzhLVndRclFiUzU1?oc=5)
+
+2026-11-09 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">ข้อเสื่อม</span>
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi3AdBVV95cUxOM0JVZEtuR1JqZFhLbkxjS01BTWY3b0ZBUldzWFhuLTdxV2ZNX1RXVnlOMXJNODVOSHh0WU1FWWhuTVdsNW1IRlBnZjZDZUVhdFBTQUY0RDdLaE1yZjB1MUZVSUlNbWlSWWxCUTZQNkp6M2ZVTnRxb1V2b3U5VmdTaHJkTnBsdnd3b1p0Tk00cnJtRDkxUnlqc0FZY18yUnFkTkJIY2dCbnBBeWt1UVJuZ2NfM3pBMEZWdGtwT3dwU2Z4ZUpkejRxay04d2YyeXJ5bEtZS0R3eFZLNGpGSkEwWl9ITzg4RFdhT2QwSm9qUDlFdGF5TS1Od19OS0lySDJ5cU9JZG1JVm81R25fLWpqak9UejMxNTNhVW1aS2Y3LU5wSmZtTUowMTI3YUxSclBvUkpQcWQ0TmdwTjVoWThTTkxoTzdxbjFWbUg2Mi1LVTdLWmJSM1ZiVWl1Z0ItOUNhbFZ6bjRMc2JlZHdRY3hCOWNPU3V5aWI1X2ZNR3VqRE5NeHdYVVhyQnNDVFJUeDZEdFYyWkpCcndvUEtnUU9qcGVGbEJDaDZNdUxHay1fdzZlR3hQcFE5QmZ5cnptLXotVDM2a1VXMlFxaXU2ejdzNUdvUFFySmw4LVdpVTc4ZUFxbHNUbDZmekhBVE00VHJDRG84RF9WakJIR2RlbEY3TElnbFpJQnZmenlzSHFmdjQ0YTdlVTNWZWpxcm5adkV1c2U3ejV0VGNHOGdJeS1UVDhMeVBYaHNkU25NbXRSTmpTYkNQQUdaaEJSVXFqNnFWQmRhUW04MzJIaWNfQ0Ffb1U2Zi01aFJhSUZfVXZXckgyclZWUGp0Smx6Q3BRb0pwRVFlUWczMXpfenJWTmc2d19EcE9aVm9PaWRNVXZETk5qR1lseWx1ckFXZHpGUjhEaGdfcDI3djZFMFoxQk5EN0lZZzlrN3dwRzJESFVDWm9ONUVVdkFOWGRac01OYW44b3Yxc09mTUFKR0JWcm9QOS1XM1UzdmVpUWViOEw0S2ZVUVBpSGtKSk5tOHBtMkhrMFpWZ080VnZadENhaTgtbm52VWJidVZMOWl5VVZSMXNWZ1dSbHpiUVd4aTk2cFFQVEJYdWVUMVlWaVhJV0VfOEpvNUU2MUF6RGdCeGswZlNDSTBIdVh1aTNpdDJybmhNWl9GN2RVamNvS3g2LW5MbXVPRGh0cnhSU242bThNRml5WFNfOEhXc2ZDSlkwc3lOMHZuRWZGQnNpdDZDUXhQOGUwMFZUNnBZOXRhOXNUd2lvbFBaTldxT1lCeEdqbzRVSzhLVndRclFiUzU1?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>ข้อจำกัดความรับผิดชอบ</strong>: ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
