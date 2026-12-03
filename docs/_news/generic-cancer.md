@@ -1,72 +1,100 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง (generic_cancer)"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง (generic_cancer) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 39 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 23 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง (generic_cancer)
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง (generic_cancer) บ้าง">
-ขณะนี้ <strong>มะเร็ง (generic_cancer)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 39 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแสดงรายการยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
-<strong>รายงานยาที่เกี่ยวข้อง</strong>
-<p>ข้อบ่งใช้ที่คาดการณ์ของยาต่อไปนี้อาจเกี่ยวข้องกับโรคนี้:</p>
+<strong>ยาที่มีข้อบ่งใช้ที่คาดการณ์เกี่ยวข้องกับโรคนี้</strong>
+<p>ข้อบ่งใช้ที่ AI คาดการณ์ของยาต่อไปนี้รวมโรคนี้ไว้ การคาดการณ์ยังไม่ผ่านการตรวจสอบทางคลินิก:</p>
 <ul>
-<li><a href="{{ '/drugs/albendazole/' | relative_url }}">Albendazole</a></li>
-<li><a href="{{ '/drugs/amoxicillin/' | relative_url }}">Amoxicillin</a></li>
-<li><a href="{{ '/drugs/ampicillin/' | relative_url }}">Ampicillin</a></li>
-<li><a href="{{ '/drugs/atenolol/' | relative_url }}">Atenolol</a></li>
-<li><a href="{{ '/drugs/azithromycin/' | relative_url }}">Azithromycin</a></li>
-<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
-<li><a href="{{ '/drugs/bisoprolol/' | relative_url }}">Bisoprolol</a></li>
-<li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
-<li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
-<li><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Calcipotriol</a></li>
-<li><a href="{{ '/drugs/captopril/' | relative_url }}">Captopril</a></li>
 <li><a href="{{ '/drugs/carbamazepine/' | relative_url }}">Carbamazepine</a></li>
-<li><a href="{{ '/drugs/carvedilol/' | relative_url }}">Carvedilol</a></li>
-<li><a href="{{ '/drugs/ceftriaxone/' | relative_url }}">Ceftriaxone</a></li>
-<li><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">Ciprofloxacin</a></li>
-<li><a href="{{ '/drugs/clarithromycin/' | relative_url }}">Clarithromycin</a></li>
-<li><a href="{{ '/drugs/colchicine/' | relative_url }}">Colchicine</a></li>
-<li><a href="{{ '/drugs/diltiazem/' | relative_url }}">Diltiazem</a></li>
-<li><a href="{{ '/drugs/efavirenz/' | relative_url }}">Efavirenz</a></li>
-<li><a href="{{ '/drugs/enalapril/' | relative_url }}">Enalapril</a></li>
-<li><a href="{{ '/drugs/erythropoietin/' | relative_url }}">Erythropoietin</a></li>
-<li><a href="{{ '/drugs/fluconazole/' | relative_url }}">Fluconazole</a></li>
-<li><a href="{{ '/drugs/furosemide/' | relative_url }}">Furosemide</a></li>
-<li><a href="{{ '/drugs/gabapentin/' | relative_url }}">Gabapentin</a></li>
-<li><a href="{{ '/drugs/isotretinoin/' | relative_url }}">Isotretinoin</a></li>
-<li><a href="{{ '/drugs/lactulose/' | relative_url }}">Lactulose</a></li>
-<li><a href="{{ '/drugs/lisinopril/' | relative_url }}">Lisinopril</a></li>
-<li><a href="{{ '/drugs/lorazepam/' | relative_url }}">Lorazepam</a></li>
-<li><a href="{{ '/drugs/losartan/' | relative_url }}">Losartan</a></li>
-<li><a href="{{ '/drugs/metoprolol/' | relative_url }}">Metoprolol</a></li>
-<li><a href="{{ '/drugs/nifedipine/' | relative_url }}">Nifedipine</a></li>
-<li><a href="{{ '/drugs/phenytoin/' | relative_url }}">Phenytoin</a></li>
-<li><a href="{{ '/drugs/praziquantel/' | relative_url }}">Praziquantel</a></li>
-<li><a href="{{ '/drugs/spironolactone/' | relative_url }}">Spironolactone</a></li>
-<li><a href="{{ '/drugs/valproic-acid/' | relative_url }}">Valproic acid</a></li>
-<li><a href="{{ '/drugs/vancomycin/' | relative_url }}">Vancomycin</a></li>
-<li><a href="{{ '/drugs/verapamil/' | relative_url }}">Verapamil</a></li>
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [Google DeepMind เปิดตัว ‘CellGemma’ AI ทำนายผลของยาต่อเซลล์ ช่วยจำลองยา 15,000 ตัว เหลือ 5 ตัวเข้าแล็บ ได้ CAR-T กำจัดเซลล์ที่มะเร็งที่ซ่อนอยู่](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJ6QXc5VURSWFhHYXd6NFIyb3M0a211Z2hCRjE3MXlCdDBvWHlLdGk5Z0NWLU8yR3dYRHFfM1h0QnFTZk5VRTgzZEhyaHVpMzJ6VDZhTDhPX1pMMURKcmFHSUluNVNEY0UzTl9FWHBsU2EyOEFmT2VXMDVVVU00Y2VjSnplTmtYZEdFVg?oc=5)
+
+2026-12-03
+
+แหล่งที่มา: [Techsauce](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJ6QXc5VURSWFhHYXd6NFIyb3M0a211Z2hCRjE3MXlCdDBvWHlLdGk5Z0NWLU8yR3dYRHFfM1h0QnFTZk5VRTgzZEhyaHVpMzJ6VDZhTDhPX1pMMURKcmFHSUluNVNEY0UzTl9FWHBsU2EyOEFmT2VXMDVVVU00Y2VjSnplTmtYZEdFVg?oc=5)
+
+---
+
+### [ข้อเสนอเพื่อขยายรายชื่อยาหายาก โดยเพิ่มยารักษาโรคมะเร็งเข้าไปด้วย](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG05MjV1U2djRHhsVXhZemR3bGJBRFVWRlpOQTdiOHk3c2pCSTVmTnM3MU9xUU1KbWtSUGxXOUhGN2FzR3UwVWFkcTRiZWdGeGxleFBfRXZOOUhYZkxkVmZJN3FSYlU3eDh4ZlRLd3c2ZXJEYlV4RnExaWJrRDh1b1A4R2JGMkZqWG5mclVGNDFVXzQwMmRB?oc=5)
+
+2026-12-03
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG05MjV1U2djRHhsVXhZemR3bGJBRFVWRlpOQTdiOHk3c2pCSTVmTnM3MU9xUU1KbWtSUGxXOUhGN2FzR3UwVWFkcTRiZWdGeGxleFBfRXZOOUhYZkxkVmZJN3FSYlU3eDh4ZlRLd3c2ZXJEYlV4RnExaWJrRDh1b1A4R2JGMkZqWG5mclVGNDFVXzQwMmRB?oc=5)
+
+---
+
+### [มีการเพิ่มยาหายากอีกเกือบ 200 ชนิด ซึ่งเปิดโอกาสในการรักษาผู้ป่วยโรคมะเร็งได้มากขึ้น](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzhBbXJyb01JUldVY2NXNS14Y3Fyd0hxNEJEeHc4R0xEV3ZvN1B6SjUwZWxxdWxTNV9WczlzMlBIaFljUzBSZHNhaUhzejhzQjF3RHoxSWdxRVE0SHBqZmlCN2hhdGFVSHJ3bW1ZR2IxYWFXU0NqUFhhLVpYRnBELWdELU1SNUk4TUxfRUc4dFhlcERPVGY5cjE0TQ?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzhBbXJyb01JUldVY2NXNS14Y3Fyd0hxNEJEeHc4R0xEV3ZvN1B6SjUwZWxxdWxTNV9WczlzMlBIaFljUzBSZHNhaUhzejhzQjF3RHoxSWdxRVE0SHBqZmlCN2hhdGFVSHJ3bW1ZR2IxYWFXU0NqUFhhLVpYRnBELWdELU1SNUk4TUxfRUc4dFhlcERPVGY5cjE0TQ?oc=5)
+
+---
+
+### [ข้อเสนอต่างๆ รวมถึงการเพิ่มยาอีกหลายชนิดเข้าไปในรายการยารักษาโรคมะเร็งหายาก](https://news.google.com/rss/articles/CBMioAFBVV95cUxQXy1pMU5DYXhLWlZFbUN3Wm1qUUI0eVk1dVRaX1Rac1dDNTBha3BsSWltSUpqYzBjZFh0RmZYTjNwWlFsNUtpZlY5Vi1xVTQya0dVNVBZNWJZaTNkci1OcmtkWldEak0ySFQtXzlGVTVaOU9LN1VHZkowcmhjWXNWTDdvd0NtYmlTYW9qSmJKQVB4V1BHWWVzaElGYkNhSExS?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQXy1pMU5DYXhLWlZFbUN3Wm1qUUI0eVk1dVRaX1Rac1dDNTBha3BsSWltSUpqYzBjZFh0RmZYTjNwWlFsNUtpZlY5Vi1xVTQya0dVNVBZNWJZaTNkci1OcmtkWldEak0ySFQtXzlGVTVaOU9LN1VHZkowcmhjWXNWTDdvd0NtYmlTYW9qSmJKQVB4V1BHWWVzaElGYkNhSExS?oc=5)
+
+---
+
+### [เด็กหญิงอายุ 15 ปี ป่วยเป็นมะเร็งเม็ดเลือดขาวชนิดหายาก รอดพ้นจากความตายอย่างหวุดหวิด แพทย์เพียงแต่ชี้ให้เห็นอาการเท่านั้น](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEphVUszMUdhRmdKRzVYTjVxNFI4YnVKcGY4NXJvMGM0Z2hjU1VPcHlieFBORExhdWdXMTd5X2d0Z1VCY1RVdndCMVRKM1NZVmIzMXdUTXFPV0MxNWluaHJwQkNSVWdkc3YzekY2NTc0Y2ZMSTJDZXNoV191Nnc5dy05Q3VQX1NDQVU3UzdSbXd4cXBBcFc0VTln?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEphVUszMUdhRmdKRzVYTjVxNFI4YnVKcGY4NXJvMGM0Z2hjU1VPcHlieFBORExhdWdXMTd5X2d0Z1VCY1RVdndCMVRKM1NZVmIzMXdUTXFPV0MxNWluaHJwQkNSVWdkc3YzekY2NTc0Y2ZMSTJDZXNoV191Nnc5dy05Q3VQX1NDQVU3UzdSbXd4cXBBcFc0VTln?oc=5)
+
+---
+
+### [เด็กหญิงวัย 15 ปี เอาชนะโรคมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันที่หายากได้สำเร็จ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2xYOHI5LUhMTFpLS0FzLTIxS2VGWFJwdV9HbzFweW90UXBXTldPZE9MbUM0V1RNMlV3VEs1MHZJaXZURkVPSnQ4SG1KLUFWOURIR1RGSVZEUnh5RklXTlk4NVZQekR1SGNQME5zSGo3OU1FWXptUWFPSzFBSE41a2ltNVRwYzMwSl9LRG9IVHBIQQ?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2xYOHI5LUhMTFpLS0FzLTIxS2VGWFJwdV9HbzFweW90UXBXTldPZE9MbUM0V1RNMlV3VEs1MHZJaXZURkVPSnQ4SG1KLUFWOURIR1RGSVZEUnh5RklXTlk4NVZQekR1SGNQME5zSGo3OU1FWXptUWFPSzFBSE41a2ltNVRwYzMwSl9LRG9IVHBIQQ?oc=5)
+
+---
+
+### [กระทรวงสาธารณสุขเสนอให้ขยายรายชื่อยาและวิธีการรักษาโรคมะเร็งสำหรับโรคหายาก](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
+
+2026-12-01
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
+
+---
+
+### [หญิงสาววัย 23 ปี ตรวจพบเนื้องอกเทอราโตมาในรังไข่โดยไม่คาดคิด ซึ่งเกิดจากสาเหตุที่คนเวียดนามหลายคนมองข้ามไป](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
+
+2026-12-01
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
+
+---
 
 ### [ประธานกรรมการบริหารของบริษัท Cuu Long Pharmaceutical กล่าวว่า: คนเวียดนามจะผลิตยารักษามะเร็งตามมาตรฐาน EU-GMP ได้ที่นี่ในเวียดนาม](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
 
@@ -184,14 +212,7 @@ last_modified_at: 2026-12-02
 
 ---
 
-### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา
-.
-ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอมในลำไส้
-.
-#THESTANDARDECONOMICFORUM2026 #Microbiome #HealthTech #Healthcare
-#TheStandard 
-#TheStandardEconomicForum2026 
-#ReinventThailand](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
+### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา . ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอ](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
 
 2026-11-05
 

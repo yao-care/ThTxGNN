@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/hydrochlorothiazide/
+permalink: /news/potassium-chloride/
 sitemap: false
 search_exclude: true
 nav_exclude: true

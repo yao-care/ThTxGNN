@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/timolol/
+permalink: /news/valproic-acid/
 sitemap: false
 search_exclude: true
 nav_exclude: true

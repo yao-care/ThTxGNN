@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Orphenadrine ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/orphenadrine/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-03
 ---
 
 # ข่าวเกี่ยวกับ Orphenadrine
@@ -43,7 +43,9 @@ last_modified_at: 2026-11-17
 
 ### [Newron Pharmaceuticals SpA ใช้เวที Jefferies ผลักดัน evenamide รักษาโรคจิตเภท](https://news.google.com/rss/articles/CBMibkFVX3lxTE5lTzBTWGZXX3NMR0I5MVBGcjRNZjNWdUxXWUZpV21vNExNay00UG1WY3dmMUtNWVluM3QwaW14SExsR3d6WnNsZ3dFdmVDeXlmTGp6QUJSQXM4elg5akZjZTRYUjdaazZqN2l0Y21R?oc=5)
 
-2026-11-16 <span class="news-indication-tag">โรคจิตเภท</span> <span class="news-indication-tag">จิตเภท</span>
+2026-11-16 <span class="news-indication-tag">โรคจิตเภท</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิตเภท” → ข้อบ่งใช้ที่คาดการณ์ “โรคจิตเภท (schizophrenia)” (L5)</span>
 
 แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMibkFVX3lxTE5lTzBTWGZXX3NMR0I5MVBGcjRNZjNWdUxXWUZpV21vNExNay00UG1WY3dmMUtNWVluM3QwaW14SExsR3d6WnNsZ3dFdmVDeXlmTGp6QUJSQXM4elg5akZjZTRYUjdaazZqN2l0Y21R?oc=5)
 
@@ -78,6 +80,11 @@ last_modified_at: 2026-11-17
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
+
+---
+
+### [โรงพยาบาลพระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัดทุกราย แนะรู้ทันสัญญาณเตือนก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
+
+แหล่งที่มา: [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+
+---
 
 ### [‘ATMPs’ (ผลิตภัณฑ์ยาเพื่อการบำบัดรักษาขั้นสูง) พลิกโฉมการรักษาคนไข้ อย.เผยอยู่ไปป์ไลน์กว่า 10 โรค
 .
@@ -50,6 +70,8 @@ last_modified_at: 2026-12-02
 เมื่อวันที่ 9 พ.ย.2569 ที่สำนักงานคณะกรรมการอาหารและยา(อย.) มีการแถลงข่าวการจัดงาน “Thailand ATMP Regulatory Connect 2026” ระหว่างวันที่ 26-27 พ.ย.2569 ที่อิมแพ็ค ฟอรั่ม เมืองทองธานี  ภายใต้แนวคิด “Building the Next ATMP Investment Hub” ภญ.สุภัทรา บุญเสริม เลขาธิการคณะกรรมการอาหารและยา กล่าวว่า ATMPs (Advanced Therapy Medicinal Products) หรือ](https://news.google.com/rss/articles/CBMi3AdBVV95cUxOM0JVZEtuR1JqZFhLbkxjS01BTWY3b0ZBUldzWFhuLTdxV2ZNX1RXVnlOMXJNODVOSHh0WU1FWWhuTVdsNW1IRlBnZjZDZUVhdFBTQUY0RDdLaE1yZjB1MUZVSUlNbWlSWWxCUTZQNkp6M2ZVTnRxb1V2b3U5VmdTaHJkTnBsdnd3b1p0Tk00cnJtRDkxUnlqc0FZY18yUnFkTkJIY2dCbnBBeWt1UVJuZ2NfM3pBMEZWdGtwT3dwU2Z4ZUpkejRxay04d2YyeXJ5bEtZS0R3eFZLNGpGSkEwWl9ITzg4RFdhT2QwSm9qUDlFdGF5TS1Od19OS0lySDJ5cU9JZG1JVm81R25fLWpqak9UejMxNTNhVW1aS2Y3LU5wSmZtTUowMTI3YUxSclBvUkpQcWQ0TmdwTjVoWThTTkxoTzdxbjFWbUg2Mi1LVTdLWmJSM1ZiVWl1Z0ItOUNhbFZ6bjRMc2JlZHdRY3hCOWNPU3V5aWI1X2ZNR3VqRE5NeHdYVVhyQnNDVFJUeDZEdFYyWkpCcndvUEtnUU9qcGVGbEJDaDZNdUxHay1fdzZlR3hQcFE5QmZ5cnptLXotVDM2a1VXMlFxaXU2ejdzNUdvUFFySmw4LVdpVTc4ZUFxbHNUbDZmekhBVE00VHJDRG84RF9WakJIR2RlbEY3TElnbFpJQnZmenlzSHFmdjQ0YTdlVTNWZWpxcm5adkV1c2U3ejV0VGNHOGdJeS1UVDhMeVBYaHNkU25NbXRSTmpTYkNQQUdaaEJSVXFqNnFWQmRhUW04MzJIaWNfQ0Ffb1U2Zi01aFJhSUZfVXZXckgyclZWUGp0Smx6Q3BRb0pwRVFlUWczMXpfenJWTmc2d19EcE9aVm9PaWRNVXZETk5qR1lseWx1ckFXZHpGUjhEaGdfcDI3djZFMFoxQk5EN0lZZzlrN3dwRzJESFVDWm9ONUVVdkFOWGRac01OYW44b3Yxc09mTUFKR0JWcm9QOS1XM1UzdmVpUWViOEw0S2ZVUVBpSGtKSk5tOHBtMkhrMFpWZ080VnZadENhaTgtbm52VWJidVZMOWl5VVZSMXNWZ1dSbHpiUVd4aTk2cFFQVEJYdWVUMVlWaVhJV0VfOEpvNUU2MUF6RGdCeGswZlNDSTBIdVh1aTNpdDJybmhNWl9GN2RVamNvS3g2LW5MbXVPRGh0cnhSU242bThNRml5WFNfOEhXc2ZDSlkwc3lOMHZuRWZGQnNpdDZDUXhQOGUwMFZUNnBZOXRhOXNUd2lvbFBaTldxT1lCeEdqbzRVSzhLVndRclFiUzU1?oc=5)
 
 2026-11-09 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">ข้อเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ข้อเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi3AdBVV95cUxOM0JVZEtuR1JqZFhLbkxjS01BTWY3b0ZBUldzWFhuLTdxV2ZNX1RXVnlOMXJNODVOSHh0WU1FWWhuTVdsNW1IRlBnZjZDZUVhdFBTQUY0RDdLaE1yZjB1MUZVSUlNbWlSWWxCUTZQNkp6M2ZVTnRxb1V2b3U5VmdTaHJkTnBsdnd3b1p0Tk00cnJtRDkxUnlqc0FZY18yUnFkTkJIY2dCbnBBeWt1UVJuZ2NfM3pBMEZWdGtwT3dwU2Z4ZUpkejRxay04d2YyeXJ5bEtZS0R3eFZLNGpGSkEwWl9ITzg4RFdhT2QwSm9qUDlFdGF5TS1Od19OS0lySDJ5cU9JZG1JVm81R25fLWpqak9UejMxNTNhVW1aS2Y3LU5wSmZtTUowMTI3YUxSclBvUkpQcWQ0TmdwTjVoWThTTkxoTzdxbjFWbUg2Mi1LVTdLWmJSM1ZiVWl1Z0ItOUNhbFZ6bjRMc2JlZHdRY3hCOWNPU3V5aWI1X2ZNR3VqRE5NeHdYVVhyQnNDVFJUeDZEdFYyWkpCcndvUEtnUU9qcGVGbEJDaDZNdUxHay1fdzZlR3hQcFE5QmZ5cnptLXotVDM2a1VXMlFxaXU2ejdzNUdvUFFySmw4LVdpVTc4ZUFxbHNUbDZmekhBVE00VHJDRG84RF9WakJIR2RlbEY3TElnbFpJQnZmenlzSHFmdjQ0YTdlVTNWZWpxcm5adkV1c2U3ejV0VGNHOGdJeS1UVDhMeVBYaHNkU25NbXRSTmpTYkNQQUdaaEJSVXFqNnFWQmRhUW04MzJIaWNfQ0Ffb1U2Zi01aFJhSUZfVXZXckgyclZWUGp0Smx6Q3BRb0pwRVFlUWczMXpfenJWTmc2d19EcE9aVm9PaWRNVXZETk5qR1lseWx1ckFXZHpGUjhEaGdfcDI3djZFMFoxQk5EN0lZZzlrN3dwRzJESFVDWm9ONUVVdkFOWGRac01OYW44b3Yxc09mTUFKR0JWcm9QOS1XM1UzdmVpUWViOEw0S2ZVUVBpSGtKSk5tOHBtMkhrMFpWZ080VnZadENhaTgtbm52VWJidVZMOWl5VVZSMXNWZ1dSbHpiUVd4aTk2cFFQVEJYdWVUMVlWaVhJV0VfOEpvNUU2MUF6RGdCeGswZlNDSTBIdVh1aTNpdDJybmhNWl9GN2RVamNvS3g2LW5MbXVPRGh0cnhSU242bThNRml5WFNfOEhXc2ZDSlkwc3lOMHZuRWZGQnNpdDZDUXhQOGUwMFZUNnBZOXRhOXNUd2lvbFBaTldxT1lCeEdqbzRVSzhLVndRclFiUzU1?oc=5)
 
@@ -84,6 +106,11 @@ last_modified_at: 2026-12-02
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

@@ -1,16 +1,140 @@
 ---
-layout: id_redirect
-permalink: /news/amlodipine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ข่าวเกี่ยวกับ Amlodipine"
+parent: ข่าวสุขภาพ
 nav_exclude: true
+description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
+permalink: /news/amlodipine/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amlodipine/">
-<meta http-equiv="refresh" content="0; url=/drugs/amlodipine/">
-<script>location="/drugs/amlodipine/"</script>
-<a href="/drugs/amlodipine/">/drugs/amlodipine/</a>
-</html>
+
+# ข่าวเกี่ยวกับ Amlodipine
+
+[← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+</p>
+
+<div class="key-takeaway">
+หน้านี้รวมข้อบ่งใช้ที่คาดการณ์โดย AI ของ Amlodipine เข้ากับข่าวสุขภาพล่าสุด ข้อบ่งใช้ที่เน้นสีส้มคือรายการที่มีข่าวรายงานเมื่อเร็ว ๆ นี้
+</div>
+
+<div class="drug-info-card">
+<strong>ข้อมูลยา</strong>
+<ul>
+<li><strong>ระดับหลักฐาน</strong>: L5</li>
+<li><strong>ข้อบ่งใช้ที่คาดการณ์ (9 รายการ)</strong>:<ul>
+<li>ภาวะก้านสมองขาดเลือด (brain stem infarction)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>ความดันปอดสูงจากโรคปอดและ/หรือภาวะขาดออกซิเจน (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>โรคไตจากความดันโลหิตสูงรุนแรง (malignant hypertensive renal disease)</li>
+<li>การอุดตันของหลอดเลือดแดงในสมอง (cerebral artery occlusion)</li>
+<li>Braddock syndrome</li>
+<li>MRI defined brain infarct</li>
+<li>ABri amyloidosis</li>
+<li>เลือดออกในสมอง (intracerebral hemorrhage)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [ช็อก! นักสู้ MMA เสียชีวิตหลังโดนจับทุ่มจนเลือดออกในสมอง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
+
+2026-12-02 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
+
+---
+
+### [ความดันโลหิตสูง: เมื่อใดจึงจำเป็นต้องใช้ยา และเมื่อใดที่สามารถควบคุมได้ด้วยการปรับเปลี่ยนพฤติกรรม?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ความดันโลหิตสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
+
+---
+
+### [ไม่อ้วนก็ความดันสูงได้ หมอวี เปิดกลไก 'ก๊อกน้ำในร่างกาย' เมื่อไตและสมอง ทำงานหนักเกินไป](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
+
+2026-11-30 <span class="news-indication-tag">ความดันสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
+
+---
+
+### [กระบะชน จยย.เด็ก 13 เลือดออกในสมองซิ่งหนี l ตลาดข่าว - ข่าวเช้าเวิร์คพอยท์ l 30 พ.ย.69 - Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
+
+---
+
+### [สิ่งที่ดูเหมือนจะเป็นเพียงการหกล้มเล็กน้อย กลับทำให้เด็กอายุ 2 ขวบเกิดภาวะเลือดออกในสมอง จนต้องเข้ารับการผ่าตัดฉุกเฉิน](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
+
+2026-11-30 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>ข้อจำกัดความรับผิดชอบ</strong>: ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

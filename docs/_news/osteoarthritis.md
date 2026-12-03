@@ -1,39 +1,62 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ ข้อเสื่อม (osteoarthritis)"
+title: "ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ข้อเสื่อม (osteoarthritis) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
-# ข่าวเกี่ยวกับ ข้อเสื่อม (osteoarthritis)
+# ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ข้อเสื่อม (osteoarthritis) บ้าง">
-ขณะนี้ <strong>ข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) บ้าง">
+ขณะนี้ <strong>ข้อเข่าเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ข้อเสื่อม” และแสดงรายการยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ข้อเข่าเสื่อม” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
-<strong>รายงานยาที่เกี่ยวข้อง</strong>
-<p>ข้อบ่งใช้ที่คาดการณ์ของยาต่อไปนี้อาจเกี่ยวข้องกับโรคนี้:</p>
+<strong>ยาที่มีข้อบ่งใช้ที่คาดการณ์เกี่ยวข้องกับโรคนี้</strong>
+<p>ข้อบ่งใช้ที่ AI คาดการณ์ของยาต่อไปนี้รวมโรคนี้ไว้ การคาดการณ์ยังไม่ผ่านการตรวจสอบทางคลินิก:</p>
 <ul>
 <li><a href="{{ '/drugs/azathioprine/' | relative_url }}">Azathioprine</a></li>
-<li><a href="{{ '/drugs/chloroquine/' | relative_url }}">Chloroquine</a></li>
 <li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
 <li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+<div class="related-drugs-card">
+<strong>ยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้</strong>
+<p>ข้อความข้อบ่งใช้เดิมของยาต่อไปนี้กล่าวถึงโรคนี้ เป็นการใช้ที่มีอยู่แล้ว ไม่ใช่การคาดการณ์:</p>
+<ul>
+<li><a href="{{ '/drugs/celecoxib/' | relative_url }}">Celecoxib</a></li>
+</ul>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
+
+2026-12-03
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
+
+---
+
+### [โรงพยาบาลพระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัดทุกราย แนะรู้ทันสัญญาณเตือนก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+
+2026-12-01
+
+แหล่งที่มา: [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+
+---
 
 ### [‘ATMPs’ (ผลิตภัณฑ์ยาเพื่อการบำบัดรักษาขั้นสูง) พลิกโฉมการรักษาคนไข้ อย.เผยอยู่ไปป์ไลน์กว่า 10 โรค
 .

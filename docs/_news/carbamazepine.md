@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Carbamazepine บ้าง">
-ขณะนี้ <strong>Carbamazepine</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Carbamazepine</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,11 +35,93 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/carbamazepine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [Google DeepMind เปิดตัว ‘CellGemma’ AI ทำนายผลของยาต่อเซลล์ ช่วยจำลองยา 15,000 ตัว เหลือ 5 ตัวเข้าแล็บ ได้ CAR-T กำจัดเซลล์ที่มะเร็งที่ซ่อนอยู่](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJ6QXc5VURSWFhHYXd6NFIyb3M0a211Z2hCRjE3MXlCdDBvWHlLdGk5Z0NWLU8yR3dYRHFfM1h0QnFTZk5VRTgzZEhyaHVpMzJ6VDZhTDhPX1pMMURKcmFHSUluNVNEY0UzTl9FWHBsU2EyOEFmT2VXMDVVVU00Y2VjSnplTmtYZEdFVg?oc=5)
+
+2026-12-03 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Techsauce](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJ6QXc5VURSWFhHYXd6NFIyb3M0a211Z2hCRjE3MXlCdDBvWHlLdGk5Z0NWLU8yR3dYRHFfM1h0QnFTZk5VRTgzZEhyaHVpMzJ6VDZhTDhPX1pMMURKcmFHSUluNVNEY0UzTl9FWHBsU2EyOEFmT2VXMDVVVU00Y2VjSnplTmtYZEdFVg?oc=5)
+
+---
+
+### [ข้อเสนอเพื่อขยายรายชื่อยาหายาก โดยเพิ่มยารักษาโรคมะเร็งเข้าไปด้วย](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG05MjV1U2djRHhsVXhZemR3bGJBRFVWRlpOQTdiOHk3c2pCSTVmTnM3MU9xUU1KbWtSUGxXOUhGN2FzR3UwVWFkcTRiZWdGeGxleFBfRXZOOUhYZkxkVmZJN3FSYlU3eDh4ZlRLd3c2ZXJEYlV4RnExaWJrRDh1b1A4R2JGMkZqWG5mclVGNDFVXzQwMmRB?oc=5)
+
+2026-12-03 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTG05MjV1U2djRHhsVXhZemR3bGJBRFVWRlpOQTdiOHk3c2pCSTVmTnM3MU9xUU1KbWtSUGxXOUhGN2FzR3UwVWFkcTRiZWdGeGxleFBfRXZOOUhYZkxkVmZJN3FSYlU3eDh4ZlRLd3c2ZXJEYlV4RnExaWJrRDh1b1A4R2JGMkZqWG5mclVGNDFVXzQwMmRB?oc=5)
+
+---
+
+### [มีการเพิ่มยาหายากอีกเกือบ 200 ชนิด ซึ่งเปิดโอกาสในการรักษาผู้ป่วยโรคมะเร็งได้มากขึ้น](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzhBbXJyb01JUldVY2NXNS14Y3Fyd0hxNEJEeHc4R0xEV3ZvN1B6SjUwZWxxdWxTNV9WczlzMlBIaFljUzBSZHNhaUhzejhzQjF3RHoxSWdxRVE0SHBqZmlCN2hhdGFVSHJ3bW1ZR2IxYWFXU0NqUFhhLVpYRnBELWdELU1SNUk4TUxfRUc4dFhlcERPVGY5cjE0TQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzhBbXJyb01JUldVY2NXNS14Y3Fyd0hxNEJEeHc4R0xEV3ZvN1B6SjUwZWxxdWxTNV9WczlzMlBIaFljUzBSZHNhaUhzejhzQjF3RHoxSWdxRVE0SHBqZmlCN2hhdGFVSHJ3bW1ZR2IxYWFXU0NqUFhhLVpYRnBELWdELU1SNUk4TUxfRUc4dFhlcERPVGY5cjE0TQ?oc=5)
+
+---
+
+### [ข้อเสนอต่างๆ รวมถึงการเพิ่มยาอีกหลายชนิดเข้าไปในรายการยารักษาโรคมะเร็งหายาก](https://news.google.com/rss/articles/CBMioAFBVV95cUxQXy1pMU5DYXhLWlZFbUN3Wm1qUUI0eVk1dVRaX1Rac1dDNTBha3BsSWltSUpqYzBjZFh0RmZYTjNwWlFsNUtpZlY5Vi1xVTQya0dVNVBZNWJZaTNkci1OcmtkWldEak0ySFQtXzlGVTVaOU9LN1VHZkowcmhjWXNWTDdvd0NtYmlTYW9qSmJKQVB4V1BHWWVzaElGYkNhSExS?oc=5)
+
+2026-12-02 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQXy1pMU5DYXhLWlZFbUN3Wm1qUUI0eVk1dVRaX1Rac1dDNTBha3BsSWltSUpqYzBjZFh0RmZYTjNwWlFsNUtpZlY5Vi1xVTQya0dVNVBZNWJZaTNkci1OcmtkWldEak0ySFQtXzlGVTVaOU9LN1VHZkowcmhjWXNWTDdvd0NtYmlTYW9qSmJKQVB4V1BHWWVzaElGYkNhSExS?oc=5)
+
+---
+
+### [เด็กหญิงอายุ 15 ปี ป่วยเป็นมะเร็งเม็ดเลือดขาวชนิดหายาก รอดพ้นจากความตายอย่างหวุดหวิด แพทย์เพียงแต่ชี้ให้เห็นอาการเท่านั้น](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEphVUszMUdhRmdKRzVYTjVxNFI4YnVKcGY4NXJvMGM0Z2hjU1VPcHlieFBORExhdWdXMTd5X2d0Z1VCY1RVdndCMVRKM1NZVmIzMXdUTXFPV0MxNWluaHJwQkNSVWdkc3YzekY2NTc0Y2ZMSTJDZXNoV191Nnc5dy05Q3VQX1NDQVU3UzdSbXd4cXBBcFc0VTln?oc=5)
+
+2026-12-02 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEphVUszMUdhRmdKRzVYTjVxNFI4YnVKcGY4NXJvMGM0Z2hjU1VPcHlieFBORExhdWdXMTd5X2d0Z1VCY1RVdndCMVRKM1NZVmIzMXdUTXFPV0MxNWluaHJwQkNSVWdkc3YzekY2NTc0Y2ZMSTJDZXNoV191Nnc5dy05Q3VQX1NDQVU3UzdSbXd4cXBBcFc0VTln?oc=5)
+
+---
+
+### [เด็กหญิงวัย 15 ปี เอาชนะโรคมะเร็งเม็ดเลือดขาวชนิดเฉียบพลันที่หายากได้สำเร็จ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2xYOHI5LUhMTFpLS0FzLTIxS2VGWFJwdV9HbzFweW90UXBXTldPZE9MbUM0V1RNMlV3VEs1MHZJaXZURkVPSnQ4SG1KLUFWOURIR1RGSVZEUnh5RklXTlk4NVZQekR1SGNQME5zSGo3OU1FWXptUWFPSzFBSE41a2ltNVRwYzMwSl9LRG9IVHBIQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPN2xYOHI5LUhMTFpLS0FzLTIxS2VGWFJwdV9HbzFweW90UXBXTldPZE9MbUM0V1RNMlV3VEs1MHZJaXZURkVPSnQ4SG1KLUFWOURIR1RGSVZEUnh5RklXTlk4NVZQekR1SGNQME5zSGo3OU1FWXptUWFPSzFBSE41a2ltNVRwYzMwSl9LRG9IVHBIQQ?oc=5)
+
+---
+
+### [กระทรวงสาธารณสุขเสนอให้ขยายรายชื่อยาและวิธีการรักษาโรคมะเร็งสำหรับโรคหายาก](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
+
+2026-12-01 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
+
+---
+
+### [หญิงสาววัย 23 ปี ตรวจพบเนื้องอกเทอราโตมาในรังไข่โดยไม่คาดคิด ซึ่งเกิดจากสาเหตุที่คนเวียดนามหลายคนมองข้ามไป](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
+
+2026-12-01 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
+
+---
 
 ### [ประธานกรรมการบริหารของบริษัท Cuu Long Pharmaceutical กล่าวว่า: คนเวียดนามจะผลิตยารักษามะเร็งตามมาตรฐาน EU-GMP ได้ที่นี่ในเวียดนาม](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
 
 2026-11-30 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
 
@@ -47,7 +129,9 @@ last_modified_at: 2026-12-02
 
 ### [กำลังทดสอบยาตัวใหม่เพื่อรักษาโรคมะเร็งตับ](https://news.google.com/rss/articles/CBMidkFVX3lxTE15RGhHcnJVTnVWbUtncW1ZUVNyRl9jWmVzdHJMZjYteFNWckUzcXkzeFBaZlR2ZkVna2l6OGhxQ1FjQ2pXbEZILVhGTVZHNUl0UXJLelJORkRpM2NRMUc5aGFZbVdfUXROV3FQYmNFNjdVZUVXUmc?oc=5)
 
-2026-11-24 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">โรคมะเร็ง</span>
+2026-11-24 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE15RGhHcnJVTnVWbUtncW1ZUVNyRl9jWmVzdHJMZjYteFNWckUzcXkzeFBaZlR2ZkVna2l6OGhxQ1FjQ2pXbEZILVhGTVZHNUl0UXJLelJORkRpM2NRMUc5aGFZbVdfUXROV3FQYmNFNjdVZUVXUmc?oc=5)
 
@@ -57,6 +141,8 @@ last_modified_at: 2026-12-02
 
 2026-11-24 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWWdNZDAxSjJ1ZlNfNnBqWUF2OUVqVzR3ZC14cEtnbUNQNTdzalhtai1ubFNJQnVEUXZ5bWQ0NHRab1U5VUtzWWRGc1ZVTzlNN0F1VEwwbEx0UmJSdVZPRGYwN1F1RUNtYkZZLXp3?oc=5)
 
 ---
@@ -64,6 +150,8 @@ last_modified_at: 2026-12-02
 ### [ข้าราชการเฮ! กรมบัญชีกลางเพิ่มสิทธิเบิกยา “Olaparib” รักษามะเร็งรังไข่-เต้านม ผ่านระบบเบิกตรง](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UZ0VCVzZfSjdCVHdkS19XUXJ2VmtEQmVFUmdGQlVCSEh6QUhRTXE2dV9NX01VMU9mdXl2emw5cVEyaWVuX0N5ai1TZ0IwSlVxbXJyRlMxWQ?oc=5)
 
 2026-11-20 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UZ0VCVzZfSjdCVHdkS19XUXJ2VmtEQmVFUmdGQlVCSEh6QUhRTXE2dV9NX01VMU9mdXl2emw5cVEyaWVuX0N5ai1TZ0IwSlVxbXJyRlMxWQ?oc=5)
 
@@ -73,6 +161,8 @@ last_modified_at: 2026-12-02
 
 2026-11-18 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTlRtcEdKV3VQanZzVzR4NW9oXzk3RURQUTNyV2dLZWJzYjdjS3RQZUNUV1BRUFh2dlQtME9nQnZkalJNdndpbm9nNWt0WmdqUHROWA?oc=5)
 
 ---
@@ -80,6 +170,8 @@ last_modified_at: 2026-12-02
 ### [ไขปริศนาทำไม? การ "ดื่มเครื่องดื่มแอลกอฮอล์" ถึงขัดขวางภูมิคุ้มกัน ทำลายฤทธิ์ "ยารักษามะเร็ง" - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hczRRQ3V3bUcwTkxfYXI1TTVlTHJVdHY0RUZ2WG1zcjE0U2d0U3lZT3BVcFJJakVhSFcteHhpSW5OLW5JWVhmU0VSMHM4RXRvckJr?oc=5)
 
 2026-11-18 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hczRRQ3V3bUcwTkxfYXI1TTVlTHJVdHY0RUZ2WG1zcjE0U2d0U3lZT3BVcFJJakVhSFcteHhpSW5OLW5JWVhmU0VSMHM4RXRvckJr?oc=5)
 
@@ -89,6 +181,8 @@ last_modified_at: 2026-12-02
 
 2026-11-16 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UMzFQWWVtVjZSTXdFbFA4TEVPaGlFSTZMTDVkR29vQm1ZdEdEQ0J3MWxOSlJnMTlMSVZ5YkpIOG5pZWVJdF84Q3FqWXRZU3RVTXg5ODRaTzJKYTdwSXlleU5mSkNlbC01WHVYYXNjcw?oc=5)
 
 ---
@@ -96,6 +190,8 @@ last_modified_at: 2026-12-02
 ### [โรงงานฯ จุฬาภรณน์ต้อนรับ FAPA 2026 ผลิตรักษามะเร็งมุ่งเป้า - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVm5feE9PZmdjMHZYa0hLZmFyMDBqWFM0eFdUYm5qaEVqY2FMZjF3S2REcHdXRnBMR2JTMkRsNDdOY0VJNTV0Zm8zTms2MVBvQXcxclZzSXdocU1uQ2FHMHduSEJtUXVWajliZDln?oc=5)
 
 2026-11-16 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVm5feE9PZmdjMHZYa0hLZmFyMDBqWFM0eFdUYm5qaEVqY2FMZjF3S2REcHdXRnBMR2JTMkRsNDdOY0VJNTV0Zm8zTms2MVBvQXcxclZzSXdocU1uQ2FHMHduSEJtUXVWajliZDln?oc=5)
 
@@ -105,6 +201,8 @@ last_modified_at: 2026-12-02
 
 2026-11-15 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [posttoday](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyZ2RNSFVHQWU1ZWExYTU3enpETlhWZDVpRllUSG5nRFNGcjlfWHNUSFJVdWFlMHVjbDgxUFNNbXRleVZyX0JiMDJVR3lpZk0wQTlkZHRR?oc=5)
 
 ---
@@ -112,6 +210,8 @@ last_modified_at: 2026-12-02
 ### [บริษัท Anthropic ใช้ AI Claude ในการวิจัยยาต้านมะเร็ง: ผลการทดลองในสัตว์ทดลองและการคาดการณ์ในระยะ 10 ปี](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xhYlVWdHRtNHI5UHNQSnNla3VTQmFxOXF3TDh6VzdSVTJDdHhwLS14RGJ4ZEJKbmZJTmJJamJDamF0V2MyLS1fY1BQb1p0ZGhHLU83enY3YXdJaFNMOHRXbDlKa1FnZWVXaHNwZmgxS3J2MERLZHNTekxPTFNrVDVKeGxKSXF4YnQ1bGZONEhDZTQ5NzBIZnBVVENUb3hTM2ZmM2J3ZzdUZEVrYk0yUU9ld3dyTTE4Z05xdEJ3?oc=5)
 
 2026-11-14 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xhYlVWdHRtNHI5UHNQSnNla3VTQmFxOXF3TDh6VzdSVTJDdHhwLS14RGJ4ZEJKbmZJTmJJamJDamF0V2MyLS1fY1BQb1p0ZGhHLU83enY3YXdJaFNMOHRXbDlKa1FnZWVXaHNwZmgxS3J2MERLZHNTekxPTFNrVDVKeGxKSXF4YnQ1bGZONEhDZTQ5NzBIZnBVVENUb3hTM2ZmM2J3ZzdUZEVrYk0yUU9ld3dyTTE4Z05xdEJ3?oc=5)
 
@@ -121,6 +221,8 @@ last_modified_at: 2026-12-02
 
 2026-11-13 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uWHRqdzBNTVBVVXN3c3JFcko0SkQxZ1RXSml5UU9oakJzNGM1VEItYk5OdlFhV0JQUm5VdWJiNlhaeFB2VkhocHYxWVZ3Q3RwZ1k0alkxZTFhUExFTXVlV09DblpldmhEZTBwcWJn?oc=5)
 
 ---
@@ -129,6 +231,8 @@ last_modified_at: 2026-12-02
 
 2026-11-13 <span class="news-indication-tag">มะเร็ง</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiywVBVV95cUxNNmRaSzhCZDc4M1FzYlF4UWJUdVlrdHliZS1CMzE4MEhDd2tKOFduOTgwWElLZnExQTJ1dDVoYnZuRDRpMDktYkJiWEp4YXhjaUtWazd0RHRmUmtqYi1PTG1mOTVoSzkwTW5faC1NeXV1RDcyS2x2UjlpUDRsX3IwcVg4eDlxMDk2LTlLSDNGVkU0TnpHZHNVUDIxdU52U1hPa0NBSU1KNmlLcVlIZWR6SWxqMjYtRGZMalhBQjEyd2FoU01yTG5VZE0xWTFlV0N2S1piVlRqTmtybk9ROXZSb0FteEdka1A0NG1pdVp5aFlTQl8wMXRUUnZwV056cVRnRU1aTXM5dzRTNEpZTUQ1T3J4aGZYMU0td1JLcU9CRVFUS2RtYXJwQ1RyalNCNU1Zcm55WWowM1k3ekVFUENVblpVb1c4S0d5b0ExNVNKRnRFSDNtVWtobVpvMnVxMGxwdXotT1ViLVZOSmFEdG9vclQ2dEl2bWZpN0R4ei1KV1RyNXZWeFVjUFd0eFVTeEFiN2pOUjVkTUJiVVV0aXZhUDZlTzJSbl9xR0c0TjhvNzRoVjhsMFZFV1JHcHVacjl3dTV6b0FnVE0zZjZhclFoUl9WdDRwcFA4aFR4OXU0MjZsdkZ4M0J1Y0VzeFNuLU1VYjVHVF9acHIwdEtETENJTzlFeF9IdmRHYl9LQWl2azM5Z29XNFhvN3BIbWdDRWVfVjl0NVFZUzNrQUh1RFZ3dngycUp1ekZYTWM1QllGQjJkdkhSbE4wRjRVTXFKSktkSEpYNVUyYXlTS1NYUGtJRFNTaW9ZNlJ4SVp1NE5FRVVFWkoxVXFXR2RmdnNMN3N0b0N0anQxZk1XQXRGNWxkX0JGZl80UVZtT3Z5TmQwTjYwVlFrTE04VjZ3SUtxaWtZMW43cXJzSUlXRFFudUFzZV9mVHdJTVFMWlh3?oc=5)
 
 ---
@@ -136,6 +240,8 @@ last_modified_at: 2026-12-02
 ### [BDMS กางแผนปี 2570 นำร่องผลิตยารักษามะเร็งขั้นสูง CAR-T Cell คาดค่ายา 3.5 ล้านบาท ประเดิมใช้ใน 3 รพ. ในเครือ](https://news.google.com/rss/articles/CBMicEFVX3lxTE9Dekp3dzhqSDdsaUtkOWpvNUVYaGZ5bmJldDFlWDRrYjE0djJEM2xRTWxQQWU4dVhZcmhaVTlpaFZBbnFDWFZxcU5rbVpuc0ZlbW5QZWo0ZTdyNDVFMFRJTloxR01LTUhEYTJQVFMtZXQ?oc=5)
 
 2026-11-13 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [thestandard.co](https://news.google.com/rss/articles/CBMicEFVX3lxTE9Dekp3dzhqSDdsaUtkOWpvNUVYaGZ5bmJldDFlWDRrYjE0djJEM2xRTWxQQWU4dVhZcmhaVTlpaFZBbnFDWFZxcU5rbVpuc0ZlbW5QZWo0ZTdyNDVFMFRJTloxR01LTUhEYTJQVFMtZXQ?oc=5)
 
@@ -149,20 +255,17 @@ last_modified_at: 2026-12-02
 
 2026-11-09 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">ข้อเสื่อม</span>
 
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi3AdBVV95cUxOM0JVZEtuR1JqZFhLbkxjS01BTWY3b0ZBUldzWFhuLTdxV2ZNX1RXVnlOMXJNODVOSHh0WU1FWWhuTVdsNW1IRlBnZjZDZUVhdFBTQUY0RDdLaE1yZjB1MUZVSUlNbWlSWWxCUTZQNkp6M2ZVTnRxb1V2b3U5VmdTaHJkTnBsdnd3b1p0Tk00cnJtRDkxUnlqc0FZY18yUnFkTkJIY2dCbnBBeWt1UVJuZ2NfM3pBMEZWdGtwT3dwU2Z4ZUpkejRxay04d2YyeXJ5bEtZS0R3eFZLNGpGSkEwWl9ITzg4RFdhT2QwSm9qUDlFdGF5TS1Od19OS0lySDJ5cU9JZG1JVm81R25fLWpqak9UejMxNTNhVW1aS2Y3LU5wSmZtTUowMTI3YUxSclBvUkpQcWQ0TmdwTjVoWThTTkxoTzdxbjFWbUg2Mi1LVTdLWmJSM1ZiVWl1Z0ItOUNhbFZ6bjRMc2JlZHdRY3hCOWNPU3V5aWI1X2ZNR3VqRE5NeHdYVVhyQnNDVFJUeDZEdFYyWkpCcndvUEtnUU9qcGVGbEJDaDZNdUxHay1fdzZlR3hQcFE5QmZ5cnptLXotVDM2a1VXMlFxaXU2ejdzNUdvUFFySmw4LVdpVTc4ZUFxbHNUbDZmekhBVE00VHJDRG84RF9WakJIR2RlbEY3TElnbFpJQnZmenlzSHFmdjQ0YTdlVTNWZWpxcm5adkV1c2U3ejV0VGNHOGdJeS1UVDhMeVBYaHNkU25NbXRSTmpTYkNQQUdaaEJSVXFqNnFWQmRhUW04MzJIaWNfQ0Ffb1U2Zi01aFJhSUZfVXZXckgyclZWUGp0Smx6Q3BRb0pwRVFlUWczMXpfenJWTmc2d19EcE9aVm9PaWRNVXZETk5qR1lseWx1ckFXZHpGUjhEaGdfcDI3djZFMFoxQk5EN0lZZzlrN3dwRzJESFVDWm9ONUVVdkFOWGRac01OYW44b3Yxc09mTUFKR0JWcm9QOS1XM1UzdmVpUWViOEw0S2ZVUVBpSGtKSk5tOHBtMkhrMFpWZ080VnZadENhaTgtbm52VWJidVZMOWl5VVZSMXNWZ1dSbHpiUVd4aTk2cFFQVEJYdWVUMVlWaVhJV0VfOEpvNUU2MUF6RGdCeGswZlNDSTBIdVh1aTNpdDJybmhNWl9GN2RVamNvS3g2LW5MbXVPRGh0cnhSU242bThNRml5WFNfOEhXc2ZDSlkwc3lOMHZuRWZGQnNpdDZDUXhQOGUwMFZUNnBZOXRhOXNUd2lvbFBaTldxT1lCeEdqbzRVSzhLVndRclFiUzU1?oc=5)
 
 ---
 
-### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา
-.
-ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอมในลำไส้
-.
-#THESTANDARDECONOMICFORUM2026 #Microbiome #HealthTech #Healthcare
-#TheStandard 
-#TheStandardEconomicForum2026 
-#ReinventThailand](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
+### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา . ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอ](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
 
 2026-11-05 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
 
@@ -197,6 +300,11 @@ last_modified_at: 2026-12-02
   border-radius: 12px;
   font-size: 0.85em;
   margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
 }
 .news-drug-tag {
   display: inline-block;

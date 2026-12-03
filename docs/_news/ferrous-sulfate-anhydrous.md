@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/venlafaxine/
+permalink: /news/ferrous-sulfate-anhydrous/
 sitemap: false
 search_exclude: true
 nav_exclude: true

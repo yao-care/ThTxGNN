@@ -1,0 +1,65 @@
+---
+layout: default
+title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
+parent: ข่าวสุขภาพ
+nav_exclude: true
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+permalink: /news/insomnia/
+last_modified_at: 2026-12-03
+---
+
+# ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
+
+[← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+</p>
+
+<div class="key-takeaway">
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “นอนไม่หลับ” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+</div>
+
+<div class="related-drugs-card">
+<strong>ยาที่มีข้อบ่งใช้ที่คาดการณ์เกี่ยวข้องกับโรคนี้</strong>
+<p>ข้อบ่งใช้ที่ AI คาดการณ์ของยาต่อไปนี้รวมโรคนี้ไว้ การคาดการณ์ยังไม่ผ่านการตรวจสอบทางคลินิก:</p>
+<ul>
+<li><a href="{{ '/drugs/alprazolam/' | relative_url }}">Alprazolam</a></li>
+<li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
+</ul>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ผู้ป่วยหลายรายเชื่อว่าแมกนีเซียมเป็น 'ยาแก้สารพัดโรค' สำหรับอาการนอนไม่หลับ แพทย์จึงออกคำเตือนอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
+
+2026-11-28
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
+
+---
+
+### ['นอนไม่หลับ ตื่นกลางดึก' เสี่ยงอันตรายต่อสมอง อัลไซเมอร์
+.
+การใช้ชีวิตในปัจจุบันของผู้คนต้องเผชิญภาวะต่างๆ มากมาย โดยเฉพาะในเรื่องของสุขภาพกาย ใจ ความเครียด ทำให้บางคนมีอาการนอนไม่หลับ  ซึ่งผลการวิจัยชี้ให้เห็นว่าอาการนอนไม่หลับเป็นปัจจัยเสี่ยงต่อโรคหัวใจและหลอดเลือด รวมถึงโรคทางสมองที่เกี่ยวข้อง เช่น โรคอัลไซเมอร์
+.
+นอกจากนั้น บางคนยังประสบปัญหา  “นอนหลับยาก” หรือนอนแล้วแต่อยู่ ๆ ก็สะดุ้งตื่นขึ้นมากลางดึก พอจะนอนต่อกลับกลายเป็นว่าตาค้าง คิดเรื่องนู้นเรื่องนี้วนไปมา จนสุดท้ายก็นอนไม่หลับจนถึงตอนเช้า บางคนอาจเครียดเรื่องงานหรือเรื่องส่วนตัวในช่วงเวลาใดเวลาหนึ่ง แต่พอเวลาผ่านไปเราก็สามารถกลับมานอนหลับได้เองตามปกติ
+.
+อาการนอนไม่หลับเป็นครั้งคราวสามารถพบได้ร้อยละ 30-35 ในประชากรทั่วไป ซึ่งพบได้ทุกช่วงวัย และพบมากที่สุดในผู้สูงอายุ เนื่องจากผู้สูงอายุมักมีคุณภาพการนอนหลับที่ไม่ดี และมีโรคทางกายมากขึ้น จึงเพิ่มความเสี่ยงต่อการนอนไม่หลับ
+.
+📌 "นอนไม่หลับ" เป็นโรคชนิดหนึ่ง
+.
+จากการศึกษาล่าสุด ที่ตีพิมพ์ในวารสาร Circulation Researchของสมาคมโรคหัวใจแห่งอเมริกาพบว่าประมาณ 30-40% ของประชากรทั่วไปปร](https://news.google.com/rss/articles/CBMihwhBVV95cUxQWHIxYW1WVUh5RWVGTW1nclI3UWo3M1MyQWh1WW9nNmVMZW1DYmVkMk80VnpZTG4xTDg2Y0xDX3dBZTZXQTZDbzNKMVNwTnFmZWVqUUsxNklFR1JWRy16RnRSNGM2VlkzSVpMVkoycEVuTVBRS0pOZVhQUWN2YVYxMDZNWGdlbzBpZmFWenhxVWNVVUdwQ2EzOU5Hd3lHTmN4RUphN3VZMTlnWlNrd2ZFby1faXVYcG0wbzN0TUFOLVNsTlVBLWRMRlRZLWVZNjdOcldjMkpjYTU4YW53akk2ZXJSdTA1WkNtRDBJN2dJdkp2OXozQ04xVzNOX3Bib3UyS2JFaF9WSlJScmV2OVpQY1l6eExCMFNwV0ZxWXRacWlvcVphbkNjTVh5VTlTVnIxNWlsQVZtajdkZk94Nl9BcXRONzRfMkQ0N2hiNmZuQmZhMUVDM3F5blI2VGw2VXV4endQM0w2T0stRXdMM1lUazd5QmU2WEQ5X25YVHlVYk9aUHVpekR6MWdzcV9MSm1jUjNjOURlNXU3bVN4WnJTUkpGUzZBUk1QQ2cwQ1M4M1ZjR1N4akVzOV9rYlI5SWFnTDVRRXVMR1EtaW11TndaS1l2cHlWakJEODFHb3dGZXFpUEQwSU93bV9VMXlyM1l2UFI4bW5EczF6ZkN4bXFxeTJUR0lhcV9PVmV3MUdNdjdNeEpvcEpOT25Yem9BSFFrM2stZlFXTS0wYjBja0g2MGhkVnlnZWZZb1JTdVhkSUM1REtUSmFwUHdPUGo2LTJRWmE2OWZTTWpDaGNERFE1eVVmbjV3SFJJWFo3b05fX3JiUTEtc2NmaE54SnRCbFAzVHpRVXp2Sy1GNzljZW5Cc19YR0FmbmQ2VUdiUGQ1by15dU9GVTJpSGxaM2l3ak1odXRZVGFkbk5UcFBDeENwb3dlcFZKdlVJZXVTdm92bzZWNUpDMmQ0OHE5d3NDSUhpVDBwZmFhWHhFZWhoUGNnMnF5NTRKTGJPT1FGR1BZVjlvR0daV0IxcUJ1TzFfOFRSRV9zOF9KVXY4T2tUY3RBMjBTTUFYYlN3UnBvaG5mMVp1cEd3SnBzd2hUY2l3ZkFhSVI0T3JCLXZEOHdCcnpDdWFsS3FmYjdzWlpOeW9DM2JiS2tPZXc1MWJZbDNRdHBBdnNBaUpuVzNWOG00MnZyRHVKbFhzVFJ0Q01MT3BqX0VnbWcwVnplYk9IMjhBU19Nb3VpV21tbjNPQ3RhVmY3QXQ2T0RwT2NCZ0VBSUh0MXBIUWZtc0E3N3RXM1I5V09lNWhrd2V2WGl0UzNoWjBENUNyenlzMXdCQnJZdl92MEhJend6REkzaVB3LUppb0hNZ2dRTDZmZw?oc=5)
+
+2026-11-28
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMihwhBVV95cUxQWHIxYW1WVUh5RWVGTW1nclI3UWo3M1MyQWh1WW9nNmVMZW1DYmVkMk80VnpZTG4xTDg2Y0xDX3dBZTZXQTZDbzNKMVNwTnFmZWVqUUsxNklFR1JWRy16RnRSNGM2VlkzSVpMVkoycEVuTVBRS0pOZVhQUWN2YVYxMDZNWGdlbzBpZmFWenhxVWNVVUdwQ2EzOU5Hd3lHTmN4RUphN3VZMTlnWlNrd2ZFby1faXVYcG0wbzN0TUFOLVNsTlVBLWRMRlRZLWVZNjdOcldjMkpjYTU4YW53akk2ZXJSdTA1WkNtRDBJN2dJdkp2OXozQ04xVzNOX3Bib3UyS2JFaF9WSlJScmV2OVpQY1l6eExCMFNwV0ZxWXRacWlvcVphbkNjTVh5VTlTVnIxNWlsQVZtajdkZk94Nl9BcXRONzRfMkQ0N2hiNmZuQmZhMUVDM3F5blI2VGw2VXV4endQM0w2T0stRXdMM1lUazd5QmU2WEQ5X25YVHlVYk9aUHVpekR6MWdzcV9MSm1jUjNjOURlNXU3bVN4WnJTUkpGUzZBUk1QQ2cwQ1M4M1ZjR1N4akVzOV9rYlI5SWFnTDVRRXVMR1EtaW11TndaS1l2cHlWakJEODFHb3dGZXFpUEQwSU93bV9VMXlyM1l2UFI4bW5EczF6ZkN4bXFxeTJUR0lhcV9PVmV3MUdNdjdNeEpvcEpOT25Yem9BSFFrM2stZlFXTS0wYjBja0g2MGhkVnlnZWZZb1JTdVhkSUM1REtUSmFwUHdPUGo2LTJRWmE2OWZTTWpDaGNERFE1eVVmbjV3SFJJWFo3b05fX3JiUTEtc2NmaE54SnRCbFAzVHpRVXp2Sy1GNzljZW5Cc19YR0FmbmQ2VUdiUGQ1by15dU9GVTJpSGxaM2l3ak1odXRZVGFkbk5UcFBDeENwb3dlcFZKdlVJZXVTdm92bzZWNUpDMmQ0OHE5d3NDSUhpVDBwZmFhWHhFZWhoUGNnMnF5NTRKTGJPT1FGR1BZVjlvR0daV0IxcUJ1TzFfOFRSRV9zOF9KVXY4T2tUY3RBMjBTTUFYYlN3UnBvaG5mMVp1cEd3SnBzd2hUY2l3ZkFhSVI0T3JCLXZEOHdCcnpDdWFsS3FmYjdzWlpOeW9DM2JiS2tPZXc1MWJZbDNRdHBBdnNBaUpuVzNWOG00MnZyRHVKbFhzVFJ0Q01MT3BqX0VnbWcwVnplYk9IMjhBU19Nb3VpV21tbjNPQ3RhVmY3QXQ2T0RwT2NCZ0VBSUh0MXBIUWZtc0E3N3RXM1I5V09lNWhrd2V2WGl0UzNoWjBENUNyenlzMXdCQnJZdl92MEhJend6REkzaVB3LUppb0hNZ2dRTDZmZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>ข้อจำกัดความรับผิดชอบ</strong>: ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์
+</div>

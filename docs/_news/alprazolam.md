@@ -1,16 +1,113 @@
 ---
-layout: id_redirect
-permalink: /news/alprazolam/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ข่าวเกี่ยวกับ Alprazolam"
+parent: ข่าวสุขภาพ
 nav_exclude: true
+description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
+permalink: /news/alprazolam/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/alprazolam/">
-<meta http-equiv="refresh" content="0; url=/drugs/alprazolam/">
-<script>location="/drugs/alprazolam/"</script>
-<a href="/drugs/alprazolam/">/drugs/alprazolam/</a>
-</html>
+
+# ข่าวเกี่ยวกับ Alprazolam
+
+[← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+</p>
+
+<div class="key-takeaway">
+หน้านี้รวมข้อบ่งใช้ที่คาดการณ์โดย AI ของ Alprazolam เข้ากับข่าวสุขภาพล่าสุด ข้อบ่งใช้ที่เน้นสีส้มคือรายการที่มีข่าวรายงานเมื่อเร็ว ๆ นี้
+</div>
+
+<div class="drug-info-card">
+<strong>ข้อมูลยา</strong>
+<ul>
+<li><strong>ระดับหลักฐาน</strong>: L3</li>
+<li><strong>ข้อบ่งใช้ที่คาดการณ์ (2 รายการ)</strong>:<ul>
+<li>นอนไม่หลับ (insomnia (disease))</li>
+<li>ภาวะคอบิดเป็นพักๆ ชนิดไม่ร้ายแรงในทารก (benign paroxysmal torticollis of infancy)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ผู้ป่วยหลายรายเชื่อว่าแมกนีเซียมเป็น 'ยาแก้สารพัดโรค' สำหรับอาการนอนไม่หลับ แพทย์จึงออกคำเตือนอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
+
+2026-11-28 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
+
+---
+
+### ['นอนไม่หลับ ตื่นกลางดึก' เสี่ยงอันตรายต่อสมอง อัลไซเมอร์
+.
+การใช้ชีวิตในปัจจุบันของผู้คนต้องเผชิญภาวะต่างๆ มากมาย โดยเฉพาะในเรื่องของสุขภาพกาย ใจ ความเครียด ทำให้บางคนมีอาการนอนไม่หลับ  ซึ่งผลการวิจัยชี้ให้เห็นว่าอาการนอนไม่หลับเป็นปัจจัยเสี่ยงต่อโรคหัวใจและหลอดเลือด รวมถึงโรคทางสมองที่เกี่ยวข้อง เช่น โรคอัลไซเมอร์
+.
+นอกจากนั้น บางคนยังประสบปัญหา  “นอนหลับยาก” หรือนอนแล้วแต่อยู่ ๆ ก็สะดุ้งตื่นขึ้นมากลางดึก พอจะนอนต่อกลับกลายเป็นว่าตาค้าง คิดเรื่องนู้นเรื่องนี้วนไปมา จนสุดท้ายก็นอนไม่หลับจนถึงตอนเช้า บางคนอาจเครียดเรื่องงานหรือเรื่องส่วนตัวในช่วงเวลาใดเวลาหนึ่ง แต่พอเวลาผ่านไปเราก็สามารถกลับมานอนหลับได้เองตามปกติ
+.
+อาการนอนไม่หลับเป็นครั้งคราวสามารถพบได้ร้อยละ 30-35 ในประชากรทั่วไป ซึ่งพบได้ทุกช่วงวัย และพบมากที่สุดในผู้สูงอายุ เนื่องจากผู้สูงอายุมักมีคุณภาพการนอนหลับที่ไม่ดี และมีโรคทางกายมากขึ้น จึงเพิ่มความเสี่ยงต่อการนอนไม่หลับ
+.
+📌 "นอนไม่หลับ" เป็นโรคชนิดหนึ่ง
+.
+จากการศึกษาล่าสุด ที่ตีพิมพ์ในวารสาร Circulation Researchของสมาคมโรคหัวใจแห่งอเมริกาพบว่าประมาณ 30-40% ของประชากรทั่วไปปร](https://news.google.com/rss/articles/CBMihwhBVV95cUxQWHIxYW1WVUh5RWVGTW1nclI3UWo3M1MyQWh1WW9nNmVMZW1DYmVkMk80VnpZTG4xTDg2Y0xDX3dBZTZXQTZDbzNKMVNwTnFmZWVqUUsxNklFR1JWRy16RnRSNGM2VlkzSVpMVkoycEVuTVBRS0pOZVhQUWN2YVYxMDZNWGdlbzBpZmFWenhxVWNVVUdwQ2EzOU5Hd3lHTmN4RUphN3VZMTlnWlNrd2ZFby1faXVYcG0wbzN0TUFOLVNsTlVBLWRMRlRZLWVZNjdOcldjMkpjYTU4YW53akk2ZXJSdTA1WkNtRDBJN2dJdkp2OXozQ04xVzNOX3Bib3UyS2JFaF9WSlJScmV2OVpQY1l6eExCMFNwV0ZxWXRacWlvcVphbkNjTVh5VTlTVnIxNWlsQVZtajdkZk94Nl9BcXRONzRfMkQ0N2hiNmZuQmZhMUVDM3F5blI2VGw2VXV4endQM0w2T0stRXdMM1lUazd5QmU2WEQ5X25YVHlVYk9aUHVpekR6MWdzcV9MSm1jUjNjOURlNXU3bVN4WnJTUkpGUzZBUk1QQ2cwQ1M4M1ZjR1N4akVzOV9rYlI5SWFnTDVRRXVMR1EtaW11TndaS1l2cHlWakJEODFHb3dGZXFpUEQwSU93bV9VMXlyM1l2UFI4bW5EczF6ZkN4bXFxeTJUR0lhcV9PVmV3MUdNdjdNeEpvcEpOT25Yem9BSFFrM2stZlFXTS0wYjBja0g2MGhkVnlnZWZZb1JTdVhkSUM1REtUSmFwUHdPUGo2LTJRWmE2OWZTTWpDaGNERFE1eVVmbjV3SFJJWFo3b05fX3JiUTEtc2NmaE54SnRCbFAzVHpRVXp2Sy1GNzljZW5Cc19YR0FmbmQ2VUdiUGQ1by15dU9GVTJpSGxaM2l3ak1odXRZVGFkbk5UcFBDeENwb3dlcFZKdlVJZXVTdm92bzZWNUpDMmQ0OHE5d3NDSUhpVDBwZmFhWHhFZWhoUGNnMnF5NTRKTGJPT1FGR1BZVjlvR0daV0IxcUJ1TzFfOFRSRV9zOF9KVXY4T2tUY3RBMjBTTUFYYlN3UnBvaG5mMVp1cEd3SnBzd2hUY2l3ZkFhSVI0T3JCLXZEOHdCcnpDdWFsS3FmYjdzWlpOeW9DM2JiS2tPZXc1MWJZbDNRdHBBdnNBaUpuVzNWOG00MnZyRHVKbFhzVFJ0Q01MT3BqX0VnbWcwVnplYk9IMjhBU19Nb3VpV21tbjNPQ3RhVmY3QXQ2T0RwT2NCZ0VBSUh0MXBIUWZtc0E3N3RXM1I5V09lNWhrd2V2WGl0UzNoWjBENUNyenlzMXdCQnJZdl92MEhJend6REkzaVB3LUppb0hNZ2dRTDZmZw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMihwhBVV95cUxQWHIxYW1WVUh5RWVGTW1nclI3UWo3M1MyQWh1WW9nNmVMZW1DYmVkMk80VnpZTG4xTDg2Y0xDX3dBZTZXQTZDbzNKMVNwTnFmZWVqUUsxNklFR1JWRy16RnRSNGM2VlkzSVpMVkoycEVuTVBRS0pOZVhQUWN2YVYxMDZNWGdlbzBpZmFWenhxVWNVVUdwQ2EzOU5Hd3lHTmN4RUphN3VZMTlnWlNrd2ZFby1faXVYcG0wbzN0TUFOLVNsTlVBLWRMRlRZLWVZNjdOcldjMkpjYTU4YW53akk2ZXJSdTA1WkNtRDBJN2dJdkp2OXozQ04xVzNOX3Bib3UyS2JFaF9WSlJScmV2OVpQY1l6eExCMFNwV0ZxWXRacWlvcVphbkNjTVh5VTlTVnIxNWlsQVZtajdkZk94Nl9BcXRONzRfMkQ0N2hiNmZuQmZhMUVDM3F5blI2VGw2VXV4endQM0w2T0stRXdMM1lUazd5QmU2WEQ5X25YVHlVYk9aUHVpekR6MWdzcV9MSm1jUjNjOURlNXU3bVN4WnJTUkpGUzZBUk1QQ2cwQ1M4M1ZjR1N4akVzOV9rYlI5SWFnTDVRRXVMR1EtaW11TndaS1l2cHlWakJEODFHb3dGZXFpUEQwSU93bV9VMXlyM1l2UFI4bW5EczF6ZkN4bXFxeTJUR0lhcV9PVmV3MUdNdjdNeEpvcEpOT25Yem9BSFFrM2stZlFXTS0wYjBja0g2MGhkVnlnZWZZb1JTdVhkSUM1REtUSmFwUHdPUGo2LTJRWmE2OWZTTWpDaGNERFE1eVVmbjV3SFJJWFo3b05fX3JiUTEtc2NmaE54SnRCbFAzVHpRVXp2Sy1GNzljZW5Cc19YR0FmbmQ2VUdiUGQ1by15dU9GVTJpSGxaM2l3ak1odXRZVGFkbk5UcFBDeENwb3dlcFZKdlVJZXVTdm92bzZWNUpDMmQ0OHE5d3NDSUhpVDBwZmFhWHhFZWhoUGNnMnF5NTRKTGJPT1FGR1BZVjlvR0daV0IxcUJ1TzFfOFRSRV9zOF9KVXY4T2tUY3RBMjBTTUFYYlN3UnBvaG5mMVp1cEd3SnBzd2hUY2l3ZkFhSVI0T3JCLXZEOHdCcnpDdWFsS3FmYjdzWlpOeW9DM2JiS2tPZXc1MWJZbDNRdHBBdnNBaUpuVzNWOG00MnZyRHVKbFhzVFJ0Q01MT3BqX0VnbWcwVnplYk9IMjhBU19Nb3VpV21tbjNPQ3RhVmY3QXQ2T0RwT2NCZ0VBSUh0MXBIUWZtc0E3N3RXM1I5V09lNWhrd2V2WGl0UzNoWjBENUNyenlzMXdCQnJZdl92MEhJend6REkzaVB3LUppb0hNZ2dRTDZmZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>ข้อจำกัดความรับผิดชอบ</strong>: ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

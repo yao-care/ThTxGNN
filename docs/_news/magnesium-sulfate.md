@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/amitriptyline/
+permalink: /news/magnesium-sulfate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

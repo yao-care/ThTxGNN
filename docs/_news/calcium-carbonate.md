@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/gliclazide/
+permalink: /news/calcium-carbonate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/sildenafil/
+permalink: /news/folic-acid/
 sitemap: false
 search_exclude: true
 nav_exclude: true

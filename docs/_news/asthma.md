@@ -1,32 +1,34 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ หอบหืด (asthma)"
+title: "ข่าวเกี่ยวกับ โรคหอบหืด (asthma)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ หอบหืด (asthma) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคหอบหืด (asthma) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/asthma/
-last_modified_at: 2026-11-17
+last_modified_at: 2026-12-03
 ---
 
-# ข่าวเกี่ยวกับ หอบหืด (asthma)
+# ข่าวเกี่ยวกับ โรคหอบหืด (asthma)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ หอบหืด (asthma) บ้าง">
-ขณะนี้ <strong>หอบหืด (asthma)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคหอบหืด (asthma) บ้าง">
+ขณะนี้ <strong>โรคหอบหืด (asthma)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “หอบหืด” และแสดงรายการยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคหอบหืด” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
-<strong>รายงานยาที่เกี่ยวข้อง</strong>
-<p>ข้อบ่งใช้ที่คาดการณ์ของยาต่อไปนี้อาจเกี่ยวข้องกับโรคนี้:</p>
+<strong>ยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้</strong>
+<p>ข้อความข้อบ่งใช้เดิมของยาต่อไปนี้กล่าวถึงโรคนี้ เป็นการใช้ที่มีอยู่แล้ว ไม่ใช่การคาดการณ์:</p>
 <ul>
-<li><a href="{{ '/drugs/montelukast/' | relative_url }}">Montelukast</a></li>
+<li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
+<li><a href="{{ '/drugs/fluticasone/' | relative_url }}">Fluticasone</a></li>
+<li><a href="{{ '/drugs/theophylline/' | relative_url }}">Theophylline</a></li>
 </ul>
 </div>
 
