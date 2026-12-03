@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 146
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-04
 description: "Tadalafil: ข้อบ่งใช้ใหม่ที่คาดการณ์ ภาวะขนดกแต่กำเนิดชนิด Ambras (Ambras type hypertrichosis universalis… (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: การแข็งตัวขององคชาต, ต่อมลูกหมากโต"
 monitor_inn: "Tadalafil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
@@ -56,8 +56,8 @@ Tadalafil เดิมใช้รักษาปัญหาการแข็�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | ภาวะขนดกแต่กำเนิดชนิด Ambras (Ambras type hypertrichosis universalis congenita) |
 | คะแนนการทำนาย TxGNN | 0.9998 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 9 จาก 33 รายการ) |
-| จำนวนทะเบียนตำรับยา | 33 รายการ (ยังมีผล 9) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 10 จาก 34 รายการ) |
+| จำนวนทะเบียนตำรับยา | 34 รายการ (ยังมีผล 10) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -97,6 +97,7 @@ Tadalafil เดิมใช้รักษาปัญหาการแข็�
 | 1C 30/63 (N) | CIALIS (20MG) | FILM-COATED TABLET | คงอยู่ |
 | 2C 1/68 (NC) | OPSYNVI (10MG/40MG) | FILM-COATED TABLET | คงอยู่ |
 | 2C 2/68 (NC) | OPSYNVI (10MG/20MG) | FILM-COATED TABLET | คงอยู่ |
+| 1A 495/69 (E) | TADALAFIL TABLETS 5 MG | FILM-COATED TABLET | คงอยู่ |
 | 1A 11/65 (E) | ACTILIS 5 | CAPSULE, SOFT | ยกเลิก |
 | 1A 12/65 (E) | ACTILIS 10 | CAPSULE, SOFT | ยกเลิก |
 | 1A 13/65 (E) | ACTILIS 20 | CAPSULE, SOFT | ยกเลิก |
@@ -117,9 +118,8 @@ Tadalafil เดิมใช้รักษาปัญหาการแข็�
 | 1C 4/47 (NC) | CIALIS (10 MG ) | FILM - COATED TABLET | ยกเลิก(7 สิงหาคม 2552) |
 | 1C 41/51 (N) | CIALIS (10 MG ) | FILM - COATED TABLET | ยกเลิก(3 เมษายน 2563) |
 | 1C 41/51 (NC) | CIALIS (10 MG ) | FILM - COATED TABLET | ยกเลิก(7 สิงหาคม 2552) |
-| 1C 42/51 (N) | CIALIS (20MG) | FILM - COATED TABLET | ยกเลิก |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 33 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 34 รายการ
 
 <!-- licenses:end -->
 

@@ -3,7 +3,7 @@ layout: default
 title: Estradiol
 parent: การใช้ที่ทราบแล้วเท่านั้น (ไม่มีการคาดการณ์ใหม่)
 nav_order: 66
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-04
 description: "Estradiol: ข้อบ่งใช้ที่ทราบและสถานะตลาดในประเทศไทย; ขณะนี้ยังไม่มีข้อบ่งใช้ใหม่ที่เป็นตัวเลือก"
 predicted_indications: []
 indication_count: 0
@@ -50,10 +50,10 @@ evidence_level: N/A
 
 | รายการ | เนื้อหา |
 |------|------|
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 26 จาก 146 รายการ) |
-| จำนวนทะเบียนตำรับยา | 146 รายการ (ยังมีผล 26) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 25 จาก 146 รายการ) |
+| จำนวนทะเบียนตำรับยา | 146 รายการ (ยังมีผล 25) |
 | การใช้ที่ทราบแล้วในตัวเลือกของโมเดล | 1 |
-| สถานะตลาดในประเทศไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 26 จาก 146 รายการ) |
+| สถานะตลาดในประเทศไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 25 จาก 146 รายการ) |
 
 ## การใช้ที่ทราบแล้วในตัวเลือกของโมเดล
 
@@ -100,7 +100,6 @@ evidence_level: N/A
 | 2C 24/50 | CYCLO - PROGYNOVA | SUGAR COATED TABLET | คงอยู่ |
 | 2C 31/57 (N) | ZOELY (2.5 MG/1.5 MG FILM-COATED TABLETS) | FILM - COATED TABLET | คงอยู่ |
 | 2C 31/57 (NC) | ZOELY (2.5 MG/1.5 MG FILM-COATED TABLETS) | FILM - COATED TABLET | ปลด SMP(2 พฤษภาคม 2561) |
-| 2C 4/50 (N) | ANGELIQ | FILM-COATED TABLET | คงอยู่ |
 | 2C 42/53 (N) | FEMOSTON CONTI | FILM - COATED TABLET | คงอยู่ |
 | 2C 43/53 (N) | FEMOSTON 1/10 | FILM - COATED TABLET | คงอยู่ |
 | 2C 46/42 | ACTIVELLE | FILM-COATED TABLET | คงอยู่ |
@@ -111,6 +110,7 @@ evidence_level: N/A
 | 1A 148/53 | ESTRABEN-VM | STERILE SOLUTION | ยกเลิก |
 | 1A 234/55 | HORMIN - B | STERILE SOLUTION | ยกเลิก |
 | 1A 261/42 | H.L.P. HORMONE FOR WOMEN | STERILE SOLUTION | ยกเลิก(27 มีนาคม 2552) |
+| 1A 553/42 | CRISTINA | STERILE SOLUTION | ยกเลิก(23 มิถุนายน 2547) |
 
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 146 รายการ
 

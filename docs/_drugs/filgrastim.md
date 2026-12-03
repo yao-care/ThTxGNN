@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 69
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-04
 description: "Filgrastim: ข้อบ่งใช้ใหม่ที่คาดการณ์ ความผิดปกติของการหลั่งสารจากเกล็ดเลือดชนิดปฐมภูมิ (primary release di… (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: ภาวะเม็ดเลือดขาวต่ำ"
 monitor_inn: "Filgrastim"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
@@ -87,7 +87,7 @@ Filgrastim เป็นยาประเภท G-CSF ที่เดิมใ�
 | 1C 40/61 (NB) | NEUPOGEN (30 MU) | SOLUTION FOR INJECTION | คงอยู่ |
 | 1C 8/53 (BF) | NEUKINE 300 MCG/1.0 ML | STERILE SOLUTION | คงอยู่ |
 | 1C 1/52 (BF) | NEUTROMAX (480 MCG) | STERILE SOLUTION | ยกเลิก(3 มีนาคม 2559) |
-| 1C 1/57 (BF) | FILGEN (48 MIU) | STERILE SOLUTION | รอตรวจสอบสถานะ |
+| 1C 1/57 (BF) | FILGEN (48 MIU) | STERILE SOLUTION | ยกเลิก |
 | 1C 1/60 (NBS) | ZARZIO (30 MU) | SOLUTION FOR INJECTION/INFUSION | ยกเลิก(18 มิถุนายน 2564) |
 | 1C 1/64 (NBS) | ZARZIO (30 MU) | SOLUTION FOR INJECTION/INFUSION | ยกเลิก |
 | 1C 10/47 (NG) | NEUTROMAX (300 MCG) | STERILE SOLUTION | ยกเลิก(19 มกราคม 2552) |
@@ -100,7 +100,7 @@ Filgrastim เป็นยาประเภท G-CSF ที่เดิมใ�
 | 1C 2/43 (NG) | NEUTROMAX (300 MCG) | STERILE SOLUTION | ยกเลิก(9 กันยายน 2547) |
 | 1C 2/52 (BF) | NEUTROMAX (300 MCG) | STERILE SOLUTION | ยกเลิก(3 มีนาคม 2559) |
 | 1C 2/56 (BF) | LEUCO-PLUS 300 | STERILE SOLUTION | ยกเลิก |
-| 1C 2/57 (BF) | FILGEN (30 MIU) | STERILE SOLUTION | รอตรวจสอบสถานะ |
+| 1C 2/57 (BF) | FILGEN (30 MIU) | STERILE SOLUTION | ยกเลิก |
 | 1C 2/60 (NBS) | ZARZIO (48MU) | SOLUTION FOR INJECTION/INFUSION | ยกเลิก(18 มิถุนายน 2564) |
 | 1C 2/64 (NBS) | ZARZIO (48MU) | SOLUTION FOR INJECTION/INFUSION | ยกเลิก |
 | 1C 21/59 (NB) | NEUPOGEN (30 MU) | STERILE SOLUTION | ยกเลิก(11 ธันวาคม 2561) |

@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 24
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-04
 description: "Azithromycin: ข้อบ่งใช้ใหม่ที่คาดการณ์ polyclonal hyperviscosity syndrome (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: โรคติดเชื้อแบคทีเรีย, ติดเชื้อทางเดินหายใจ"
 monitor_inn: "Azithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "septicemic plague", "congenital hematological disorder"]
@@ -50,8 +50,8 @@ Azithromycin เป็นยาปฏิชีวนะกลุ่มมาโ�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | polyclonal hyperviscosity syndrome |
 | คะแนนการทำนาย TxGNN | 0.9981 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 37 จาก 73 รายการ) |
-| จำนวนทะเบียนตำรับยา | 73 รายการ (ยังมีผล 37) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 38 จาก 74 รายการ) |
+| จำนวนทะเบียนตำรับยา | 74 รายการ (ยังมีผล 38) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -118,7 +118,7 @@ Azithromycin เป็นยาปฏิชีวนะกลุ่มมาโ�
 | 1C 14/60 (NG) | ZITHROTEL | STERILE POWDER FOR SOLUTION FOR INFUSION | คงอยู่ |
 | 1C 179/47 (N) | ZITHROMAX (POWDER FOR ORAL SUSPENSION 200 MG/5 ML) | DRY SYRUP | คงอยู่ |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 73 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 74 รายการ
 
 <!-- licenses:end -->
 

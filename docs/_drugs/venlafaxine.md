@@ -5,7 +5,7 @@ layout: default
 title: Venlafaxine
 parent: การใช้ที่ทราบแล้วเท่านั้น (ไม่มีการคาดการณ์ใหม่)
 nav_order: 158
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-04
 description: "Venlafaxine: ข้อบ่งใช้ที่ทราบและสถานะตลาดในประเทศไทย; ขณะนี้ยังไม่มีข้อบ่งใช้ใหม่ที่เป็นตัวเลือก"
 monitor_inn: "Venlafaxine"
 predicted_indications: []
@@ -55,8 +55,8 @@ evidence_level: N/A
 | รายการ | เนื้อหา |
 |------|------|
 | ข้อบ่งใช้เดิม | ไม่มีบันทึกในข้อมูลท้องถิ่น |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 6 จาก 24 รายการ) |
-| จำนวนทะเบียนตำรับยา | 24 รายการ (ยังมีผล 6) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 9 จาก 27 รายการ) |
+| จำนวนทะเบียนตำรับยา | 27 รายการ (ยังมีผล 9) |
 
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
@@ -70,6 +70,9 @@ evidence_level: N/A
 | 1C 15157/64 (N) | EFEXOR XR 150 MG | CAPSULE, HARD | คงอยู่ |
 | 1C 37/67 (NG) | NEUROFAX SR 37.5 | PROLONGED-RELEASE CAPSULE, HARD | คงอยู่ |
 | 1C 38/67 (NG) | NEUROFAX SR 75 | PROLONGED-RELEASE CAPSULE, HARD | คงอยู่ |
+| 1C 508/69 (NG) | VENLIFT MR 37.5 | PROLONGED-RELEASE CAPSULE, HARD | คงอยู่ |
+| 1C 509/69 (NG) | VENLIFT MR 75 | PROLONGED-RELEASE CAPSULE, HARD | คงอยู่ |
+| 1C 510/69 (NG) | VENLIFT MR 150 | PROLONGED-RELEASE CAPSULE, HARD | คงอยู่ |
 | 1C 116/53 (N) | EFEXOR XR 150 MG. | CAPSULE HARD | ยกเลิก(4 กรกฎาคม 2557) |
 | 1C 117/53 (N) | EFEXOR XR 75 MG | CAPSULE HARD | ยกเลิก(4 กรกฎาคม 2557) |
 | 1C 120/53 (N) | EFEXOR XR 150 MG | ORAL DROPS, POWDER FOR SUSPENSION | ยกเลิก(12 พฤศจิกายน 2564) |

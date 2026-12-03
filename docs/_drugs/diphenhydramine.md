@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Diphenhydramine"
 predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Diphenhydramine: ข้อบ่งใช้ใหม่ที่คาดการณ์ ผื่นกุหลาบที่เยื่อบุตา (rosacea conjunctivitis) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 264 รายการ (ยังมีผล 61)"
+last_modified_at: 2026-12-04
+description: "Diphenhydramine: ข้อบ่งใช้ใหม่ที่คาดการณ์ ผื่นกุหลาบที่เยื่อบุตา (rosacea conjunctivitis) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 264 รายการ (ยังมีผล 60)"
 ---
 
 # Diphenhydramine
@@ -50,8 +50,8 @@ Diphenhydramine เป็นยาต้านตัวรับฮิสตา�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | ผื่นกุหลาบที่เยื่อบุตา (rosacea conjunctivitis) |
 | คะแนนการทำนาย TxGNN | 0.9920 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 61 จาก 264 รายการ) |
-| จำนวนทะเบียนตำรับยา | 264 รายการ (ยังมีผล 61) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 60 จาก 264 รายการ) |
+| จำนวนทะเบียนตำรับยา | 264 รายการ (ยังมีผล 60) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -99,7 +99,6 @@ Diphenhydramine เป็นยาต้านตัวรับฮิสตา�
 | 2A 119/39 | ARACAF | SYRUP | คงอยู่ |
 | 2A 119/49 | CALADIPHEN LOTION LEOPARD BRAND | SUSPENSION | คงอยู่ |
 | 2A 1214/29 | CABANA LOTION | CUTANEOUS SUSPENSION | คงอยู่ |
-| 2A 137/44 | T.M. DRYL ELIXIR | ELIXIR | คงอยู่ |
 | 2A 147/42 | CASIDRYL SYRUP | SYRUP | คงอยู่ |
 | 2A 149/32 | CODRYL SYRUP | ORAL SOLUTION | คงอยู่ |
 | 2A 162/56 | ALLERDRYL | CREAM | คงอยู่ |
@@ -112,6 +111,7 @@ Diphenhydramine เป็นยาต้านตัวรับฮิสตา�
 | 2A 209/42 | SKINMINE | SUSPENSION | คงอยู่ |
 | 2A 223/29 | BABY'S ROTA COUGH SYRUP (WITH ANTIHISTAMINE) | SYRUP | คงอยู่ |
 | 2A 232/41 | BEPHENDRYL | SYRUP | คงอยู่ |
+| 2A 3/46 | UMEDA CALAMINE - D | SUSPENSION | คงอยู่ |
 
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 264 รายการ
 
