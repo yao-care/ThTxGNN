@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [ผู้ป่วยหลายรายเชื่อว่าแมกนีเซียมเป็น 'ยาแก้สารพัดโรค' สำหรับอาการนอนไม่หลับ แพทย์จึงออกคำเตือนอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
 
@@ -56,6 +56,14 @@ last_modified_at: 2026-12-03
 2026-11-28
 
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMihwhBVV95cUxQWHIxYW1WVUh5RWVGTW1nclI3UWo3M1MyQWh1WW9nNmVMZW1DYmVkMk80VnpZTG4xTDg2Y0xDX3dBZTZXQTZDbzNKMVNwTnFmZWVqUUsxNklFR1JWRy16RnRSNGM2VlkzSVpMVkoycEVuTVBRS0pOZVhQUWN2YVYxMDZNWGdlbzBpZmFWenhxVWNVVUdwQ2EzOU5Hd3lHTmN4RUphN3VZMTlnWlNrd2ZFby1faXVYcG0wbzN0TUFOLVNsTlVBLWRMRlRZLWVZNjdOcldjMkpjYTU4YW53akk2ZXJSdTA1WkNtRDBJN2dJdkp2OXozQ04xVzNOX3Bib3UyS2JFaF9WSlJScmV2OVpQY1l6eExCMFNwV0ZxWXRacWlvcVphbkNjTVh5VTlTVnIxNWlsQVZtajdkZk94Nl9BcXRONzRfMkQ0N2hiNmZuQmZhMUVDM3F5blI2VGw2VXV4endQM0w2T0stRXdMM1lUazd5QmU2WEQ5X25YVHlVYk9aUHVpekR6MWdzcV9MSm1jUjNjOURlNXU3bVN4WnJTUkpGUzZBUk1QQ2cwQ1M4M1ZjR1N4akVzOV9rYlI5SWFnTDVRRXVMR1EtaW11TndaS1l2cHlWakJEODFHb3dGZXFpUEQwSU93bV9VMXlyM1l2UFI4bW5EczF6ZkN4bXFxeTJUR0lhcV9PVmV3MUdNdjdNeEpvcEpOT25Yem9BSFFrM2stZlFXTS0wYjBja0g2MGhkVnlnZWZZb1JTdVhkSUM1REtUSmFwUHdPUGo2LTJRWmE2OWZTTWpDaGNERFE1eVVmbjV3SFJJWFo3b05fX3JiUTEtc2NmaE54SnRCbFAzVHpRVXp2Sy1GNzljZW5Cc19YR0FmbmQ2VUdiUGQ1by15dU9GVTJpSGxaM2l3ak1odXRZVGFkbk5UcFBDeENwb3dlcFZKdlVJZXVTdm92bzZWNUpDMmQ0OHE5d3NDSUhpVDBwZmFhWHhFZWhoUGNnMnF5NTRKTGJPT1FGR1BZVjlvR0daV0IxcUJ1TzFfOFRSRV9zOF9KVXY4T2tUY3RBMjBTTUFYYlN3UnBvaG5mMVp1cEd3SnBzd2hUY2l3ZkFhSVI0T3JCLXZEOHdCcnpDdWFsS3FmYjdzWlpOeW9DM2JiS2tPZXc1MWJZbDNRdHBBdnNBaUpuVzNWOG00MnZyRHVKbFhzVFJ0Q01MT3BqX0VnbWcwVnplYk9IMjhBU19Nb3VpV21tbjNPQ3RhVmY3QXQ2T0RwT2NCZ0VBSUh0MXBIUWZtc0E3N3RXM1I5V09lNWhrd2V2WGl0UzNoWjBENUNyenlzMXdCQnJZdl92MEhJend6REkzaVB3LUppb0hNZ2dRTDZmZw?oc=5)
+
+---
+
+### ['นอนไม่หลับ ตื่นกลางดึก' เสี่ยงอันตรายต่อสมอง อัลไซเมอร์](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jMGwwS0JJR1ZuVzZZSDZfeEhCRURWT2JkekFEalZQc1VkZ0M1RmJEbV9iYnk2M19nOWZySk44MnlCZGdvbVZmcEU4eEE3RjhzZVljMHA1Slp2S01NM29vcE1Wc2NWQkk?oc=5)
+
+2026-11-28
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jMGwwS0JJR1ZuVzZZSDZfeEhCRURWT2JkekFEalZQc1VkZ0M1RmJEbV9iYnk2M19nOWZySk44MnlCZGdvbVZmcEU4eEE3RjhzZVljMHA1Slp2S01NM29vcE1Wc2NWQkk?oc=5)
 
 ---
 
