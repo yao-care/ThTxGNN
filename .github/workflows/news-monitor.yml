@@ -2,7 +2,7 @@ name: ตรวจสอบข่าวสุขภาพ
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # ทุก 6 ชั่วโมง
+    - cron: '10 */6 * * *'  # ทุก 6 ชั่วโมง
   workflow_dispatch:        # ทริกเกอร์ด้วยตนเอง
   push:                    # 2026-12-04：雲端 session 不能手動觸發 workflow，改 .github/news-request 推到 main 就跑一次
     branches: [main]
