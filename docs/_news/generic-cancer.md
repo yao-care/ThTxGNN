@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 33 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 38 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>38 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (38 ข่าว)
 
 ### [เนื่องจากถ่ายอุจจาระเพียงครั้งเดียวทุกสามวัน การตรวจร่างกายจึงพบว่าเป็นมะเร็งเมื่ออายุ 32 ปี](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQW5NaEFSaW5PWVlPY2huX0dWbUh4YlM0ZDFIVHI5LTAtMl9PTzlpa0ZBZFVEckk2Yzd1WUhRaGZrTEtvUHlRcEhaMVFKcVVwUjNmSURwUkQwOUxZNHQxaXhtM3gzYkxCX3BSM2JIbDRPdkRlRUQzS0VQYXhyVFBuakVxV21VV3NESDVqV0pB?oc=5)
 
 2026-12-03
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQW5NaEFSaW5PWVlPY2huX0dWbUh4YlM0ZDFIVHI5LTAtMl9PTzlpa0ZBZFVEckk2Yzd1WUhRaGZrTEtvUHlRcEhaMVFKcVVwUjNmSURwUkQwOUxZNHQxaXhtM3gzYkxCX3BSM2JIbDRPdkRlRUQzS0VQYXhyVFBuakVxV21VV3NESDVqV0pB?oc=5)
+
+---
+
+### [ขณะพาพี่ชายไปรับการรักษาด้วยเคมีบำบัด ชายวัย 44 ปีคนนี้ได้ค้นพบโดยไม่คาดคิดว่าตนเองเป็นมะเร็ง](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmFCcVg3V1k0bUw5NzlsUXB6MG1lUDFOTjlMTlp2Y25XRWZQS2pVZjVtSHZxQ3NoYnNFSTlUZ1Ewbndkc2ZRc0ppeFJqZV9TQXJhZVJPelQzVTZkWDY2dlVNd1kyUVJzTXNQZTR2NUVIMEtvaHdSMzMtN0ZtT0VFekNtNVJ5NWVsN0RsQjFuRkJLWW9oZi1lRE53N3ZqdTlpM2kw?oc=5)
+
+2026-12-03
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmFCcVg3V1k0bUw5NzlsUXB6MG1lUDFOTjlMTlp2Y25XRWZQS2pVZjVtSHZxQ3NoYnNFSTlUZ1Ewbndkc2ZRc0ppeFJqZV9TQXJhZVJPelQzVTZkWDY2dlVNd1kyUVJzTXNQZTR2NUVIMEtvaHdSMzMtN0ZtT0VFekNtNVJ5NWVsN0RsQjFuRkJLWW9oZi1lRE53N3ZqdTlpM2kw?oc=5)
 
 ---
 
@@ -120,6 +128,14 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [มะเร็งลำไส้ใหญ่และทวารหนักคืออะไร อาการเตือน ปัจจัยเสี่ยง และป้องกันอย่างไร - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiSjQtc2dBZDBzM2hVUnlXVmtSbjdUemxyMGxvZUtwWkVKTGlrYzU0RTV1Z3hNT09QYUxBWjgwMmxfYkMxLVdiblFvc0VlaFNTd2JnN1piM0VFWDRZOFJZRmdUZjZxTDBfbmhHMFF3?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBiSjQtc2dBZDBzM2hVUnlXVmtSbjdUemxyMGxvZUtwWkVKTGlrYzU0RTV1Z3hNT09QYUxBWjgwMmxfYkMxLVdiblFvc0VlaFNTd2JnN1piM0VFWDRZOFJZRmdUZjZxTDBfbmhHMFF3?oc=5)
+
+---
+
 ### [มีการเพิ่มยาหายากอีกเกือบ 200 ชนิด ซึ่งเปิดโอกาสในการรักษาผู้ป่วยโรคมะเร็งได้มากขึ้น](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzhBbXJyb01JUldVY2NXNS14Y3Fyd0hxNEJEeHc4R0xEV3ZvN1B6SjUwZWxxdWxTNV9WczlzMlBIaFljUzBSZHNhaUhzejhzQjF3RHoxSWdxRVE0SHBqZmlCN2hhdGFVSHJ3bW1ZR2IxYWFXU0NqUFhhLVpYRnBELWdELU1SNUk4TUxfRUc4dFhlcERPVGY5cjE0TQ?oc=5)
 
 2026-12-02
@@ -152,6 +168,14 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [ชายวัย 66 ปี ตรวจพบว่าตนเองเป็นมะเร็งตับอ่อนระยะลุกลาม โดยอาศัยเพียงสองอาการที่คนเวียดนามจำนวนมากมองข้าม](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVdlaDlmNzBTaEx5a25MeE83dWlFV1h2SG1xODJwZk9kNV9YVGMxSWJHR294eUZBQjl0MDhyZW4zNjFSdnl3WVZPS05rMllSVGIzanBjRE1HaURva05MRVpTQkhCN19YU0JXOHVEYVRQRG5CaTRuRktzclFyVFlMVFlUSUllbWgyZzdtTnFxYUtraE16VUxmSGJ1UXdJNFdSQmo0NUJxU3g2dWVB?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVdlaDlmNzBTaEx5a25MeE83dWlFV1h2SG1xODJwZk9kNV9YVGMxSWJHR294eUZBQjl0MDhyZW4zNjFSdnl3WVZPS05rMllSVGIzanBjRE1HaURva05MRVpTQkhCN19YU0JXOHVEYVRQRG5CaTRuRktzclFyVFlMVFlUSUllbWgyZzdtTnFxYUtraE16VUxmSGJ1UXdJNFdSQmo0NUJxU3g2dWVB?oc=5)
+
+---
+
 ### [กระทรวงสาธารณสุขเสนอให้ขยายรายชื่อยาและวิธีการรักษาโรคมะเร็งสำหรับโรคหายาก](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
 
 2026-12-01
@@ -173,6 +197,22 @@ last_modified_at: 2026-12-04
 2026-11-30
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
+
+---
+
+### [4 ปัจจัยที่ 'บ่มเพาะ' มะเร็งโพรงจมูกอย่างเงียบๆ](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTdibUNKMnh3Ml80QklodTlURVd0ZXNSWXN1WlRPWFU3aDFlMkk3bVlDY3ZySHJsOEdIVkVHLXd6SVc1M3lFTDdRbi15OE5ydDhOcEFJSE5zdXNNT3J2TmdQSFBTQWlNOVc1NFFodHdLOUJhMU5MNlVaZjJuZ0p0MWZvTQ?oc=5)
+
+2026-11-30
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTdibUNKMnh3Ml80QklodTlURVd0ZXNSWXN1WlRPWFU3aDFlMkk3bVlDY3ZySHJsOEdIVkVHLXd6SVc1M3lFTDdRbi15OE5ydDhOcEFJSE5zdXNNT3J2TmdQSFBTQWlNOVc1NFFodHdLOUJhMU5MNlVaZjJuZ0p0MWZvTQ?oc=5)
+
+---
+
+### [มะเร็ง 3 ชนิดเป็นมะเร็งที่พบได้บ่อยที่สุดในเวียดนาม โดยมะเร็งชนิดหนึ่งเป็นสาเหตุการเสียชีวิตอันดับหนึ่ง](https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW9nZzlEcC1CYmNmcXU2TnBQUDRzbmdpVmtjelJJTUFfY2JnbllfYkJSY0ducW5HQmQyU2VxZjFaaTlIcWh0bzhidjB0MlhGbjBYUTd1RHpIaElGM3VkeTh2a2lHOVZPSjJFaTdkajBqN1N1RTNJLVYzNkdOOWxGY0VoZ0FmYmh0WUxEZ3pGeWxfSVpPQlJpNlVJYmZoVXNCbDI5UThIb1lwbklTRXBUNV9OMVJLd0poNWNoUnJR?oc=5)
+
+2026-11-29
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW9nZzlEcC1CYmNmcXU2TnBQUDRzbmdpVmtjelJJTUFfY2JnbllfYkJSY0ducW5HQmQyU2VxZjFaaTlIcWh0bzhidjB0MlhGbjBYUTd1RHpIaElGM3VkeTh2a2lHOVZPSjJFaTdkajBqN1N1RTNJLVYzNkdOOWxGY0VoZ0FmYmh0WUxEZ3pGeWxfSVpPQlJpNlVJYmZoVXNCbDI5UThIb1lwbklTRXBUNV9OMVJLd0poNWNoUnJR?oc=5)
 
 ---
 
@@ -292,14 +332,7 @@ last_modified_at: 2026-12-04
 
 ---
 
-### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา
-.
-ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอมในลำไส้
-.
-#THESTANDARDECONOMICFORUM2026 #Microbiome #HealthTech #Healthcare
-#TheStandard 
-#TheStandardEconomicForum2026 
-#ReinventThailand](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
+### [ทุกวันนี้ถ้าคนเสียชีวิตจากมะเร็ง ไม่ใช่เพราะไม่มียารักษา แต่เป็นเพราะคนๆนั้นไม่ตอบสนองต่อยา . ดร.โยแซป จี ชี้ให้เห็นจุดเปลี่ยนสำคัญของอุตสาหกรรมสุขภาพในอีก 20 ปีข้างหน้าว่า หัวใจไม่ใช่แค่การคิดค้นยา แต่คือการเข้าใจการตอบสนอง ของร่างกายแต่ละบุคคล ซึ่งถูกกำหนดโดยไมโครไบโอ](https://news.google.com/rss/articles/CBMimwhBVV95cUxQOERNMUhjd2ZjaVJGU3VPSXRkMnplQnhYU2lhb2djekd6bGRMbVhLcHlsVFRQd3hqai01eWJUUjIycE54ajl6aGdHMkd2ZzVyZ3dkNXlRb2h1cXJWUVF1eGZVTmxQWFNDU3FrSmZSR2VjY19HWTA0QVhrVVFVRHltNEphMWtwSEgyTHlNaTdhNjRyZGdiZkxBRUx4Wm9TN2lCNjNmczdvTHBaa0p4c1JnOE5iZjAtRlVpcG14ZEU4WEpWX2ZuUmZ4bEhnN0RTeUtqT3Q5ejR3c3EyQ0x1MkJLNTRXei10ZjlReFFhM256cFFQVDYtMnVKYTVJZVg2eDI2U0lvZzBXY0dqRGtIbUp4SWlkQlYxWUxidmZEUDBrX0l2cUN6SGcwazBLUlJjTjFXWWJmTVZUQTk4ZzlsMXZ5c3NCQzVhbzF3dzBOenNyVV9kNFNnYUlMVlBPOFlUcWE5NUZLc084MklkTDRlUmJtRF9hNHM2a1FXOFFQOVZuREwzRlFfRkdtTW54SGlnTW93TFZVVlNpUkJVM211RXdWZUQ0YThOU1QyNWZ6VGhkbE5WSTJRWjFCb3YyeGk0Y1FMVXJ3SWZGelpZMER2RmtMcWs0WFE3U3V0Zmw4eXJiYXNLMXhyRXpCbGVSYlZQVlk3Y1QwX2JwUENCR0F2Wm5VRjVIcmZvVWZlVE1Fa1pVUlZIVGpINDFCWTBBSXRRdS1qLUFTR3JaeU1JeXpiZ0hmd3VsMGZwRGd5M1lUMWdQbF9vYjFKVGpJdG53c3lkY2xVd0J3QnZqSlFMM3RsSndoRTVuM1BueHY0UFd3THNMNXpLSFpObHExQjd5WDA5Q3M1OVdfd0c5T1dRUUI1bkItRDJDVWVoemZBWEJzMHM5YkZ3RHlvVjRieUtsbTRkSW9idm9fS25vM1UycUVURjZFY0xZWTJmemZlbUNvckhxaTZEdUdvc0k1VFpmSjlwaHBZVUw5eVNETndaR3E3akF2VUUxUXdqUUc1OUlVbE5ZQ2tTNnBQWnQzc1ZwVXJVV0wxT1d1U0NkelEyWDZONXVacVUxSkFqX3RPMkw0akhFc1dYRmt1cWRYb042TmFjYUlOblVjSHduVUlJSWxUc24zSUFIZVJQQmh1bDlhWjFKYng1T0hvZU1nTjBMNU9QRUVCOEZ6ZkpubXE1LTJIWDMtcjhLNWY4OGNtYVpqQ1JIOTVHZFlWYm5mcVFScGZfaTdIeDJFYlM4RXdaVENOb21HZmZjamxfLXZ4U3RUUEhPRlJlbU93ZVhrZktaN19ZMWs4Tkp3YmdmdVV2bnJuSnpkX29EcWl0dTVhaU1JOENnZlZwdDhpdnUxUmhiVHRENk9scTVLWHZDellYei1oMXFrNXRiOEp3MHpJWWE0?oc=5)
 
 2026-11-05
 

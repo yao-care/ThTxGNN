@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
 
 ### [ช็อก! นักสู้ MMA เสียชีวิตหลังโดนจับทุ่มจนเลือดออกในสมอง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
+
+---
+
+### [หมอเตือนภัยเงียบความดันสูง ชี้ปวดต้นคอไม่ใช่สัญญาณ ชี้กินยาตามอาการเสี่ยงอันตรายถึงชีวิต - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ความดันสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
 
 ---
 

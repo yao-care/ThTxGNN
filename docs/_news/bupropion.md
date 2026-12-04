@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/bupropion/
-sitemap: false
-search_exclude: true
+layout: default
+title: "ข่าวเกี่ยวกับ Bupropion"
+parent: ข่าวสุขภาพ
 nav_exclude: true
+description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
+permalink: /news/bupropion/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/bupropion/">
-<meta http-equiv="refresh" content="0; url=/drugs/bupropion/">
-<script>location="/drugs/bupropion/"</script>
-<a href="/drugs/bupropion/">/drugs/bupropion/</a>
-</html>
+
+# ข่าวเกี่ยวกับ Bupropion
+
+[← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+</p>
+
+<div class="key-takeaway">
+หน้านี้รวมข้อบ่งใช้ที่คาดการณ์โดย AI ของ Bupropion เข้ากับข่าวสุขภาพล่าสุด ข้อบ่งใช้ที่เน้นสีส้มคือรายการที่มีข่าวรายงานเมื่อเร็ว ๆ นี้
+</div>
+
+<div class="drug-info-card">
+<strong>ข้อมูลยา</strong>
+<ul>
+<li><strong>ระดับหลักฐาน</strong>: L2</li>
+<li><strong>ข้อบ่งใช้ที่คาดการณ์ (10 รายการ)</strong>:<ul>
+<li>โรคสมาธิสั้น (attention deficit-hyperactivity disorder)</li>
+<li>attention deficit hyperactivity disorder, inattentive type</li>
+<li>faciodigitogenital syndrome</li>
+<li>specific developmental disorder</li>
+<li>chondromyxoid fibroma</li>
+<li>proximal 16p11.2 microdeletion syndrome</li>
+<li>hypervitaminosis</li>
+<li>ภาวะคอบิดเป็นพักๆ ชนิดไม่ร้ายแรงในทารก (benign paroxysmal torticollis of infancy)</li>
+<li>เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)</li>
+<li>obsolete hypertelorism (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
+</div>
+
+## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+
+### [AbbVie มียารักษาภาวะซึมเศร้าตัวใหม่หรือไม่? 🔼 หุ้นพุ่งเกือบ 30% ในรอบ 12 เดือน](https://news.google.com/rss/articles/CBMieEFVX3lxTE82SWdGZVhTZTVWeHFNaGlZelRRaG9RUWhsQ2lCVl8xelFTd0xObTB2V1pSLXd0dDdreU4wR2JndzdxdjhaTm5YNzM3SlNZb1pUbkFhVVVOT1JvRHZhZy1HVmc4YUdwWDJQak9RVHdoZmJQQzlIam5VSQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [XTB.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE82SWdGZVhTZTVWeHFNaGlZelRRaG9RUWhsQ2lCVl8xelFTd0xObTB2V1pSLXd0dDdreU4wR2JndzdxdjhaTm5YNzM3SlNZb1pUbkFhVVVOT1JvRHZhZy1HVmc4YUdwWDJQak9RVHdoZmJQQzlIam5VSQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>ข้อจำกัดความรับผิดชอบ</strong>: ข่าวในหน้านี้รวบรวมโดยระบบอัตโนมัติ ใช้เพื่อการอ้างอิงเชิงวิจัยเท่านั้น และไม่ถือเป็นคำแนะนำทางการแพทย์
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Efavirenz ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ข่าวเกี่ยวกับ Efavirenz
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Efavirenz บ้าง">
-ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [ตำบลน้ำคำรานห์เปิดตัวโครงการเดือนแห่งการรณรงค์ระดับชาติเพื่อป้องกันและควบคุมโรคเอดส์ในปี 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOem5FeWNHN1BJU1E0XzM5MnNoYzVNUDhORTJidWFYcllZTXJvUkNHbWhzbFFfdmRadEttdEdzQS1JNmd4b1NSZkpGWWEwQ001cU1BMFl1SlhqQUhGaXh4Ql9salJWMUQtUm5fdlhjUXhrcjdyQnRGQ2NFRTY1NGtSei1FUTlvMjhwbTg3QVVadFRZdXJIU2ZkalVqZllEb0prbFFZ?oc=5)
+
+---
+
+### [UN เตือนยอดผู้ติดเชื้อเอดส์อาจพุ่งสูง หลังสหรัฐฯ ตัดงบช่วยเหลือหนัก-คนเข้าไม่ถึงการป้องกัน - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdzBoU3NqUmNyM2ZzZWIxTzNnM1ZsMDZMSkVtUFFLY3dIN1lPMHlRMmJzRTVpVG9qa1NSU0RpakhqX1lOaGVVRWZkRkkxTVhwQ0JoS1dPOA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">เอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdzBoU3NqUmNyM2ZzZWIxTzNnM1ZsMDZMSkVtUFFLY3dIN1lPMHlRMmJzRTVpVG9qa1NSU0RpakhqX1lOaGVVRWZkRkkxTVhwQ0JoS1dPOA?oc=5)
+
+---
 
 ### [ศูนย์บำบัดผู้ติดยาเสพติดหมายเลข 3 เข้าร่วมกิจกรรมเดือนแห่งการรณรงค์ป้องกันและควบคุมโรคเอดส์ระดับชาติ ประจำปี 2026](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlFtX1RlR3U4NWdJNWE2eEVzRkhodE9wUDFHVUk3MnBYRnd1aEJWQlVOMnI1eF9NZzBfY1FuM3lRNHdvTVE3T2RiZmsyZEpBSjNwaFFZbVpRS0JmRFUzdWZGTURrZEZLbnNlRV9KZ1ZzVXF1ZDZRTkh5akdlb1ZVWEZfQUF0b05DbktkN3c1LVZLQm9OS0FheE9lelJEc3M2S2xnVGpCWWZNRy1xdEdqQVBOQm5raWgydnFV?oc=5)
 
@@ -44,6 +64,16 @@ last_modified_at: 2026-12-03
 <span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlFtX1RlR3U4NWdJNWE2eEVzRkhodE9wUDFHVUk3MnBYRnd1aEJWQlVOMnI1eF9NZzBfY1FuM3lRNHdvTVE3T2RiZmsyZEpBSjNwaFFZbVpRS0JmRFUzdWZGTURrZEZLbnNlRV9KZ1ZzVXF1ZDZRTkh5akdlb1ZVWEZfQUF0b05DbktkN3c1LVZLQm9OS0FheE9lelJEc3M2S2xnVGpCWWZNRy1xdEdqQVBOQm5raWgydnFV?oc=5)
+
+---
+
+### [เอชไอวี/เอดส์: การต่อสู้ยังไม่จบสิ้น](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
+
+2026-12-03 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
 
 ---
 

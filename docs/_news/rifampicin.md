@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUW12ODNncFpfdUlxNllRcWZ0Y0dEc1MzUE1STUhybllISTIxSzZpZVA1MzYzZ0JyaGJxUkN4S1dTc0hrdy14cC1GZUI2Q1dWSU0xY3o1dkM2dw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUW12ODNncFpfdUlxNllRcWZ0Y0dEc1MzUE1STUhybllISTIxSzZpZVA1MzYzZ0JyaGJxUkN4S1dTc0hrdy14cC1GZUI2Q1dWSU0xY3o1dkM2dw?oc=5)
+
+---
+
+### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ข้ออักเสบรูมาตอยด์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ข้ออักเสบรูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
+
+---
 
 ### [ปฏิบัติตามการรักษาด้วยยาต้านไวรัสอย่างเคร่งครัดเพื่อการมีสุขภาพที่ดีเมื่อติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
 

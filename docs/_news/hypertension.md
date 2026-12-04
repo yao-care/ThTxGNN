@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ความดันโลหิตสูง (hypertension) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ความดันโลหิตสูง (hypertension) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ความดันโลหิตสูง (hypertension) บ้าง">
-ขณะนี้ <strong>ความดันโลหิตสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
+ขณะนี้ <strong>ความดันโลหิตสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [ความดันโลหิตสูง: เมื่อใดจึงจำเป็นต้องใช้ยา และเมื่อใดที่สามารถควบคุมได้ด้วยการปรับเปลี่ยนพฤติกรรม?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
 
@@ -50,6 +50,14 @@ last_modified_at: 2026-12-03
 2026-11-30
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
+
+---
+
+### [หมอเตือนภัยเงียบความดันสูง ชี้ปวดต้นคอไม่ใช่สัญญาณ ชี้กินยาตามอาการเสี่ยงอันตรายถึงชีวิต - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
+
+2026-11-28
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
 
 ---
 

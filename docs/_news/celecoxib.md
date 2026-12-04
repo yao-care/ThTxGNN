@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Celecoxib ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/celecoxib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # ข่าวเกี่ยวกับ Celecoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Celecoxib บ้าง">
-ขณะนี้ <strong>Celecoxib</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Celecoxib</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/celecoxib/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [หลังจากทนทุกข์ทรมานจากโรคข้อเสื่อมมานาน 10 ปี ชายชาวเติร์กเมนิสถานคนหนึ่งจึงเดินทางไปเวียดนามเพื่อเข้ารับการผ่าตัด](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
+
+2026-12-03 <span class="news-indication-tag">โรคข้อเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อเสื่อม” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
+
+---
 
 ### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
 
@@ -51,13 +61,13 @@ last_modified_at: 2026-12-03
 
 ---
 
-### [โรงพยาบาลพระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัดทุกราย แนะรู้ทันสัญญาณเตือนก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+### [รพ.พระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัด รู้ทันก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
 
 2026-12-01 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5) · [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
 
 ---
 

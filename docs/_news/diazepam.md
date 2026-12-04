@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [ปัญญาประดิษฐ์ (AI) กำลังทำให้ทั่วโลกนอนไม่หลับเพราะความกังวลเกี่ยวกับความปลอดภัยหลังยุคควอนตัม](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpXNGZMQ2tEb3NianJHcGF4U3JGRE1FZ3JWdVozRTlRSmpUdlpJdkk2SkZTYXFxdXpYem5GN1lEeldjbktKeFFYMElUSzRSR0dndzhjUmhqZkJjMXZjeGpfMEkwUUM0djgwYWRsckxKUEY5bU9IUHVWWTZZV0lOeA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpXNGZMQ2tEb3NianJHcGF4U3JGRE1FZ3JWdVozRTlRSmpUdlpJdkk2SkZTYXFxdXpYem5GN1lEeldjbktKeFFYMElUSzRSR0dndzhjUmhqZkJjMXZjeGpfMEkwUUM0djgwYWRsckxKUEY5bU9IUHVWWTZZV0lOeA?oc=5)
+
+---
+
+### [ตร.เผยทีมMCATTพบผู้ก่อเหตุมีประวัติการรักษาต้องกินยาต่อเนื่อง เครียดเรื่องเรียนและนอนไม่หลับ - จส. 100](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5emc4Z1hvaXY2a0RwR3g2SnB3MjdoSzl3dy1kNkVXd0c4R3lsNGNXdWFRQkxVUVNHVEJaMHlmUjNxaTBkbGhmWFFzZWNickJIbTVyS0xGbXdQQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [จส. 100](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5emc4Z1hvaXY2a0RwR3g2SnB3MjdoSzl3dy1kNkVXd0c4R3lsNGNXdWFRQkxVUVNHVEJaMHlmUjNxaTBkbGhmWFFzZWNickJIbTVyS0xGbXdQQQ?oc=5)
+
+---
 
 ### [ผู้ป่วยหลายรายเชื่อว่าแมกนีเซียมเป็น 'ยาแก้สารพัดโรค' สำหรับอาการนอนไม่หลับ แพทย์จึงออกคำเตือนอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
 
