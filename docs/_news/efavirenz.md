@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Efavirenz ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Efavirenz
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Efavirenz บ้าง">
-ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [ทำความเข้าใจเกี่ยวกับเอชไอวี/เอดส์อย่างถูกต้องและขจัดอคติในโรงเรียน](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
+
+---
+
+### [เอชไอวีไม่ใช่จุดจบอีกต่อไปแล้ว](https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eHl1ZmtTNjljMzEzZ3N4WFFiYTdhYVJLRnBjbzlTanE0S1ZSbi1OWGo4OFFvMzdaZUhVNW1VdC1VcTU0OGpiTnlJakFYeDFwLXpPVF9kTEk2cUUxNDFEd05sWkpHdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eHl1ZmtTNjljMzEzZ3N4WFFiYTdhYVJLRnBjbzlTanE0S1ZSbi1OWGo4OFFvMzdaZUhVNW1VdC1VcTU0OGpiTnlJakFYeDFwLXpPVF9kTEk2cUUxNDFEd05sWkpHdw?oc=5)
+
+---
 
 ### [ตำบลน้ำคำรานห์เปิดตัวโครงการเดือนแห่งการรณรงค์ระดับชาติเพื่อป้องกันและควบคุมโรคเอดส์ในปี 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5)
 
@@ -94,6 +114,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRFYtb2xwb09KaFFHTldWSDhwSHBWWGN4QzgtMmxLSi1LRmNPZVN3X2VDQ2d5ZzlmLTlOdkh3eDRfcGk5TUMwSkNTSDF2ZXdzMDJsRmI0X25kc3Ja?oc=5)
+
+---
+
+### [สปสช. รณรงค์วันเอดส์โลก 2569 ชวนตรวจ ‘HIV’ รู้ผลเร็ว เข้าถึงการป้องกัน-รักษา - The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">เอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
 
 ---
 

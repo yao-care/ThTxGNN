@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [แว้นเสียงดังกลางดึก ชาวบ้านนอนไม่หลับ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
+
+---
 
 ### [ปัญญาประดิษฐ์ (AI) กำลังทำให้ทั่วโลกนอนไม่หลับเพราะความกังวลเกี่ยวกับความปลอดภัยหลังยุคควอนตัม](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpXNGZMQ2tEb3NianJHcGF4U3JGRE1FZ3JWdVozRTlRSmpUdlpJdkk2SkZTYXFxdXpYem5GN1lEeldjbktKeFFYMElUSzRSR0dndzhjUmhqZkJjMXZjeGpfMEkwUUM0djgwYWRsckxKUEY5bU9IUHVWWTZZV0lOeA?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
+
+---
 
 ### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 11](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeTNxVGZXYXBtWVVBZ2l1ckNDeGN3UF8xZVJnSlN3OVVJZkhTRVZtcEUwcjBkTk9xWTlZaFZiSm00UEJ3QTZYSzNEYkV4c0tNOXZSQ2RfMERCbWs?oc=5)
 

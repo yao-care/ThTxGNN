@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
+
+---
 
 ### [โชว์โมเดล “คนกระนวนไร้พุง” 5 ปี ผู้ป่วยเบาหวานหยุดยา 350 คน ดึงชุมชนแก้ NCDs ตั้งแต่ต้นเหตุ](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81am44aU9kQXBDQU9NVWtUZGZHWlNCVWxpVjd4RExMWDZTN2hCN19hV2QyQzVaMlV6b3JUczZmNGNZOGhrN3pubVd2cVFUUTR2S0l2NGFiYw?oc=5)
 

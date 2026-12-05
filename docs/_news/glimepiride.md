@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">เบาหวาน</span> <span class="news-indication-tag">ติ่งเนื้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
+
+---
 
 ### [โชว์โมเดล “คนกระนวนไร้พุง” 5 ปี ผู้ป่วยเบาหวานหยุดยา 350 คน ดึงชุมชนแก้ NCDs ตั้งแต่ต้นเหตุ](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81am44aU9kQXBDQU9NVWtUZGZHWlNCVWxpVjd4RExMWDZTN2hCN19hV2QyQzVaMlV6b3JUczZmNGNZOGhrN3pubVd2cVFUUTR2S0l2NGFiYw?oc=5)
 

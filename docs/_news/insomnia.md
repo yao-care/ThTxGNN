@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [แว้นเสียงดังกลางดึก ชาวบ้านนอนไม่หลับ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
+
+---
 
 ### [ปัญญาประดิษฐ์ (AI) กำลังทำให้ทั่วโลกนอนไม่หลับเพราะความกังวลเกี่ยวกับความปลอดภัยหลังยุคควอนตัม](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpXNGZMQ2tEb3NianJHcGF4U3JGRE1FZ3JWdVozRTlRSmpUdlpJdkk2SkZTYXFxdXpYem5GN1lEeldjbktKeFFYMElUSzRSR0dndzhjUmhqZkJjMXZjeGpfMEkwUUM0djgwYWRsckxKUEY5bU9IUHVWWTZZV0lOeA?oc=5)
 

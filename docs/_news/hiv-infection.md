@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
+title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
-# ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
+# ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
-ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเอดส์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [ทำความเข้าใจเกี่ยวกับเอชไอวี/เอดส์อย่างถูกต้องและขจัดอคติในโรงเรียน](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
+
+---
+
+### [เอชไอวีไม่ใช่จุดจบอีกต่อไปแล้ว](https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eHl1ZmtTNjljMzEzZ3N4WFFiYTdhYVJLRnBjbzlTanE0S1ZSbi1OWGo4OFFvMzdaZUhVNW1VdC1VcTU0OGpiTnlJakFYeDFwLXpPVF9kTEk2cUUxNDFEd05sWkpHdw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eHl1ZmtTNjljMzEzZ3N4WFFiYTdhYVJLRnBjbzlTanE0S1ZSbi1OWGo4OFFvMzdaZUhVNW1VdC1VcTU0OGpiTnlJakFYeDFwLXpPVF9kTEk2cUUxNDFEd05sWkpHdw?oc=5)
+
+---
 
 ### [ตำบลน้ำคำรานห์เปิดตัวโครงการเดือนแห่งการรณรงค์ระดับชาติเพื่อป้องกันและควบคุมโรคเอดส์ในปี 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5)
 
@@ -79,6 +95,14 @@ last_modified_at: 2026-12-04
 2026-12-01
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRFYtb2xwb09KaFFHTldWSDhwSHBWWGN4QzgtMmxLSi1LRmNPZVN3X2VDQ2d5ZzlmLTlOdkh3eDRfcGk5TUMwSkNTSDF2ZXdzMDJsRmI0X25kc3Ja?oc=5)
+
+---
+
+### [สปสช. รณรงค์วันเอดส์โลก 2569 ชวนตรวจ ‘HIV’ รู้ผลเร็ว เข้าถึงการป้องกัน-รักษา - The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
+
+2026-12-01
+
+แหล่งที่มา: [The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
 
 ---
 

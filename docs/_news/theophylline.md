@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Theophylline ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Theophylline บ้าง">
-ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ผู้เชี่ยวชาญหวังว่ายาชีวภาพสำหรับรักษาโรคหอบหืดรุนแรงจะได้รับการคุ้มครองโดยประกันสุขภาพ](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVJwbVZKQmlmdG4tVkJmTmMtd1g3YjBtT1V3UnhfcEVSZTdYSzRVLXVERE1wTF9SWDFTNzc1ODF4NVkxOWIzQTFFbFJNWkY5bmJfWVg0VlpHLWVXTk9Zd0FUcDJrQ3NGRTlHbnp4WUJOa0p3SVpmSnhRRVctYnlSN0VWTm1rdDh5MGdEQ2RGbUdOZ0RaN2hzeW9hc2wwZHM5Rnl5Rg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">โรคหอบหืด</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคหอบหืด” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVJwbVZKQmlmdG4tVkJmTmMtd1g3YjBtT1V3UnhfcEVSZTdYSzRVLXVERE1wTF9SWDFTNzc1ODF4NVkxOWIzQTFFbFJNWkY5bmJfWVg0VlpHLWVXTk9Zd0FUcDJrQ3NGRTlHbnp4WUJOa0p3SVpmSnhRRVctYnlSN0VWTm1rdDh5MGdEQ2RGbUdOZ0RaN2hzeW9hc2wwZHM5Rnl5Rg?oc=5)
+
+---
 
 ### [ร้านขายยา 3,000 แห่งในลองเชา ร่วมมือกับสมาคมโรคหอบหืด ภูมิแพ้ และภูมิคุ้มกันวิทยาทางคลินิกแห่งนครโฮจิมินห์ เพื่อป้องกันและจัดการโรคปอดอุดกั้นเรื้อรัง (COPD)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUhZODNnbnJzamIySXdPcE96Y05vUkxNVEotdHNaYkFQc0NWVU9rcnNUa2l1QmMxSnlhVjdhQWhXdGpRWHpzTk5RdEFXNFhtZHdyTzlXU1YyLUNTR1p0Nk11QTdrRUpUN0RQWXl4RlNQbW5YU1owUlJTbzlVM1VtOU1Id1RNTmczY3JXeVJkSDUxVF9lWDJKTkxTRndhZEphN3ZxNThpVkxxblNRa2RfX01rV2lQRkh3UUN1bWNTRjN6Zw?oc=5)
 
