@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
 
 ### [แพทย์หญิงเล่าเรื่องราวการช่วยชีวิตผู้ติดเชื้อเอชไอวีจนฟื้นคืนชีพ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
 
@@ -91,6 +91,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeTNxVGZXYXBtWVVBZ2l1ckNDeGN3UF8xZVJnSlN3OVVJZkhTRVZtcEUwcjBkTk9xWTlZaFZiSm00UEJ3QTZYSzNEYkV4c0tNOXZSQ2RfMERCbWs?oc=5)
+
+---
+
+### [ชมรมผู้ป่วยโรครูมาตอยด์ เปิดลงทะเบียนฟรีร่วมงาน 'เมื่อฉันต้องอยู่กับรูมาตอยด์ ซีซั่น6' 13 ธ.ค.นี้](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">โรครูมาตอยด์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรครูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
 
 ---
 

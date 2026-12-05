@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง"
+title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 39 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 47 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-05
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง
+# ข่าวเกี่ยวกับ โรคมะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>39 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
+ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>47 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,71 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (39 ข่าว)
+## ข่าวที่เกี่ยวข้อง (47 ข่าว)
+
+### [แอฟ ทักษอร สูญเสียคุณพ่อ อนุสสอนน์ ภักดิ์สุขเจริญ หลังป่วยโรคมะเร็งนานหลายปี รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MHI5dTFNTi1kaGlCT1ZsZ1NDM2VHamNRQUVXZDNyNHVhRnZRZ2FUUllSRzdxSm0tVlFLZVg4c0Q5b0MySjg5SWlIVHItTndJYzNvX1dHZmpTUQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MHI5dTFNTi1kaGlCT1ZsZ1NDM2VHamNRQUVXZDNyNHVhRnZRZ2FUUllSRzdxSm0tVlFLZVg4c0Q5b0MySjg5SWlIVHItTndJYzNvX1dHZmpTUQ?oc=5)
+
+---
+
+### [“ลอร่า ศศิธร” ทุ่มทุนส่วนตัว 100% ผลิตวิกผม 24 หัว มอบผู้ป่วยมะเร็ง รพ.จุฬาฯ ส่งต่อความหวังผ่าน Hair For Hope - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gak1WYWZkUnN6bTVaa05VQk5hNTVacFFMRnc0MkN6VGhEVE1aODFfdXNrTU1OMDBBQ2NZX1ItSGM0ZWE1QWRlcVIzWTFqbDRJWm11MW90UFNrbG1iazFGdXgxdUlPLWExM1hBUmlR?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gak1WYWZkUnN6bTVaa05VQk5hNTVacFFMRnc0MkN6VGhEVE1aODFfdXNrTU1OMDBBQ2NZX1ItSGM0ZWE1QWRlcVIzWTFqbDRJWm11MW90UFNrbG1iazFGdXgxdUlPLWExM1hBUmlR?oc=5)
+
+---
+
+### [เผยสาเหตุ คุณแม่งามทิพย์ เสียชีวิต พบป่วยโรคมะเร็ง แต่ไม่ได้บอกคนรอบข้าง รูปที่ 14](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oZ0VKRHVzanJXalB2enplRk9aMlVERnc1ZC1wbG0xYVpELXNDbEhqTjJfbmEwX2Ntd2dkS3N0WDhUZ2t3S3NVSXZIbXZmYVk3N09uRjhQZmZkam8?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oZ0VKRHVzanJXalB2enplRk9aMlVERnc1ZC1wbG0xYVpELXNDbEhqTjJfbmEwX2Ntd2dkS3N0WDhUZ2t3S3NVSXZIbXZmYVk3N09uRjhQZmZkam8?oc=5)
+
+---
+
+### [ชีวิตของนักร้องดีว่าชื่อดังเป็นอย่างไรบ้างในตอนนี้ หลังจากต่อสู้กับโรคมะเร็งมาเกือบสองปี?](https://news.google.com/rss/articles/CBMiogFBVV95cUxNclpIN2k1cFhReWZiZjd4ZkFlNFpWMVZadG5xRlhVVWZkQXhRUHlFVDVJdXQ0bHN4NVRKaEU0WFdJbXRWMTFscUIyZThTN3l5RnJjV09EZGtGcmFHaGtKTjlpbno2U2U1QmdCQTBNTGFHSlZhdGNDV2ZQaXdNaHMtRm1lYVJzbE55blNyaFdTTDRYekM3eS1rMldpNHNCWV9ZRmc?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNclpIN2k1cFhReWZiZjd4ZkFlNFpWMVZadG5xRlhVVWZkQXhRUHlFVDVJdXQ0bHN4NVRKaEU0WFdJbXRWMTFscUIyZThTN3l5RnJjV09EZGtGcmFHaGtKTjlpbno2U2U1QmdCQTBNTGFHSlZhdGNDV2ZQaXdNaHMtRm1lYVJzbE55blNyaFdTTDRYekM3eS1rMldpNHNCWV9ZRmc?oc=5)
+
+---
+
+### [องค์การอนามัยโลกเตือนว่า การสูบกัญชาอาจเพิ่มความเสี่ยงต่อการเกิดโรคมะเร็ง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDNldGhmcVYtOGstWmZfYllwYm1RSDV3UEJ0Q3ZrUDdPT2E0U3hXM0xNTDNmVkhGTUdsYkxGUkxfdFJ4WFI0MlBIVEZlTENHVXBvNW9CMlhWZHhrQjNHSlI0Vi1vTnpLUmx4eHl2MDA4M3J6SEVPOXgwRGF0a2tKeDl1bnlhQzlD?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDNldGhmcVYtOGstWmZfYllwYm1RSDV3UEJ0Q3ZrUDdPT2E0U3hXM0xNTDNmVkhGTUdsYkxGUkxfdFJ4WFI0MlBIVEZlTENHVXBvNW9CMlhWZHhrQjNHSlI0Vi1vTnpLUmx4eHl2MDA4M3J6SEVPOXgwRGF0a2tKeDl1bnlhQzlD?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9mbmZUY01NbXZyb3pFcW1OSFZVcWQ3anBobFo3QXJsSldjVFM2RUdvejdvZGdCNWdjc0h1dXQ2THFmbUhCZ3FSQm0tQ21HMmlnRF8xX292ZjFCa1lrdTV5M3RwQ2syZkdIREpBdGI0TERRVXhTRlJKczRiODA?oc=5)
+
+---
+
+### [รุจ ศุภรุจ เศร้า... สูญเสียคุณพ่อด้วยโรคมะเร็งปอด จากนี้ขอส่งคุณพ่อกลับสวรรค์ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDclE0NHYyMUhlSUluamFhZ0ZEaU9fbTZjaDYzaVU1ZnI4ckU5VUo0UWk1cDdUM1N5NEFxT1F5RGRtdmlfdkZGTjdrQ014d2hNSTc1NDRfd1pfZw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDclE0NHYyMUhlSUluamFhZ0ZEaU9fbTZjaDYzaVU1ZnI4ckU5VUo0UWk1cDdUM1N5NEFxT1F5RGRtdmlfdkZGTjdrQ014d2hNSTc1NDRfd1pfZw?oc=5)
+
+---
+
+### [จอย T-Skirt เล่าชีวิตเจอจุดมืด ต้องสู้โรคมะเร็งระยะที่ 4 แค่หายใจก็ต้องใช้พลังมหาศาล รูปที่ 9](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5d0lCZ0hDUFhnN1BQanhWd2VfcTdUQl9FaUF3YVoxdUJxNkt6cWZ2MGplZE9xZThnSFVkMk1EZmoyM01JM1pzYk15QTRpTHBNRkVVYU9MTmYxWEE?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5d0lCZ0hDUFhnN1BQanhWd2VfcTdUQl9FaUF3YVoxdUJxNkt6cWZ2MGplZE9xZThnSFVkMk1EZmoyM01JM1pzYk15QTRpTHBNRkVVYU9MTmYxWEE?oc=5)
+
+---
+
+### [อ๋อม อรรคพันธ์ เสียชีวิตแล้วในวัย 39 ปี แฟนคลับร่วมอาลัย หลังป่วยมานานจากมะเร็ง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SajhKaHlUMEFjMmN0V1ZFT3NPd25iWmtGaU9VWk9FaFpITXI2S3YwUFItd1lqemZCN3c1TDFNWmloUEJ0NU0wUG9vUDlKZ0Z4QkFSS1NfRDZEUQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SajhKaHlUMEFjMmN0V1ZFT3NPd25iWmtGaU9VWk9FaFpITXI2S3YwUFItd1lqemZCN3c1TDFNWmloUEJ0NU0wUG9vUDlKZ0Z4QkFSS1NfRDZEUQ?oc=5)
+
+---
 
 ### [สมาชิกสามคนในครอบครัวเดียวกันป่วยเป็นมะเร็งลำไส้ใหญ่ด้วยสาเหตุเดียวกัน](https://news.google.com/rss/articles/CBMikAFBVV95cUxOOS1DczhJVFJkSlFlZ1NEdE1Lck82YkVjVlVFXzEtSVhXd1pJbXdUM0dkdmN4S1d1clVYb2dSYkRDZndUNW5fUlF1Y1hZQkp3eTBnSmpEMWsyUkpLRDR3dmNPbjNfNzZFUS1INHN4OThWN0dkcUJNVnlMcjRDWjFaa2tmNXcyYzVnQnZNMFVaelQ?oc=5)
 

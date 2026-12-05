@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Warfarin ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Warfarin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Warfarin บ้าง">
-ขณะนี้ <strong>Warfarin</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Warfarin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
 
 ### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">ความเกี่ยวข้อง: “ข้ออักเสบรูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L4)</span>
 
 แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
+
+---
+
+### [ชมรมผู้ป่วยโรครูมาตอยด์ เปิดลงทะเบียนฟรีร่วมงาน 'เมื่อฉันต้องอยู่กับรูมาตอยด์ ซีซั่น6' 13 ธ.ค.นี้](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">โรครูมาตอยด์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรครูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L4)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
 
 ---
 

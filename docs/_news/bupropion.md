@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [อาการสมาธิสั้น](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
+
+---
+
+### [สมาธิสั้นในเด็ก](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGV4WXRnTlJ6TG5TNXRYMm5IcFh3NUxRd20tb3M0bDdzOWZLcGxjQmItTGRzNElDRFJ3bzJOU0M0ODVvaUV1N2FFUm93MG9xWHowUXUxUFJPTERCVDY4UW1NMnZ5cFhMX1lBMld1RHhXYjJZRTNrVmtQWmJtZDdhbHNaVDl5RkhObmJxbE5nbTVJUnFXQkc5RE9Iak8zTTNtSDE3VF9Hc3YxMTVWYjFCN1pQNm1yMzlBTllncHJORVVCYVNrTUpmSXJIdUF1dWJRU2VSSk1KcThpR1A2TkY3d3JiczZaYldhaF9BaW1LdERyUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGV4WXRnTlJ6TG5TNXRYMm5IcFh3NUxRd20tb3M0bDdzOWZLcGxjQmItTGRzNElDRFJ3bzJOU0M0ODVvaUV1N2FFUm93MG9xWHowUXUxUFJPTERCVDY4UW1NMnZ5cFhMX1lBMld1RHhXYjJZRTNrVmtQWmJtZDdhbHNaVDl5RkhObmJxbE5nbTVJUnFXQkc5RE9Iak8zTTNtSDE3VF9Hc3YxMTVWYjFCN1pQNm1yMzlBTllncHJORVVCYVNrTUpmSXJIdUF1dWJRU2VSSk1KcThpR1A2TkY3d3JiczZaYldhaF9BaW1LdERyUQ?oc=5)
+
+---
 
 ### [AbbVie มียารักษาภาวะซึมเศร้าตัวใหม่หรือไม่? 🔼 หุ้นพุ่งเกือบ 30% ในรอบ 12 เดือน](https://news.google.com/rss/articles/CBMieEFVX3lxTE82SWdGZVhTZTVWeHFNaGlZelRRaG9RUWhsQ2lCVl8xelFTd0xObTB2V1pSLXd0dDdreU4wR2JndzdxdjhaTm5YNzM3SlNZb1pUbkFhVVVOT1JvRHZhZy1HVmc4YUdwWDJQak9RVHdoZmJQQzlIam5VSQ?oc=5)
 

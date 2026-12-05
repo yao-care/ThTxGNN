@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clopidogrel บ้าง">
-ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
 
 ### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
 
@@ -78,6 +78,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5) · [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+
+---
+
+### [ชมรมผู้ป่วยโรครูมาตอยด์ เปิดลงทะเบียนฟรีร่วมงาน 'เมื่อฉันต้องอยู่กับรูมาตอยด์ ซีซั่น6' 13 ธ.ค.นี้](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">โรครูมาตอยด์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรครูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L5)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
 
 ### [แว้นเสียงดังกลางดึก ชาวบ้านนอนไม่หลับ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
 
@@ -61,6 +61,26 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUpXNGZMQ2tEb3NianJHcGF4U3JGRE1FZ3JWdVozRTlRSmpUdlpJdkk2SkZTYXFxdXpYem5GN1lEeldjbktKeFFYMElUSzRSR0dndzhjUmhqZkJjMXZjeGpfMEkwUUM0djgwYWRsckxKUEY5bU9IUHVWWTZZV0lOeA?oc=5)
+
+---
+
+### [อาการสมาธิสั้น](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
+
+---
+
+### [สมาธิสั้นในเด็ก](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGV4WXRnTlJ6TG5TNXRYMm5IcFh3NUxRd20tb3M0bDdzOWZLcGxjQmItTGRzNElDRFJ3bzJOU0M0ODVvaUV1N2FFUm93MG9xWHowUXUxUFJPTERCVDY4UW1NMnZ5cFhMX1lBMld1RHhXYjJZRTNrVmtQWmJtZDdhbHNaVDl5RkhObmJxbE5nbTVJUnFXQkc5RE9Iak8zTTNtSDE3VF9Hc3YxMTVWYjFCN1pQNm1yMzlBTllncHJORVVCYVNrTUpmSXJIdUF1dWJRU2VSSk1KcThpR1A2TkY3d3JiczZaYldhaF9BaW1LdERyUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGV4WXRnTlJ6TG5TNXRYMm5IcFh3NUxRd20tb3M0bDdzOWZLcGxjQmItTGRzNElDRFJ3bzJOU0M0ODVvaUV1N2FFUm93MG9xWHowUXUxUFJPTERCVDY4UW1NMnZ5cFhMX1lBMld1RHhXYjJZRTNrVmtQWmJtZDdhbHNaVDl5RkhObmJxbE5nbTVJUnFXQkc5RE9Iak8zTTNtSDE3VF9Hc3YxMTVWYjFCN1pQNm1yMzlBTllncHJORVVCYVNrTUpmSXJIdUF1dWJRU2VSSk1KcThpR1A2TkY3d3JiczZaYldhaF9BaW1LdERyUQ?oc=5)
 
 ---
 
