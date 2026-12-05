@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Carbamazepine บ้าง">
-ขณะนี้ <strong>Carbamazepine</strong> มีข่าวที่เกี่ยวข้อง <strong>38 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Carbamazepine</strong> มีข่าวที่เกี่ยวข้อง <strong>40 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/carbamazepine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (38 ข่าว)
+## ข่าวที่เกี่ยวข้อง (40 ข่าว)
+
+### [ตรวจพบมะเร็งลำไส้ใหญ่และทวารหนักเมื่ออายุ 32 ปี จากอาการที่คุ้นเคย](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVYQlVrVUhhNnVLclBkajhMT3NvSkhJYmY5SHdCRGRVdi1lNENFc2xSNzBNZFRiNno5bmtyZEVsMkw1YlRWXzk2M2NzVmk0MG1memFpc2lESmU5dEZVZm0wYmNWUS1XRXBxMm01ZThDaVh0NmZmbjBfNk5VQ1hiNmFxSUkxQkhWUDBxV2U2ZkN1NXExSnFkbVFB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVYQlVrVUhhNnVLclBkajhMT3NvSkhJYmY5SHdCRGRVdi1lNENFc2xSNzBNZFRiNno5bmtyZEVsMkw1YlRWXzk2M2NzVmk0MG1memFpc2lESmU5dEZVZm0wYmNWUS1XRXBxMm01ZThDaVh0NmZmbjBfNk5VQ1hiNmFxSUkxQkhWUDBxV2U2ZkN1NXExSnFkbVFB?oc=5)
+
+---
+
+### [มติบอร์ด สปสช. ยกระดับมะเร็งรักษาทุกที่-เพิ่มค่าจัดหาอวัยวะหนุนปลูกถ่ายไต-หนุนยาที่ผลิตในประเทศ - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE42eDViUDJMUkFnYnBydmNUZHNQcm1iUzFzLURORWpoZHI4azA0a3BnLVVwMTdFNTcyTGVHR0RvOENkdmFERDRuNjAwc2lEckRyR1RzX3BOdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE42eDViUDJMUkFnYnBydmNUZHNQcm1iUzFzLURORWpoZHI4azA0a3BnLVVwMTdFNTcyTGVHR0RvOENkdmFERDRuNjAwc2lEckRyR1RzX3BOdw?oc=5)
+
+---
 
 ### [เนื่องจากถ่ายอุจจาระเพียงครั้งเดียวทุกสามวัน การตรวจร่างกายจึงพบว่าเป็นมะเร็งเมื่ออายุ 32 ปี](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQW5NaEFSaW5PWVlPY2huX0dWbUh4YlM0ZDFIVHI5LTAtMl9PTzlpa0ZBZFVEckk2Yzd1WUhRaGZrTEtvUHlRcEhaMVFKcVVwUjNmSURwUkQwOUxZNHQxaXhtM3gzYkxCX3BSM2JIbDRPdkRlRUQzS0VQYXhyVFBuakVxV21VV3NESDVqV0pB?oc=5)
 

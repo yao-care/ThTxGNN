@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Atenolol ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/atenolol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # ข่าวเกี่ยวกับ Atenolol
@@ -49,6 +49,16 @@ last_modified_at: 2026-12-04
 
 ---
 
+### [หมอเตือนภัยเงียบความดันสูง ชี้ปวดต้นคอไม่ใช่สัญญาณ ชี้กินยาตามอาการเสี่ยงอันตรายถึงชีวิต - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
+
+2026-12-01 <span class="news-indication-tag">ความดันสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
+
+---
+
 ### [ไม่อ้วนก็ความดันสูงได้ หมอวี เปิดกลไก 'ก๊อกน้ำในร่างกาย' เมื่อไตและสมอง ทำงานหนักเกินไป](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
 
 2026-11-30 <span class="news-indication-tag">ความดันสูง</span>
@@ -56,16 +66,6 @@ last_modified_at: 2026-12-04
 <span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
-
----
-
-### [หมอเตือนภัยเงียบความดันสูง ชี้ปวดต้นคอไม่ใช่สัญญาณ ชี้กินยาตามอาการเสี่ยงอันตรายถึงชีวิต - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ความดันสูง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
 
 ---
 
