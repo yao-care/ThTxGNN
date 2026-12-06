@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Atorvastatin ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Atorvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Atorvastatin บ้าง">
-ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
+
+---
 
 ### [แพทย์หญิงเล่าเรื่องราวการช่วยชีวิตผู้ติดเชื้อเอชไอวีจนฟื้นคืนชีพ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
 

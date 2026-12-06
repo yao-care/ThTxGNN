@@ -77,6 +77,16 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [นุ๊ก สุทธิดา ตรวจเจอค่ามะเร็งสูง ต้องกลับกลืนแร่รอบ 2 เจอเอฟเฟกต์ยาทำผมร่วง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM3lSNVJfaTE5d3paOEhFWlcwNU41ZFJHV1RubTFqbUhod1l0azBnczFna1B1cWVkcDFYR0lGRkttQWRmWlQ5a3MzWHNxaWIwYUgxdEhaOG9wdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM3lSNVJfaTE5d3paOEhFWlcwNU41ZFJHV1RubTFqbUhod1l0azBnczFna1B1cWVkcDFYR0lGRkttQWRmWlQ5a3MzWHNxaWIwYUgxdEhaOG9wdw?oc=5)
+
+---
+
 ### [มะเร็งที่ป้องกันได้เกือบครึ่งหนึ่งมีความเกี่ยวข้องกับพฤติกรรมสองอย่างนี้](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbU5xMzM5dWJYWVY5Q1k0dVJ3RS1hV3M0enlmejN2TnQ4ZUp6STR3WE9XUmgwN1RvTXlBMW9mMC1mb2FFS2MtYm5BUnk5RHdBVFNXVjlraGxzTzZlOUpNUXgzeDIxVWdhdXhtYUgtUWNLUnU5MUVlbERjUm9aTDlld2Q5VGpTbElEYmIzV1hfWWlqTVREQ0h5SGdHMzM2dlhT?oc=5)
 
 2026-12-06 <span class="news-indication-tag">มะเร็ง</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVdlaDlmNzBTaEx5a25MeE83dWlFV1h2SG1xODJwZk9kNV9YVGMxSWJHR294eUZBQjl0MDhyZW4zNjFSdnl3WVZPS05rMllSVGIzanBjRE1HaURva05MRVpTQkhCN19YU0JXOHVEYVRQRG5CaTRuRktzclFyVFlMVFlUSUllbWgyZzdtTnFxYUtraE16VUxmSGJ1UXdJNFdSQmo0NUJxU3g2dWVB?oc=5)
-
----
-
-### [กระทรวงสาธารณสุขเสนอให้ขยายรายชื่อยาและวิธีการรักษาโรคมะเร็งสำหรับโรคหายาก](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
-
-2026-12-01 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
 
 ---
 

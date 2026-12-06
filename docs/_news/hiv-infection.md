@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
+title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
+# ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
-ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
+ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเอดส์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,31 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [ฮุงเยนร่วมมือกับรัฐบาลเพื่อบรรลุเป้าหมายในการยุติการแพร่ระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
+
+---
+
+### [โรคเอดส์ไม่ได้น่ากลัวเหมือนในอดีตอีกต่อไปแล้ว แต่ผู้ป่วยยังคงต้องการการสนับสนุนและความเข้าใจอยู่ดี](https://news.google.com/rss/articles/CBMingFBVV95cUxPclRSRElMWmVVeXhFRWhXY0RCSnoxSy1zMllOUDJQZUlQSHFLaDVzWVdzWTZKVDM5WU15UkxVSENtYkxpRFFWa3lmbEQ3Y2tnWEtUWFdsT1lBRS10RUFSSjBjX3I3R2FVNkF1WVA4bllQY0luSDdXOVNnWXNIcmtmbklvdm5DeEJ4d05RaHJ3S2hfNTJvc1NpSkhFNnJzZw?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPclRSRElMWmVVeXhFRWhXY0RCSnoxSy1zMllOUDJQZUlQSHFLaDVzWVdzWTZKVDM5WU15UkxVSENtYkxpRFFWa3lmbEQ3Y2tnWEtUWFdsT1lBRS10RUFSSjBjX3I3R2FVNkF1WVA4bllQY0luSDdXOVNnWXNIcmtmbklvdm5DeEJ4d05RaHJ3S2hfNTJvc1NpSkhFNnJzZw?oc=5)
+
+---
+
+### [เป้าหมายในการยุติโรคเอดส์: เส้นทางที่ยังคงเต็มไปด้วยอุปสรรค](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTVvVUlJaENsNHY5bTNlcURqTDVZVV9BOXcwNmptRVI4cE9CV3RSdlJZaW12OWhMazBQQ3NlWFRzdkNZVFN2VG5mTDVveklremJ5ejl3YnhQLV9WNTZ5RUg3RHNuSFhNckxoUDNtVUJZdFZXSTFRakYtMXZhbEp4dHpSOUN3UQ?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTVvVUlJaENsNHY5bTNlcURqTDVZVV9BOXcwNmptRVI4cE9CV3RSdlJZaW12OWhMazBQQ3NlWFRzdkNZVFN2VG5mTDVveklremJ5ejl3YnhQLV9WNTZ5RUg3RHNuSFhNckxoUDNtVUJZdFZXSTFRakYtMXZhbEp4dHpSOUN3UQ?oc=5)
+
+---
 
 ### [ทำความเข้าใจเกี่ยวกับเอชไอวี/เอดส์อย่างถูกต้องและขจัดอคติในโรงเรียน](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
 

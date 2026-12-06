@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Isoniazid ข้อบ่งใช้ที่คาดการณ์ 1 รายการ"
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Isoniazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Isoniazid บ้าง">
-ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
+ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0ekxWS2QyMnEwLW5mWWtnaUJKRFluSEFSRDlfbV9xY1E5TFBDTXNTdkRfOFdudnhKRjF2XzZ4aXQ0Qmc4VExfYXRaNHFJbnFxdHVsVUdGSVU2UQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0ekxWS2QyMnEwLW5mWWtnaUJKRFluSEFSRDlfbV9xY1E5TFBDTXNTdkRfOFdudnhKRjF2XzZ4aXQ0Qmc4VExfYXRaNHFJbnFxdHVsVUdGSVU2UQ?oc=5)
+
+---
 
 ### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUW12ODNncFpfdUlxNllRcWZ0Y0dEc1MzUE1STUhybllISTIxSzZpZVA1MzYzZ0JyaGJxUkN4S1dTc0hrdy14cC1GZUI2Q1dWSU0xY3o1dkM2dw?oc=5)
 

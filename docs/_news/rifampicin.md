@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
+
+---
 
 ### [ผิวใสจากภายใน ! แนะนำ 10 ตัวช่วยฟื้นฟูปัญหาสิว ยี่ห้อไหนดี ? รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
 
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCeUV6WVljWWZwTjUxeGJLTW5HVTVwNzk1Y1FvQnk0eWg2VndBUGRwOUlTMmJGUXJHMGk5YjJBdDBKTzhfeTljV3U3aVlsNFdPaEltcE1tbEVLQQ?oc=5)
+
+---
+
+### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0ekxWS2QyMnEwLW5mWWtnaUJKRFluSEFSRDlfbV9xY1E5TFBDTXNTdkRfOFdudnhKRjF2XzZ4aXQ0Qmc4VExfYXRaNHFJbnFxdHVsVUdGSVU2UQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0ekxWS2QyMnEwLW5mWWtnaUJKRFluSEFSRDlfbV9xY1E5TFBDTXNTdkRfOFdudnhKRjF2XzZ4aXQ0Qmc4VExfYXRaNHFJbnFxdHVsVUdGSVU2UQ?oc=5)
 
 ---
 

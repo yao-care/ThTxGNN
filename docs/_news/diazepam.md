@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [ผบก.โคราชสั่งชุดสืบไล่กล้องวงจรปิด ล่ากลุ่มวัยรุ่นปาระเบิดปิงปองกลางดึก หลังชาวบ้านผวาทั้งซอย คนแก่-เด็กสะดุ้งตื่นนอนไม่หลับ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uSVh4WnI5U3FaMC1nUHlqYjh0elZqeXZvTWNFTlZuckxremdPaExqZnlzVFg3ZFJSeTFYRUZZMTB2UnN6OVlmX2JUWXpDd2M?oc=5)
+
+2026-12-06 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [สยามรัฐ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uSVh4WnI5U3FaMC1nUHlqYjh0elZqeXZvTWNFTlZuckxremdPaExqZnlzVFg3ZFJSeTFYRUZZMTB2UnN6OVlmX2JUWXpDd2M?oc=5)
+
+---
+
+### [ซี ศิวัฒน์ เล่ารักต้องห้าม ! ทนทุกข์ 3 ปี กินไม่ได้ นอนไม่หลับ ต้องรอเขา โทร. หา รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ybVVZTTRKeHhDR3AtdWFYXzd0WFNpaW1lTFRidXF5U19MRVdMWW9uVWRHTTl5ZmFaa0dQQms1UDdTanNLbVZUQlFvZ29jZFBxVWVFWnZZajV1Zw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ybVVZTTRKeHhDR3AtdWFYXzd0WFNpaW1lTFRidXF5U19MRVdMWW9uVWRHTTl5ZmFaa0dQQms1UDdTanNLbVZUQlFvZ29jZFBxVWVFWnZZajV1Zw?oc=5)
+
+---
+
+### [ชายวัย 40 ปี ผู้จบปริญญาโท "ดีใจจนนอนไม่หลับ" หลังจากได้รับเลือกเป็นหัวหน้าหมู่บ้าน](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGtETVg1d2FLOHd0bnZTLTVQUGFtaURack9NX3JyRm5aWkpSMWwwYTlpYkZ3dExJRXdFdHFsWEl1Sk9ILTB4Wk51WXFyZmZwbVVNQXBJYTIwS1ZzMm44cWhSUlVXSWRXc1JLYXdwRV9SLXV0VTJVRXlTVE1CS2ZHODNWbmctLUlHS3N1b0I2NlNVZVU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGtETVg1d2FLOHd0bnZTLTVQUGFtaURack9NX3JyRm5aWkpSMWwwYTlpYkZ3dExJRXdFdHFsWEl1Sk9ILTB4Wk51WXFyZmZwbVVNQXBJYTIwS1ZzMm44cWhSUlVXSWRXc1JLYXdwRV9SLXV0VTJVRXlTVE1CS2ZHODNWbmctLUlHS3N1b0I2NlNVZVU?oc=5)
+
+---
+
+### [นิกกี้ ณฉัตร เผยเบื้องหลังวันรับรถ Ferrari 25 ล้าน ตื่นเต้นจนนอนไม่หลับ ใจหวิวตอนเซ็นเช็ค รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SSDhSdnNZbU9rZXZDTk9HcUEtb0xqdFNHR3pMN09rZG1RZHZvS2tFMmtpMXhNelZrSU9IaGI2WHZodE9xYW9KdThmUDJyRjVUaDlod2xmMndnUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SSDhSdnNZbU9rZXZDTk9HcUEtb0xqdFNHR3pMN09rZG1RZHZvS2tFMmtpMXhNelZrSU9IaGI2WHZodE9xYW9KdThmUDJyRjVUaDlod2xmMndnUQ?oc=5)
+
+---
+
+### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 14](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GNHBDeXpzZUVwZjc1YlktS0dsZnE2QlFKNEhVNW9LUmt1NGw4Yjl4ZzUzSUNyVV9YbmV3cG9scHlCdUZXU2wtMWhYTnNtR1lzX2syRjVzLUFYZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GNHBDeXpzZUVwZjc1YlktS0dsZnE2QlFKNEhVNW9LUmt1NGw4Yjl4ZzUzSUNyVV9YbmV3cG9scHlCdUZXU2wtMWhYTnNtR1lzX2syRjVzLUFYZw?oc=5)
+
+---
 
 ### [แว้นเสียงดังกลางดึก ชาวบ้านนอนไม่หลับ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
 

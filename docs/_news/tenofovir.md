@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tenofovir ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Tenofovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tenofovir บ้าง">
-ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [ฮุงเยนร่วมมือกับรัฐบาลเพื่อบรรลุเป้าหมายในการยุติการแพร่ระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
+
+---
+
+### [โรคเอดส์ไม่ได้น่ากลัวเหมือนในอดีตอีกต่อไปแล้ว แต่ผู้ป่วยยังคงต้องการการสนับสนุนและความเข้าใจอยู่ดี](https://news.google.com/rss/articles/CBMingFBVV95cUxPclRSRElMWmVVeXhFRWhXY0RCSnoxSy1zMllOUDJQZUlQSHFLaDVzWVdzWTZKVDM5WU15UkxVSENtYkxpRFFWa3lmbEQ3Y2tnWEtUWFdsT1lBRS10RUFSSjBjX3I3R2FVNkF1WVA4bllQY0luSDdXOVNnWXNIcmtmbklvdm5DeEJ4d05RaHJ3S2hfNTJvc1NpSkhFNnJzZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPclRSRElMWmVVeXhFRWhXY0RCSnoxSy1zMllOUDJQZUlQSHFLaDVzWVdzWTZKVDM5WU15UkxVSENtYkxpRFFWa3lmbEQ3Y2tnWEtUWFdsT1lBRS10RUFSSjBjX3I3R2FVNkF1WVA4bllQY0luSDdXOVNnWXNIcmtmbklvdm5DeEJ4d05RaHJ3S2hfNTJvc1NpSkhFNnJzZw?oc=5)
+
+---
+
+### [เป้าหมายในการยุติโรคเอดส์: เส้นทางที่ยังคงเต็มไปด้วยอุปสรรค](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTVvVUlJaENsNHY5bTNlcURqTDVZVV9BOXcwNmptRVI4cE9CV3RSdlJZaW12OWhMazBQQ3NlWFRzdkNZVFN2VG5mTDVveklremJ5ejl3YnhQLV9WNTZ5RUg3RHNuSFhNckxoUDNtVUJZdFZXSTFRakYtMXZhbEp4dHpSOUN3UQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTVvVUlJaENsNHY5bTNlcURqTDVZVV9BOXcwNmptRVI4cE9CV3RSdlJZaW12OWhMazBQQ3NlWFRzdkNZVFN2VG5mTDVveklremJ5ejl3YnhQLV9WNTZ5RUg3RHNuSFhNckxoUDNtVUJZdFZXSTFRakYtMXZhbEp4dHpSOUN3UQ?oc=5)
+
+---
 
 ### [ทำความเข้าใจเกี่ยวกับเอชไอวี/เอดส์อย่างถูกต้องและขจัดอคติในโรงเรียน](https://news.google.com/rss/articles/CBMif0FVX3lxTE1yQXZaQVV1N3NVR0MyejRYdmRDSzNlXzlWTDhoY0tvTFVSY2Jtb2xCZWh2US1waFVzQmw4WWdmRy1DNC1pWWYyamxsTjdqYmNGaV9WaVN4TnRidW1HSnFYRTdJZXI5QUhiYzN1bzVSVVlXdG10X3pGWkJqc3dKSWM?oc=5)
 

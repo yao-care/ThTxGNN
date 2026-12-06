@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [ผมร่วง ขาดวิตามินอะไร ควรกินยังไงช่วยลดผมขาดหลุดร่วง รูปที่ 6](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBia3NZRGxKenVOdWNwcFEzMGhheUVYTWxiYjRpV3BWMy1ZU2ZxY3J4MlgtaXV5OC1ZMjVCaXJBbm1MM1kzVXFUTi1qSjdHdTlScnNWLUs3X3d0RzZC?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBia3NZRGxKenVOdWNwcFEzMGhheUVYTWxiYjRpV3BWMy1ZU2ZxY3J4MlgtaXV5OC1ZMjVCaXJBbm1MM1kzVXFUTi1qSjdHdTlScnNWLUs3X3d0RzZC?oc=5)
+
+---
+
+### [ผมร่วงหลังคลอดเรื่องธรรมชาติที่คุณแม่รับมือได้ รูปที่ 3](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSENmTVRqOE5Bd2k1S1VPSEFsM2JDazl0QWo4N1ptMWczdE1HQlItWkt0bmM1cW9HZmlIYnpIRThZeXZMclhESjdaYkRhbWRfLXdPeHlTNjBHUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lSENmTVRqOE5Bd2k1S1VPSEFsM2JDazl0QWo4N1ptMWczdE1HQlItWkt0bmM1cW9HZmlIYnpIRThZeXZMclhESjdaYkRhbWRfLXdPeHlTNjBHUQ?oc=5)
+
+---
+
+### [นุ๊ก สุทธิดา ตรวจเจอค่ามะเร็งสูง ต้องกลับกลืนแร่รอบ 2 เจอเอฟเฟกต์ยาทำผมร่วง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM3lSNVJfaTE5d3paOEhFWlcwNU41ZFJHV1RubTFqbUhod1l0azBnczFna1B1cWVkcDFYR0lGRkttQWRmWlQ5a3MzWHNxaWIwYUgxdEhaOG9wdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xM3lSNVJfaTE5d3paOEhFWlcwNU41ZFJHV1RubTFqbUhod1l0azBnczFna1B1cWVkcDFYR0lGRkttQWRmWlQ5a3MzWHNxaWIwYUgxdEhaOG9wdw?oc=5)
+
+---
 
 ### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
 
