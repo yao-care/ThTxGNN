@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม; “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+---
 
 ### [อาการสมาธิสั้น](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
 

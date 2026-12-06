@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
 
 ### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RnpwNzMwR1lYS0VwWHNudWxsOTJRQjRrY2ItQXJsV2MtV0ludFY2QkI1VDh6aGpFNTdkeGZPU1pTOW5qS2tMb1pxWHdobXUxaHE2QVBJSGk1dw?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้ที่คาดการณ์ “bipolar disorder” (L5)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RnpwNzMwR1lYS0VwWHNudWxsOTJRQjRrY2ItQXJsV2MtV0ludFY2QkI1VDh6aGpFNTdkeGZPU1pTOW5qS2tMb1pxWHdobXUxaHE2QVBJSGk1dw?oc=5)
+
+---
+
+### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
 
 ### [แว้นเสียงดังกลางดึก ชาวบ้านนอนไม่หลับ](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
 
 แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySGQxQnhaSEczS3MwbDI4eHBEN0VReXdpMGRJd3BXS3UzUmQ1N1FPYmxtMzc2anVFV0paWHFPcnZSZUZuenc?oc=5)
+
+---
+
+### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
 
 ---
 

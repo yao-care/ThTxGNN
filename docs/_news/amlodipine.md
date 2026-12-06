@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
+
+---
 
 ### [ช็อก! นักสู้ MMA เสียชีวิตหลังโดนจับทุ่มจนเลือดออกในสมอง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
 

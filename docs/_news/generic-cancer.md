@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 47 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>47 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,87 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (47 ข่าว)
+## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [พยาบาลวัย 58 ปีที่ป่วยเป็นมะเร็งเต้านม เลือกการวิ่งเพื่อรักษาสุขภาพ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPREdRbWE1UTNUclJGTFFEZzVLRU1iU25hNDV0Nnd3UXlnSHBsNWpQMm44YWV3Nl8zcjlZaFVaRDN2VkxCZ1lPanJPYzdmV0lVM2plSUZkd0hUcEpEZ3dDbFh2MU5xeTlCWmJWUWxzUnNtanBrUkMxQjVWR013d3pIYkhBaXVHZDcwa3hVLWc0LVNBdw?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPREdRbWE1UTNUclJGTFFEZzVLRU1iU25hNDV0Nnd3UXlnSHBsNWpQMm44YWV3Nl8zcjlZaFVaRDN2VkxCZ1lPanJPYzdmV0lVM2plSUZkd0hUcEpEZ3dDbFh2MU5xeTlCWmJWUWxzUnNtanBrUkMxQjVWR013d3pIYkhBaXVHZDcwa3hVLWc0LVNBdw?oc=5)
+
+---
+
+### [รพ.ตำรวจ เดินหน้านวัตกรรมรักษามะเร็งต่อมลูกหมากด้วยการจี้ไฟฟ้า มุ่งทำลายเซลล์มะเร็งเฉพาะจุด](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WaXJkdlAwUExDVTJkbEpVeVBheHVsSUgwdkJCZG9KZU0wQ2VCRTdGU240U2NaWXdrd2JDODF4dU5BMTYySUtSLURhMFZKTjVNaDFucHN0SWU?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WaXJkdlAwUExDVTJkbEpVeVBheHVsSUgwdkJCZG9KZU0wQ2VCRTdGU240U2NaWXdrd2JDODF4dU5BMTYySUtSLURhMFZKTjVNaDFucHN0SWU?oc=5)
+
+---
+
+### [หมอเจด เผยมะเร็งลำไส้ไม่ได้มีแค่อาการถ่ายผิดปกติ เช็ก 6 สัญญาณที่หลายคนพลาด | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSHdRMWZIa0F6WmRHb3k1WUFGNVYtMWRhdFl4VW1PRGJNWjlkNVZwQU5wNmJqMFZzMjBzaWhsUVJ5NmQyNXRRb1hrdTRVazBNRTBIY2RR?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSHdRMWZIa0F6WmRHb3k1WUFGNVYtMWRhdFl4VW1PRGJNWjlkNVZwQU5wNmJqMFZzMjBzaWhsUVJ5NmQyNXRRb1hrdTRVazBNRTBIY2RR?oc=5)
+
+---
+
+### [ระดมทรัพยากรจากชุมชนเพื่อสนับสนุนผู้ป่วยโรคมะเร็ง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE5JT01fZEVmTjVuN01NUjFUTHB1ZnR0eDU0elRoRU43MGxzMjVCN2JGZnBMSjVtVFQzYlVVdzB0YVE2WU4zVmtSdElNV1c3UWl5c1M3Snh1UEVteExpV1BOQXZDekhoenlyb3VRTUl2NUlmUEVlM2F5ZWdJSm13cHV2cTZFV043?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNE5JT01fZEVmTjVuN01NUjFUTHB1ZnR0eDU0elRoRU43MGxzMjVCN2JGZnBMSjVtVFQzYlVVdzB0YVE2WU4zVmtSdElNV1c3UWl5c1M3Snh1UEVteExpV1BOQXZDekhoenlyb3VRTUl2NUlmUEVlM2F5ZWdJSm13cHV2cTZFV043?oc=5)
+
+---
+
+### [มะเร็งที่ป้องกันได้เกือบครึ่งหนึ่งมีความเกี่ยวข้องกับพฤติกรรมสองอย่างนี้](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbU5xMzM5dWJYWVY5Q1k0dVJ3RS1hV3M0enlmejN2TnQ4ZUp6STR3WE9XUmgwN1RvTXlBMW9mMC1mb2FFS2MtYm5BUnk5RHdBVFNXVjlraGxzTzZlOUpNUXgzeDIxVWdhdXhtYUgtUWNLUnU5MUVlbERjUm9aTDlld2Q5VGpTbElEYmIzV1hfWWlqTVREQ0h5SGdHMzM2dlhT?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbU5xMzM5dWJYWVY5Q1k0dVJ3RS1hV3M0enlmejN2TnQ4ZUp6STR3WE9XUmgwN1RvTXlBMW9mMC1mb2FFS2MtYm5BUnk5RHdBVFNXVjlraGxzTzZlOUpNUXgzeDIxVWdhdXhtYUgtUWNLUnU5MUVlbERjUm9aTDlld2Q5VGpTbElEYmIzV1hfWWlqTVREQ0h5SGdHMzM2dlhT?oc=5)
+
+---
+
+### [หมู่เลือดที่มีความเสี่ยงต่อโรคมะเร็งสูง](https://news.google.com/rss/articles/CBMic0FVX3lxTE0ybGlTV3kxMWhlVnQ5WnBNNUV6UUE3eWxzTXA1UEdRN05ibndXaTVQVTA2WGVOSXgyY3psSmJ4ZWpaRVdHU0c1dG4yU2RpOXFDMzJpRGhxd2ZHUXJqSXRQTVdHVmhwYUl5NVRpeHpuTGJXRjQ?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE0ybGlTV3kxMWhlVnQ5WnBNNUV6UUE3eWxzTXA1UEdRN05ibndXaTVQVTA2WGVOSXgyY3psSmJ4ZWpaRVdHU0c1dG4yU2RpOXFDMzJpRGhxd2ZHUXJqSXRQTVdHVmhwYUl5NVRpeHpuTGJXRjQ?oc=5)
+
+---
+
+### [สุดช็อก ! ป๊อก ภัสสรกรณ์ ผ่าตัดสมองด่วน อาการเหมือนคนป่วยมะเร็งระยะสุดท้าย รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucU9uSDdhRzgxWkN4eGpETl9xU01pNDNaTjlBSzRVUWVQVFVsNHBNX25zaUhBNTB1cHI3TWl6SW1JMTRORkUyNm4xTmlqQy1yMEJuNFNuX1hfQQ?oc=5)
+
+2026-12-06
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucU9uSDdhRzgxWkN4eGpETl9xU01pNDNaTjlBSzRVUWVQVFVsNHBNX25zaUhBNTB1cHI3TWl6SW1JMTRORkUyNm4xTmlqQy1yMEJuNFNuX1hfQQ?oc=5)
+
+---
+
+### [ชายอายุ 34 ปีได้รับการวินิจฉัยว่าเป็นมะเร็งลำไส้ใหญ่ เนื่องจากเขาเพิกเฉยต่อสัญญาณเตือน](https://news.google.com/rss/articles/CBMikgFBVV95cUxPODBBRUllQXVEaEU4NUJWZmNXbEtreTB2dUhPbmxaVWpHRnBDdGtEUF90SlJuVzhWLTFlU2VPV05vOThIVk1IQk1nRWdOQjZFd094SWo2RDBkQ0FXY20tNWM3RGRpRm0wN2pWazJpZExzRGg5Y09UVTZuYV9kTlljc2xJZlRUVEZkY3JtRFc0ZjVVZw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPODBBRUllQXVEaEU4NUJWZmNXbEtreTB2dUhPbmxaVWpHRnBDdGtEUF90SlJuVzhWLTFlU2VPV05vOThIVk1IQk1nRWdOQjZFd094SWo2RDBkQ0FXY20tNWM3RGRpRm0wN2pWazJpZExzRGg5Y09UVTZuYV9kTlljc2xJZlRUVEZkY3JtRFc0ZjVVZw?oc=5)
+
+---
+
+### [ข้อมูลทะเบียนราษฎรแจ้งเตือนว่า: จำนวนผู้เสียชีวิตจากโรคมะเร็งเพิ่มขึ้น 2.4 เท่า](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVZKLTVQMm5uMEIzUU45Njg0aWNoazlDWFJuTVBudGVVS3hXZ25OLW9sQ3lxUi1fMmZTN3pPSFNDbkdLT1dxaU5CYTlPZjcwejhSeUkzOFowX0VEckZoTHlDTG9Rd0VacGlPYUFtSlFwRm8xZ0w4WHpPSEpDNUFXakN4X1lOMGxkWi1zbVg0SU5lMms?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVZKLTVQMm5uMEIzUU45Njg0aWNoazlDWFJuTVBudGVVS3hXZ25OLW9sQ3lxUi1fMmZTN3pPSFNDbkdLT1dxaU5CYTlPZjcwejhSeUkzOFowX0VEckZoTHlDTG9Rd0VacGlPYUFtSlFwRm8xZ0w4WHpPSEpDNUFXakN4X1lOMGxkWi1zbVg0SU5lMms?oc=5)
+
+---
+
+### [ชายหนุ่มคนหนึ่งเข้ารับการตรวจสุขภาพตามปกติ แต่กลับพบว่าเขามีเนื้องอกในช่องอกส่วนกลาง ซึ่งเป็นเนื้องอกที่หายาก แม้ว่าจะไม่มีอาการใดๆ ก็ตาม](https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0NXdGgtSnlBVG40Rl9fTUF5ZDBMZ1FHMTZzSm4xdjZaOWtLZk5yWHRENXBaeXlGNXZCR0VZZUlUVTNzQm00aEFvY09iWHRPNWJJR290ZWZsTmY5RmM5Q3JIbVhkVWlLVURKc1djaEFPbGhRd1o4Wjd6ZnJrNGZVR0Z2VGZKUjR4bHpoNUphUncwWFlRZDVSZ0hBMExmMXVYNmp6MkRlZGEtUXBLR2V5OV9TRHRxZVpaOEE?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0NXdGgtSnlBVG40Rl9fTUF5ZDBMZ1FHMTZzSm4xdjZaOWtLZk5yWHRENXBaeXlGNXZCR0VZZUlUVTNzQm00aEFvY09iWHRPNWJJR290ZWZsTmY5RmM5Q3JIbVhkVWlLVURKc1djaEFPbGhRd1o4Wjd6ZnJrNGZVR0Z2VGZKUjR4bHpoNUphUncwWFlRZDVSZ0hBMExmMXVYNmp6MkRlZGEtUXBLR2V5OV9TRHRxZVpaOEE?oc=5)
+
+---
 
 ### [แอฟ ทักษอร สูญเสียคุณพ่อ อนุสสอนน์ ภักดิ์สุขเจริญ หลังป่วยโรคมะเร็งนานหลายปี รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MHI5dTFNTi1kaGlCT1ZsZ1NDM2VHamNRQUVXZDNyNHVhRnZRZ2FUUllSRzdxSm0tVlFLZVg4c0Q5b0MySjg5SWlIVHItTndJYzNvX1dHZmpTUQ?oc=5)
 
@@ -40,11 +120,27 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [โรคเนื้องอกกล้ามเนื้อมดลูก - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMnBpWWNOU1VhSHNHZHRRdXpBSU1WTDV3NmdyNk5IMTNCM3BxaEFkbm53WGNIajdGbUFhdUtOb21jOXJwM29XbHl4RUdESGJDVVRfd0YzV2Rudw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMnBpWWNOU1VhSHNHZHRRdXpBSU1WTDV3NmdyNk5IMTNCM3BxaEFkbm53WGNIajdGbUFhdUtOb21jOXJwM29XbHl4RUdESGJDVVRfd0YzV2Rudw?oc=5)
+
+---
+
 ### [“ลอร่า ศศิธร” ทุ่มทุนส่วนตัว 100% ผลิตวิกผม 24 หัว มอบผู้ป่วยมะเร็ง รพ.จุฬาฯ ส่งต่อความหวังผ่าน Hair For Hope - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gak1WYWZkUnN6bTVaa05VQk5hNTVacFFMRnc0MkN6VGhEVE1aODFfdXNrTU1OMDBBQ2NZX1ItSGM0ZWE1QWRlcVIzWTFqbDRJWm11MW90UFNrbG1iazFGdXgxdUlPLWExM1hBUmlR?oc=5)
 
 2026-12-05
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE9Gak1WYWZkUnN6bTVaa05VQk5hNTVacFFMRnc0MkN6VGhEVE1aODFfdXNrTU1OMDBBQ2NZX1ItSGM0ZWE1QWRlcVIzWTFqbDRJWm11MW90UFNrbG1iazFGdXgxdUlPLWExM1hBUmlR?oc=5)
+
+---
+
+### [มะเร็งระยะแพร่กระจายพบ 'ศัตรูตัวฉกาจ' ตัวใหม่แล้ว: ผู้ป่วยรายแรกที่ได้รับวัคซีนจากรัสเซียไม่พบรอยโรคใหม่ใดๆ 4 เดือนหลังการฉีดวัคซีน](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemx0TlhtVWV6LWNLMkhMeVF6dHpXMWFfajNMbzVBU1QyYzAtUllNNUVGUlFsbHFFZ04xZzNkYmhmVF9jNlRwSmFKdWsxaFdvRVdWX3lXVld0Sm5QOGZUOUdPR1ZZRTB3NktZTDRhS3Npd2cwdnNnWlp3cmg3TERiT2xPVVBESzZnV3p0VmQ4TkgxSzhXQlFpNlo1aFc0aE9ZTWdjS0pFclFRMzZwYVlabzk2X05kM2MtQjVpa3V6dVAtZw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemx0TlhtVWV6LWNLMkhMeVF6dHpXMWFfajNMbzVBU1QyYzAtUllNNUVGUlFsbHFFZ04xZzNkYmhmVF9jNlRwSmFKdWsxaFdvRVdWX3lXVld0Sm5QOGZUOUdPR1ZZRTB3NktZTDRhS3Npd2cwdnNnWlp3cmg3TERiT2xPVVBESzZnV3p0VmQ4TkgxSzhXQlFpNlo1aFc0aE9ZTWdjS0pFclFRMzZwYVlabzk2X05kM2MtQjVpa3V6dVAtZw?oc=5)
 
 ---
 
@@ -64,11 +160,27 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [เทคโนโลยีรักษาเนื้องอกมดลูกด้วยการผ่าตัดผ่านกล้องทางนรีเวช](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vX0M5M0VZR2g0UjNRZURDUk8wV0lYNnF2bVMzOFc2VTJGemx0clpnRlU2dWI0TURRWURQQllXSl9nZmItN0Q0ZE1CZGdQVnI4UmgxemZiYnJHdw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vX0M5M0VZR2g0UjNRZURDUk8wV0lYNnF2bVMzOFc2VTJGemx0clpnRlU2dWI0TURRWURQQllXSl9nZmItN0Q0ZE1CZGdQVnI4UmgxemZiYnJHdw?oc=5)
+
+---
+
 ### [องค์การอนามัยโลกเตือนว่า การสูบกัญชาอาจเพิ่มความเสี่ยงต่อการเกิดโรคมะเร็ง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDNldGhmcVYtOGstWmZfYllwYm1RSDV3UEJ0Q3ZrUDdPT2E0U3hXM0xNTDNmVkhGTUdsYkxGUkxfdFJ4WFI0MlBIVEZlTENHVXBvNW9CMlhWZHhrQjNHSlI0Vi1vTnpLUmx4eHl2MDA4M3J6SEVPOXgwRGF0a2tKeDl1bnlhQzlD?oc=5)
 
 2026-12-05
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDNldGhmcVYtOGstWmZfYllwYm1RSDV3UEJ0Q3ZrUDdPT2E0U3hXM0xNTDNmVkhGTUdsYkxGUkxfdFJ4WFI0MlBIVEZlTENHVXBvNW9CMlhWZHhrQjNHSlI0Vi1vTnpLUmx4eHl2MDA4M3J6SEVPOXgwRGF0a2tKeDl1bnlhQzlD?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9mbmZUY01NbXZyb3pFcW1OSFZVcWQ3anBobFo3QXJsSldjVFM2RUdvejdvZGdCNWdjc0h1dXQ2THFmbUhCZ3FSQm0tQ21HMmlnRF8xX292ZjFCa1lrdTV5M3RwQ2syZkdIREpBdGI0TERRVXhTRlJKczRiODA?oc=5)
+
+---
+
+### [อัปเดตอาการ ทับทิม หลังผ่าเนื้องอกในสมอง รอบ 2 หมอชี้ใหญ่กว่าก้อนแรกมาก รูปที่ 10](https://news.google.com/rss/articles/CBMiW0FVX3lxTE04V2hkTmRpbXFTTFBUZEgzbjZ6Mm5BeGhmXzQ2NXRGM3lLeC1VeGJVU29QeFFjWEd3c1gzanRDbEE3Y3had0M3QzF2WV9kVUtzLU5LbzdJY2Z2U3c?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE04V2hkTmRpbXFTTFBUZEgzbjZ6Mm5BeGhmXzQ2NXRGM3lLeC1VeGJVU29QeFFjWEd3c1gzanRDbEE3Y3had0M3QzF2WV9kVUtzLU5LbzdJY2Z2U3c?oc=5)
 
 ---
 
@@ -96,6 +208,38 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [การประยุกต์ใช้เทคโนโลยีขั้นสูงในการวินิจฉัยและรักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFhUSU90ejlVeGU1QVNmdmx2RlBrVVcxSlQ5aS05UFdGMVFvRk9TMW12cmF3LUVNOUJkWU9GOS1vMG5pcHR3bUNUajNyTHQ4aklLcjcyclJqMWtpOExBckFaV2p4Uy03eVBMWkc1UWpLY0RacUhMc2E4blU1TWpNdGNhYm5ldG10TU5xSg?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFhUSU90ejlVeGU1QVNmdmx2RlBrVVcxSlQ5aS05UFdGMVFvRk9TMW12cmF3LUVNOUJkWU9GOS1vMG5pcHR3bUNUajNyTHQ4aklLcjcyclJqMWtpOExBckFaV2p4Uy03eVBMWkc1UWpLY0RacUhMc2E4blU1TWpNdGNhYm5ldG10TU5xSg?oc=5)
+
+---
+
+### [รพ.ตำรวจ เดินหน้านวัตกรรมรักษามะเร็งต่อมลูกหมาก จี้ไฟฟ้ามุ่งทำลายเซลล์](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JeE9jM3pENWFJLUV1UjMyUVlPYUZzRHFNZVZPRHZMam5DdVhmX2VGbl9lZFhwRG10cHBzbGFkazZUcjczNVlZLVhOeDFnV1Y2ZmFnSXR1VEw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JeE9jM3pENWFJLUV1UjMyUVlPYUZzRHFNZVZPRHZMam5DdVhmX2VGbl9lZFhwRG10cHBzbGFkazZUcjczNVlZLVhOeDFnV1Y2ZmFnSXR1VEw?oc=5)
+
+---
+
+### [เตือนภัย 'นิโคตินถุง' ยาสูบไร้ควันในรูปแบบลูกอม เสี่ยงมะเร็งช่องปาก](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qdjFYaHAwT3I0eUM2LTNNLVo1d09ad3dSek5VeVZpZWFSNk1oX3BkQWVSdjE0Qm5wQk5MY3d1MG92bVk3S1BCckdxa081Wmh1ZnFOenN4SHY0RnRJWVc5SWVR?oc=5)
+
+2026-12-04
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qdjFYaHAwT3I0eUM2LTNNLVo1d09ad3dSek5VeVZpZWFSNk1oX3BkQWVSdjE0Qm5wQk5MY3d1MG92bVk3S1BCckdxa081Wmh1ZnFOenN4SHY0RnRJWVc5SWVR?oc=5)
+
+---
+
+### [อนามัยโลกเตือนสูบกัญชาอาจก่อมะเร็ง พบหลักฐานเชื่อมโยงเนื้องอกในอัณฑะ](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxTklpdUs4OEhVS3VSV0VKRGhHMmhRMTJwM3cwVjlJZTR5VUpzUThqaXlpX0c1ZTA3NkV4b0NCb0pCc3FLMnlXVTl0WUxIbU9oSnFB?oc=5)
+
+2026-12-04
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxTklpdUs4OEhVS3VSV0VKRGhHMmhRMTJwM3cwVjlJZTR5VUpzUThqaXlpX0c1ZTA3NkV4b0NCb0pCc3FLMnlXVTl0WUxIbU9oSnFB?oc=5)
+
+---
+
 ### [สมาชิกสามคนในครอบครัวเดียวกันป่วยเป็นมะเร็งลำไส้ใหญ่ด้วยสาเหตุเดียวกัน](https://news.google.com/rss/articles/CBMikAFBVV95cUxOOS1DczhJVFJkSlFlZ1NEdE1Lck82YkVjVlVFXzEtSVhXd1pJbXdUM0dkdmN4S1d1clVYb2dSYkRDZndUNW5fUlF1Y1hZQkp3eTBnSmpEMWsyUkpLRDR3dmNPbjNfNzZFUS1INHN4OThWN0dkcUJNVnlMcjRDWjFaa2tmNXcyYzVnQnZNMFVaelQ?oc=5)
 
 2026-12-04
@@ -109,6 +253,14 @@ last_modified_at: 2026-12-05
 2026-12-04
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnVYQlVrVUhhNnVLclBkajhMT3NvSkhJYmY5SHdCRGRVdi1lNENFc2xSNzBNZFRiNno5bmtyZEVsMkw1YlRWXzk2M2NzVmk0MG1memFpc2lESmU5dEZVZm0wYmNWUS1XRXBxMm01ZThDaVh0NmZmbjBfNk5VQ1hiNmFxSUkxQkhWUDBxV2U2ZkN1NXExSnFkbVFB?oc=5)
+
+---
+
+### [ขณะเข้ารับการรักษาในโรงพยาบาลเนื่องจากอาการปวดหลัง ชายวัย 21 ปีคนหนึ่งถูกตรวจพบโดยไม่คาดคิดว่ามีเนื้องอกหายากในลำไส้เล็กของเขา](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckRXZy1hVU5DcnVLOF9sS0libHZnTlZnVWtHWU5zSDc3b1kzVDFvekdaZlNzUmNKZEJHdTVJa2d0MjJQNXJTOHQxa3pKSktqcGgyVF9iMElYRGV5Q2IybXY4N0ZoSzdBaGlNTlQ2SE5sSFBpM2FFMU9VT2RkZUhUT3Jqb3dTNjJCcFlfYzlYQnpaOGgta01hWC1KM0V2RU1FNHg5aVJJTjltdHFWS2xjaFN5bVZtbHFE?oc=5)
+
+2026-12-04
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckRXZy1hVU5DcnVLOF9sS0libHZnTlZnVWtHWU5zSDc3b1kzVDFvekdaZlNzUmNKZEJHdTVJa2d0MjJQNXJTOHQxa3pKSktqcGgyVF9iMElYRGV5Q2IybXY4N0ZoSzdBaGlNTlQ2SE5sSFBpM2FFMU9VT2RkZUhUT3Jqb3dTNjJCcFlfYzlYQnpaOGgta01hWC1KM0V2RU1FNHg5aVJJTjltdHFWS2xjaFN5bVZtbHFE?oc=5)
 
 ---
 
@@ -200,6 +352,14 @@ last_modified_at: 2026-12-05
 
 ---
 
+### [หมอเจด เตือนซีสต์รังไข่ ไม่ปวดก็อย่าชะล่าใจ! ต้องเช็กอะไรก่อนเสี่ยงมะเร็ง!](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUjJWZFQ3UUlxRVRiTjU3eTR4QmdsNDEyWUJjRFU3X1VFTTExYVJLSTdabk54d0FDb2xaT0VpWC1YdmRWTkpKR3dmbDJYM0VaWGc4bmdTSWtMTDZNcTdLS3pmR285UQ?oc=5)
+
+2026-12-03
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUjJWZFQ3UUlxRVRiTjU3eTR4QmdsNDEyWUJjRFU3X1VFTTExYVJLSTdabk54d0FDb2xaT0VpWC1YdmRWTkpKR3dmbDJYM0VaWGc4bmdTSWtMTDZNcTdLS3pmR285UQ?oc=5)
+
+---
+
 ### [Google DeepMind เปิดตัว ‘CellGemma’ AI ทำนายผลของยาต่อเซลล์ ช่วยจำลองยา 15,000 ตัว เหลือ 5 ตัวเข้าแล็บ ได้ CAR-T กำจัดเซลล์ที่มะเร็งที่ซ่อนอยู่](https://news.google.com/rss/articles/CBMijAFBVV95cUxNXzJ6QXc5VURSWFhHYXd6NFIyb3M0a211Z2hCRjE3MXlCdDBvWHlLdGk5Z0NWLU8yR3dYRHFfM1h0QnFTZk5VRTgzZEhyaHVpMzJ6VDZhTDhPX1pMMURKcmFHSUluNVNEY0UzTl9FWHBsU2EyOEFmT2VXMDVVVU00Y2VjSnplTmtYZEdFVg?oc=5)
 
 2026-12-03
@@ -269,142 +429,6 @@ last_modified_at: 2026-12-05
 2026-12-01
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2t0eERhS0VjUURtbUVUZmVpVGJzdTl3T1Joajh2OWg2dk1sNDNyZmdtX3Q2WFY3Qk5FNmJFQUgxSUFrMk5OZ2RoNm93ZTNQa3VRY09IRHRQamU4SGItUGQtT3VMN0NGLU9zZU90UFpXWnMtOGxCR252X3g2QVMzRUNsZGF4Si1zYjFRYk03TDJfaFNTMHJj?oc=5)
-
----
-
-### [หญิงสาววัย 23 ปี ตรวจพบเนื้องอกเทอราโตมาในรังไข่โดยไม่คาดคิด ซึ่งเกิดจากสาเหตุที่คนเวียดนามหลายคนมองข้ามไป](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
-
-2026-12-01
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2VXWnBKY2pRWFdUWWtSYVY5SFgyNVMwNzJpTGh6MndYZDFuU2RBaWZWOHBTQ2NuNEpZV2VodVJycE1GTE9uUkdFc3I5cWVHY0JXS05BWTg3QTFFcV9teEFsRm5sa1NtWV8wMWswYVpBaDVxOU5pZ1dFRzdsVzgxUFN2VUFVV1p5c3NHcm90eXVLUTlGWWdIek50bWV0VDVWN1kxWEw1S2pqdVVFRXVyZmVIa3paa191Q2c?oc=5)
-
----
-
-### [ประธานกรรมการบริหารของบริษัท Cuu Long Pharmaceutical กล่าวว่า: คนเวียดนามจะผลิตยารักษามะเร็งตามมาตรฐาน EU-GMP ได้ที่นี่ในเวียดนาม](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
-
-2026-11-30
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzJGU0NKM3FTQ085SFA2YlcwNEEwZERTcjBqVUlYZkV6cUZ3MzNvUGoybldVWWhULURNTjd4d0lCV2pIRE1mMFFoei1sbndoRTdoeHhsbnhFT0RVXzVMLTVqam1LWXU3Tk1Fd1k0VlZ3Y3h3bTRwOUNtcDhuanJtSHJzY2FwRDJ5TmJ6YXdfMDRweVF5NlNyMnRxYWdqdHAwdjRfUWJNNVRXVzI3d1hxM2VxUXJLTkowdDQxUFR3?oc=5)
-
----
-
-### [4 ปัจจัยที่ 'บ่มเพาะ' มะเร็งโพรงจมูกอย่างเงียบๆ](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTdibUNKMnh3Ml80QklodTlURVd0ZXNSWXN1WlRPWFU3aDFlMkk3bVlDY3ZySHJsOEdIVkVHLXd6SVc1M3lFTDdRbi15OE5ydDhOcEFJSE5zdXNNT3J2TmdQSFBTQWlNOVc1NFFodHdLOUJhMU5MNlVaZjJuZ0p0MWZvTQ?oc=5)
-
-2026-11-30
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZTdibUNKMnh3Ml80QklodTlURVd0ZXNSWXN1WlRPWFU3aDFlMkk3bVlDY3ZySHJsOEdIVkVHLXd6SVc1M3lFTDdRbi15OE5ydDhOcEFJSE5zdXNNT3J2TmdQSFBTQWlNOVc1NFFodHdLOUJhMU5MNlVaZjJuZ0p0MWZvTQ?oc=5)
-
----
-
-### [มะเร็ง 3 ชนิดเป็นมะเร็งที่พบได้บ่อยที่สุดในเวียดนาม โดยมะเร็งชนิดหนึ่งเป็นสาเหตุการเสียชีวิตอันดับหนึ่ง](https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW9nZzlEcC1CYmNmcXU2TnBQUDRzbmdpVmtjelJJTUFfY2JnbllfYkJSY0ducW5HQmQyU2VxZjFaaTlIcWh0bzhidjB0MlhGbjBYUTd1RHpIaElGM3VkeTh2a2lHOVZPSjJFaTdkajBqN1N1RTNJLVYzNkdOOWxGY0VoZ0FmYmh0WUxEZ3pGeWxfSVpPQlJpNlVJYmZoVXNCbDI5UThIb1lwbklTRXBUNV9OMVJLd0poNWNoUnJR?oc=5)
-
-2026-11-29
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxPYW9nZzlEcC1CYmNmcXU2TnBQUDRzbmdpVmtjelJJTUFfY2JnbllfYkJSY0ducW5HQmQyU2VxZjFaaTlIcWh0bzhidjB0MlhGbjBYUTd1RHpIaElGM3VkeTh2a2lHOVZPSjJFaTdkajBqN1N1RTNJLVYzNkdOOWxGY0VoZ0FmYmh0WUxEZ3pGeWxfSVpPQlJpNlVJYmZoVXNCbDI5UThIb1lwbklTRXBUNV9OMVJLd0poNWNoUnJR?oc=5)
-
----
-
-### [ชายวัย 76 ปี เพิกเฉยต่อข้อเท็จจริงที่ว่าเนื้องอกในตับของเขาเติบโตขึ้นอย่างเงียบๆ จนมีขนาด 20 เซนติเมตร และจำเป็นต้องผ่าตัดเอาตับกลีบขวาออก](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXU3UE5ZMGtQQkpMc05yekliRWNSUExvRS1nYlhFR0JaME1pRnY3VHFVS1VLRTU4cDRweDF2SF9mQ3pyRkhXeEVjQWNjVXZiSVZFWTRwNG8xU3l3NnRXbXBSVEYwS1dfVTVncE9WRU5JRnItbkdDYi05ZlNLRG16LWRjZTJoeXkySlJlblRjQ0lhQnk0X29iTlBBcDhpMFNLNWxiYg?oc=5)
-
-2026-11-27
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXU3UE5ZMGtQQkpMc05yekliRWNSUExvRS1nYlhFR0JaME1pRnY3VHFVS1VLRTU4cDRweDF2SF9mQ3pyRkhXeEVjQWNjVXZiSVZFWTRwNG8xU3l3NnRXbXBSVEYwS1dfVTVncE9WRU5JRnItbkdDYi05ZlNLRG16LWRjZTJoeXkySlJlblRjQ0lhQnk0X29iTlBBcDhpMFNLNWxiYg?oc=5)
-
----
-
-### [กำลังทดสอบยาตัวใหม่เพื่อรักษาโรคมะเร็งตับ](https://news.google.com/rss/articles/CBMidkFVX3lxTE15RGhHcnJVTnVWbUtncW1ZUVNyRl9jWmVzdHJMZjYteFNWckUzcXkzeFBaZlR2ZkVna2l6OGhxQ1FjQ2pXbEZILVhGTVZHNUl0UXJLelJORkRpM2NRMUc5aGFZbVdfUXROV3FQYmNFNjdVZUVXUmc?oc=5)
-
-2026-11-24
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE15RGhHcnJVTnVWbUtncW1ZUVNyRl9jWmVzdHJMZjYteFNWckUzcXkzeFBaZlR2ZkVna2l6OGhxQ1FjQ2pXbEZILVhGTVZHNUl0UXJLelJORkRpM2NRMUc5aGFZbVdfUXROV3FQYmNFNjdVZUVXUmc?oc=5)
-
----
-
-### [กินยาคุมนาน อันตรายไหม? เสี่ยงมะเร็งเต้านมแค่ไหน](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWWdNZDAxSjJ1ZlNfNnBqWUF2OUVqVzR3ZC14cEtnbUNQNTdzalhtai1ubFNJQnVEUXZ5bWQ0NHRab1U5VUtzWWRGc1ZVTzlNN0F1VEwwbEx0UmJSdVZPRGYwN1F1RUNtYkZZLXp3?oc=5)
-
-2026-11-24
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBWWdNZDAxSjJ1ZlNfNnBqWUF2OUVqVzR3ZC14cEtnbUNQNTdzalhtai1ubFNJQnVEUXZ5bWQ0NHRab1U5VUtzWWRGc1ZVTzlNN0F1VEwwbEx0UmJSdVZPRGYwN1F1RUNtYkZZLXp3?oc=5)
-
----
-
-### [ข้าราชการเฮ! กรมบัญชีกลางเพิ่มสิทธิเบิกยา “Olaparib” รักษามะเร็งรังไข่-เต้านม ผ่านระบบเบิกตรง](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UZ0VCVzZfSjdCVHdkS19XUXJ2VmtEQmVFUmdGQlVCSEh6QUhRTXE2dV9NX01VMU9mdXl2emw5cVEyaWVuX0N5ai1TZ0IwSlVxbXJyRlMxWQ?oc=5)
-
-2026-11-20
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UZ0VCVzZfSjdCVHdkS19XUXJ2VmtEQmVFUmdGQlVCSEh6QUhRTXE2dV9NX01VMU9mdXl2emw5cVEyaWVuX0N5ai1TZ0IwSlVxbXJyRlMxWQ?oc=5)
-
----
-
-### [ไขปริศนาทำไม? การ "ดื่มเครื่องดื่มแอลกอฮอล์" ถึงขัดขวางภูมิคุ้มกัน ทำลายฤทธิ์ "ยารักษามะเร็ง" - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTlRtcEdKV3VQanZzVzR4NW9oXzk3RURQUTNyV2dLZWJzYjdjS3RQZUNUV1BRUFh2dlQtME9nQnZkalJNdndpbm9nNWt0WmdqUHROWA?oc=5)
-
-2026-11-18
-
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTlRtcEdKV3VQanZzVzR4NW9oXzk3RURQUTNyV2dLZWJzYjdjS3RQZUNUV1BRUFh2dlQtME9nQnZkalJNdndpbm9nNWt0WmdqUHROWA?oc=5)
-
----
-
-### [ไขปริศนาทำไม? การ "ดื่มเครื่องดื่มแอลกอฮอล์" ถึงขัดขวางภูมิคุ้มกัน ทำลายฤทธิ์ "ยารักษามะเร็ง" - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hczRRQ3V3bUcwTkxfYXI1TTVlTHJVdHY0RUZ2WG1zcjE0U2d0U3lZT3BVcFJJakVhSFcteHhpSW5OLW5JWVhmU0VSMHM4RXRvckJr?oc=5)
-
-2026-11-18
-
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hczRRQ3V3bUcwTkxfYXI1TTVlTHJVdHY0RUZ2WG1zcjE0U2d0U3lZT3BVcFJJakVhSFcteHhpSW5OLW5JWVhmU0VSMHM4RXRvckJr?oc=5)
-
----
-
-### [หุ้น Summit Therapeutics ร่วงหนักหลัง FDA ปฏิเสธยารักษามะเร็งปอด](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UMzFQWWVtVjZSTXdFbFA4TEVPaGlFSTZMTDVkR29vQm1ZdEdEQ0J3MWxOSlJnMTlMSVZ5YkpIOG5pZWVJdF84Q3FqWXRZU3RVTXg5ODRaTzJKYTdwSXlleU5mSkNlbC01WHVYYXNjcw?oc=5)
-
-2026-11-16
-
-แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UMzFQWWVtVjZSTXdFbFA4TEVPaGlFSTZMTDVkR29vQm1ZdEdEQ0J3MWxOSlJnMTlMSVZ5YkpIOG5pZWVJdF84Q3FqWXRZU3RVTXg5ODRaTzJKYTdwSXlleU5mSkNlbC01WHVYYXNjcw?oc=5)
-
----
-
-### [โรงงานฯ จุฬาภรณน์ต้อนรับ FAPA 2026 ผลิตรักษามะเร็งมุ่งเป้า - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVm5feE9PZmdjMHZYa0hLZmFyMDBqWFM0eFdUYm5qaEVqY2FMZjF3S2REcHdXRnBMR2JTMkRsNDdOY0VJNTV0Zm8zTms2MVBvQXcxclZzSXdocU1uQ2FHMHduSEJtUXVWajliZDln?oc=5)
-
-2026-11-16
-
-แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLVm5feE9PZmdjMHZYa0hLZmFyMDBqWFM0eFdUYm5qaEVqY2FMZjF3S2REcHdXRnBMR2JTMkRsNDdOY0VJNTV0Zm8zTms2MVBvQXcxclZzSXdocU1uQ2FHMHduSEJtUXVWajliZDln?oc=5)
-
----
-
-### [BDMS วางแผนนำร่องรักษามะเร็งด้วย CAR-T Cell ใน 3 โรงพยาบาลปีหน้า! คาดค่ายา 3.5 ล้านบาท](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyZ2RNSFVHQWU1ZWExYTU3enpETlhWZDVpRllUSG5nRFNGcjlfWHNUSFJVdWFlMHVjbDgxUFNNbXRleVZyX0JiMDJVR3lpZk0wQTlkZHRR?oc=5)
-
-2026-11-15
-
-แหล่งที่มา: [posttoday](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyZ2RNSFVHQWU1ZWExYTU3enpETlhWZDVpRllUSG5nRFNGcjlfWHNUSFJVdWFlMHVjbDgxUFNNbXRleVZyX0JiMDJVR3lpZk0wQTlkZHRR?oc=5)
-
----
-
-### [บริษัท Anthropic ใช้ AI Claude ในการวิจัยยาต้านมะเร็ง: ผลการทดลองในสัตว์ทดลองและการคาดการณ์ในระยะ 10 ปี](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xhYlVWdHRtNHI5UHNQSnNla3VTQmFxOXF3TDh6VzdSVTJDdHhwLS14RGJ4ZEJKbmZJTmJJamJDamF0V2MyLS1fY1BQb1p0ZGhHLU83enY3YXdJaFNMOHRXbDlKa1FnZWVXaHNwZmgxS3J2MERLZHNTekxPTFNrVDVKeGxKSXF4YnQ1bGZONEhDZTQ5NzBIZnBVVENUb3hTM2ZmM2J3ZzdUZEVrYk0yUU9ld3dyTTE4Z05xdEJ3?oc=5)
-
-2026-11-14
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xhYlVWdHRtNHI5UHNQSnNla3VTQmFxOXF3TDh6VzdSVTJDdHhwLS14RGJ4ZEJKbmZJTmJJamJDamF0V2MyLS1fY1BQb1p0ZGhHLU83enY3YXdJaFNMOHRXbDlKa1FnZWVXaHNwZmgxS3J2MERLZHNTekxPTFNrVDVKeGxKSXF4YnQ1bGZONEhDZTQ5NzBIZnBVVENUb3hTM2ZmM2J3ZzdUZEVrYk0yUU9ld3dyTTE4Z05xdEJ3?oc=5)
-
----
-
-### [BDMS กางแผนปี 2570 นำร่องผลิตยารักษามะเร็งขั้นสูง CAR-T Cell คาดค่ายา 3.5 ล้านบาท ประเดิมใช้ใน 3 รพ. ในเครือ - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uWHRqdzBNTVBVVXN3c3JFcko0SkQxZ1RXSml5UU9oakJzNGM1VEItYk5OdlFhV0JQUm5VdWJiNlhaeFB2VkhocHYxWVZ3Q3RwZ1k0alkxZTFhUExFTXVlV09DblpldmhEZTBwcWJn?oc=5)
-
-2026-11-13
-
-แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uWHRqdzBNTVBVVXN3c3JFcko0SkQxZ1RXSml5UU9oakJzNGM1VEItYk5OdlFhV0JQUm5VdWJiNlhaeFB2VkhocHYxWVZ3Q3RwZ1k0alkxZTFhUExFTXVlV09DblpldmhEZTBwcWJn?oc=5)
-
----
-
-### [UPDATE: BDMS กางแผนปี 2570 นำร่องผลิตยารักษามะเร็งขั้นสูง CAR-T Cell คาดค่ายา 3.5 ล้านบาท ประเดิมใช้ใน 3 รพ. ในเครือ BDMS เดินหน้าพัฒนาการแพทย์ขั้นสูง ร่วมมือกับโรงเรียนแพทย์ สยามไบโอไซเอนซ์ และพันธมิตรระดับโลก ผลักดันการผลิตยา CAR-T Cell ในระดับอุตสาหกรร](https://news.google.com/rss/articles/CBMiywVBVV95cUxNNmRaSzhCZDc4M1FzYlF4UWJUdVlrdHliZS1CMzE4MEhDd2tKOFduOTgwWElLZnExQTJ1dDVoYnZuRDRpMDktYkJiWEp4YXhjaUtWazd0RHRmUmtqYi1PTG1mOTVoSzkwTW5faC1NeXV1RDcyS2x2UjlpUDRsX3IwcVg4eDlxMDk2LTlLSDNGVkU0TnpHZHNVUDIxdU52U1hPa0NBSU1KNmlLcVlIZWR6SWxqMjYtRGZMalhBQjEyd2FoU01yTG5VZE0xWTFlV0N2S1piVlRqTmtybk9ROXZSb0FteEdka1A0NG1pdVp5aFlTQl8wMXRUUnZwV056cVRnRU1aTXM5dzRTNEpZTUQ1T3J4aGZYMU0td1JLcU9CRVFUS2RtYXJwQ1RyalNCNU1Zcm55WWowM1k3ekVFUENVblpVb1c4S0d5b0ExNVNKRnRFSDNtVWtobVpvMnVxMGxwdXotT1ViLVZOSmFEdG9vclQ2dEl2bWZpN0R4ei1KV1RyNXZWeFVjUFd0eFVTeEFiN2pOUjVkTUJiVVV0aXZhUDZlTzJSbl9xR0c0TjhvNzRoVjhsMFZFV1JHcHVacjl3dTV6b0FnVE0zZjZhclFoUl9WdDRwcFA4aFR4OXU0MjZsdkZ4M0J1Y0VzeFNuLU1VYjVHVF9acHIwdEtETENJTzlFeF9IdmRHYl9LQWl2azM5Z29XNFhvN3BIbWdDRWVfVjl0NVFZUzNrQUh1RFZ3dngycUp1ekZYTWM1QllGQjJkdkhSbE4wRjRVTXFKSktkSEpYNVUyYXlTS1NYUGtJRFNTaW9ZNlJ4SVp1NE5FRVVFWkoxVXFXR2RmdnNMN3N0b0N0anQxZk1XQXRGNWxkX0JGZl80UVZtT3Z5TmQwTjYwVlFrTE04VjZ3SUtxaWtZMW43cXJzSUlXRFFudUFzZV9mVHdJTVFMWlh3?oc=5)
-
-2026-11-13
-
-แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiywVBVV95cUxNNmRaSzhCZDc4M1FzYlF4UWJUdVlrdHliZS1CMzE4MEhDd2tKOFduOTgwWElLZnExQTJ1dDVoYnZuRDRpMDktYkJiWEp4YXhjaUtWazd0RHRmUmtqYi1PTG1mOTVoSzkwTW5faC1NeXV1RDcyS2x2UjlpUDRsX3IwcVg4eDlxMDk2LTlLSDNGVkU0TnpHZHNVUDIxdU52U1hPa0NBSU1KNmlLcVlIZWR6SWxqMjYtRGZMalhBQjEyd2FoU01yTG5VZE0xWTFlV0N2S1piVlRqTmtybk9ROXZSb0FteEdka1A0NG1pdVp5aFlTQl8wMXRUUnZwV056cVRnRU1aTXM5dzRTNEpZTUQ1T3J4aGZYMU0td1JLcU9CRVFUS2RtYXJwQ1RyalNCNU1Zcm55WWowM1k3ekVFUENVblpVb1c4S0d5b0ExNVNKRnRFSDNtVWtobVpvMnVxMGxwdXotT1ViLVZOSmFEdG9vclQ2dEl2bWZpN0R4ei1KV1RyNXZWeFVjUFd0eFVTeEFiN2pOUjVkTUJiVVV0aXZhUDZlTzJSbl9xR0c0TjhvNzRoVjhsMFZFV1JHcHVacjl3dTV6b0FnVE0zZjZhclFoUl9WdDRwcFA4aFR4OXU0MjZsdkZ4M0J1Y0VzeFNuLU1VYjVHVF9acHIwdEtETENJTzlFeF9IdmRHYl9LQWl2azM5Z29XNFhvN3BIbWdDRWVfVjl0NVFZUzNrQUh1RFZ3dngycUp1ekZYTWM1QllGQjJkdkhSbE4wRjRVTXFKSktkSEpYNVUyYXlTS1NYUGtJRFNTaW9ZNlJ4SVp1NE5FRVVFWkoxVXFXR2RmdnNMN3N0b0N0anQxZk1XQXRGNWxkX0JGZl80UVZtT3Z5TmQwTjYwVlFrTE04VjZ3SUtxaWtZMW43cXJzSUlXRFFudUFzZV9mVHdJTVFMWlh3?oc=5)
-
----
-
-### [BDMS กางแผนปี 2570 นำร่องผลิตยารักษามะเร็งขั้นสูง CAR-T Cell คาดค่ายา 3.5 ล้านบาท ประเดิมใช้ใน 3 รพ. ในเครือ](https://news.google.com/rss/articles/CBMicEFVX3lxTE9Dekp3dzhqSDdsaUtkOWpvNUVYaGZ5bmJldDFlWDRrYjE0djJEM2xRTWxQQWU4dVhZcmhaVTlpaFZBbnFDWFZxcU5rbVpuc0ZlbW5QZWo0ZTdyNDVFMFRJTloxR01LTUhEYTJQVFMtZXQ?oc=5)
-
-2026-11-13
-
-แหล่งที่มา: [thestandard.co](https://news.google.com/rss/articles/CBMicEFVX3lxTE9Dekp3dzhqSDdsaUtkOWpvNUVYaGZ5bmJldDFlWDRrYjE0djJEM2xRTWxQQWU4dVhZcmhaVTlpaFZBbnFDWFZxcU5rbVpuc0ZlbW5QZWo0ZTdyNDVFMFRJTloxR01LTUhEYTJQVFMtZXQ?oc=5)
 
 ---
 

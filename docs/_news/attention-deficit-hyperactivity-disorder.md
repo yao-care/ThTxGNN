@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) บ้าง">
-ขณะนี้ <strong>สมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
+
+---
 
 ### [อาการสมาธิสั้น](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSkhmUjd4VTVLSnlTQkxNTDhjdXRrWTQxTDE5XzRzZHFqOVk4eTE4TmdhZ2xOalQ4UzFXOExsV2pERkRIZXBmZnlpWkxhTzZPM09GQXQwZFhYbU5EMmJNdXZpemlwT0dmc0o5Q2Y5OS1RWTJiUHVRZHlscFRRc2MwM2tXRzc3X0gzZ3JGdmpUel8tUlpUT0RvUjFob1lDclFLaXZ5QzR2V1JLSk9ZS2NZNU0tT2lJZFEwYTQ4elJjcklRd3VUeWFPdkk4WjlzaFpkdVpodlVWaGptVE1icmdLd0tIaVhGQQ?oc=5)
 

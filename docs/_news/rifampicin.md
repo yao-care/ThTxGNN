@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [ผิวใสจากภายใน ! แนะนำ 10 ตัวช่วยฟื้นฟูปัญหาสิว ยี่ห้อไหนดี ? รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
+
+---
+
+### [สิวเห่อเต็มหน้า เป็น ๆ หาย ๆ ทั้งที่ไม่ใช่วัยรุ่น เช็กซิฮอร์โมนไม่สมดุลอยู่หรือเปล่า ? รูปที่ 2](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOemw0SGRpZW5Nbnc1YXNBbU93dU1nVzRZWGN4YlJZSjV5ZlVUaEU5V3M4X1JPS2taNnlIOGRsanB2bWpMcmZFb0dfVG0zaWlxRmkwcFRXdkdFTnM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOemw0SGRpZW5Nbnc1YXNBbU93dU1nVzRZWGN4YlJZSjV5ZlVUaEU5V3M4X1JPS2taNnlIOGRsanB2bWpMcmZFb0dfVG0zaWlxRmkwcFRXdkdFTnM?oc=5)
+
+---
+
+### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCeUV6WVljWWZwTjUxeGJLTW5HVTVwNzk1Y1FvQnk0eWg2VndBUGRwOUlTMmJGUXJHMGk5YjJBdDBKTzhfeTljV3U3aVlsNFdPaEltcE1tbEVLQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิวอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCeUV6WVljWWZwTjUxeGJLTW5HVTVwNzk1Y1FvQnk0eWg2VndBUGRwOUlTMmJGUXJHMGk5YjJBdDBKTzhfeTljV3U3aVlsNFdPaEltcE1tbEVLQQ?oc=5)
+
+---
 
 ### [แพทย์หญิงเล่าเรื่องราวการช่วยชีวิตผู้ติดเชื้อเอชไอวีจนฟื้นคืนชีพ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
 
@@ -51,6 +81,76 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
+
+---
+
+### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 1](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
+
+---
+
+### [10 เซรั่มลดรอยสิว ช่วยผิวเนียน ดูกระจ่างใส ไร้จุดด่างดำ รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R0RTUzZ6eFI4SGd4VXhTQUUyMEdyTjdELU9acngxcFNZMVFuQ3Exa2VSNVQwU0NPNGh0bkJ4N3VaMFdLdzMtTXN5M1gwaE5tSVRCMmoteUNndw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R0RTUzZ6eFI4SGd4VXhTQUUyMEdyTjdELU9acngxcFNZMVFuQ3Exa2VSNVQwU0NPNGh0bkJ4N3VaMFdLdzMtTXN5M1gwaE5tSVRCMmoteUNndw?oc=5)
+
+---
+
+### [เคล็ดลับง่าย ๆ ช่วยป้องกันสิว ดูแลผิวหน้าให้สิวขึ้นน้อยลง รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCeFZ5bWlnbjlMTDBxQy1CSW1ndXlEbHRLczkzU2lQcGxGaGUwNGxnN3ZpVUg0MVVoSGxETkEtWXh5eVNtN1RvUDBna1IxMVVkSWlkazRUbDdMeXM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCeFZ5bWlnbjlMTDBxQy1CSW1ndXlEbHRLczkzU2lQcGxGaGUwNGxnN3ZpVUg0MVVoSGxETkEtWXh5eVNtN1RvUDBna1IxMVVkSWlkazRUbDdMeXM?oc=5)
+
+---
+
+### [หน้าติดสารสเตียรอยด์ น่ากลัวกว่าที่คิด ! สิวเห่อ คันเรื้อรัง ไม่หายสักที | มีเรื่องต้องคุย](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
+
+---
+
+### [10 ครีมซองแต้มสิวตัวท็อป เคลียร์สิวทันใจ ในราคาเบา ๆ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
+
+---
+
+### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5) · [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtY2hJanVXYzZoVWtiRk93a2xkLUU0QVc2aWM3YVNqMVFtaW92c0NjMHZPU0ZKcURwR1JweVhPcHdZdTN0aXNWZmQzUVF0MGxRUmU2WGNRTmZmQQ?oc=5)
+
+---
+
+### [คัดมาแล้ว 9 เซรั่มหน้าใส ลดรอยสิว กู้หน้าโทรม ปี 2025 รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
 
 ---
 
@@ -81,6 +181,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
+
+---
+
+### [10 Insight ตลาดแผ่นแปะสิวและครีมแต้มสิว 2027 ที่แบรนด์ต้องรู้ก่อนลงสนาม](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
 
 ---
 
