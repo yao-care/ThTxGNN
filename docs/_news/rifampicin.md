@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
 
 ### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-06
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
+
+---
+
+### [คอนซีลเลอร์ ยี่ห้อไหนดี 2026 กลบรอยสิว ใต้ตาคล้ำ เนียนกริบ ไม่ตกร่อง รูปที่ 11](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZOGUtb0YzQXdsRGlDNEg2eEJjenYwcnZzX0tvRzZIMDFQSVBjU1E0VnBmZjBRZzZ1VWtxSkVrQ2ZISTNuLTNjVDhuMWFjMHBwY3g0Vm5XVkZpVFE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZOGUtb0YzQXdsRGlDNEg2eEJjenYwcnZzX0tvRzZIMDFQSVBjU1E0VnBmZjBRZzZ1VWtxSkVrQ2ZISTNuLTNjVDhuMWFjMHBwY3g0Vm5XVkZpVFE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Acyclovir ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # ข่าวเกี่ยวกับ Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Acyclovir บ้าง">
-ขณะนี้ <strong>Acyclovir</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Acyclovir</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [น้ำชา ชีรณัฐ ตรวจ ATK ขึ้น 2 ขีดไม่หยุด ประสบการณ์แอดมิต เป็นลองโควิดหัวใจจะวาย รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bXFld0lwSmVFRWdIR2kyOWQ3ODFCN3l3Y09QWE11MnVKUlc1UnhOLXcyMWlldElpU0c0VHN6bTRpR3kxOW0zZ2tGcjVFSk5ZN1pUZTZxajBZZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ลองโควิด</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ลองโควิด” → ข้อบ่งใช้ที่คาดการณ์ “sequela of COVID-19” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bXFld0lwSmVFRWdIR2kyOWQ3ODFCN3l3Y09QWE11MnVKUlc1UnhOLXcyMWlldElpU0c0VHN6bTRpR3kxOW0zZ2tGcjVFSk5ZN1pUZTZxajBZZw?oc=5)
+
+---
+
+### [เช็กอาการลองโควิด (Long Covid) ที่ไหนดี แพ็กเกจแต่ละที่ราคาเท่าไร รูปที่ 15](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTmVFRlcwdW43NVVBR1k2Yk5fb3gwR3EteVQ4TFp1MV9GRHZHaWtrcGcwUTBsTVB1Y083T0JVMkRKdTZXR0xBLU5XTUoxS1c1UDczejF6NTdyQUk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ลองโควิด</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ลองโควิด” → ข้อบ่งใช้ที่คาดการณ์ “sequela of COVID-19” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WTmVFRlcwdW43NVVBR1k2Yk5fb3gwR3EteVQ4TFp1MV9GRHZHaWtrcGcwUTBsTVB1Y083T0JVMkRKdTZXR0xBLU5XTUoxS1c1UDczejF6NTdyQUk?oc=5)
+
+---
 
 ### [เช็กอาการลองโควิด (Long Covid) ที่ไหนดี แพ็กเกจแต่ละที่ราคาเท่าไร รูปที่ 8](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FUWJZcTNacXQxem9na18tb1kxMGRkbFNJMHhid3lyakktdGFEeERWZ0I2RkhSaFZCMWFSbGhwWkVISURTRFlfWktWNmV6RmpXN3M4eC1qcC1CRnM?oc=5)
 

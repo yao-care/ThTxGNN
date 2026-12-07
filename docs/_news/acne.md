@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิว (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # ข่าวเกี่ยวกับ สิว (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,21 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
 
 ### [ผิวใสจากภายใน ! แนะนำ 10 ตัวช่วยฟื้นฟูปัญหาสิว ยี่ห้อไหนดี ? รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
 
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jNGdiOVVkdWxtX0R2Zk8xeTJGaURpNm16ckp1dVF5RWVqMEtta1EtZmtkZUNlTzA0SUl1bmwydXlsdmdqYkpQVTM0M3Y1OTFDUG1DRjFXWXZmdw?oc=5)
+
+---
+
+### [คอนซีลเลอร์ ยี่ห้อไหนดี 2026 กลบรอยสิว ใต้ตาคล้ำ เนียนกริบ ไม่ตกร่อง รูปที่ 11](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZOGUtb0YzQXdsRGlDNEg2eEJjenYwcnZzX0tvRzZIMDFQSVBjU1E0VnBmZjBRZzZ1VWtxSkVrQ2ZISTNuLTNjVDhuMWFjMHBwY3g0Vm5XVkZpVFE?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZOGUtb0YzQXdsRGlDNEg2eEJjenYwcnZzX0tvRzZIMDFQSVBjU1E0VnBmZjBRZzZ1VWtxSkVrQ2ZISTNuLTNjVDhuMWFjMHBwY3g0Vm5XVkZpVFE?oc=5)
 
 ---
 
