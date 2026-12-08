@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
 
 ### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+---
+
+### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 2](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OFJ0VWxudVJVbnhTSGtLcmZEemcwTXp3UGJHUDRubGVsN2xES3Jtd0dsWU1sc0JEMzhRZWZ2a0MtOVhpNUg4VzFERTF2dGZkN3JNWThpN2s5cE0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OFJ0VWxudVJVbnhTSGtLcmZEemcwTXp3UGJHUDRubGVsN2xES3Jtd0dsWU1sc0JEMzhRZWZ2a0MtOVhpNUg4VzFERTF2dGZkN3JNWThpN2s5cE0?oc=5)
 
 ---
 

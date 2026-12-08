@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [ชายคนดังกล่าวเกิดอาการเส้นเลือดในสมองแตกขณะว่ายน้ำในทะเลที่เมืองญาตรัง](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+2026-12-08
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+---
+
+### [ตำรวจท้องที่ได้เข้าช่วยเหลือบุคคลที่ต้องสงสัยว่ามีอาการเส้นเลือดในสมองแตกอย่างทันท่วงที](https://news.google.com/rss/articles/CBMie0FVX3lxTE0tbkFIU0hVOEJBeWZrd1c3ZThvZkF0NFZwd1lpbE15LTNqR2dZVTVCY0lRMTRFdy1ENGJiVmN4eDJrUVhNNGRKZ0Y2X2ZWSkFadTF6Q2hlcGg0MGpVMmhvSk9pM0YwU3dybzRMMkZkTXZYR2d3N25RMkJVUQ?oc=5)
+
+2026-12-07
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0tbkFIU0hVOEJBeWZrd1c3ZThvZkF0NFZwd1lpbE15LTNqR2dZVTVCY0lRMTRFdy1ENGJiVmN4eDJrUVhNNGRKZ0Y2X2ZWSkFadTF6Q2hlcGg0MGpVMmhvSk9pM0YwU3dybzRMMkZkTXZYR2d3N25RMkJVUQ?oc=5)
+
+---
 
 ### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
 

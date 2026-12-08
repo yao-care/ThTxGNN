@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [ชายคนดังกล่าวเกิดอาการเส้นเลือดในสมองแตกขณะว่ายน้ำในทะเลที่เมืองญาตรัง](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+---
+
+### [ตำรวจท้องที่ได้เข้าช่วยเหลือบุคคลที่ต้องสงสัยว่ามีอาการเส้นเลือดในสมองแตกอย่างทันท่วงที](https://news.google.com/rss/articles/CBMie0FVX3lxTE0tbkFIU0hVOEJBeWZrd1c3ZThvZkF0NFZwd1lpbE15LTNqR2dZVTVCY0lRMTRFdy1ENGJiVmN4eDJrUVhNNGRKZ0Y2X2ZWSkFadTF6Q2hlcGg0MGpVMmhvSk9pM0YwU3dybzRMMkZkTXZYR2d3N25RMkJVUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE0tbkFIU0hVOEJBeWZrd1c3ZThvZkF0NFZwd1lpbE15LTNqR2dZVTVCY0lRMTRFdy1ENGJiVmN4eDJrUVhNNGRKZ0Y2X2ZWSkFadTF6Q2hlcGg0MGpVMmhvSk9pM0YwU3dybzRMMkZkTXZYR2d3N25RMkJVUQ?oc=5)
+
+---
 
 ### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
 
