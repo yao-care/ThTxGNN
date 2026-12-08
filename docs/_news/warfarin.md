@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Warfarin ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/warfarin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # ข่าวเกี่ยวกับ Warfarin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Warfarin บ้าง">
-ขณะนี้ <strong>Warfarin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Warfarin</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">โรคข้อ</span> <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อ” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+---
 
 ### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
 

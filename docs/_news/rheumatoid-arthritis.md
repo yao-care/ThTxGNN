@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ ข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)"
+title: "ข่าวเกี่ยวกับ โรคข้อ (rheumatoid arthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ข้ออักเสบรูมาตอยด์ (rheumatoid arthritis) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อ (rheumatoid arthritis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
-# ข่าวเกี่ยวกับ ข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)
+# ข่าวเกี่ยวกับ โรคข้อ (rheumatoid arthritis)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ข้ออักเสบรูมาตอยด์ (rheumatoid arthritis) บ้าง">
-ขณะนี้ <strong>ข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อ (rheumatoid arthritis) บ้าง">
+ขณะนี้ <strong>โรคข้อ (rheumatoid arthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ข้ออักเสบรูมาตอยด์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคข้อ” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+2026-12-07
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+---
 
 ### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
 

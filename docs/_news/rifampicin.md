@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">โรคข้อ</span> <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อ” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+---
+
+### [แอฟ ทักษอร ยิ้มเศร้าถ่ายรูปคู่ ผจก. ตาแดงเบา ๆ ไม่ไหวบอกไหว เพราะเหตุนี้... รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdGZhRGk0TkdkbDAxM2pFS0xYNVFHREJKZWpXTG9janRyT0hmOHNTNFU2cG5qVWk1MWxzWU5JT3M0V3ltU25LMTV6aGFIUV9yNlpiUm15NDhqdw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdGZhRGk0TkdkbDAxM2pFS0xYNVFHREJKZWpXTG9janRyT0hmOHNTNFU2cG5qVWk1MWxzWU5JT3M0V3ltU25LMTV6aGFIUV9yNlpiUm15NDhqdw?oc=5)
+
+---
 
 ### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
 
@@ -221,6 +241,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
+
+---
+
+### [องค์การสหประชาชาติเตือนถึงความเป็นไปได้ที่การติดเชื้อเอชไอวีจะกลับมาแพร่ระบาดอีกครั้ง เริ่มตั้งแต่ปี 2027 เป็นต้นไป](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
+
+2026-12-02 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
 
 ---
 

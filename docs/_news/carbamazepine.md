@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-07
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ยาหมดอายุ อย่าเทลงชักโครก! เปิด 5 กลุ่มยาที่ต้องระวัง เภสัชกรเผยวิธีที่ถูกต้อง](https://news.google.com/rss/articles/CBMiTEFVX3lxTE41bUZHTTd4aFVHRjV1STJNYWZkZjR2Tjk0ZFE1QjZPa3JNS2UwSkxkbkMtdUswMktTbXBwVjRXQnhUdjg3WUl3cTEzY2w?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Sanook](https://news.google.com/rss/articles/CBMiTEFVX3lxTE41bUZHTTd4aFVHRjV1STJNYWZkZjR2Tjk0ZFE1QjZPa3JNS2UwSkxkbkMtdUswMktTbXBwVjRXQnhUdjg3WUl3cTEzY2w?oc=5)
+
+---
 
 ### [รพ.มะเร็งกรุงเทพ วัฒโนสถ ชวนหญิงวัย 35+ รู้ทันมะเร็งเต้านม](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zOF9ISmhKVTkxYVhKbnBVUmg4NzZ4ckhNdGd4QzF1ekZVMXcwX0M1cWJSZHMtcjdmY3N5NjZSWGo0RTd6eW1LM3ByZ1pZb3lWcGo3VzVZN2JEZTR1VnEw?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-07
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTFBQUW5qcDJXVW1XNlpvbENVNGNLTUFJOWJjMllSWTRSdkVvNWZ0RDRMdUNvdnpqV3BUTjRyV1M0aFQ4VWNzUGpJRXN6VkVUN0ZfRjlmUWRiQ3h2MzB2eHdnUmdMbkxUVGhINlZZR190WQ?oc=5)
-
----
-
-### [บริษัท Cuu Long Pharmaceutical สร้างโรงงานผลิตยาต้านมะเร็งที่ได้มาตรฐาน EU-GMP ในประเทศเวียดนาม](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzczX0JySWtITDZlazNOZXFqRjl1N01iOUROZlFIdWNNT1FUVHQtZmxDbGNJc3E5NW5UWlRhWHpHUDBHZVVyYWFHX1ZwYXFrcDlMTnRhMXJQRGVVR2dpNEthOVJPVlRUMmJ3bjNDRlNwS3dMRVdTaXI5bThxN3ZhU3l2d1lxYXNhbWltN2VXVFhYT2JUZkE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzczX0JySWtITDZlazNOZXFqRjl1N01iOUROZlFIdWNNT1FUVHQtZmxDbGNJc3E5NW5UWlRhWHpHUDBHZVVyYWFHX1ZwYXFrcDlMTnRhMXJQRGVVR2dpNEthOVJPVlRUMmJ3bjNDRlNwS3dMRVdTaXI5bThxN3ZhU3l2d1lxYXNhbWltN2VXVFhYT2JUZkE?oc=5)
 
 ---
 

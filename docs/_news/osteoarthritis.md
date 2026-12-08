@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)"
+title: "ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
-# ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)
+# ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) บ้าง">
-ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) บ้าง">
+ขณะนี้ <strong>ข้อเข่าเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคข้อเสื่อม” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ข้อเข่าเสื่อม” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+2026-12-07
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
+
+---
 
 ### [หลังจากทนทุกข์ทรมานจากโรคข้อเสื่อมมานาน 10 ปี ชายชาวเติร์กเมนิสถานคนหนึ่งจึงเดินทางไปเวียดนามเพื่อเข้ารับการผ่าตัด](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
 
@@ -62,7 +70,7 @@ last_modified_at: 2026-12-07
 
 2026-12-01
 
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5) · [โรงพยาบาลพระรามเก้า](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdGVJV3M1b2RSV0NkRk5UZGtIUmdMZkRMOXpWbDVhX2VSUkRwLUUtVjdQWmtEVzRoZVJtT2V6dWVZM00zaTJKMEY3N0ZhM3VRdzdKRGR1SzFKd2ZUMUlfU1ZoT0RvcEJadVdDVk9BWUI?oc=5)
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
 
 ---
 

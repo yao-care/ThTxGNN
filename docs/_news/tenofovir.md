@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tenofovir ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # ข่าวเกี่ยวกับ Tenofovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tenofovir บ้าง">
-ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
 
 ### [ฮุงเยนร่วมมือกับรัฐบาลเพื่อบรรลุเป้าหมายในการยุติการแพร่ระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
 
@@ -124,6 +124,26 @@ last_modified_at: 2026-12-06
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
+
+---
+
+### [รู้จักป้องกัน ตรวจไว รักษาเร็ว! รพ.สมเด็จพระนางเจ้าสิริกิติ์ จัดกิจกรรมวันเอดส์โลก](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHFGN2JzMFdMbU14aXFyNDVjdDF2RlBEellWTm52QWotWW9VTW5ra01ScFpFMVhaaVJJS2NZaFhfNmQ2VXRpV3ljZXBoWm8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">เอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHFGN2JzMFdMbU14aXFyNDVjdDF2RlBEellWTm52QWotWW9VTW5ra01ScFpFMVhaaVJJS2NZaFhfNmQ2VXRpV3ljZXBoWm8?oc=5)
+
+---
+
+### [สคร.9 โคราช รณรงค์วันเอดส์โลก 2569 ย้ำสิทธิตรวจเอชไอวีฟรีปีละ 2 ครั้ง](https://news.google.com/rss/articles/CBMiWEFVX3lxTE52STZ5NzBsbnhlNFo3U0NBM1VkR3hiVGFwSHYwTVZZdzJkYW03SkpxYm1rUkE5ZUQwejFIMFRLaE9iQ3hUU0lXS2NScV9QdmVYdzJZWWllYTY?oc=5)
+
+2026-12-01 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [banmuang.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE52STZ5NzBsbnhlNFo3U0NBM1VkR3hiVGFwSHYwTVZZdzJkYW03SkpxYm1rUkE5ZUQwejFIMFRLaE9iQ3hUU0lXS2NScV9QdmVYdzJZWWllYTY?oc=5)
 
 ---
 
