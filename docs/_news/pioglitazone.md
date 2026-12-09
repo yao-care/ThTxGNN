@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Pioglitazone ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pioglitazone บ้าง">
-ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [แห่ชื่นชม เภสัชฯ สังเกตอาการ คว้าตัวลุงป่วยเบาหวาน น้ำตาลตกทัน ก่อนวูบเป็นลม](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">เบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [thairath.co.th](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
+
+---
 
 ### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
 

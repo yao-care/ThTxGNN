@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [หุ้นสหรัฐฯ ในพอร์ตผมร่วงหนักมาก](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalc5SDBMQTVpVzY0YVN4QklIbmRJY0Nub1RuOHQ0dmhIeE5KUElmbGFkalZqN0hSZi1aUjZNb1Z0a3VKOXJGUkpMNTBYZDUzY19MOW5WSHlDeVFzTFItSHZObzBSME81MngxbDhfb0ZXVDlOVkF0LVQ4SzNFdWZua0h1cC04UlZD?oc=5)
+
+2026-12-07
+
+แหล่งที่มา: [Moomoo](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalc5SDBMQTVpVzY0YVN4QklIbmRJY0Nub1RuOHQ0dmhIeE5KUElmbGFkalZqN0hSZi1aUjZNb1Z0a3VKOXJGUkpMNTBYZDUzY19MOW5WSHlDeVFzTFItSHZObzBSME81MngxbDhfb0ZXVDlOVkF0LVQ4SzNFdWZua0h1cC04UlZD?oc=5)
+
+---
 
 ### [ผมร่วง ขาดวิตามินอะไร ควรกินยังไงช่วยลดผมขาดหลุดร่วง รูปที่ 6](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBia3NZRGxKenVOdWNwcFEzMGhheUVYTWxiYjRpV3BWMy1ZU2ZxY3J4MlgtaXV5OC1ZMjVCaXJBbm1MM1kzVXFUTi1qSjdHdTlScnNWLUs3X3d0RzZC?oc=5)
 
@@ -56,11 +64,27 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [ผมร่วง ขาดวิตามินอะไร ควรกินยังไงช่วยลดผมขาดหลุดร่วง รูปที่ 7](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhczFCTDN1LWVSSklKUnRmclVpNE1pOXAtZm13RWxSX1BaaFlYd1pPbUs0SEhuZVNBQWV2a2xad3E3bXU5NVBlS0lBbm9RbTFRRjFMTV9ZZ01EZWha?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhczFCTDN1LWVSSklKUnRmclVpNE1pOXAtZm13RWxSX1BaaFlYd1pPbUs0SEhuZVNBQWV2a2xad3E3bXU5NVBlS0lBbm9RbTFRRjFMTV9ZZ01EZWha?oc=5)
+
+---
+
 ### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
 
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
+
+---
+
+### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
 
 ---
 

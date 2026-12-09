@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิว (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ สิว (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
 
 ### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 2](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OFJ0VWxudVJVbnhTSGtLcmZEemcwTXp3UGJHUDRubGVsN2xES3Jtd0dsWU1sc0JEMzhRZWZ2a0MtOVhpNUg4VzFERTF2dGZkN3JNWThpN2s5cE0?oc=5)
 
@@ -106,6 +106,14 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
+
+---
+
 ### [หน้าติดสารสเตียรอยด์ น่ากลัวกว่าที่คิด ! สิวเห่อ คันเรื้อรัง ไม่หายสักที | มีเรื่องต้องคุย](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
 
 2026-12-05
@@ -122,14 +130,6 @@ last_modified_at: 2026-12-08
 
 ---
 
-### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
-
-2026-12-05
-
-แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5) · [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtY2hJanVXYzZoVWtiRk93a2xkLUU0QVc2aWM3YVNqMVFtaW92c0NjMHZPU0ZKcURwR1JweVhPcHdZdTN0aXNWZmQzUVF0MGxRUmU2WGNRTmZmQQ?oc=5)
-
----
-
 ### [คัดมาแล้ว 9 เซรั่มหน้าใส ลดรอยสิว กู้หน้าโทรม ปี 2025 รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
 
 2026-12-04
@@ -143,6 +143,14 @@ last_modified_at: 2026-12-08
 2026-12-02
 
 แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
+
+---
+
+### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
+
+2026-12-02
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
 
 ### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
 
@@ -133,6 +133,16 @@ last_modified_at: 2026-12-08
 
 ---
 
+### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
+
+---
+
 ### [หน้าติดสารสเตียรอยด์ น่ากลัวกว่าที่คิด ! สิวเห่อ คันเรื้อรัง ไม่หายสักที | มีเรื่องต้องคุย](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
 
 2026-12-05 <span class="news-indication-tag">สิว</span>
@@ -150,16 +160,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
-
----
-
-### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5) · [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtY2hJanVXYzZoVWtiRk93a2xkLUU0QVc2aWM3YVNqMVFtaW92c0NjMHZPU0ZKcURwR1JweVhPcHdZdTN0aXNWZmQzUVF0MGxRUmU2WGNRTmZmQQ?oc=5)
 
 ---
 
@@ -200,6 +200,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
+
+---
+
+### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
+
+2026-12-02 <span class="news-indication-tag">สิว</span> <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lactulose ข้อบ่งใช้ที่คาดการณ์ 8 รายการ"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lactulose บ้าง">
-ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
+ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [คนสู้โรค - นิ่วในไต vs ถุงน้ำในไต ต่างกันยังไง ?, กินยา PrEP ป้องกันโรคติดต่อทางเพศได้ - Thai PBS](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eWVTVWNLVU1kTnB5NUJjbXltcnd3Q3l5Snh6cFZyeUJUQi1OR0dMeHViSEl1eElpb1hBeUhoRmpsb0c4dnhBZHZvdWYzQUN3ZXprNjZheVl6cEVpR0Z3SVZrWnBGd2hIbWtz?oc=5)
+
+2026-12-08 <span class="news-indication-tag">นิ่วในไต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นิ่วในไต” → ข้อบ่งใช้ที่คาดการณ์ “นิ่วในไต (nephrolithiasis)” (L5)</span>
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eWVTVWNLVU1kTnB5NUJjbXltcnd3Q3l5Snh6cFZyeUJUQi1OR0dMeHViSEl1eElpb1hBeUhoRmpsb0c4dnhBZHZvdWYzQUN3ZXprNjZheVl6cEVpR0Z3SVZrWnBGd2hIbWtz?oc=5)
+
+---
 
 ### [ผลการวิจัยใหม่เผยให้เห็นพฤติกรรมง่ายๆ ที่สามารถป้องกันการเกิดนิ่วในไตซ้ำได้](https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnlzcWZ1Nm5fRmZpV2M1ZmVMc3JYY0NjUGtyLWN1WV9PWDR2TURmbHFjeWVLMHQ1ZWNQOGxGaFNPUHZ2cmtOdGJhMlQydDBWaXNFY05QbWNUbmd4SDFYMWRQRTRzc2VWWnp0Q2tzVDlsYmhBMTExc2VRS0JUbTBvbmd6Zjk2VVNnZEg1YWFKcVhYUDB2Z0xBWnFGNA?oc=5)
 
