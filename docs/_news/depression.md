@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ซึมเศร้า (depression)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/depression/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # ข่าวเกี่ยวกับ ซึมเศร้า (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ซึมเศร้า (depression) บ้าง">
-ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### ["ปู ไปรยา" เปิดใจมรสุมชีวิต เจอเหตุสูญเสีย ซึมเศร้ากำเริบหนัก](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weFplVlB2bWhGR3VPakY2UlQ5bGE2dlVveWFBSTJJb29pUkVleHNUR0twNXJCNUp0NHdhck1DUE94YUNURW1KWTMxUDYySDROMUJicjdjNHBrcDll?oc=5)
+
+2026-12-09
+
+แหล่งที่มา: [komchadluek](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weFplVlB2bWhGR3VPakY2UlQ5bGE2dlVveWFBSTJJb29pUkVleHNUR0twNXJCNUp0NHdhck1DUE94YUNURW1KWTMxUDYySDROMUJicjdjNHBrcDll?oc=5)
+
+---
+
+### [เสก โลโซ แชร์ประสบการณ์ตรง ป่วยซึมเศร้า 20 ปี ส่งกำลังใจให้ ก้อง ห้วยไร่ - The Bangkok Insight](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uMkFsdVRERFU5MzZDUmNpdnNWNmVCLUcwWHYxSW1pVUpEMldqdTh5N1JOQm5wZFNydnVlV004WlMwSTFQaGQzVjJoNlJjMGRycTBnREtOcVFrSU1TZWg3NG1fejVwMVdLemJBd1RLNVpDbFhwRVNUeGt3QQ?oc=5)
+
+2026-12-08
+
+แหล่งที่มา: [The Bangkok Insight](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uMkFsdVRERFU5MzZDUmNpdnNWNmVCLUcwWHYxSW1pVUpEMldqdTh5N1JOQm5wZFNydnVlV004WlMwSTFQaGQzVjJoNlJjMGRycTBnREtOcVFrSU1TZWg3NG1fejVwMVdLemJBd1RLNVpDbFhwRVNUeGt3QQ?oc=5)
+
+---
 
 ### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
 
