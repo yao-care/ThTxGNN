@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Metformin ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/metformin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # ข่าวเกี่ยวกับ Metformin
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-09
 
 <span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [thairath.co.th](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
 
 ---
 

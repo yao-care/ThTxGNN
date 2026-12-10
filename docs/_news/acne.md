@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิว (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # ข่าวเกี่ยวกับ สิว (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
 
 ### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 2](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OFJ0VWxudVJVbnhTSGtLcmZEemcwTXp3UGJHUDRubGVsN2xES3Jtd0dsWU1sc0JEMzhRZWZ2a0MtOVhpNUg4VzFERTF2dGZkN3JNWThpN2s5cE0?oc=5)
 
@@ -82,11 +82,35 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [10 ครีมซองแต้มสิวตัวท็อป เคลียร์สิวทันใจ ในราคาเบา ๆ รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sYVJMaWhTQkQ0blBXUHdFcU1fMmRhb0pwT204Wk81NTlGVTN4QXhDSkJzbENlX0ozZHNJdEdOVmVLN3RfcEpzWUxDWno5RUN0UkY0Qnk0SzltZw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sYVJMaWhTQkQ0blBXUHdFcU1fMmRhb0pwT204Wk81NTlGVTN4QXhDSkJzbENlX0ozZHNJdEdOVmVLN3RfcEpzWUxDWno5RUN0UkY0Qnk0SzltZw?oc=5)
+
+---
+
+### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFhvcHlZaktLcHRPaUZCSjNuckFLeGFMZVpCbnJtTmFELUhXZ3hJazQ0U0tfdmw2M29NamxrR2oyMHpyOXhPYVdvRnpHaVVSeXRaQ0xrcl9tQQ?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFhvcHlZaktLcHRPaUZCSjNuckFLeGFMZVpCbnJtTmFELUhXZ3hJazQ0U0tfdmw2M29NamxrR2oyMHpyOXhPYVdvRnpHaVVSeXRaQ0xrcl9tQQ?oc=5)
+
+---
+
 ### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 1](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
 
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
+
+---
+
+### [คัดมาแล้ว 9 เซรั่มหน้าใส ลดรอยสิว กู้หน้าโทรม ปี 2025 รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WLTdSdmVrVUt5SjRUekNWN0JzSk8wZHZldk84YmE2c19RNFFzNVlFZzIwNEY5VTJJaFVmV29QS19SbkRPZGlBTXZqRlZlYzFYT0YteVJhWjJzdw?oc=5)
+
+2026-12-05
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WLTdSdmVrVUt5SjRUekNWN0JzSk8wZHZldk84YmE2c19RNFFzNVlFZzIwNEY5VTJJaFVmV29QS19SbkRPZGlBTXZqRlZlYzFYT0YteVJhWjJzdw?oc=5)
 
 ---
 
