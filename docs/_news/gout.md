@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # ข่าวเกี่ยวกับ โรคเกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [มือและเท้าผิดรูปหลังจากรับประทานยารักษาโรคเกาต์แผนโบราณที่ซื้อทางออนไลน์เป็นเวลา 10 ปี](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDRyYkpPbGpBSUpKdEJSNjd1NkRmQVlFX3JGcEpsb3VEZmhiN1llcnJEdUlrbEF4ZWR4UVM0SUdiNUR1djJWUHVMWGpUU3V4RzFwaEJsUDU4eGJhOTdSVXhpRG9vLTc0NTFWOVlfQUxET2lDUHFWVE1iVmRrbFAwcVhSRF9CLVZjNE42b3p3UkFIUmdDbTBodDBGeUY?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDRyYkpPbGpBSUpKdEJSNjd1NkRmQVlFX3JGcEpsb3VEZmhiN1llcnJEdUlrbEF4ZWR4UVM0SUdiNUR1djJWUHVMWGpUU3V4RzFwaEJsUDU4eGJhOTdSVXhpRG9vLTc0NTFWOVlfQUxET2lDUHFWVE1iVmRrbFAwcVhSRF9CLVZjNE42b3p3UkFIUmdDbTBodDBGeUY?oc=5)
+
+---
 
 ### [แม้ว่าผู้ป่วยโรคเกาต์จะรับประทานเฉพาะผักในน้ำซุปหม้อไฟ ก็ยังมีความเสี่ยงที่จะเกิดอาการกำเริบได้](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzlSVW9sWlRGbXZlV1R0bjA5RC0yZk90U1JVcXViWlk2cDBodWxiZUxsVjc1RTVVTGdlMzlxVm9oWGhteklZcktDYzJkM3NSTFhmOTZESTR0Ni1PMzBGcXlkVGpQdktzdE9Ub2RkMy1BYWlLcXlrbEt2SHJWcUU0OFFoTXlSN2NLUnE3UU1aUmJWcDlm?oc=5)
 

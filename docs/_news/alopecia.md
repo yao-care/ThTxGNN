@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
 
 ### [หุ้นสหรัฐฯ ในพอร์ตผมร่วงหนักมาก](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalc5SDBMQTVpVzY0YVN4QklIbmRJY0Nub1RuOHQ0dmhIeE5KUElmbGFkalZqN0hSZi1aUjZNb1Z0a3VKOXJGUkpMNTBYZDUzY19MOW5WSHlDeVFzTFItSHZObzBSME81MngxbDhfb0ZXVDlOVkF0LVQ4SzNFdWZua0h1cC04UlZD?oc=5)
 
@@ -77,6 +77,14 @@ last_modified_at: 2026-12-09
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IODJhRFBUMjJuc1FZbWhmSjlkWGNZMlNCVXRFbHVRRnFxMGUtRloyZXdFRzByMFpHQXZUUzI3VEl0WHBSNlptNDMzVWJnTnRrQW43Qk9YX1JZZw?oc=5)
+
+---
+
+### [ผมร่วงเป็นกระจุก](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTGhURVF1S1BUZF8xTUNZME5PX3ZuX2ZNanZjdzRVUlBvUFlKdTdsNGdPT09lTm9pRVRRd2pueWNiVE85bWFpNEl4cXNJV1hzSnVQNWhJNklIQ1Z2R2dSdEFBWlNYdEFNU3VVTndqN05lRzZKMmFma0s3MHBrMWlLajRVdVZ4djlRbXhQRjZHbWVNN0FxU2h5cDJIaXVQNWVQVmRtZGY2Z1lZc1o2TlptSUd4aDhVQ1lnZ3h0ZlphM3IyVE9jNUlLZDBIUnBXbFlfamcxc0dGcEpkUjdCOHFVSWhiYjhaQVNFQ0RQc2Vvb2VXdkNzRHI3UVZTd3VPQQ?oc=5)
+
+2026-12-04
+
+แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTGhURVF1S1BUZF8xTUNZME5PX3ZuX2ZNanZjdzRVUlBvUFlKdTdsNGdPT09lTm9pRVRRd2pueWNiVE85bWFpNEl4cXNJV1hzSnVQNWhJNklIQ1Z2R2dSdEFBWlNYdEFNU3VVTndqN05lRzZKMmFma0s3MHBrMWlLajRVdVZ4djlRbXhQRjZHbWVNN0FxU2h5cDJIaXVQNWVQVmRtZGY2Z1lZc1o2TlptSUd4aDhVQ1lnZ3h0ZlphM3IyVE9jNUlLZDBIUnBXbFlfamcxc0dGcEpkUjdCOHFVSWhiYjhaQVNFQ0RQc2Vvb2VXdkNzRHI3UVZTd3VPQQ?oc=5)
 
 ---
 
