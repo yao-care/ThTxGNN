@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ความดันโลหิตสูง (hypertension) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ความดันโลหิตสูง (hypertension) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ความดันโลหิตสูง (hypertension) บ้าง">
-ขณะนี้ <strong>ความดันโลหิตสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
+ขณะนี้ <strong>ความดันโลหิตสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [ผลไม้ราคาไม่แพงชนิดนี้ หาซื้อได้ง่ายตามตลาด และเหมาะสำหรับผู้ที่มีความดันโลหิตสูง](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+---
 
 ### [ความดันโลหิตสูง: เมื่อใดจึงจำเป็นต้องใช้ยา และเมื่อใดที่สามารถควบคุมได้ด้วยการปรับเปลี่ยนพฤติกรรม?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 11 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [ณ ศูนย์ฉุกเฉินโรคหลอดเลือดสมอง: ค่ำคืนที่นอนไม่หลับในห้องทำการรักษา](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUhUaTVhNzZKMjNySE9jY0hWeW1GRFZNM3l5Q2d0UTJzTUk3T3lMNlJ5Z3daZWl4UzhYS1A3UGFZemdMQm0yWTkyNTRrMWFTck51NXVFTXoxRVdFUlYyNFhodGdxVGVuOVh6ei1QQWs0U3JyNk92X09HcEZjdDlKU2c2akJqTEQtdlJkZlVmWHR1akU?oc=5)
+
+2026-12-09
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUhUaTVhNzZKMjNySE9jY0hWeW1GRFZNM3l5Q2d0UTJzTUk3T3lMNlJ5Z3daZWl4UzhYS1A3UGFZemdMQm0yWTkyNTRrMWFTck51NXVFTXoxRVdFUlYyNFhodGdxVGVuOVh6ei1QQWs0U3JyNk92X09HcEZjdDlKU2c2akJqTEQtdlJkZlVmWHR1akU?oc=5)
+
+---
 
 ### [ผบก.โคราชสั่งชุดสืบไล่กล้องวงจรปิด ล่ากลุ่มวัยรุ่นปาระเบิดปิงปองกลางดึก หลังชาวบ้านผวาทั้งซอย คนแก่-เด็กสะดุ้งตื่นนอนไม่หลับ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uSVh4WnI5U3FaMC1nUHlqYjh0elZqeXZvTWNFTlZuckxremdPaExqZnlzVFg3ZFJSeTFYRUZZMTB2UnN6OVlmX2JUWXpDd2M?oc=5)
 

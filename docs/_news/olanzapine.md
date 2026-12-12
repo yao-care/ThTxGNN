@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,97 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [เตือนภัยสาวๆ! โจรโรคจิตบุกฉกชุดชั้นในถึงหน้าห้อง-สุดเนียนเดินสวนเจ้าของห้องทัก ‘ลืมกุญแจ’](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
+
+---
+
+### [ไม่รอด! ชายโรคจิต ล้วงอกสาวบนรถเมล์ มุดหน้าต่างเผ่นหนี สุดท้ายโดนรวบ](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
+
+2026-12-10 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
+
+---
+
+### ["ประจักษ์ชัย" เดือด! โรคจิตบุกหา ลำไย ไหทองคำ ย้อนเคยอ้างถึงกัปตันช้าง - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQWNHdWhNMGdzZmVNdWxWSGJZbnhNUXpxOTJiTlBNQ1I1WmZFU0UzckxHZjRvc2tVVVRyVy1KSW5DdndVUXBxWHhmVkRNQ2tNeW85bUpYZjdfZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQWNHdWhNMGdzZmVNdWxWSGJZbnhNUXpxOTJiTlBNQ1I1WmZFU0UzckxHZjRvc2tVVVRyVy1KSW5DdndVUXBxWHhmVkRNQ2tNeW85bUpYZjdfZw?oc=5)
+
+---
+
+### [สุดผวา "ลำไย ไหทองคำ" เจอโรคจิตบุกห้องพัก รพ.-ประชิดเตียงพักฟื้น - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjJtVy1PT3dCVEcyT0Vka3g5Wmk5OVhXOG96MFNXa3dsX1ZhdDctbG5hN3lRbnpfWUJyaS1jR3liTzhvNU9FT255QlBWMDdkeU5nTk80Mm1VMkhNTDNoTzhzTEhHRG9RZ1FTVFNOT0tlR0ZRNUJuWUk0MUhoWEpQenJGbW9OajQ4Mk92cWF4S3l4U0JvQjllX0R2a0dVU1hxUUptMVcyZ1Etc2x4dU5LOTFyRkFHS0NTdEdKRDdrMkl4RWhxdlMxTE1vNi1RUU9TTk00TFVxVnRzUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObjJtVy1PT3dCVEcyT0Vka3g5Wmk5OVhXOG96MFNXa3dsX1ZhdDctbG5hN3lRbnpfWUJyaS1jR3liTzhvNU9FT255QlBWMDdkeU5nTk80Mm1VMkhNTDNoTzhzTEhHRG9RZ1FTVFNOT0tlR0ZRNUJuWUk0MUhoWEpQenJGbW9OajQ4Mk92cWF4S3l4U0JvQjllX0R2a0dVU1hxUUptMVcyZ1Etc2x4dU5LOTFyRkFHS0NTdEdKRDdrMkl4RWhxdlMxTE1vNi1RUU9TTk00TFVxVnRzUQ?oc=5)
+
+---
+
+### [ลำไย ไหทองคำ ตกใจหนัก! โรคจิตบุกห้องพักโรงพยาบาลระหว่างพักรักษาตัว - Head Topics](https://news.google.com/rss/articles/CBMibEFVX3lxTE1RUm1aRlpGVC1leVZ3TUNWdU1EdjVxdnlLSFA1SGctc01SVUI5RDlaRmlnalV4RG9WcXF6X0s1RDl0UUZQOUY0RExWWHlGWUtVSmN4YUN2ZWpMbDh6T0JyOS1hUUlzUzFhdFk1SQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibEFVX3lxTE1RUm1aRlpGVC1leVZ3TUNWdU1EdjVxdnlLSFA1SGctc01SVUI5RDlaRmlnalV4RG9WcXF6X0s1RDl0UUZQOUY0RExWWHlGWUtVSmN4YUN2ZWpMbDh6T0JyOS1hUUlzUzFhdFk1SQ?oc=5)
+
+---
+
+### [ลำไย ผวาหนัก! เจอโรคจิตบุกเข้าหาถึงโรงพยาบาล พร้อมเปิดแชทรัวข้อความหานาน 3 ปี](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvaXBlSGZwOWQzTkRQbl9JSGc4eTNqQTFOUHBWS0pUTmpsdmN0MTlnMldodGE3c0FvWk9iNmlEWU1oR0sydkZ0UkJsZkQxOG5SWkhuSU5EUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvaXBlSGZwOWQzTkRQbl9JSGc4eTNqQTFOUHBWS0pUTmpsdmN0MTlnMldodGE3c0FvWk9iNmlEWU1oR0sydkZ0UkJsZkQxOG5SWkhuSU5EUQ?oc=5)
+
+---
+
+### [ห่วงหนัก! ลำไย ไหทองคำ ถูกชายโรคจิตบุกถึงเตียงใน รพ. แพนิคหนักแจ้งความด่วน | News In Thailand - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtSzhQMEM3NHdtaWc1c1JRa3hzX0F3T1Y5QzRpX1Z6emVEZXZ3bXd3THNCOGhuOXpQeVRmM2EtbE5fTHE5aGlRMU9nZkZJRkUzSUx1eDlB?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtSzhQMEM3NHdtaWc1c1JRa3hzX0F3T1Y5QzRpX1Z6emVEZXZ3bXd3THNCOGhuOXpQeVRmM2EtbE5fTHE5aGlRMU9nZkZJRkUzSUx1eDlB?oc=5)
+
+---
+
+### [‘ลำไย ไหทองคำ’ เตือนภัยโรคจิต เจอชายปริศนา บุกถึงรพ. มานั่งข้างเตียง นักร้องแจ้งตร.แล้ว - LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iYzdwbnNYdHJHcGpCbV9SOWVzMF9LNmVkVmlKMzd5TDJXR1ZlZUhEOHViOGlBeVE1dXJoNnk0ZGZIM0RfYWZmVnhOck9NN3BxNDFZcFo0a2pFYWRZQmVSR3AxMVQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iYzdwbnNYdHJHcGpCbV9SOWVzMF9LNmVkVmlKMzd5TDJXR1ZlZUhEOHViOGlBeVE1dXJoNnk0ZGZIM0RfYWZmVnhOck9NN3BxNDFZcFo0a2pFYWRZQmVSR3AxMVQ?oc=5) · [ข่าวสด](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CNEstbW9PVnhNYVhMci1tMjVYS0ZTZEFyZmVILUF3bFVKT1dtVkItTTYwaVpodjEwUE1QVkUwSkpkSTRUS0hRT3pPWjAxcXJMNUtwSUNHZ011eHYwVjRPUkQ5SQ?oc=5)
+
+---
+
+### [เป็กกี้ ศรีธัญญา เปิดวิธีรับมือโรคจิต เจอบอกจะเลีย เลยตอบแบบนี้... แข็งแกร่ง ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oblNHVE9JV3VTdEQwdWRSd2xWMHRlUDhfMVFLUFhKekNjOFNDTnVmNzF2aGdTc1dVZC1ORThFNFktSkwwSGhxWE1GcVUxdmNzYks4TXFtMGh4dw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oblNHVE9JV3VTdEQwdWRSd2xWMHRlUDhfMVFLUFhKekNjOFNDTnVmNzF2aGdTc1dVZC1ORThFNFktSkwwSGhxWE1GcVUxdmNzYks4TXFtMGh4dw?oc=5)
+
+---
 
 ### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RnpwNzMwR1lYS0VwWHNudWxsOTJRQjRrY2ItQXJsV2MtV0ludFY2QkI1VDh6aGpFNTdkeGZPU1pTOW5qS2tMb1pxWHdobXUxaHE2QVBJSGk1dw?oc=5)
 

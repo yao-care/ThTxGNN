@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ampicillin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ampicillin บ้าง">
-ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-08
 <li>Ureaplasma urethritis</li>
 <li>chronic rhinosinusitis</li>
 <li>chronic ethmoidal sinusitis</li>
-<li>gingivitis</li>
+<li class="indication-matched">gingivitis<span class="indication-tag">📰 โรคเหงือกอักเสบ</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>ข้ออักเสบติดเชื้อแบคทีเรีย (bacterial arthritis)</li>
 <li>เยื่อบุตาอักเสบ (conjunctivitis)</li>
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [เลือดออกตามไรฟัน สัญญาณเตือน โรคเหงือกอักเสบ แนะวิธีป้องกันที่ทำได้ด้วยตัวเอง | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">โรคเหงือกอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเหงือกอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “gingivitis” (L5)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
+
+---
 
 ### [แอฟ ทักษอร ยิ้มเศร้าถ่ายรูปคู่ ผจก. ตาแดงเบา ๆ ไม่ไหวบอกไหว เพราะเหตุนี้... รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdGZhRGk0TkdkbDAxM2pFS0xYNVFHREJKZWpXTG9janRyT0hmOHNTNFU2cG5qVWk1MWxzWU5JT3M0V3ltU25LMTV6aGFIUV9yNlpiUm15NDhqdw?oc=5)
 

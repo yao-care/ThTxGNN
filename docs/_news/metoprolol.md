@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Metoprolol ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ Metoprolol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Metoprolol บ้าง">
-ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [ผลไม้ราคาไม่แพงชนิดนี้ หาซื้อได้ง่ายตามตลาด และเหมาะสำหรับผู้ที่มีความดันโลหิตสูง](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ความดันโลหิตสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+---
 
 ### [ความดันโลหิตสูง: เมื่อใดจึงจำเป็นต้องใช้ยา และเมื่อใดที่สามารถควบคุมได้ด้วยการปรับเปลี่ยนพฤติกรรม?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
 

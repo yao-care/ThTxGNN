@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [ผลไม้ราคาไม่แพงชนิดนี้ หาซื้อได้ง่ายตามตลาด และเหมาะสำหรับผู้ที่มีความดันโลหิตสูง](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ความดันโลหิตสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
+
+---
+
+### [📣 คดี "มาดามหญิงอุ้ย" เจ้าของล้งทุเรียนชื่อดัง เสียชีวิตหลังเข้า ICU ผ่าสมอง 2 รอบ สามีร่ำไห้อ้างทะเลาะเรื่องเงิน และหึงหวง พลั้งมือผลักล้มหัวกระแทก ยันรักเมียมากไม่มีเจตนาฆ่า ขณะที่ญาติและพยานงัดวงจรปิด  แฉปมขังในห้องนานกว่า 6 ชม.
+
+🔵 จุดเริ่มต้นการเสียชีวิต 
+◼️ มาดามหญิงอุ้ย ถูกนำตัวส่งโรงพยาบาลในกรุงเทพฯ ด้วยอาการโคม่าตั้งแต่วันที่ 29 พ.ย. ที่ผ่านมา แพทย์ต้องผ่าตัดสมองถึง 2 ครั้ง เพื่อยื้อชีวิต แต่สุดท้ายเธอได้เสียชีวิตลงเมื่อวันที่ 9 ธ.ค.
+◼️ ญาตินำร่างกลับไปประกอบพิธีทางศาสนาที่วัดป่าสักทอง อ.นาจะหลวย จ.อุบลราชธานี
+◼️  และมีกำหนดฌาปนกิจในวันที่ 11 ธ.ค. ท่ามกลางความโศกเศร้าของครอบครัวและลูกค้าที่เพิ่งอุดหนุนสินค้าไปไม่นาน
+◼️ ตอนแรกสามีแจ้งกับหมอและให้การกับตำรวจ สน.มีนบุรี ว่า ภรรยาเกิดอุบัติเหตุลื่นล้ม จนศีรษะฟาดพื้นเองระหว่างทะเลาะกัน
+◼️ แต่ผลชันสูตรจากแพทย์ระบุสาเหตุการเสียชีวิตว่า "สมองฟกช้ำและเลือดออกในสมอง" โดยมีภาวะเลือดคั่ง สมองตาย 1 ซีก 
+◼️ นอกจากนี้ตามร่างกายมีรอยฟกช้ำหลายจุด ซึ่งแพทย์คาดว่าเกิดจากถูกของแข็งทุบที่ศีรษะ และไม่น่าเกิดจากการล้มกระแทกพื้นเพียงครั้งเดียว
+
+🔵 ไทม์](https://news.google.com/rss/articles/CBMiqwdBVV95cUxNY0dPTlZYSW4xMTF5Y1JOQzNSdFYzUGxpcmhXOF9hZ2lVcU80WENmZHpHcFdod2hjaHNfMlFaWmdSU2ZmTVdIc3BhWWp5cDFKSWZJaHdoS0NxRnd4UWg5bzVic0RWWHQ3SmF4VXZ5QjZPaE8ydWpfSEdBMzBNNHNOc1hiSlNPQlQ0Wml0b090RWZVTTV4bWltNTBaS3hPaXhKUHdnZm82amlOWTl6LUdiYXlRbDlUbEZwaDM2RmNkaEJnOXVpLVlDUVZHSVllVDRwTkgyMU9tWEpPNjdpWmhaclg1RnlyX2xzWlpVUjFGRzJrdjJITlg4b3o4NzVRcl9NWE1VbWNrRlJ2dXFyQ2NwdDdQOEFGaS1ZakdMY1JOSWxTQ2NVbkVnMDRIRVRVU05fQVNHSUIyXzlVbXMyV1RPVXROMWlxd1FlWnRlb1gwRkswZFk3N1ZOWjZCaDZOZXR5SHdObUtLM2NrdGU4SFNXREp0UGY0X3pBTmJRUzFvcS16eXJyOGpIUjdBeHZaZFppQTRETGs3cHQ4WW1NRkRHWXotVVBtcXBpNDRKQXJBTXdMaFRFczcwZXNaN3RILW1ETzduUG0zSnBuYW03OEJfOTNjSEI0S1ZIdGZsSUhCTFJlZzVDa2Q3VXo1NkozRTdDWDc1czVfQVoxcnZKS2V1TFBYMzNWLVBxcnFBcUN5QzJrdk5WVTNXNVJPM2tTaVNTY3RoZDVrNFlPTXRfTVVWQnJDX3dsdWZ6cGpfR0NkS1NDZTJrbHVTczI5bHFmbEhWNnNwWURhbmJqV2tPWFJ5ZVdyd3pHT21PMG1FWnl0aVJxdDdxWlNuTVNtY1c5YTZVNVFkQWU2ZWE5bEdtOWROWFM2NVFRWmR4MG9ZLW1UUy1PSE40OWx3NW5HQTNaYk55MU9lUlBiejgtdi02c3BnR3pPT3U5dVRyYnFObXpKMU9yUW1DSEd5dVhjN0VSM0oybms1UjNqUkI5aXZsUWJpcU1CVDhncXRnYjFna05ILU1NWHVycVN5SERfd0VLaDV0a1ByZVdzd0c2SUJQeUpBSk8xZVpmT0xyLWM3blZOaU5qTnU0TFdmazd0ZkUzWEtHa0tZRVhNSG5xYWYycTBjN29pQUU4TklCME1xcnNyUkNLT0UyV3A2QWtjOXVmaTJVYVRhbmVFUk9QZE93Yy1RYUNleXYzUHFlbm4wcnZaXy1TZkZNcEp1RXpHeERRV2pJU2w2NkMtZmxCVFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiqwdBVV95cUxNY0dPTlZYSW4xMTF5Y1JOQzNSdFYzUGxpcmhXOF9hZ2lVcU80WENmZHpHcFdod2hjaHNfMlFaWmdSU2ZmTVdIc3BhWWp5cDFKSWZJaHdoS0NxRnd4UWg5bzVic0RWWHQ3SmF4VXZ5QjZPaE8ydWpfSEdBMzBNNHNOc1hiSlNPQlQ0Wml0b090RWZVTTV4bWltNTBaS3hPaXhKUHdnZm82amlOWTl6LUdiYXlRbDlUbEZwaDM2RmNkaEJnOXVpLVlDUVZHSVllVDRwTkgyMU9tWEpPNjdpWmhaclg1RnlyX2xzWlpVUjFGRzJrdjJITlg4b3o4NzVRcl9NWE1VbWNrRlJ2dXFyQ2NwdDdQOEFGaS1ZakdMY1JOSWxTQ2NVbkVnMDRIRVRVU05fQVNHSUIyXzlVbXMyV1RPVXROMWlxd1FlWnRlb1gwRkswZFk3N1ZOWjZCaDZOZXR5SHdObUtLM2NrdGU4SFNXREp0UGY0X3pBTmJRUzFvcS16eXJyOGpIUjdBeHZaZFppQTRETGs3cHQ4WW1NRkRHWXotVVBtcXBpNDRKQXJBTXdMaFRFczcwZXNaN3RILW1ETzduUG0zSnBuYW03OEJfOTNjSEI0S1ZIdGZsSUhCTFJlZzVDa2Q3VXo1NkozRTdDWDc1czVfQVoxcnZKS2V1TFBYMzNWLVBxcnFBcUN5QzJrdk5WVTNXNVJPM2tTaVNTY3RoZDVrNFlPTXRfTVVWQnJDX3dsdWZ6cGpfR0NkS1NDZTJrbHVTczI5bHFmbEhWNnNwWURhbmJqV2tPWFJ5ZVdyd3pHT21PMG1FWnl0aVJxdDdxWlNuTVNtY1c5YTZVNVFkQWU2ZWE5bEdtOWROWFM2NVFRWmR4MG9ZLW1UUy1PSE40OWx3NW5HQTNaYk55MU9lUlBiejgtdi02c3BnR3pPT3U5dVRyYnFObXpKMU9yUW1DSEd5dVhjN0VSM0oybms1UjNqUkI5aXZsUWJpcU1CVDhncXRnYjFna05ILU1NWHVycVN5SERfd0VLaDV0a1ByZVdzd0c2SUJQeUpBSk8xZVpmT0xyLWM3blZOaU5qTnU0TFdmazd0ZkUzWEtHa0tZRVhNSG5xYWYycTBjN29pQUU4TklCME1xcnNyUkNLT0UyV3A2QWtjOXVmaTJVYVRhbmVFUk9QZE93Yy1RYUNleXYzUHFlbm4wcnZaXy1TZkZNcEp1RXpHeERRV2pJU2w2NkMtZmxCVFE?oc=5)
+
+---
+
+### [ตำรวจจราจรฮานอยให้ความช่วยเหลือหญิงชราที่เกิดอาการเส้นเลือดในสมองแตกอย่างรวดเร็ว และนำตัวส่งโรงพยาบาลเพื่อรับการรักษาฉุกเฉิน](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhINmdmSjNubWowUjk5ZEZuc1RYSFhyZkw3RDhyLVNLajhpbXhXNWZwQThoemRPbFB4Z1Fka3JGYXMyZnAwbmNIOW9ra1FZdjZVY2tKUFhMakNXclpQLUlOa0NhQ3NWVGhmcE80VlBobjltNVBfZUlCTjNHakgzRVlIeElWSzhSUWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhINmdmSjNubWowUjk5ZEZuc1RYSFhyZkw3RDhyLVNLajhpbXhXNWZwQThoemRPbFB4Z1Fka3JGYXMyZnAwbmNIOW9ra1FZdjZVY2tKUFhMakNXclpQLUlOa0NhQ3NWVGhmcE80VlBobjltNVBfZUlCTjNHakgzRVlIeElWSzhSUWc?oc=5)
+
+---
 
 ### [ชายคนดังกล่าวเกิดอาการเส้นเลือดในสมองแตกขณะว่ายน้ำในทะเลที่เมืองญาตรัง](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
 

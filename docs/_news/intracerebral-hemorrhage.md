@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
-# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,33 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [📣 คดี "มาดามหญิงอุ้ย" เจ้าของล้งทุเรียนชื่อดัง เสียชีวิตหลังเข้า ICU ผ่าสมอง 2 รอบ สามีร่ำไห้อ้างทะเลาะเรื่องเงิน และหึงหวง พลั้งมือผลักล้มหัวกระแทก ยันรักเมียมากไม่มีเจตนาฆ่า ขณะที่ญาติและพยานงัดวงจรปิด  แฉปมขังในห้องนานกว่า 6 ชม.
+
+🔵 จุดเริ่มต้นการเสียชีวิต 
+◼️ มาดามหญิงอุ้ย ถูกนำตัวส่งโรงพยาบาลในกรุงเทพฯ ด้วยอาการโคม่าตั้งแต่วันที่ 29 พ.ย. ที่ผ่านมา แพทย์ต้องผ่าตัดสมองถึง 2 ครั้ง เพื่อยื้อชีวิต แต่สุดท้ายเธอได้เสียชีวิตลงเมื่อวันที่ 9 ธ.ค.
+◼️ ญาตินำร่างกลับไปประกอบพิธีทางศาสนาที่วัดป่าสักทอง อ.นาจะหลวย จ.อุบลราชธานี
+◼️  และมีกำหนดฌาปนกิจในวันที่ 11 ธ.ค. ท่ามกลางความโศกเศร้าของครอบครัวและลูกค้าที่เพิ่งอุดหนุนสินค้าไปไม่นาน
+◼️ ตอนแรกสามีแจ้งกับหมอและให้การกับตำรวจ สน.มีนบุรี ว่า ภรรยาเกิดอุบัติเหตุลื่นล้ม จนศีรษะฟาดพื้นเองระหว่างทะเลาะกัน
+◼️ แต่ผลชันสูตรจากแพทย์ระบุสาเหตุการเสียชีวิตว่า "สมองฟกช้ำและเลือดออกในสมอง" โดยมีภาวะเลือดคั่ง สมองตาย 1 ซีก 
+◼️ นอกจากนี้ตามร่างกายมีรอยฟกช้ำหลายจุด ซึ่งแพทย์คาดว่าเกิดจากถูกของแข็งทุบที่ศีรษะ และไม่น่าเกิดจากการล้มกระแทกพื้นเพียงครั้งเดียว
+
+🔵 ไทม์](https://news.google.com/rss/articles/CBMiqwdBVV95cUxNY0dPTlZYSW4xMTF5Y1JOQzNSdFYzUGxpcmhXOF9hZ2lVcU80WENmZHpHcFdod2hjaHNfMlFaWmdSU2ZmTVdIc3BhWWp5cDFKSWZJaHdoS0NxRnd4UWg5bzVic0RWWHQ3SmF4VXZ5QjZPaE8ydWpfSEdBMzBNNHNOc1hiSlNPQlQ0Wml0b090RWZVTTV4bWltNTBaS3hPaXhKUHdnZm82amlOWTl6LUdiYXlRbDlUbEZwaDM2RmNkaEJnOXVpLVlDUVZHSVllVDRwTkgyMU9tWEpPNjdpWmhaclg1RnlyX2xzWlpVUjFGRzJrdjJITlg4b3o4NzVRcl9NWE1VbWNrRlJ2dXFyQ2NwdDdQOEFGaS1ZakdMY1JOSWxTQ2NVbkVnMDRIRVRVU05fQVNHSUIyXzlVbXMyV1RPVXROMWlxd1FlWnRlb1gwRkswZFk3N1ZOWjZCaDZOZXR5SHdObUtLM2NrdGU4SFNXREp0UGY0X3pBTmJRUzFvcS16eXJyOGpIUjdBeHZaZFppQTRETGs3cHQ4WW1NRkRHWXotVVBtcXBpNDRKQXJBTXdMaFRFczcwZXNaN3RILW1ETzduUG0zSnBuYW03OEJfOTNjSEI0S1ZIdGZsSUhCTFJlZzVDa2Q3VXo1NkozRTdDWDc1czVfQVoxcnZKS2V1TFBYMzNWLVBxcnFBcUN5QzJrdk5WVTNXNVJPM2tTaVNTY3RoZDVrNFlPTXRfTVVWQnJDX3dsdWZ6cGpfR0NkS1NDZTJrbHVTczI5bHFmbEhWNnNwWURhbmJqV2tPWFJ5ZVdyd3pHT21PMG1FWnl0aVJxdDdxWlNuTVNtY1c5YTZVNVFkQWU2ZWE5bEdtOWROWFM2NVFRWmR4MG9ZLW1UUy1PSE40OWx3NW5HQTNaYk55MU9lUlBiejgtdi02c3BnR3pPT3U5dVRyYnFObXpKMU9yUW1DSEd5dVhjN0VSM0oybms1UjNqUkI5aXZsUWJpcU1CVDhncXRnYjFna05ILU1NWHVycVN5SERfd0VLaDV0a1ByZVdzd0c2SUJQeUpBSk8xZVpmT0xyLWM3blZOaU5qTnU0TFdmazd0ZkUzWEtHa0tZRVhNSG5xYWYycTBjN29pQUU4TklCME1xcnNyUkNLT0UyV3A2QWtjOXVmaTJVYVRhbmVFUk9QZE93Yy1RYUNleXYzUHFlbm4wcnZaXy1TZkZNcEp1RXpHeERRV2pJU2w2NkMtZmxCVFE?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiqwdBVV95cUxNY0dPTlZYSW4xMTF5Y1JOQzNSdFYzUGxpcmhXOF9hZ2lVcU80WENmZHpHcFdod2hjaHNfMlFaWmdSU2ZmTVdIc3BhWWp5cDFKSWZJaHdoS0NxRnd4UWg5bzVic0RWWHQ3SmF4VXZ5QjZPaE8ydWpfSEdBMzBNNHNOc1hiSlNPQlQ0Wml0b090RWZVTTV4bWltNTBaS3hPaXhKUHdnZm82amlOWTl6LUdiYXlRbDlUbEZwaDM2RmNkaEJnOXVpLVlDUVZHSVllVDRwTkgyMU9tWEpPNjdpWmhaclg1RnlyX2xzWlpVUjFGRzJrdjJITlg4b3o4NzVRcl9NWE1VbWNrRlJ2dXFyQ2NwdDdQOEFGaS1ZakdMY1JOSWxTQ2NVbkVnMDRIRVRVU05fQVNHSUIyXzlVbXMyV1RPVXROMWlxd1FlWnRlb1gwRkswZFk3N1ZOWjZCaDZOZXR5SHdObUtLM2NrdGU4SFNXREp0UGY0X3pBTmJRUzFvcS16eXJyOGpIUjdBeHZaZFppQTRETGs3cHQ4WW1NRkRHWXotVVBtcXBpNDRKQXJBTXdMaFRFczcwZXNaN3RILW1ETzduUG0zSnBuYW03OEJfOTNjSEI0S1ZIdGZsSUhCTFJlZzVDa2Q3VXo1NkozRTdDWDc1czVfQVoxcnZKS2V1TFBYMzNWLVBxcnFBcUN5QzJrdk5WVTNXNVJPM2tTaVNTY3RoZDVrNFlPTXRfTVVWQnJDX3dsdWZ6cGpfR0NkS1NDZTJrbHVTczI5bHFmbEhWNnNwWURhbmJqV2tPWFJ5ZVdyd3pHT21PMG1FWnl0aVJxdDdxWlNuTVNtY1c5YTZVNVFkQWU2ZWE5bEdtOWROWFM2NVFRWmR4MG9ZLW1UUy1PSE40OWx3NW5HQTNaYk55MU9lUlBiejgtdi02c3BnR3pPT3U5dVRyYnFObXpKMU9yUW1DSEd5dVhjN0VSM0oybms1UjNqUkI5aXZsUWJpcU1CVDhncXRnYjFna05ILU1NWHVycVN5SERfd0VLaDV0a1ByZVdzd0c2SUJQeUpBSk8xZVpmT0xyLWM3blZOaU5qTnU0TFdmazd0ZkUzWEtHa0tZRVhNSG5xYWYycTBjN29pQUU4TklCME1xcnNyUkNLT0UyV3A2QWtjOXVmaTJVYVRhbmVFUk9QZE93Yy1RYUNleXYzUHFlbm4wcnZaXy1TZkZNcEp1RXpHeERRV2pJU2w2NkMtZmxCVFE?oc=5)
+
+---
+
+### [ตำรวจจราจรฮานอยให้ความช่วยเหลือหญิงชราที่เกิดอาการเส้นเลือดในสมองแตกอย่างรวดเร็ว และนำตัวส่งโรงพยาบาลเพื่อรับการรักษาฉุกเฉิน](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhINmdmSjNubWowUjk5ZEZuc1RYSFhyZkw3RDhyLVNLajhpbXhXNWZwQThoemRPbFB4Z1Fka3JGYXMyZnAwbmNIOW9ra1FZdjZVY2tKUFhMakNXclpQLUlOa0NhQ3NWVGhmcE80VlBobjltNVBfZUlCTjNHakgzRVlIeElWSzhSUWc?oc=5)
+
+2026-12-10
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhINmdmSjNubWowUjk5ZEZuc1RYSFhyZkw3RDhyLVNLajhpbXhXNWZwQThoemRPbFB4Z1Fka3JGYXMyZnAwbmNIOW9ra1FZdjZVY2tKUFhMakNXclpQLUlOa0NhQ3NWVGhmcE80VlBobjltNVBfZUlCTjNHakgzRVlIeElWSzhSUWc?oc=5)
+
+---
 
 ### [ชายคนดังกล่าวเกิดอาการเส้นเลือดในสมองแตกขณะว่ายน้ำในทะเลที่เมืองญาตรัง](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
 

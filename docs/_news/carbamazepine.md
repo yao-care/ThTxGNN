@@ -37,6 +37,16 @@ last_modified_at: 2026-12-12
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ชายคนหนึ่งตรวจพบเนื้องอกในกระเพาะปัสสาวะหลังจากปัสสาวะเป็นเลือดโดยไม่มีอาการปวด](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
+
+---
+
 ### [ส่งกำลังใจ! “อรอนงค์ ปัญญาวงศ์” เปิดภาพลุคไร้ผม หลังคีโมเข็ม 2 ยิ้มสู้มะเร็งรอบ 2 | THE ROOM 44 CHANNEL - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxV01PSEx4Qm5ibnVsZ3c3WlBIYVNfQmZsSkZwMzFocnE0Z3N0UE5HS1BTX0wyNnNzMkhzcm5xQ0FRM29GeEp2ZU5aR01WLWoxQWY2N2JR?oc=5)
 
 2026-12-12 <span class="news-indication-tag">มะเร็ง</span>
@@ -552,22 +562,6 @@ last_modified_at: 2026-12-12
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUYxOUhDWXVpb05JeDNfQXlIcnpqR2lYaFA5aVRWTkU5bHhMam91b1RFMGM5b2xGZmpqUXN4b25Rc2RZbXotb3VLVjJRWlVXT0ZFWkc0cWVMd1F0T0xaMGNudmg2T3RLQzhYamp1TktGb1RZWHRnbGJXOGZESy1rMjZrUW1EaW9QVk1WRTBYdW05c3JhX09nOFY1UWtpdHBvMUV0c3hWR3hxbk9hODJ6d2trQnQ1UQ?oc=5)
-
----
-
-### [ดร.วิชยุตม์ ทัพวงษ์ นักวิชาการอิสระ ด้านพิษวิทยาสิ่งแวดล้อม กล่าวว่า ทุกวันนี้ คนเราไม่ได้เกิดมาง่ายๆ ทุกคนเปราะบางหมด เสียชีวิตได้ง่าย จากสถิติ พื้นที่ในภาคตะวันออกเกิดมะเร็งเยอะที่สุด ถ้าอยู่ใกล้กับโรงงาน สารพิษจะเข้าถึงเราได้เร็วมาก โดยที่มาจากควัน
-
-📍Facebook : Ch7HD News / Ch7HD 
-📍Youtube : Ch7HD News
-📍TikTok : Ch7HD News
-.
-#Ch7HDNews #ข่าวออนไลน์7HD #Ch7HD #กายสวิตต์ #มีเรื่องต้องคุย](https://news.google.com/rss/articles/CBMi5gdBVV95cUxNTl82NXcwaUdJZEpGMzZNNU16ZnBYM3Q0SGY0OFF3Uzg2NXdXVkV5c0NTekpwZFYzNEpnZE5CVUN4OEkyZDhsUzZPeTRGc0hvWXBBVGt2Z2RRU0MwZEhoUkh1OXczc0hzOEYwWFhLbXlfaFJMMDh5eHdDVE8wdFg0VG1OaWtGMGNaakNkYzlPcnItSngzV1pLd00xU1BqZ2JzbGFFTC1teHB1QkllQzhxWFQxNjdyZTlrX0laeVNWbmpvWFFXeDlDVjNXSm5heDRFY2FHa2w1ODlqcW5hTEV3RDFwM3p5aW1seUNXOFJzRm5MYlFOSnJscTZPTUxEOE1OVzFOU0RaTXJndXlkR2d4RHJTQUlZcVZ6YTFLRHNBM3VWWUtqTWtWMjV2RjJZVG9IRHh5SE5NYWh5bTdhNFFNZVllMWstUmpJMDVzN2luOU1zblRrTEMxTGpSQ1kwQmg1LWNibU9tZFA0eXZFaU5tdWZTSHBrNnVzNUdYRHJURmhfaHMzVTRObzVEQXhYUXZGdW1LSFVnOGRtLWdDa3VnbG14YjdoaW0zNWhzb1pYWE9NMjhETEoxazRTbWNDb1JoaWRrTnhhMWtWdGo2ekdSb1BTanFPUTMwZTR4MW53M3B3eUFzWVBfWW4zU2JxU0lfUURSaUhudE9GT0xEWFBKMTlTTzVtbWlpRVlZeTMwaUFJejFjekxxZmgxdG1KSkpwQ09ZV3BKLUtYN0w4UTdVdmVrb3J2OGNrQl92cnM1NF8xUUZiSHJYTkQ2MXk5T2NVRnFQVWVDR3EyUVB6RG5wbFB0Y3RBdlE3WGxBUTdyQlVFNHlfdmJ5dmVwemNTTHdScmtlRzhRYS02aEFfMzFuTVVhRkRHaXVyeFo5Mmd3MjVIMDFhbjJkYk5WQjZPMWZFZFVnTDVHUmR2ZDJpTWdKSy1IMUUwZWJzUnhDXzNXYlZBSlBpejR5eVRUNG5zQTBCMzBwTkpXek5iTjhveGNUQ3RIMmFmWTRkaE1ybms2cGhJbWNnTEc4SlBCbnljNlpjd0F3Q3ZrVHdBY1J0RVhBbUt3S2R1dXVYWVJxOXpCd2dhS21OVzhGY05Pa1d4anV1WTdzV1VOYmNlQ1MyWThSZmVWYXhseGlmaVRva0ZnbWVrV1NNR0NsZmtlWk4xaTVic0NVcHRscjhwVW91RGJIb0xzbVVXbHpVRHpwZXFnWDVhcVo2Snp4V3BFR293RTViRkJPZmN6QzZYUFA2OF9yUlh2cFFfbi1xdmh1c2xjWTZ4Z3N4Z1hLR1lOVDJwaVdPOGJLRTF4c0V6NTJzdjFRcnJMeElTQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi5gdBVV95cUxNTl82NXcwaUdJZEpGMzZNNU16ZnBYM3Q0SGY0OFF3Uzg2NXdXVkV5c0NTekpwZFYzNEpnZE5CVUN4OEkyZDhsUzZPeTRGc0hvWXBBVGt2Z2RRU0MwZEhoUkh1OXczc0hzOEYwWFhLbXlfaFJMMDh5eHdDVE8wdFg0VG1OaWtGMGNaakNkYzlPcnItSngzV1pLd00xU1BqZ2JzbGFFTC1teHB1QkllQzhxWFQxNjdyZTlrX0laeVNWbmpvWFFXeDlDVjNXSm5heDRFY2FHa2w1ODlqcW5hTEV3RDFwM3p5aW1seUNXOFJzRm5MYlFOSnJscTZPTUxEOE1OVzFOU0RaTXJndXlkR2d4RHJTQUlZcVZ6YTFLRHNBM3VWWUtqTWtWMjV2RjJZVG9IRHh5SE5NYWh5bTdhNFFNZVllMWstUmpJMDVzN2luOU1zblRrTEMxTGpSQ1kwQmg1LWNibU9tZFA0eXZFaU5tdWZTSHBrNnVzNUdYRHJURmhfaHMzVTRObzVEQXhYUXZGdW1LSFVnOGRtLWdDa3VnbG14YjdoaW0zNWhzb1pYWE9NMjhETEoxazRTbWNDb1JoaWRrTnhhMWtWdGo2ekdSb1BTanFPUTMwZTR4MW53M3B3eUFzWVBfWW4zU2JxU0lfUURSaUhudE9GT0xEWFBKMTlTTzVtbWlpRVlZeTMwaUFJejFjekxxZmgxdG1KSkpwQ09ZV3BKLUtYN0w4UTdVdmVrb3J2OGNrQl92cnM1NF8xUUZiSHJYTkQ2MXk5T2NVRnFQVWVDR3EyUVB6RG5wbFB0Y3RBdlE3WGxBUTdyQlVFNHlfdmJ5dmVwemNTTHdScmtlRzhRYS02aEFfMzFuTVVhRkRHaXVyeFo5Mmd3MjVIMDFhbjJkYk5WQjZPMWZFZFVnTDVHUmR2ZDJpTWdKSy1IMUUwZWJzUnhDXzNXYlZBSlBpejR5eVRUNG5zQTBCMzBwTkpXek5iTjhveGNUQ3RIMmFmWTRkaE1ybms2cGhJbWNnTEc4SlBCbnljNlpjd0F3Q3ZrVHdBY1J0RVhBbUt3S2R1dXVYWVJxOXpCd2dhS21OVzhGY05Pa1d4anV1WTdzV1VOYmNlQ1MyWThSZmVWYXhseGlmaVRva0ZnbWVrV1NNR0NsZmtlWk4xaTVic0NVcHRscjhwVW91RGJIb0xzbVVXbHpVRHpwZXFnWDVhcVo2Snp4V3BFR293RTViRkJPZmN6QzZYUFA2OF9yUlh2cFFfbi1xdmh1c2xjWTZ4Z3N4Z1hLR1lOVDJwaVdPOGJLRTF4c0V6NTJzdjFRcnJMeElTQQ?oc=5)
 
 ---
 
