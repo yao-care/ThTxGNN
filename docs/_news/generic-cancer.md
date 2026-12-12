@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,86 @@ last_modified_at: 2026-12-11
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ส่งกำลังใจ! “อรอนงค์ ปัญญาวงศ์” เปิดภาพลุคไร้ผม หลังคีโมเข็ม 2 ยิ้มสู้มะเร็งรอบ 2 | THE ROOM 44 CHANNEL - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxV01PSEx4Qm5ibnVsZ3c3WlBIYVNfQmZsSkZwMzFocnE0Z3N0UE5HS1BTX0wyNnNzMkhzcm5xQ0FRM29GeEp2ZU5aR01WLWoxQWY2N2JR?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxV01PSEx4Qm5ibnVsZ3c3WlBIYVNfQmZsSkZwMzFocnE0Z3N0UE5HS1BTX0wyNnNzMkhzcm5xQ0FRM29GeEp2ZU5aR01WLWoxQWY2N2JR?oc=5)
+
+---
+
+### ["อร อรอนงค์" สู้โรคมะเร็ง! โกนผม หลังทำคีโม 4 เข็ม เผยจ้างงานได้ - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
+
+---
+
+### ["อรอนงค์ ปัญญาวงศ์" เผยภาพล่าสุด หลังสู้กับโรคมะเร็งอีกครั้ง - TNN Thailand](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uak9TS21WN1JpejU1ZXM4UDk4Vm91VlpOZXhiR1YzUGtLakV5QzJkZlQxUmtqSzA1LTA4VWt4UkxyVTRHSTNsOEx5REMyc3VXTlpQc3FzZ3ByODVVNWc?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uak9TS21WN1JpejU1ZXM4UDk4Vm91VlpOZXhiR1YzUGtLakV5QzJkZlQxUmtqSzA1LTA4VWt4UkxyVTRHSTNsOEx5REMyc3VXTlpQc3FzZ3ByODVVNWc?oc=5)
+
+---
+
+### [ลีเอน เชียว วอร์ด ให้บริการตรวจคัดกรองมะเร็งแก่สตรีที่อยู่ในสถานการณ์ยากลำบาก](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm13VVRjd0FhdWhJZ1ZaaVRtN3JKYVR4UFY3Z2lxSEJZVXJpandrQkVnbHBxM2lIcU1zUm03SVB0bUZTLUo2RXpWb05PdDNEcVNkRzdPZHVGTlRIQWJWYWpCZkxkazd1aFNrMVdjWTFrZERWSW5iZ2dBdnR2VmtlRW5ZR2hrYVNrT3M1NllPZW5aNnJCU1F5REMxbzB1Qnc?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm13VVRjd0FhdWhJZ1ZaaVRtN3JKYVR4UFY3Z2lxSEJZVXJpandrQkVnbHBxM2lIcU1zUm03SVB0bUZTLUo2RXpWb05PdDNEcVNkRzdPZHVGTlRIQWJWYWpCZkxkazd1aFNrMVdjWTFrZERWSW5iZ2dBdnR2VmtlRW5ZR2hrYVNrT3M1NllPZW5aNnJCU1F5REMxbzB1Qnc?oc=5)
+
+---
+
+### [ค้นพบแนวทางใหม่ในการรักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVJQkZ4b3F0TE5xWnZpMW1QYXJfeHRyR0ZNOUVTczZNT2NCS1RnUTRZR04yNlNNLTFWWVBBbkV0Q3BJVjRpSm5WLUoyQ3RHcGdTUWVwUE1sd05XNlVteTYwd3VzY29XdGJlZU1Mb214dDBaSWFORV9nb1A1QjNzUmlnaw?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHVJQkZ4b3F0TE5xWnZpMW1QYXJfeHRyR0ZNOUVTczZNT2NCS1RnUTRZR04yNlNNLTFWWVBBbkV0Q3BJVjRpSm5WLUoyQ3RHcGdTUWVwUE1sd05XNlVteTYwd3VzY29XdGJlZU1Mb214dDBaSWFORV9nb1A1QjNzUmlnaw?oc=5)
+
+---
+
+### [นักร้องสาวกลับมาสู้! จะผ่านมันไปได้อีกครั้ง เริ่มต้นให้คีโมรอบ 2 รักษามะเร็ง | The Bangkok Insight - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjNGFBdW9Tdng4UEYxUlZIOFhOX2RQYlRxRGtLVE0wbVJNTUd5V1hIcHhHb3BhNHlNMkN0Q19vek5QNVAxdnZiWXg1Z3VQVUEyRGhJSkRB?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjNGFBdW9Tdng4UEYxUlZIOFhOX2RQYlRxRGtLVE0wbVJNTUd5V1hIcHhHb3BhNHlNMkN0Q19vek5QNVAxdnZiWXg1Z3VQVUEyRGhJSkRB?oc=5)
+
+---
+
+### [นักดับเพลิงแปลงโฉมเป็นซานตา โรยตัวมอบของขวัญให้เด็กป่วยมะเร็งถึงโรงพยาบาลในกรีซ](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iNGhra0d2QV9GeHNLOThGZkM1MTI5alR5MHZRQklFTG5LMHVzYkhNOFI3TmpLR1F5LXZnUTJEY2hfdTM0OFFiLVduclZnQ3lnTFd0VDlYSGNJR00?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [www.thairath.co.th](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iNGhra0d2QV9GeHNLOThGZkM1MTI5alR5MHZRQklFTG5LMHVzYkhNOFI3TmpLR1F5LXZnUTJEY2hfdTM0OFFiLVduclZnQ3lnTFd0VDlYSGNJR00?oc=5)
+
+---
+
+### [พร้อมรับงานขอให้มีคนจ้าง! อรอนงค์ ปัญญาวงศ์ เผยภาพความสวยศีรษะ หลังคีโมสู้มะเร็งอีกครั้ง](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mX0c3Szh5N2FDdVdxNFRTQ0FFeEZiSnhCcjFvQmlIOVhzR28weTVMUzFjbHc3R0dCQlh5LUE4c1JMS3pkWktneXN1WkRVRDI4MVBSd2l4cU5Mc2gwZlNlN0F4OA?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mX0c3Szh5N2FDdVdxNFRTQ0FFeEZiSnhCcjFvQmlIOVhzR28weTVMUzFjbHc3R0dCQlh5LUE4c1JMS3pkWktneXN1WkRVRDI4MVBSd2l4cU5Mc2gwZlNlN0F4OA?oc=5)
+
+---
+
+### [ผู้จัดการทีมนอริชเผยกำลังสู้กับมะเร็งตับอ่อน](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTGp5QVo2R0t2MjNMRGFERDE2QlFaOTBtVXFJVF8waFNKbzBMWUhTbEVTYXMySm1Fb0pDQlRoa0tWLTZKTjk3RDFBUmt6Y2ZpeWYw?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTGp5QVo2R0t2MjNMRGFERDE2QlFaOTBtVXFJVF8waFNKbzBMWUhTbEVTYXMySm1Fb0pDQlRoa0tWLTZKTjk3RDFBUmt6Y2ZpeWYw?oc=5)
+
+---
+
+### [Caris เพิ่มการประเมินประโยชน์จากการรักษาในชุดตรวจ AI สำหรับมะเร็งเต้านม](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmVvdDZkeUJtLUdUbnJwb2QzTTFiTktHMFFvVkp2dUE3bmUtajVBN0l2cnZSaW1mR0VFNTF0Rkc5N0NCUzIxQ1hIeHE1Z2lBMlV2cWJQeUlRbElrZ1BUUU1aVXRpdWt2cERmcEU3ZmxiNF8ydUNVQTdqTjR0MWxXZ01LSUNVMFpxR3h3R1BZblpfdw?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmVvdDZkeUJtLUdUbnJwb2QzTTFiTktHMFFvVkp2dUE3bmUtajVBN0l2cnZSaW1mR0VFNTF0Rkc5N0NCUzIxQ1hIeHE1Z2lBMlV2cWJQeUlRbElrZ1BUUU1aVXRpdWt2cERmcEU3ZmxiNF8ydUNVQTdqTjR0MWxXZ01LSUNVMFpxR3h3R1BZblpfdw?oc=5)
+
+---
 
 ### [Allianz Ayudhya มอบเงินบริจาค 500,000 บาท แก่โรงพยาบาลเด็ก สนับสนุนการดูแลผู้ป่วยเด็กโรคมะเร็ง](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtd0k3UHFSU0ZwcXRfc25BRVFzdmd5RFN1NElKREF5SUcwYVp1OGNuU0FXdkNHZDRXbzJheW9OQ0lETlo4ZUw3U3dlZVBIcHhaZ1IwU0dR?oc=5)
 
@@ -77,14 +157,6 @@ last_modified_at: 2026-12-11
 2026-12-11
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTFBzY21mUk9RWFFIOGV3VlZMNkxXTjNfaTJMQUhSQW9fekYzMjlUbmxlb0lwV3hMcXE0WUJ1N0RRUXlld2VZSl9iNUtXODhWNEFvS25OZHBrRllSUmMtTDluSWNXRlZTTU5ZalhRUzlCVm1idw?oc=5)
-
----
-
-### [ผู้จัดการทีมนอริชเผยกำลังสู้กับมะเร็งตับอ่อน](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTGp5QVo2R0t2MjNMRGFERDE2QlFaOTBtVXFJVF8waFNKbzBMWUhTbEVTYXMySm1Fb0pDQlRoa0tWLTZKTjk3RDFBUmt6Y2ZpeWYw?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTGp5QVo2R0t2MjNMRGFERDE2QlFaOTBtVXFJVF8waFNKbzBMWUhTbEVTYXMySm1Fb0pDQlRoa0tWLTZKTjk3RDFBUmt6Y2ZpeWYw?oc=5)
 
 ---
 
@@ -391,78 +463,6 @@ last_modified_at: 2026-12-11
 2026-12-08
 
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi5gdBVV95cUxNTl82NXcwaUdJZEpGMzZNNU16ZnBYM3Q0SGY0OFF3Uzg2NXdXVkV5c0NTekpwZFYzNEpnZE5CVUN4OEkyZDhsUzZPeTRGc0hvWXBBVGt2Z2RRU0MwZEhoUkh1OXczc0hzOEYwWFhLbXlfaFJMMDh5eHdDVE8wdFg0VG1OaWtGMGNaakNkYzlPcnItSngzV1pLd00xU1BqZ2JzbGFFTC1teHB1QkllQzhxWFQxNjdyZTlrX0laeVNWbmpvWFFXeDlDVjNXSm5heDRFY2FHa2w1ODlqcW5hTEV3RDFwM3p5aW1seUNXOFJzRm5MYlFOSnJscTZPTUxEOE1OVzFOU0RaTXJndXlkR2d4RHJTQUlZcVZ6YTFLRHNBM3VWWUtqTWtWMjV2RjJZVG9IRHh5SE5NYWh5bTdhNFFNZVllMWstUmpJMDVzN2luOU1zblRrTEMxTGpSQ1kwQmg1LWNibU9tZFA0eXZFaU5tdWZTSHBrNnVzNUdYRHJURmhfaHMzVTRObzVEQXhYUXZGdW1LSFVnOGRtLWdDa3VnbG14YjdoaW0zNWhzb1pYWE9NMjhETEoxazRTbWNDb1JoaWRrTnhhMWtWdGo2ekdSb1BTanFPUTMwZTR4MW53M3B3eUFzWVBfWW4zU2JxU0lfUURSaUhudE9GT0xEWFBKMTlTTzVtbWlpRVlZeTMwaUFJejFjekxxZmgxdG1KSkpwQ09ZV3BKLUtYN0w4UTdVdmVrb3J2OGNrQl92cnM1NF8xUUZiSHJYTkQ2MXk5T2NVRnFQVWVDR3EyUVB6RG5wbFB0Y3RBdlE3WGxBUTdyQlVFNHlfdmJ5dmVwemNTTHdScmtlRzhRYS02aEFfMzFuTVVhRkRHaXVyeFo5Mmd3MjVIMDFhbjJkYk5WQjZPMWZFZFVnTDVHUmR2ZDJpTWdKSy1IMUUwZWJzUnhDXzNXYlZBSlBpejR5eVRUNG5zQTBCMzBwTkpXek5iTjhveGNUQ3RIMmFmWTRkaE1ybms2cGhJbWNnTEc4SlBCbnljNlpjd0F3Q3ZrVHdBY1J0RVhBbUt3S2R1dXVYWVJxOXpCd2dhS21OVzhGY05Pa1d4anV1WTdzV1VOYmNlQ1MyWThSZmVWYXhseGlmaVRva0ZnbWVrV1NNR0NsZmtlWk4xaTVic0NVcHRscjhwVW91RGJIb0xzbVVXbHpVRHpwZXFnWDVhcVo2Snp4V3BFR293RTViRkJPZmN6QzZYUFA2OF9yUlh2cFFfbi1xdmh1c2xjWTZ4Z3N4Z1hLR1lOVDJwaVdPOGJLRTF4c0V6NTJzdjFRcnJMeElTQQ?oc=5)
-
----
-
-### [หลังจากหยุดรับประทานยาต้านไวรัสตับอักเสบชนิดบีมานานกว่า 20 ปี และดื่มแอลกอฮอล์เป็นประจำ ชายคนนี้ก็พบว่าตนเองเป็นมะเร็งตับ](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUk9HLUlpY1JjbFdhU1ZSNlEtN0p6a1dXUkxHUkcxTmRoREVyeTZwWnZtUF9lRVFxUDQ0NGNDTVROWmlQbFl1Q2xtTHN1TEE4VEt2SV9yejlTLXRZd2JDVFAwdHlVRkozd2lCZTJIcElIYm9QM2NoelU5Skp1dTVNUE5lNzRCaUZVV0lVLWxvOU9OMmV4MTdqQnZXWWNFVzdkV0U3dkw0bG1QQ0RySWZEOW5ZQVg1Nlo2N2RjYWFYWlZHM3dUeXc?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUk9HLUlpY1JjbFdhU1ZSNlEtN0p6a1dXUkxHUkcxTmRoREVyeTZwWnZtUF9lRVFxUDQ0NGNDTVROWmlQbFl1Q2xtTHN1TEE4VEt2SV9yejlTLXRZd2JDVFAwdHlVRkozd2lCZTJIcElIYm9QM2NoelU5Skp1dTVNUE5lNzRCaUZVV0lVLWxvOU9OMmV4MTdqQnZXWWNFVzdkV0U3dkw0bG1QQ0RySWZEOW5ZQVg1Nlo2N2RjYWFYWlZHM3dUeXc?oc=5)
-
----
-
-### [ดานัง: การผ่าตัดเนื้องอกไขสันหลังในนักท่องเที่ยวชาวอเมริกันประสบความสำเร็จ](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWpYNDhndlB5NXpneTVFa1R0ckc5YTZjQU9EVlJFdGM2MjN4TEtxWG1HOHJ3aTY3bmNkSDhyaVZQYWRsZE1wWUdRWmJJNndWVmtqNllNbk5qaWNJMEJPNVQ5TDZvdWdUNzI1bUkwZWhJeUFWWlVlRXQ5N1dvSUszb0RDVHRGb1ZFZzI2ZzBB?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWpYNDhndlB5NXpneTVFa1R0ckc5YTZjQU9EVlJFdGM2MjN4TEtxWG1HOHJ3aTY3bmNkSDhyaVZQYWRsZE1wWUdRWmJJNndWVmtqNllNbk5qaWNJMEJPNVQ5TDZvdWdUNzI1bUkwZWhJeUFWWlVlRXQ5N1dvSUszb0RDVHRGb1ZFZzI2ZzBB?oc=5)
-
----
-
-### [ความร่วมมือระหว่างโรงพยาบาลเพื่อผ่าตัดเนื้องอกในตาที่อาจทำให้ใบหน้าของผู้ป่วยอายุ 18 ปีเสียโฉม](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFB2bEZHelFEaUFiRGFKcTc0dnNBc2lyd0lzS2VROXlicjE0MW9IV1RrRE51ZVRyYTZQNUR1X1JtNjZaSTJiQkJ5VlJOVlpBazUzbUc5TFNjQjcxTkhqbF8yRTNlTHpFdF96R015TGZoMkVyc0d5UUVNQ2JhVUpGLVRFcVp2OWtXWEFWNVEtNjk4MTltQ291U2o5VHdqSDd5ODZRUGRFVUxxUQ?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFB2bEZHelFEaUFiRGFKcTc0dnNBc2lyd0lzS2VROXlicjE0MW9IV1RrRE51ZVRyYTZQNUR1X1JtNjZaSTJiQkJ5VlJOVlpBazUzbUc5TFNjQjcxTkhqbF8yRTNlTHpFdF96R015TGZoMkVyc0d5UUVNQ2JhVUpGLVRFcVp2OWtXWEFWNVEtNjk4MTltQ291U2o5VHdqSDd5ODZRUGRFVUxxUQ?oc=5)
-
----
-
-### [ความร่วมมือระหว่างโรงพยาบาลส่งผลให้สามารถผ่าตัดเอาเนื้องอกหลอดเลือด (hemangioma) บริเวณใกล้เปลือกตาของหญิงสาวอายุ 18 ปีออกได้อย่างสมบูรณ์](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXZLRElEejJLb2hfRXFsZUZqNzV2ME9XMU5yQTJrYnNMSTFHVmFqeGxqYjBzU2dFa2lUSW9RMHd0Q20wTE9UQWNWWmdsOEJBdWZTeS1rWmMyZ2RaY2RGcmhDcndxUTFGQUVvQU1paklPekx2eWhIVFF4RkFMV0FfNmw5Y2tRTlR5NW1hT09HSFRoV0diU3VFc0FB?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXZLRElEejJLb2hfRXFsZUZqNzV2ME9XMU5yQTJrYnNMSTFHVmFqeGxqYjBzU2dFa2lUSW9RMHd0Q20wTE9UQWNWWmdsOEJBdWZTeS1rWmMyZ2RaY2RGcmhDcndxUTFGQUVvQU1paklPekx2eWhIVFF4RkFMV0FfNmw5Y2tRTlR5NW1hT09HSFRoV0diU3VFc0FB?oc=5)
-
----
-
-### [คลำไม่เจออย่าชะล่าใจ! รพ.มะเร็งกรุงเทพฯ ชวนหญิงวัย 35+ ตรวจมะเร็งเต้านม](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04RkxLRU83Snd0SWJVZm5rM0cyWEk0Mmg2c0NhSk0xbUlZS1ZWU3NkM1MwVHVMelhmUEViTWl3dTNMZVNQUGd4cUExUDRTZHpsUHlSSHN3?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [สยามรัฐ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04RkxLRU83Snd0SWJVZm5rM0cyWEk0Mmg2c0NhSk0xbUlZS1ZWU3NkM1MwVHVMelhmUEViTWl3dTNMZVNQUGd4cUExUDRTZHpsUHlSSHN3?oc=5)
-
----
-
-### [เช็กความเสี่ยงมะเร็งแค่ 5 วินาที ด้วยวิธีประกบเล็บนิ้วชี้ทั้งสองข้างเข้าหากัน - ศูนย์ต่อต้านข่าวปลอม ประเทศไทย](https://news.google.com/rss/articles/CBMikwJBVV95cUxQNzRtX2FvM1VPR1BObDltXzVHYVZlSk5tZVlVdi0tbllmRjJSSkxvNVNwaElNOTQxdzY4ZjRtUXVaanYwQXV3OWFsb2dVSHo0ZnFyQWh6eGh5Rk9ydUxoWTdKUjc4U3d6Z1RpY1k4bllrMm9mdjAxeV9NT1NfY3Y4dTBpY1MyYlM1MjRoWTNRY0lsVmxMbm9tblY0X3NwTE9UYnI1WUJGZjd4TFR6QlBieUNLSzB6b3JicWJQeEdDVHJjU1p3LVJMdVBZN0hncmxrMmZZN24ybWVDd2FOMzktaVdKWmhsdkwwLUpEb2EzbWwxNU01cUtXRC1SRUJRaWVual9HbjU3VUtsalo3WDNTa3NIOA?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [ศูนย์ต่อต้านข่าวปลอม ประเทศไทย](https://news.google.com/rss/articles/CBMikwJBVV95cUxQNzRtX2FvM1VPR1BObDltXzVHYVZlSk5tZVlVdi0tbllmRjJSSkxvNVNwaElNOTQxdzY4ZjRtUXVaanYwQXV3OWFsb2dVSHo0ZnFyQWh6eGh5Rk9ydUxoWTdKUjc4U3d6Z1RpY1k4bllrMm9mdjAxeV9NT1NfY3Y4dTBpY1MyYlM1MjRoWTNRY0lsVmxMbm9tblY0X3NwTE9UYnI1WUJGZjd4TFR6QlBieUNLSzB6b3JicWJQeEdDVHJjU1p3LVJMdVBZN0hncmxrMmZZN24ybWVDd2FOMzktaVdKWmhsdkwwLUpEb2EzbWwxNU01cUtXRC1SRUJRaWVual9HbjU3VUtsalo3WDNTa3NIOA?oc=5)
-
----
-
-### [เครื่องมือที่ใช้ในการวินิจฉัยและรักษาโรคมะเร็งเหล่านี้มีราคาเท่าไหร่?](https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2ZzNWEwU1hiSWZkRGNUYmtFOXF6dXFjaFB2NkZlV2RDZEx3b2lyYi1fSUh4R2o5TTRMWW5FNWtEbGZQZ1hiMnFuSTJtZWNmWFZCTXJidk5pYnJXanItRUQtci0tSlpwMFZsZDNxeXpiWnpLU1prT29jLWxhbFFzVGxtRDBaQW9QYk1GcnQyRnA?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2ZzNWEwU1hiSWZkRGNUYmtFOXF6dXFjaFB2NkZlV2RDZEx3b2lyYi1fSUh4R2o5TTRMWW5FNWtEbGZQZ1hiMnFuSTJtZWNmWFZCTXJidk5pYnJXanItRUQtci0tSlpwMFZsZDNxeXpiWnpLU1prT29jLWxhbFFzVGxtRDBaQW9QYk1GcnQyRnA?oc=5)
-
----
-
-### [WHO เตือนภัย! "สูบกัญชา" เสี่ยง "มะเร็งอัณฑะ" สูงขึ้น 1.8 เท่า! คนไม่สูบได้รับควันก็เสี่ยง](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcGdqM0NUTUZhV0dTNm9uQVBxSkx6QWpqYVZyaXU0ZVVRRTNpcFg1Mk9QVThXZThaTDB2dE1wT3d2dDNjR004bTRlSkZjUk1iZnpZLVhn?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMcGdqM0NUTUZhV0dTNm9uQVBxSkx6QWpqYVZyaXU0ZVVRRTNpcFg1Mk9QVThXZThaTDB2dE1wT3d2dDNjR004bTRlSkZjUk1iZnpZLVhn?oc=5)
-
----
-
-### [โรงพยาบาลใหญ่สองแห่งในนครโฮจิมินห์ทำการผ่าตัดเอาเนื้องอกออก โดยรักษาสายตาและรูปลักษณ์ของเด็กหญิงเอาไว้](https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTFKbEdBMnZEcjQwQmtFUlpkRXdpQW03eDIzS3ktTlB4elNFYzljNkZvMmRaWlViQ2xENmstb09kbjY1X0NoQXlWUUI1a19UMkh3RVZfMFVoRHJ6ZU83TmMwZXRzdWlqckdLcTh2UzZlbnhKZjVlWUpTOWFtWW9IUENRXzl5VTVjZUdHQmNQbXpzczVab1RqcGtOcGpsZGJmSkNYUjh3?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTFKbEdBMnZEcjQwQmtFUlpkRXdpQW03eDIzS3ktTlB4elNFYzljNkZvMmRaWlViQ2xENmstb09kbjY1X0NoQXlWUUI1a19UMkh3RVZfMFVoRHJ6ZU83TmMwZXRzdWlqckdLcTh2UzZlbnhKZjVlWUpTOWFtWW9IUENRXzl5VTVjZUdHQmNQbXpzczVab1RqcGtOcGpsZGJmSkNYUjh3?oc=5)
 
 ---
 
