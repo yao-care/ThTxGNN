@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ข่าวเกี่ยวกับ เนื้องอก
@@ -37,6 +37,14 @@ last_modified_at: 2026-12-12
 2026-12-12
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
+
+---
+
+### [ผู้อำนวยการโรงพยาบาลมะเร็งนครโฮจิมินห์ได้ระบุกลุ่มคน 6 กลุ่มที่จำเป็นต้องได้รับการตรวจคัดกรองมะเร็ง](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
 
 ---
 
@@ -449,14 +457,6 @@ last_modified_at: 2026-12-12
 2026-12-08
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlFjRUZDWTMxaGt1SS1SdXV4MjdFc0RBZF9kbXMtdjdSd3ZkSktJNHJ2RVJYQTFaZWdLdTBnUVlJQkJHNnU4WkJSY0F2bVFRRVVpbm03T25sSE5Lcko2OEZHU085ZTkxckUxZE9WczNzZ2pDd0xJdWRkWDRiYjhCdUlxYmhvS3ZrcDlsaE4tXzVQQzdfclo2OC1RV0pMVjlK?oc=5)
-
----
-
-### [ความร่วมมือเพื่อพัฒนาคุณภาพการรักษาโรคมะเร็งที่โรงพยาบาลมะเร็งนครโฮจิมินห์](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUYxOUhDWXVpb05JeDNfQXlIcnpqR2lYaFA5aVRWTkU5bHhMam91b1RFMGM5b2xGZmpqUXN4b25Rc2RZbXotb3VLVjJRWlVXT0ZFWkc0cWVMd1F0T0xaMGNudmg2T3RLQzhYamp1TktGb1RZWHRnbGJXOGZESy1rMjZrUW1EaW9QVk1WRTBYdW05c3JhX09nOFY1UWtpdHBvMUV0c3hWR3hxbk9hODJ6d2trQnQ1UQ?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUYxOUhDWXVpb05JeDNfQXlIcnpqR2lYaFA5aVRWTkU5bHhMam91b1RFMGM5b2xGZmpqUXN4b25Rc2RZbXotb3VLVjJRWlVXT0ZFWkc0cWVMd1F0T0xaMGNudmg2T3RLQzhYamp1TktGb1RZWHRnbGJXOGZESy1rMjZrUW1EaW9QVk1WRTBYdW05c3JhX09nOFY1UWtpdHBvMUV0c3hWR3hxbk9hODJ6d2trQnQ1UQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
 
 ### [เตือนภัยสาวๆ! โจรโรคจิตบุกฉกชุดชั้นในถึงหน้าห้อง-สุดเนียนเดินสวนเจ้าของห้องทัก ‘ลืมกุญแจ’](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
 
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-12
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
+
+---
+
+### [‘เสก โลโซ’ เปิดใจสู้ซึมเศร้า-ไบโพลาร์นาน 20 ปี ชี้ ‘ก้อง ห้วยไร่’ เผชิญภาวะร็อกสตาร์ซินโดรม](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
 
 ---
 

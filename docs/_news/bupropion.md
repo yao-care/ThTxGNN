@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [ปู ไปรยา เปิดใจป่วยซึมเศร้า-วิตกกังวล เผย OCD และ PMDD กระทบชีวิตหนัก - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dak91RGJMdVFYQzctRWpaQWFUd0o5Y1U2cU0wTkV1YU90ZXBOV0JTb3c2VXZuRXlHQnBQckJjanhyWldBZTVRcFBoZ1dtMjRCaFlRUw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dak91RGJMdVFYQzctRWpaQWFUd0o5Y1U2cU0wTkV1YU90ZXBOV0JTb3c2VXZuRXlHQnBQckJjanhyWldBZTVRcFBoZ1dtMjRCaFlRUw?oc=5)
+
+---
 
 ### ["ปู ไปรยา" เปิดใจมรสุมชีวิต เจอเหตุสูญเสีย ซึมเศร้ากำเริบหนัก](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weFplVlB2bWhGR3VPakY2UlQ5bGE2dlVveWFBSTJJb29pUkVleHNUR0twNXJCNUp0NHdhck1DUE94YUNURW1KWTMxUDYySDROMUJicjdjNHBrcDll?oc=5)
 
@@ -54,6 +64,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [เสก โลโซ แชร์ประสบการณ์ตรง ป่วยซึมเศร้า 20 ปี ส่งกำลังใจให้ ก้อง ห้วยไร่ | The Bangkok Insight - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95S2VlczR2VnJqYmJaOUltLVgyTzlYY3RFV3Z5MFVWanhoQ2NEY2xRa0hJMmdHT2hZUmVBTVI1el9BZzFqSlpMZjEwUy1vY3FLU05nUXVn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE95S2VlczR2VnJqYmJaOUltLVgyTzlYY3RFV3Z5MFVWanhoQ2NEY2xRa0hJMmdHT2hZUmVBTVI1el9BZzFqSlpMZjEwUy1vY3FLU05nUXVn?oc=5)
+
+---
+
 ### [เสก โลโซ แชร์ประสบการณ์ตรง ป่วยซึมเศร้า 20 ปี ส่งกำลังใจให้ ก้อง ห้วยไร่ - The Bangkok Insight](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uMkFsdVRERFU5MzZDUmNpdnNWNmVCLUcwWHYxSW1pVUpEMldqdTh5N1JOQm5wZFNydnVlV004WlMwSTFQaGQzVjJoNlJjMGRycTBnREtOcVFrSU1TZWg3NG1fejVwMVdLemJBd1RLNVpDbFhwRVNUeGt3QQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">ซึมเศร้า</span>
@@ -61,6 +81,36 @@ last_modified_at: 2026-12-09
 <span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [The Bangkok Insight](https://news.google.com/rss/articles/CBMie0FVX3lxTE1uMkFsdVRERFU5MzZDUmNpdnNWNmVCLUcwWHYxSW1pVUpEMldqdTh5N1JOQm5wZFNydnVlV004WlMwSTFQaGQzVjJoNlJjMGRycTBnREtOcVFrSU1TZWg3NG1fejVwMVdLemJBd1RLNVpDbFhwRVNUeGt3QQ?oc=5)
+
+---
+
+### [เสก โลโซ เปิดใจสู้โรคซึมเศร้า 20 ปี เผยจุดเปลี่ยนชีวิต ย้ำพลังบวกช่วยฮีลใจ พร้อมส่งกำลังใจผู้ป่วยทุกคน | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fM210VUY4NEpkazhtbGxGZ2trTVQycnZqdkJlcHJBOGItYThuOGhPMkotVEE3YTMwWldVUTkxZklEdUx5azBfa0xzVmJiOUF6RHVlTUFB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">โรคซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fM210VUY4NEpkazhtbGxGZ2trTVQycnZqdkJlcHJBOGItYThuOGhPMkotVEE3YTMwWldVUTkxZklEdUx5azBfa0xzVmJiOUF6RHVlTUFB?oc=5)
+
+---
+
+### [‘เสก โลโซ’ เปิดใจสู้ซึมเศร้า-ไบโพลาร์นาน 20 ปี ชี้ ‘ก้อง ห้วยไร่’ เผชิญภาวะร็อกสตาร์ซินโดรม](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
+
+---
+
+### [‘เสก โลโซ’ แชร์ประสบการณ์สู้ซึมเศร้า 20 ปี เผยเลิกกินยาแล้ว พร้อมโพสต์รูปคู่ให้กำลังใจ ‘ก้อง ห้วยไร่’ สุดฮา](https://news.google.com/rss/articles/CBMiV0FVX3lxTFByejFzNG1NOUEtdjlXR0Q0M081eDNINE1pRDhISFJPUzZDQXFHdlZpN0RBYnBOZGlrS2tiZEtRdVVDampMRUlNdDAxXzR3ajd0SS1obnVSOA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiV0FVX3lxTFByejFzNG1NOUEtdjlXR0Q0M081eDNINE1pRDhISFJPUzZDQXFHdlZpN0RBYnBOZGlrS2tiZEtRdVVDampMRUlNdDAxXzR3ajd0SS1obnVSOA?oc=5)
 
 ---
 

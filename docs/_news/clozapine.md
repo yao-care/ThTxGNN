@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [‘เสก โลโซ’ เปิดใจสู้ซึมเศร้า-ไบโพลาร์นาน 20 ปี ชี้ ‘ก้อง ห้วยไร่’ เผชิญภาวะร็อกสตาร์ซินโดรม](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้ที่คาดการณ์ “bipolar disorder” (L5)</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
+
+---
 
 ### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42RnpwNzMwR1lYS0VwWHNudWxsOTJRQjRrY2ItQXJsV2MtV0ludFY2QkI1VDh6aGpFNTdkeGZPU1pTOW5qS2tMb1pxWHdobXUxaHE2QVBJSGk1dw?oc=5)
 
