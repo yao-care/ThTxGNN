@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 157
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Vancomycin: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคผิวหนังแข็งแบบแพร่กระจาย (Diffuse Scleroderma) (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: โรคติดเชื้อแบคทีเรียดื้อยา"
 monitor_inn: "Vancomycin"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "congenital analbuminemia", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "typhoid fever", "blood group incompatibility", "streptococcal pneumonia", "premalignant hematological system disease"]
@@ -99,7 +99,7 @@ Vancomycin เป็นยาปฏิชีวนะที่เดิมใช
 | 1A 1112/40 | VANCIN-S (500 MG INJECTION) | STERILE POWDER | ยกเลิก(3 เมษายน 2549) |
 | 1A 1113/40 | VANCIN-S (1 G. INJECTION) | STERILE POWDER | ยกเลิก(4 มิถุนายน 2545) |
 | 1A 43/61 (E) | VANGACIN 500 | STERILE POWDER | ยกเลิก |
-| 1A 500/48 | VANCOCID | STERILE POWDER | รอตรวจสอบสถานะ |
+| 1A 500/48 | VANCOCID | STERILE POWDER | ยกเลิก |
 | 1C 111/54 | STERILE VANCOMYCIN HYDROCHLORIDE, USP | STERILE POWDER | ยกเลิก(7 เมษายน 2558) |
 | 1C 112/54 | STERILE VANCOMYCIN HYDROCHLORIDE, USP | STERILE POWDER | ยกเลิก(2 สิงหาคม 2554) |
 | 1C 123/57 | TANCOFETO (IV 500 MG) | STERILE POWDER | ยกเลิก(31 มกราคม 2560) |

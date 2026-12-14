@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Clarithromycin: ข้อบ่งใช้ใหม่ที่คาดการณ์ กลุ่มอาการเลือดข้นจากอิมมูโนโกลบูลินหลายโคลน (polyclonal hyperviscosity syndrome) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 40 รายการ (ยังมีผล 13)"
 ---
 
@@ -107,7 +107,7 @@ Clarithromycin เป็นยาปฏิชีวนะกลุ่มมา�
 | 1A 23/50 (NG) | MACRODIN-250 | FILM - COATED TABLET | ยกเลิก |
 | 1A 24/50 (NG) | MACRODIN | FILM - COATED TABLET | ยกเลิก(17 เมษายน 2562) |
 | 1A 26/56 (NG) | CLARICIN-P 500 | FILM - COATED TABLET | ยกเลิก |
-| 1A 54/62 (NG) | CLARITH I.V. | POWDER FOR SOLUTION FOR INJECTION | รอตรวจสอบสถานะ |
+| 1A 54/62 (NG) | CLARITH I.V. | POWDER FOR SOLUTION FOR INJECTION | ยกเลิก |
 | 1A 81/60 (NG) | KLAMAX 500 | FILM - COATED TABLET | ยกเลิก(8 กุมภาพันธ์ 2561) |
 | 1A 9/59 (NG) | CLARITH I.V. | STERILE POWDER | ยกเลิก(11 พฤศจิกายน 2562) |
 | 1C 1/36 (N) | KLACID | FILM - COATED TABLET | ยกเลิก |

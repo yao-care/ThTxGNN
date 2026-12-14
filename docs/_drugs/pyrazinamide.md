@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 134
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Pyrazinamide: ข้อบ่งใช้ใหม่ที่คาดการณ์ หูชั้นกลางอักเสบติดเชื้อ (Infectious Otitis Media) (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: วัณโรค"
 monitor_inn: "Pyrazinamide"
 predicted_indications: ["infectious otitis media", "middle ear disease", "otosalpingitis", "chronic otitis media", "suppurative otitis media", "non-suppurative otitis media", "middle ear cholesterol granuloma", "allergic otitis media", "Lyme disease", "infectious otitis interna"]
@@ -118,7 +118,7 @@ Pyrazinamide เป็นยาต้านวัณโรคที่ใช้�
 | 2A 110/64 | RIPE-900 | FILM-COATED TABLET | ยกเลิก |
 | 2A 113/32 | RIFAMPYZID | SUGAR COATED TABLET | ยกเลิก(14 มิถุนายน 2564) |
 | 2A 17/49 (E) | TPUTE-RIPE | FILM - COATED TABLET | ยกเลิก(9 เมษายน 2556) |
-| 2A 19/65 (E) | RIP-PED | FILM-COATED TABLET | รอตรวจสอบสถานะ |
+| 2A 19/65 (E) | RIP-PED | FILM-COATED TABLET | ยกเลิก |
 | 2A 194/34 | RIFATER | - | ยกเลิก |
 | 2A 379/29 | RIFATER | SUGAR COATED TABLET | ยกเลิก(28 กุมภาพันธ์ 2537) |
 | 2A 42/64 | RIFAMPYZID | COATED TABLET | ยกเลิก |

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Isotretinoin"
 predicted_indications: ["malignant hypertensive renal disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Isotretinoin: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคไตจากความดันโลหิตสูงรุนแรง (malignant hypertensive renal disease) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 83 รายการ (ยังมีผล 21)"
 ---
 
@@ -111,7 +111,7 @@ Isotretinoin เป็นยากลุ่มเรตินอยด์ชน�
 | 1C 29/64 | SOTRET 20 | CAPSULE, SOFT | คงอยู่ |
 | 1A 154/51 | ACNETREX 10 | CAPSULE SOFT | ยกเลิก(21 ตุลาคม 2562) |
 | 1A 164/56 | VIFLORA | CAPSULE SOFT | ยกเลิก(27 ธันวาคม 2562) |
-| 1A 20/65 (E) | ACNETREX 10 | CAPSULE, SOFT | รอตรวจสอบสถานะ |
+| 1A 20/65 (E) | ACNETREX 10 | CAPSULE, SOFT | ยกเลิก |
 | 1A 205/57 | AMTISIL 10 | CAPSULE SOFT | ยกเลิก(16 กันยายน 2557) |
 | 1A 206/57 | AMTISIL 20 | CAPSULE SOFT | ยกเลิก(16 กันยายน 2557) |
 | 1A 246/57 | ROACTA 10 | CAPSULE SOFT | ยกเลิก(26 กันยายน 2562) |

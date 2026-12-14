@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 6
 monitor_inn: "Pravastatin"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "hypoalphalipoproteinemia", "cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Pravastatin: ข้อบ่งใช้ใหม่ที่คาดการณ์ การติดเชื้อเอชไอวี (HIV infectious disease) (ระดับหลักฐาน L4) ทะเบียนตำรับยาในระบบของ อย.: 27 รายการ (ยังมีผล 6)"
 ---
 
@@ -102,7 +102,7 @@ Pravastatin ถูกเผาผลาญผ่านเอนไซม์ CYP3
 | 1C 116/56 (N) | MEVALOTIN PROTECT 40 MG | COMPRESSED TABLET | คงอยู่ |
 | 1C 50/62 (NG) | PRAVASTATIN SANDOZ (20 MG) | TABLET | คงอยู่ |
 | 1C 51/62 (NG) | PRAVASTATIN SANDOZ (40 MG) | TABLET | คงอยู่ |
-| 1A 53/66 (NG) | VOGDIA 20 | TABLET | รอตรวจสอบสถานะ |
+| 1A 53/66 (NG) | VOGDIA 20 | TABLET | ยกเลิก |
 | 1B 1/36 (N) | MEVALOTIN (TABLETS) | COMPRESSED TABLET | ยกเลิก(23 มิถุนายน 2547) |
 | 1B 1/36 (NC) | MEVALOTIN (TABLETS) | COMPRESSED TABLET | ยกเลิก(27 มกราคม 2541) |
 | 1B 1/40 (N) | MEVALOTIN TABLETS 10 | COMPRESSED TABLET | ยกเลิก(29 กุมภาพันธ์ 2551) |

@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 25
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Baclofen: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคสมาธิสั้น (Attention Deficit-Hyperactivity Disorder) (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: กล้ามเนื้อหดเกร็ง"
 monitor_inn: "Baclofen"
 predicted_indications: ["attention deficit-hyperactivity disorder", "nicotine dependence"]
@@ -96,7 +96,7 @@ Baclofen เดิมใช้รักษาอาการกล้ามเ�
 | 1A 759/43 | BACLOSAL | TABLET | คงอยู่ |
 | 1C 291/42 | LIORESAL 10 | TABLET | คงอยู่ |
 | 1A 150/32 | MYOFEN TABLETS | COMPRESSED TABLET | ยกเลิก(17 เมษายน 2562) |
-| 1A 16/64 | CENTRAFEN | TABLET | รอตรวจสอบสถานะ |
+| 1A 16/64 | CENTRAFEN | TABLET | ยกเลิก |
 | 1A 392/46 | BAFEN | COMPRESSED TABLET | ยกเลิก(11 ตุลาคม 2548) |
 | 1A 704/32 | SPIFBN | COMPRESSED TABLET | ยกเลิก(1 มกราคม 2522) |
 | 1B 6/43 | LIORESAL 10 | COMPRESSED TABLET | ยกเลิก(29 กุมภาพันธ์ 2551) |

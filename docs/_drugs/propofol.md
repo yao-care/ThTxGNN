@@ -5,7 +5,7 @@ parent: หลักฐานระดับสูง (L1-L2)
 nav_order: 131
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Propofol: ข้อบ่งใช้ใหม่ที่คาดการณ์ ไมเกรน (Migraine Disorder) (ระดับหลักฐาน L2) ข้อบ่งใช้เดิม: ยาสลบ"
 monitor_inn: "Propofol"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Prinzmetal angina", "nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
@@ -117,7 +117,7 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 | 1C 106/57 | FRESOFOL 1% MCT/LCT | STERILE EMULSION | ยกเลิก(8 พฤษภาคม 2561) |
 | 1C 108/35 | DIPRIVAN | EMULSION | ยกเลิก(24 มีนาคม 2543) |
 | 1C 11/50 | PROPOFOL INJECTION | STERILE EMULSION | ยกเลิก(7 พฤษภาคม 2561) |
-| 1C 11/62 | PROFOL 1% | EMULSION FOR INJECTION | รอตรวจสอบสถานะ |
+| 1C 11/62 | PROFOL 1% | EMULSION FOR INJECTION | ยกเลิก |
 | 1C 13/48 | PROFOL 1% | STERILE EMULSION | ยกเลิก(24 พฤศจิกายน 2549) |
 | 1C 14/50 | PROFOL 1% | STERILE EMULSION | ยกเลิก(1 ธันวาคม 2559) |
 | 1C 141/46 | ANEPOL | STERILE EMULSION | ยกเลิก |

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Isosorbide dinitrate"
 predicted_indications: ["alopecia", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "pulmonary hypertension", "diffuse alopecia areata", "vascular disease", "hypertrichosis (disease)", "kyphoscoliotic heart disease", "visceral calciphylaxis", "venous thoracic outlet syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Isosorbide Dinitrate: ข้อบ่งใช้ใหม่ที่คาดการณ์ ภาวะผมร่วง (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: โรคหัวใจขาดเลือด"
 ---
 
@@ -105,7 +105,7 @@ Isosorbide dinitrate เป็นยาในกลุ่มไนเตรต �
 | 1A 2025/29 | ISORBIDE | COMPRESSED TABLET | ยกเลิก(17 เมษายน 2562) |
 | 1A 209/52 | ISOBIDE-STAR | COMPRESSED TABLET | ยกเลิก(9 เมษายน 2556) |
 | 1A 224/60 | ISOBIDE - STAR | TABLET | ยกเลิก(10 มกราคม 2565) |
-| 1A 23/65 | ISOBIDE - STAR | TABLET | รอตรวจสอบสถานะ |
+| 1A 23/65 | ISOBIDE - STAR | TABLET | ยกเลิก |
 | 1A 270/61 | NITRODIL 10 MG TABLET | TABLET | ยกเลิก(8 มีนาคม 2565) |
 | 1A 293/34 | ISOKET 5 | COMPRESSED TABLET | ยกเลิก(24 มีนาคม 2543) |
 | 1A 294/65 | SORKART | TABLET | ยกเลิก |

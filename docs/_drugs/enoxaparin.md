@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 63
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Enoxaparin: ข้อบ่งใช้ใหม่ที่คาดการณ์ ภาวะเลือดแข็งตัวง่ายจากการขาดโปรตีน C ชนิดถ่ายทอดแบบด้อย (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: ป้องกันลิ่มเลือด"
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
@@ -89,10 +89,10 @@ Enoxaparin เป็นยาฉีดกลุ่มเฮปารินโม
 | 1C 13/66 (NB) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS 60mg/0.6mL | SOLUTION FOR INJECTION | คงอยู่ |
 | 1C 14/66 (NB) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS 80mg/0.8mL | SOLUTION FOR INJECTION | คงอยู่ |
 | 1A 25/61 (E) | ENOXAPARIN SBS 100 MG/ML | SOLUTION FOR INJECTION | ยกเลิก |
-| 1C 10/49 (NG) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS40 MG/0.4 ML | STERILE SOLUTION | รอตรวจสอบสถานะ |
+| 1C 10/49 (NG) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS40 MG/0.4 ML | STERILE SOLUTION | ยกเลิก |
 | 1C 100/49 (N) | CLEXANE FORTE(SYRINGES) | STERILE SOLUTION | ยกเลิก(11 สิงหาคม 2559) |
 | 1C 105/46 (N) | CLEXANE 150 MG/ML | STERILE SOLUTION | ยกเลิก(26 พฤษภาคม 2549) |
-| 1C 11/49 (NG) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS 60 MG/0.6 ML | STERILE SOLUTION | รอตรวจสอบสถานะ |
+| 1C 11/49 (NG) | ENOXAPARIN SODIUM INJECTION CUTENOX INJEKTA PFS 60 MG/0.6 ML | STERILE SOLUTION | ยกเลิก |
 | 1C 2/53 (BF) | KALPARIN | STERILE SOLUTION | ยกเลิก(5 เมษายน 2554) |
 | 1C 2/54 (BF) | KALBENOX | STERILE SOLUTION | ยกเลิก(7 เมษายน 2558) |
 | 1C 32/43 (N) | CLEXANE | STERILE SOLUTION | ยกเลิก(13 กันยายน 2565) |

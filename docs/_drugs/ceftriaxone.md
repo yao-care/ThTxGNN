@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Ceftriaxone"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "blood group incompatibility", "chronic otitis media"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Ceftriaxone: ข้อบ่งใช้ใหม่ที่คาดการณ์ กลุ่มอาการเลือดข้นจากอิมมูโนโกลบูลินหลายโคลน (polyclonal hyperviscosity syndrome) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 155 รายการ (ยังมีผล 36)"
 ---
 
@@ -115,7 +115,7 @@ Ceftriaxone เป็นยาปฏิชีวนะกลุ่มเซฟ�
 
 <!-- licenses:end -->
 
-ยานี้มีใบอนุญาตทั้งหมด 155 ฉบับ ยังมีผลใช้ได้ 36 ฉบับ และถูกยกเลิกแล้ว 118 ฉบับ จึงอยู่ในสถานะวางจำหน่าย
+ยานี้มีใบอนุญาตทั้งหมด 155 ฉบับ ยังมีผลใช้ได้ 36 ฉบับ และถูกยกเลิกแล้ว 119 ฉบับ จึงอยู่ในสถานะวางจำหน่าย
 
 <!-- review:begin th-fab-20261112-ceftriaxone-1 -->
 

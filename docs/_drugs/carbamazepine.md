@@ -5,7 +5,7 @@ parent: หลักฐานระดับกลาง (L3-L4)
 nav_order: 35
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Carbamazepine: ข้อบ่งใช้ใหม่ที่คาดการณ์ เนื้องอกเส้นประสาทไทรเจมินัล (Trigeminal Nerve Neoplasm) (ระดับหลักฐาน L4) ข้อบ่งใช้เดิม: โรคลมชัก, ปวดประสาท"
 monitor_inn: "Carbamazepine"
 predicted_indications: ["trigeminal nerve neoplasm", "beta-ketothiolase deficiency", "Rett syndrome, congenital variant"]
@@ -108,9 +108,9 @@ Carbamazepine เดิมใช้รักษาโรคลมชักแล
 | 1A 194/31 | TRANZETOL | COMPRESSED TABLET | ยกเลิก(5 เมษายน 2545) |
 | 1A 197/50 | REXEPINE | COMPRESSED TABLET | ยกเลิก(5 พฤษภาคม 2557) |
 | 1A 197/63 | NORLEP 200 | TABLET | ยกเลิก |
-| 1A 1985/30 | CARBAPIN | COMPRESSED TABLET | รอตรวจสอบสถานะ |
+| 1A 1985/30 | CARBAPIN | COMPRESSED TABLET | ยกเลิก |
 | 1A 2334/29 | CARPINE | COMPRESSED TABLET | ยกเลิก(5 กันยายน 2561) |
-| 1A 363/49 | PANTOL TABLET | COMPRESSED TABLET | รอตรวจสอบสถานะ |
+| 1A 363/49 | PANTOL TABLET | COMPRESSED TABLET | ยกเลิก |
 | 1A 401/36 | CONVALIN | COMPRESSED TABLET | ยกเลิก(17 เมษายน 2562) |
 | 1A 413/41 | C B Z TABLETS | COMPRESSED TABLET | ยกเลิก(22 ตุลาคม 2563) |
 | 1A 438/56 | CABAMED | COMPRESSED TABLET | ยกเลิก(15 พฤษภาคม 2562) |

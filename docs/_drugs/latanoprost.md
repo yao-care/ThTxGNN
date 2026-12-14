@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Latanoprost"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "venous thoracic outlet syndrome", "arterial thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-14
 description: "Latanoprost: ข้อบ่งใช้ใหม่ที่คาดการณ์ ภาวะแคลซิฟิลาซิสของอวัยวะภายใน (visceral calciphylaxis) (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: ต้อหิน, ความดันในตาสูง"
 ---
 
@@ -90,7 +90,7 @@ Latanoprost เป็นยาหยอดตาที่ในใบอนุ�
 | 2C 1/64 (NG) | XALANOL EYE DROPS | EYE DROPS, SOLUTION | คงอยู่ |
 | 2C 1/66 (NC) | ROCKLATAN | EYE DROPS, SOLUTION | คงอยู่ |
 | 2C 15098/63 (NG) | LATAMOLOL | EYE DROPS, SOLUTION | คงอยู่ |
-| 1C 15077/66 (NG) | LATOPROST | EYE DROPS, SOLUTION | รอตรวจสอบสถานะ |
+| 1C 15077/66 (NG) | LATOPROST | EYE DROPS, SOLUTION | ยกเลิก |
 | 1C 161/42 (N) | XALATAN | LIQUID OPHTHALMIC | ยกเลิก(2 มกราคม 2563) |
 | 1C 161/42 (NC) | XALATAN | LIQUID OPHTHALMIC | ยกเลิก(13 ตุลาคม 2543) |
 | 1C 35/55 (NG) | LATANOPROST STADA 0.005% EYE DROPS | LIQUID OPHTHALMIC | ยกเลิก |
