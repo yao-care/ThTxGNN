@@ -47,6 +47,26 @@ last_modified_at: 2026-12-14
 
 ---
 
+### [ทั้งคู่เป็นมะเร็งลำไส้ใหญ่](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmOUxfaWdOWTBLcEtETU1NUXNXcXdlTzgzVU9UbGIwNTdYSnU1OEFnUmxxc3l3aS0yeVVNTzY3cy1mUzZpdzRlVHl0RXpzdU1TVC1zOUFvaEdQV1hHekM0eDlRd0tUU3dpS0lobS1WNUdIYW9F?oc=5)
+
+2026-12-13 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmOUxfaWdOWTBLcEtETU1NUXNXcXdlTzgzVU9UbGIwNTdYSnU1OEFnUmxxc3l3aS0yeVVNTzY3cy1mUzZpdzRlVHl0RXpzdU1TVC1zOUFvaEdQV1hHekM0eDlRd0tUU3dpS0lobS1WNUdIYW9F?oc=5)
+
+---
+
+### [การรักษามดลูกโดยไม่ตัดทิ้งในหญิงอายุ 43 ปีที่มีเนื้องอกมดลูกขนาดใหญ่](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lxVnhYc21Ba0JzM3RobHNwdFZXUDNKeHVWRnZNUkFqMnhDX19VaEdVSlA4aFA0SEVtSkNneDhYeTNBSGllRHdYMmJ4MlB0T3paYUpmSWNrMjhNWGR4TXpfZTNWWVg5OEpjVzFEQ0JSS2U1ZFFZNTBKajg3TzdzYzRoc1FvZlFHeXhLTXlvWWtGUjhqOVdiZVFVdTA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lxVnhYc21Ba0JzM3RobHNwdFZXUDNKeHVWRnZNUkFqMnhDX19VaEdVSlA4aFA0SEVtSkNneDhYeTNBSGllRHdYMmJ4MlB0T3paYUpmSWNrMjhNWGR4TXpfZTNWWVg5OEpjVzFEQ0JSS2U1ZFFZNTBKajg3TzdzYzRoc1FvZlFHeXhLTXlvWWtGUjhqOVdiZVFVdTA?oc=5)
+
+---
+
 ### [ชายคนหนึ่งตรวจพบเนื้องอกในกระเพาะปัสสาวะหลังจากปัสสาวะเป็นเลือดโดยไม่มีอาการปวด](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">เนื้องอก</span>
@@ -542,26 +562,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBVbnpGek1FRHNrUUdsdE1iMFBzaVRsLUtPb0xTSXQ5ODBaQlJJMk91RjF6dWwyTWpDczNCd3FJWG5tbzFENkZrM1J6bmJCQ1JTbXJuZGtJVm03U3VOQ25jZmlZd3Z6bS1PdjFpRzNwT3Z3dTY0YmN3Yk9BcV80Nk0?oc=5)
-
----
-
-### [โรงพยาบาลสองแห่งร่วมมือกันผ่าตัดเนื้องอกบริเวณเปลือกตาของหญิงสาวอายุ 18 ปี](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTNtZU1RX2ltb0FBTTUycnl0SEtGd1c0UERqUVJPY015clBzOVNvS3BlbU5kSm51bERmTGszM0xETXktOW1PSWczZFVvNUllbV9Pazk4R3pqYmxSa2x2ZFJtMktST0VfN3RUVURnRUstNTU3aFoyWGRTYkhydVh6UzJzNzJpaVdFOHM1VGhLRzhIZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTNtZU1RX2ltb0FBTTUycnl0SEtGd1c0UERqUVJPY015clBzOVNvS3BlbU5kSm51bERmTGszM0xETXktOW1PSWczZFVvNUllbV9Pazk4R3pqYmxSa2x2ZFJtMktST0VfN3RUVURnRUstNTU3aFoyWGRTYkhydVh6UzJzNzJpaVdFOHM1VGhLRzhIZw?oc=5)
-
----
-
-### [ความร่วมมือระหว่างโรงพยาบาลในการรักษาเนื้องอกบริเวณใกล้เปลือกตาในผู้ป่วยโรคตับแข็ง](https://news.google.com/rss/articles/CBMimgFBVV95cUxOal80UE1MTmxieXFUTlJmSm5iczJ2UWJxU1NJT3BRWFo3a1NZejBCa2pmMGIzS0Z3UERlNXF1S2ZGTDZDT2pQRVJSSjVrZmtjWFZqX2Ewang3Y0lGUGRRbUFrREJZbHhEVng0VkV3aEpmdHgwQWk5R2JIT1pEZ0ZwR2JydkR0X2lpNHo1aG44UE9iRmJSaWlnRDVn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOal80UE1MTmxieXFUTlJmSm5iczJ2UWJxU1NJT3BRWFo3a1NZejBCa2pmMGIzS0Z3UERlNXF1S2ZGTDZDT2pQRVJSSjVrZmtjWFZqX2Ewang3Y0lGUGRRbUFrREJZbHhEVng0VkV3aEpmdHgwQWk5R2JIT1pEZ0ZwR2JydkR0X2lpNHo1aG44UE9iRmJSaWlnRDVn?oc=5)
 
 ---
 

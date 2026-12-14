@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
+title: "ข่าวเกี่ยวกับ เกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
-# ข่าวเกี่ยวกับ โรคเกาต์ (gout)
+# ข่าวเกี่ยวกับ เกาต์ (gout)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เกาต์ (gout) บ้าง">
+ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [อดีตสเกาต์ Tottenham ชี้ James Maddison ระดับเดียวกับ Matt Le Tissier](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+---
 
 ### [มือและเท้าผิดรูปหลังจากรับประทานยารักษาโรคเกาต์แผนโบราณที่ซื้อทางออนไลน์เป็นเวลา 10 ปี](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDRyYkpPbGpBSUpKdEJSNjd1NkRmQVlFX3JGcEpsb3VEZmhiN1llcnJEdUlrbEF4ZWR4UVM0SUdiNUR1djJWUHVMWGpUU3V4RzFwaEJsUDU4eGJhOTdSVXhpRG9vLTc0NTFWOVlfQUxET2lDUHFWVE1iVmRrbFAwcVhSRF9CLVZjNE42b3p3UkFIUmdDbTBodDBGeUY?oc=5)
 

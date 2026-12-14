@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Morphine ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/morphine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Morphine บ้าง">
-ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [MODENA เผย ผลสำรวจ ‘คนรุ่นใหม่วัยทำงาน’ 60% เป็นออฟฟิศซินโดรม ดันสินค้าสุขภาพโต](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQWFEdld0Wkp3cGk1cHBlWFhCRlNueG5tUndGZzlGaDJoWGNyX2pJQkN1WndFd1Y1UjFucnY4LTVjclkyWE9xSWNQT3U2Znp1RXFlNHlEMmllcnJwWWc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [springnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQWFEdld0Wkp3cGk1cHBlWFhCRlNueG5tUndGZzlGaDJoWGNyX2pJQkN1WndFd1Y1UjFucnY4LTVjclkyWE9xSWNQT3U2Znp1RXFlNHlEMmllcnJwWWc?oc=5)
+
+---
 
 ### [การรักษาโรคออฟฟิศซินโดรม ด้วยเทคโนโลยีคลื่นแม่เหล็กไฟฟ้า](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FbThBa0c0U1pnRndOcFUtaDF2ZGZweGxhakdVQjBMbExSSExBeWtnZGtWRklDcGYtQXFOUUprZThuR19leFFFYnZFdmxlMDVvVkswRFpyQXE2QQ?oc=5)
 

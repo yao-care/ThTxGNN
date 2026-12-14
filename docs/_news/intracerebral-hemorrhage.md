@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
 
 ### [📣 คดี "มาดามหญิงอุ้ย" เจ้าของล้งทุเรียนชื่อดัง เสียชีวิตหลังเข้า ICU ผ่าสมอง 2 รอบ สามีร่ำไห้อ้างทะเลาะเรื่องเงิน และหึงหวง พลั้งมือผลักล้มหัวกระแทก ยันรักเมียมากไม่มีเจตนาฆ่า ขณะที่ญาติและพยานงัดวงจรปิด  แฉปมขังในห้องนานกว่า 6 ชม.
 
@@ -63,6 +63,14 @@ last_modified_at: 2026-12-12
 2026-12-08
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+---
+
+### [นักท่องเที่ยวได้รับการช่วยเหลือทันท่วงทีหลังจากเกิดอาการเส้นเลือดในสมองแตกขณะเล่นน้ำทะเลที่หาดหอนชอง](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXZzOGJyaTRTeFNzRmNVUmlMU20yTVpBU2RBUGg4VExOR21EVFlIekF0RkdzSU1WZWlaaDJEYnFCRWxSdlNIY1c1eS1JSTR5T2hqLWhoTXBLcWl3dlpQRjUweFl0YV9wbjRROXk1TXM3MS1uRGEybVZ5czMwZEtmWmtVbUI?oc=5)
+
+2026-12-08
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXZzOGJyaTRTeFNzRmNVUmlMU20yTVpBU2RBUGg4VExOR21EVFlIekF0RkdzSU1WZWlaaDJEYnFCRWxSdlNIY1c1eS1JSTR5T2hqLWhoTXBLcWl3dlpQRjUweFl0YV9wbjRROXk1TXM3MS1uRGEybVZ5czMwZEtmWmtVbUI?oc=5)
 
 ---
 

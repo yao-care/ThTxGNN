@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/myofascial-pain-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) บ้าง">
-ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [MODENA เผย ผลสำรวจ ‘คนรุ่นใหม่วัยทำงาน’ 60% เป็นออฟฟิศซินโดรม ดันสินค้าสุขภาพโต](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQWFEdld0Wkp3cGk1cHBlWFhCRlNueG5tUndGZzlGaDJoWGNyX2pJQkN1WndFd1Y1UjFucnY4LTVjclkyWE9xSWNQT3U2Znp1RXFlNHlEMmllcnJwWWc?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [springnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQWFEdld0Wkp3cGk1cHBlWFhCRlNueG5tUndGZzlGaDJoWGNyX2pJQkN1WndFd1Y1UjFucnY4LTVjclkyWE9xSWNQT3U2Znp1RXFlNHlEMmllcnJwWWc?oc=5)
+
+---
 
 ### [การรักษาโรคออฟฟิศซินโดรม ด้วยเทคโนโลยีคลื่นแม่เหล็กไฟฟ้า](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FbThBa0c0U1pnRndOcFUtaDF2ZGZweGxhakdVQjBMbExSSExBeWtnZGtWRklDcGYtQXFOUUprZThuR19leFFFYnZFdmxlMDVvVkswRFpyQXE2QQ?oc=5)
 
