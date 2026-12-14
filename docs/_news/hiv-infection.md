@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
-ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+
+### [ดงไนเสริมสร้างการป้องกันและควบคุมโรคเอดส์และโรคอื่นๆ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVExN0Y5N0I5S0gyRml5VEF4ZnVjd0NXcEJsc2MxVFlrLTlDT20wVm9ad2pLb1JaWlBuY0ljVWNFZzZacVdGbWRCOVRMT2tIUlVrUmkzVU9mT2tOc29vRlRhcGUwWUVYVWU2dnhST2hEY2RNa0ttekhZV1hUTnpWbFNlVjNxUQ?oc=5)
+
+2026-12-10
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVExN0Y5N0I5S0gyRml5VEF4ZnVjd0NXcEJsc2MxVFlrLTlDT20wVm9ad2pLb1JaWlBuY0ljVWNFZzZacVdGbWRCOVRMT2tIUlVrUmkzVU9mT2tOc29vRlRhcGUwWUVYVWU2dnhST2hEY2RNa0ttekhZV1hUTnpWbFNlVjNxUQ?oc=5)
+
+---
+
+### [เผยเยาวชนไทยติดเอชไอวีรายใหม่เกือบ 4 พันคนในปี 67 สสส. ผนึกกาชาดไทย–กทม. จัด “UNLABELED” ลดตีตรา เปิดทางเข้าถึงบริการสุขภาพทางเพศ](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNaTVkdlRYaW0tSnN3LU9JaHAtc1ZlWDRWRHhOWGVaLUZBZTVMcU9oSWNMWmd0MUFEZlV2TEhwd0ZJV2xndV83T002ekc4UjFNY0VObkNpb3JkQ1JtOGJSbg?oc=5)
+
+2026-12-09
+
+แหล่งที่มา: [ผู้จัดการออนไลน์](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNaTVkdlRYaW0tSnN3LU9JaHAtc1ZlWDRWRHhOWGVaLUZBZTVMcU9oSWNMWmd0MUFEZlV2TEhwd0ZJV2xndV83T002ekc4UjFNY0VObkNpb3JkQ1JtOGJSbg?oc=5)
+
+---
 
 ### [ฮุงเยนร่วมมือกับรัฐบาลเพื่อบรรลุเป้าหมายในการยุติการแพร่ระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkJhM3JJdnBRc3JEZ2JmcHhUUUJVWUlQNGY1MERTeVpkOHNvMmtGd3RGdHpSeXBhbEVmdUZONEVWOTdETUFCcjBsd292UHIxTDdtd3JEVGl2WldCYm1CaU96eTdkUWo0VmxIVW1HTlpTQktCdFAyTVZRZ1pmVWNFeDdKNkJ1REFzbU9RYWVlMkN6VHpXejRrX0JySTVYS2ZJRVE?oc=5)
 

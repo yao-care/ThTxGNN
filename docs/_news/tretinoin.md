@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [ข้อเข่าเสื่อมไม่ใช่เรื่องของคนสูงวัย ชวนคนทุกวัยตระหนักเรื่องสุขภาพข้อ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uM2RJb2lOel9mVnJuMDNfQnJidi04YXFfakFWTlRabHQyWUlXQTFNX01BYnFKMURxeWZQM2U2THRSTTBDQlVHNTQ1MFlULUVGamVaNVo1MXdEZEJuanVkVHNya2xjUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uM2RJb2lOel9mVnJuMDNfQnJidi04YXFfakFWTlRabHQyWUlXQTFNX01BYnFKMURxeWZQM2U2THRSTTBDQlVHNTQ1MFlULUVGamVaNVo1MXdEZEJuanVkVHNya2xjUQ?oc=5)
+
+---
 
 ### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
 

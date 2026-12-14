@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เนื้องอก"
+title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
-# ข่าวเกี่ยวกับ เนื้องอก
+# ข่าวเกี่ยวกับ โรคมะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เนื้องอก บ้าง">
-ขณะนี้ <strong>เนื้องอก</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
+ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เนื้องอก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-13
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [VNVC และ Moderna ร่วมมือกันในด้านวัคซีน ยาที่ใช้เทคโนโลยี mRNA และการวิจัยการรักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHRRdWsyRkU0RlpHMlVLODdQckl3YjRPVHFrMEV2Sl9zdWhrLTI2dTN6VmlHMkZHZW5wZi1JYjJuYTdWeXI2VFZWMjJYUWNIR0wzdnh2bzNjQVZlUkc1cjduR2tIQWpFd2treXZ3ZlNSRjNpSkZITDd5VEFNRzRvSEJaVXJHdWwzbGJfZ3hWd3JvTktudmt4ZGM2anNNdURZWnNLMmVRWFBubm1OZ0VXRXln?oc=5)
+
+2026-12-14
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHRRdWsyRkU0RlpHMlVLODdQckl3YjRPVHFrMEV2Sl9zdWhrLTI2dTN6VmlHMkZHZW5wZi1JYjJuYTdWeXI2VFZWMjJYUWNIR0wzdnh2bzNjQVZlUkc1cjduR2tIQWpFd2treXZ3ZlNSRjNpSkZITDd5VEFNRzRvSEJaVXJHdWwzbGJfZ3hWd3JvTktudmt4ZGM2anNNdURZWnNLMmVRWFBubm1OZ0VXRXln?oc=5)
+
+---
 
 ### [ชายคนหนึ่งตรวจพบเนื้องอกในกระเพาะปัสสาวะหลังจากปัสสาวะเป็นเลือดโดยไม่มีอาการปวด](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
 
@@ -125,6 +133,14 @@ last_modified_at: 2026-12-13
 2026-12-11
 
 แหล่งที่มา: [Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmVvdDZkeUJtLUdUbnJwb2QzTTFiTktHMFFvVkp2dUE3bmUtajVBN0l2cnZSaW1mR0VFNTF0Rkc5N0NCUzIxQ1hIeHE1Z2lBMlV2cWJQeUlRbElrZ1BUUU1aVXRpdWt2cERmcEU3ZmxiNF8ydUNVQTdqTjR0MWxXZ01LSUNVMFpxR3h3R1BZblpfdw?oc=5)
+
+---
+
+### [การระบุสัญญาณเริ่มต้นของมะเร็งลำไส้ใหญ่และทวารหนัก](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhnajJkU0lGT3lRRElHZ0ZVMGZUNkF3NnoxZHVKblhwVFdDdGlLdlhrcHNxREVUMkRvcXh2THhGZkFEUTZhSTVTdVRaQk5nRGRJYmpaUlA3UTZHMHY0WDU2dGhWVWRWOHdLMWhZM0kwZkx6UVI1N3U5QmZSbXVsTkNVR2d6VFY4LUg5UEJB?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhnajJkU0lGT3lRRElHZ0ZVMGZUNkF3NnoxZHVKblhwVFdDdGlLdlhrcHNxREVUMkRvcXh2THhGZkFEUTZhSTVTdVRaQk5nRGRJYmpaUlA3UTZHMHY0WDU2dGhWVWRWOHdLMWhZM0kwZkx6UVI1N3U5QmZSbXVsTkNVR2d6VFY4LUg5UEJB?oc=5)
 
 ---
 
@@ -441,22 +457,6 @@ last_modified_at: 2026-12-13
 2026-12-08
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOal80UE1MTmxieXFUTlJmSm5iczJ2UWJxU1NJT3BRWFo3a1NZejBCa2pmMGIzS0Z3UERlNXF1S2ZGTDZDT2pQRVJSSjVrZmtjWFZqX2Ewang3Y0lGUGRRbUFrREJZbHhEVng0VkV3aEpmdHgwQWk5R2JIT1pEZ0ZwR2JydkR0X2lpNHo1aG44UE9iRmJSaWlnRDVn?oc=5)
-
----
-
-### [ชายวัย 48 ปี ตรวจพบว่าตนเองเป็นมะเร็งตับเนื่องจากความเข้าใจผิดที่พบได้ทั่วไปในหมู่ชาวเวียดนาม](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1JYX0tteUFUZ2I5bUNISkxyQXhiR0gzbkxaNkg4ZjZUdmhpYTdoa1Q0dWxTVmlRdk01MVpONGhLNUpYMkFGVUdCaS0tSG8xb1ZMTGl4WTBoYnFfZm1kb1VJN042a01tOVBickhqWWlzUEdLcjdJSkdnTzgxZ3B3NEtTOHNtVTdGNlQwX3A1dTRjVlktTjN5VjE3TnlVTjdYNkZRb3hsTmJXUQ?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1JYX0tteUFUZ2I5bUNISkxyQXhiR0gzbkxaNkg4ZjZUdmhpYTdoa1Q0dWxTVmlRdk01MVpONGhLNUpYMkFGVUdCaS0tSG8xb1ZMTGl4WTBoYnFfZm1kb1VJN042a01tOVBickhqWWlzUEdLcjdJSkdnTzgxZ3B3NEtTOHNtVTdGNlQwX3A1dTRjVlktTjN5VjE3TnlVTjdYNkZRb3hsTmJXUQ?oc=5)
-
----
-
-### [กระทรวงสาธารณสุขกำลังวางแผนจัดตั้งโรงพยาบาลเฉพาะทางสำหรับการรักษาโรคมะเร็งในเด็ก](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlFjRUZDWTMxaGt1SS1SdXV4MjdFc0RBZF9kbXMtdjdSd3ZkSktJNHJ2RVJYQTFaZWdLdTBnUVlJQkJHNnU4WkJSY0F2bVFRRVVpbm03T25sSE5Lcko2OEZHU085ZTkxckUxZE9WczNzZ2pDd0xJdWRkWDRiYjhCdUlxYmhvS3ZrcDlsaE4tXzVQQzdfclo2OC1RV0pMVjlK?oc=5)
-
-2026-12-08
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlFjRUZDWTMxaGt1SS1SdXV4MjdFc0RBZF9kbXMtdjdSd3ZkSktJNHJ2RVJYQTFaZWdLdTBnUVlJQkJHNnU4WkJSY0F2bVFRRVVpbm03T25sSE5Lcko2OEZHU085ZTkxckUxZE9WczNzZ2pDd0xJdWRkWDRiYjhCdUlxYmhvS3ZrcDlsaE4tXzVQQzdfclo2OC1RV0pMVjlK?oc=5)
 
 ---
 

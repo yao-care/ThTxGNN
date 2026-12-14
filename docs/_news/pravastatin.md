@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Pravastatin ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ Pravastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pravastatin บ้าง">
-ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [เด็กที่ติดเชื้อเอชไอวีต้องได้รับการดูแลและสนับสนุนโดยตรงจากผู้ปกครอง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+---
 
 ### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
 

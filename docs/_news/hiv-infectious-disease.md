@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [เด็กที่ติดเชื้อเอชไอวีต้องได้รับการดูแลและสนับสนุนโดยตรงจากผู้ปกครอง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+2026-12-13
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+---
 
 ### [ซอนลา: เจ้าหน้าที่ตำรวจจราจร 2 นายถูกผู้ต้องสงสัยติดเชื้อเอชไอวีกัดขณะไล่ล่าผู้ค้ายาเสพติด](https://news.google.com/rss/articles/CBMinwFBVV95cUxQclJMN1BWX2FySmMyNFNFZWVCN1BlVVA1Z2RJMDRpb255cXFMRWxfczZiWWFoTDU2SzFOVUNHeDZSeFQtUDQyeDhRSXhlTVllVDg2R2pTaWhFMDllLVJQNzlWdk55Y1VOM2NrWjUyNGU0MWpjWW5jWFhwVXNXckl3SnBsM0xGc0xXUE9NV2lLUjRIVnQwVWtWU0hkNW00NU0?oc=5)
 

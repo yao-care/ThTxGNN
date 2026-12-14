@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [“อร อรอนงค์” เผยภาพผมร่วงจนศีรษะโล้น หลังให้คีโมเข็มที่ 2](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [ทีวีพูลออนไลน์](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
+
+---
+
+### [การขาดโปรตีน: หนึ่งในสาเหตุของผมแตกหักและผมร่วง](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUi1adFlSMV83SjVhUTZTeXFkWHBFZDZqeU1MNUVMN2FrZWlMSzBsUXp2a0FpUlc0dkt5RUx6dFVoS2ZVazlxVFdDTG55a2tjWTdfeWZKUDdnOVRSdHlpOXJNY1VKTmxzX3hxa09XS0pxS1oxb1RqR2dWNUZidFRRb1l3a0o4ZDFxMEhZRVBLWQ?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUi1adFlSMV83SjVhUTZTeXFkWHBFZDZqeU1MNUVMN2FrZWlMSzBsUXp2a0FpUlc0dkt5RUx6dFVoS2ZVazlxVFdDTG55a2tjWTdfeWZKUDdnOVRSdHlpOXJNY1VKTmxzX3hxa09XS0pxS1oxb1RqR2dWNUZidFRRb1l3a0o4ZDFxMEhZRVBLWQ?oc=5)
+
+---
+
+### [อร อรอนงค์ เผยภาพผมร่วงจากคีโม ขอบคุณตัวเองและทุกกำลังใจ](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSktZLXFseFVmZ2pBR0pvNExqbXpNOU5YbUp4R2RKR0h5QVZVXzVCckp5TkRfXzN3UThXdnNzdS0yeDV0VWhpY19GcjQ?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSktZLXFseFVmZ2pBR0pvNExqbXpNOU5YbUp4R2RKR0h5QVZVXzVCckp5TkRfXzN3UThXdnNzdS0yeDV0VWhpY19GcjQ?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rUV9tYVRDeWIxcHU4XzJ5SkF4RkJDTHNxeDBZSFhiRC12UmdDU3BEN3hCb1FlclY4MGhRU0NUYU5MaWh1LWpMbzJxRE9kNGZaNWVCLVRmNzdrMDg?oc=5)
+
+---
 
 ### [หุ้นสหรัฐฯ ในพอร์ตผมร่วงหนักมาก](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalc5SDBMQTVpVzY0YVN4QklIbmRJY0Nub1RuOHQ0dmhIeE5KUElmbGFkalZqN0hSZi1aUjZNb1Z0a3VKOXJGUkpMNTBYZDUzY19MOW5WSHlDeVFzTFItSHZObzBSME81MngxbDhfb0ZXVDlOVkF0LVQ4SzNFdWZua0h1cC04UlZD?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [“อร อรอนงค์” เผยภาพผมร่วงจนศีรษะโล้น หลังให้คีโมเข็มที่ 2](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [ทีวีพูลออนไลน์](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
+
+---
+
+### [การขาดโปรตีน: หนึ่งในสาเหตุของผมแตกหักและผมร่วง](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUi1adFlSMV83SjVhUTZTeXFkWHBFZDZqeU1MNUVMN2FrZWlMSzBsUXp2a0FpUlc0dkt5RUx6dFVoS2ZVazlxVFdDTG55a2tjWTdfeWZKUDdnOVRSdHlpOXJNY1VKTmxzX3hxa09XS0pxS1oxb1RqR2dWNUZidFRRb1l3a0o4ZDFxMEhZRVBLWQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUi1adFlSMV83SjVhUTZTeXFkWHBFZDZqeU1MNUVMN2FrZWlMSzBsUXp2a0FpUlc0dkt5RUx6dFVoS2ZVazlxVFdDTG55a2tjWTdfeWZKUDdnOVRSdHlpOXJNY1VKTmxzX3hxa09XS0pxS1oxb1RqR2dWNUZidFRRb1l3a0o4ZDFxMEhZRVBLWQ?oc=5)
+
+---
+
+### [อร อรอนงค์ เผยภาพผมร่วงจากคีโม ขอบคุณตัวเองและทุกกำลังใจ](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSktZLXFseFVmZ2pBR0pvNExqbXpNOU5YbUp4R2RKR0h5QVZVXzVCckp5TkRfXzN3UThXdnNzdS0yeDV0VWhpY19GcjQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfSktZLXFseFVmZ2pBR0pvNExqbXpNOU5YbUp4R2RKR0h5QVZVXzVCckp5TkRfXzN3UThXdnNzdS0yeDV0VWhpY19GcjQ?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rUV9tYVRDeWIxcHU4XzJ5SkF4RkJDTHNxeDBZSFhiRC12UmdDU3BEN3hCb1FlclY4MGhRU0NUYU5MaWh1LWpMbzJxRE9kNGZaNWVCLVRmNzdrMDg?oc=5)
+
+---
 
 ### [หุ้นสหรัฐฯ ในพอร์ตผมร่วงหนักมาก](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalc5SDBMQTVpVzY0YVN4QklIbmRJY0Nub1RuOHQ0dmhIeE5KUElmbGFkalZqN0hSZi1aUjZNb1Z0a3VKOXJGUkpMNTBYZDUzY19MOW5WSHlDeVFzTFItSHZObzBSME81MngxbDhfb0ZXVDlOVkF0LVQ4SzNFdWZua0h1cC04UlZD?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 ---
 
 # ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นิ่วในไต (nephrolithiasis) บ้าง">
-ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [อาหารที่คุณรับประทานอาจเป็นสาเหตุของการเกิดนิ่วในไตได้](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZTzdLWmFlQ3RicWhYRHo4cEdDTUlLZUNMY2ZxNGdGZEZZclVaNUdjWXJVWVh5X1ZvSWJTZnVkTjB2akQzdjJjM2lNX0ZwUWYxVThMRlpwNWx3UWdIdHVVcHpiZ2Nvdmx2SFlRY1VzdGRlTzJqRW1IU3ZjazJBZG8?oc=5)
+
+2026-12-13
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZTzdLWmFlQ3RicWhYRHo4cEdDTUlLZUNMY2ZxNGdGZEZZclVaNUdjWXJVWVh5X1ZvSWJTZnVkTjB2akQzdjJjM2lNX0ZwUWYxVThMRlpwNWx3UWdIdHVVcHpiZ2Nvdmx2SFlRY1VzdGRlTzJqRW1IU3ZjazJBZG8?oc=5)
+
+---
 
 ### [คนสู้โรค - นิ่วในไต vs ถุงน้ำในไต ต่างกันยังไง ?, กินยา PrEP ป้องกันโรคติดต่อทางเพศได้ - Thai PBS](https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eWVTVWNLVU1kTnB5NUJjbXltcnd3Q3l5Snh6cFZyeUJUQi1OR0dMeHViSEl1eElpb1hBeUhoRmpsb0c4dnhBZHZvdWYzQUN3ZXprNjZheVl6cEVpR0Z3SVZrWnBGd2hIbWtz?oc=5)
 
