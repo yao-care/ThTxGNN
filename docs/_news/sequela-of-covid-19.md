@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ลองโควิด (sequela of covid-19)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ลองโควิด (sequela of covid-19) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ลองโควิด (sequela of covid-19) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ ลองโควิด (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ลองโควิด (sequela of covid-19) บ้าง">
-ขณะนี้ <strong>ลองโควิด (sequela of covid-19)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>ลองโควิด (sequela of covid-19)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [ผู้ใหญ่ในสหรัฐฯ ราว 18 ล้านคนมีอาการลองโควิด จุดเริ่มต้นของ Novo ในการรักษา: เรื่องเล่าจากผู้ป่วย](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcm96a3kyRi0xM0luN184OUFsT1BfX0pPdTdZUXp3a3VKSU1oLWlTSDhhSXV4dmdING15UEgzRldPODQ2NDg4dGhfS2lUc01qeHQ0cmpTRW1qdWJDRTVoTGg0bmZFV2lMQWhGaS1wX1BmNlFPYzdZc2lyVDBGYVctVHBfNm1qUUlaN1dMZWRwblRsVFh4M19nR2tYRmFuOF90N056QTIzNkNmUQ?oc=5)
+
+2026-12-11
+
+แหล่งที่มา: [Moomoo](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcm96a3kyRi0xM0luN184OUFsT1BfX0pPdTdZUXp3a3VKSU1oLWlTSDhhSXV4dmdING15UEgzRldPODQ2NDg4dGhfS2lUc01qeHQ0cmpTRW1qdWJDRTVoTGg0bmZFV2lMQWhGaS1wX1BmNlFPYzdZc2lyVDBGYVctVHBfNm1qUUlaN1dMZWRwblRsVFh4M19nR2tYRmFuOF90N056QTIzNkNmUQ?oc=5)
+
+---
 
 ### [น้ำชา ชีรณัฐ ตรวจ ATK ขึ้น 2 ขีดไม่หยุด ประสบการณ์แอดมิต เป็นลองโควิดหัวใจจะวาย รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45bXFld0lwSmVFRWdIR2kyOWQ3ODFCN3l3Y09QWE11MnVKUlc1UnhOLXcyMWlldElpU0c0VHN6bTRpR3kxOW0zZ2tGcjVFSk5ZN1pUZTZxajBZZw?oc=5)
 

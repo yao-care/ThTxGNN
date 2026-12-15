@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Atorvastatin ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ Atorvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Atorvastatin บ้าง">
-ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [ทั่วประเทศ มีผู้ติดเชื้อเอชไอวีมากกว่า 192,000 คนที่กำลังได้รับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+---
 
 ### [เด็กที่ติดเชื้อเอชไอวีต้องได้รับการดูแลและสนับสนุนโดยตรงจากผู้ปกครอง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
 

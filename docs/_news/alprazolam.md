@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [อย่าคิดว่านอนไม่หลับ เป็นเรื่องธรรมดาของวัยทอง! หมอยกงานวิจัยเตือน นอนน้อยกว่า 6 ชม. เสี่ยงโรคสมองเสื่อม 22-37%](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CMXNPcl9TYjZMSzRKdllPN3JfUUpJaEt3T2NrMXVJMm5MbEtId2NyZnhUWjVGUUNBMS1TWVQxcW94ZUZULVM5c3BFc3NpSnpCNmpBNDB5QQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CMXNPcl9TYjZMSzRKdllPN3JfUUpJaEt3T2NrMXVJMm5MbEtId2NyZnhUWjVGUUNBMS1TWVQxcW94ZUZULVM5c3BFc3NpSnpCNmpBNDB5QQ?oc=5)
+
+---
 
 ### [ณ ศูนย์ฉุกเฉินโรคหลอดเลือดสมอง: ค่ำคืนที่นอนไม่หลับในห้องทำการรักษา](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUhUaTVhNzZKMjNySE9jY0hWeW1GRFZNM3l5Q2d0UTJzTUk3T3lMNlJ5Z3daZWl4UzhYS1A3UGFZemdMQm0yWTkyNTRrMWFTck51NXVFTXoxRVdFUlYyNFhodGdxVGVuOVh6ei1QQWs0U3JyNk92X09HcEZjdDlKU2c2akJqTEQtdlJkZlVmWHR1akU?oc=5)
 
