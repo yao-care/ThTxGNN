@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Pioglitazone ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pioglitazone บ้าง">
-ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+
+---
 
 ### [แห่ชื่นชม เภสัชฯ สังเกตอาการ คว้าตัวลุงป่วยเบาหวาน น้ำตาลตกทัน ก่อนวูบเป็นลม](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
 

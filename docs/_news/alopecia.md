@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [แม้จะอายุเพียง 25 ปี เขาก็เริ่มหัวล้านแล้วเช่นเดียวกับพ่อของเขาที่อายุ 50 กว่าปี: แพทย์ผิวหนังเตือนถึงปัญหาผมร่วงก่อนวัยอันควรในกลุ่มคนหนุ่มสาว](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW51T2tQbDhqdDI4QjMzNHJ1RERHcU9zdndnUTNCTDl1djhTMGVWT0daZ2UwYTlJMWtlalBGQVlnTW5EMFJDQThteUxMT3pkZjlsVWNEajRtRXhpeFppbWE3MGJKZDhDcWNZc1B6X2ZzbkNIeVl0SXpPeGRuYXZtd1dfcElGanRHcmhidGgtY0w2ZGg3RWpmTVFTZDJkRnJjYW1GdU0xVGFPOTNfUXFzXzVabERHcDho?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW51T2tQbDhqdDI4QjMzNHJ1RERHcU9zdndnUTNCTDl1djhTMGVWT0daZ2UwYTlJMWtlalBGQVlnTW5EMFJDQThteUxMT3pkZjlsVWNEajRtRXhpeFppbWE3MGJKZDhDcWNZc1B6X2ZzbkNIeVl0SXpPeGRuYXZtd1dfcElGanRHcmhidGgtY0w2ZGg3RWpmTVFTZDJkRnJjYW1GdU0xVGFPOTNfUXFzXzVabERHcDho?oc=5)
+
+---
 
 ### [“อร อรอนงค์” เผยภาพผมร่วงจนศีรษะโล้น หลังให้คีโมเข็มที่ 2](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
 

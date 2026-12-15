@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [ช่วงเวลานี้เป็นช่วงที่หลายคนมีความเสี่ยงสูงที่จะเป็นโรคเกาต์](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+---
 
 ### [อดีตสเกาต์ Tottenham ชี้ James Maddison ระดับเดียวกับ Matt Le Tissier](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
 
@@ -45,6 +55,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
 
 แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+---
+
+### [จักรวาลรสวิทย์ FOOD SCI FIGHT - ดื่มเบียร์ 4 วันสัปดาห์เสี่ยงให้เกิด โรคเกาต์ - Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
+
+2026-12-12 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ampicillin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ Ampicillin
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-14
 
 ### [เลือดออกตามไรฟัน สัญญาณเตือน โรคเหงือกอักเสบ แนะวิธีป้องกันที่ทำได้ด้วยตัวเอง | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
 
-2026-12-13 <span class="news-indication-tag">โรคเหงือกอักเสบ</span>
+2026-12-11 <span class="news-indication-tag">โรคเหงือกอักเสบ</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “โรคเหงือกอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “gingivitis” (L5)</span>
 
