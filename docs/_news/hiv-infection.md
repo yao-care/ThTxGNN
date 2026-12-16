@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
+title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
+# ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
-ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเอดส์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [สธ.เปิดตัว ‘เลนาคาพาเวียร์’ ยาฉีดป้องกันเอชไอวีทุก 6 เดือน เร่งลดผู้ติดเชื้อรายใหม่เหลือไม่เกิน 1,000 คนในปี 73](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+---
 
 ### [ดงไนเสริมสร้างการป้องกันและควบคุมโรคเอดส์และโรคอื่นๆ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVExN0Y5N0I5S0gyRml5VEF4ZnVjd0NXcEJsc2MxVFlrLTlDT20wVm9ad2pLb1JaWlBuY0ljVWNFZzZacVdGbWRCOVRMT2tIUlVrUmkzVU9mT2tOc29vRlRhcGUwWUVYVWU2dnhST2hEY2RNa0ttekhZV1hUTnpWbFNlVjNxUQ?oc=5)
 

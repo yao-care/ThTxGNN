@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lamivudine ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [สธ.เปิดตัว ‘เลนาคาพาเวียร์’ ยาฉีดป้องกันเอชไอวีทุก 6 เดือน เร่งลดผู้ติดเชื้อรายใหม่เหลือไม่เกิน 1,000 คนในปี 73](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+---
 
 ### [ดงไนเสริมสร้างการป้องกันและควบคุมโรคเอดส์และโรคอื่นๆ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVExN0Y5N0I5S0gyRml5VEF4ZnVjd0NXcEJsc2MxVFlrLTlDT20wVm9ad2pLb1JaWlBuY0ljVWNFZzZacVdGbWRCOVRMT2tIUlVrUmkzVU9mT2tOc29vRlRhcGUwWUVYVWU2dnhST2hEY2RNa0ttekhZV1hUTnpWbFNlVjNxUQ?oc=5)
 
