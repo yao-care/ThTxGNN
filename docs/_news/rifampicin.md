@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>30 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (30 ข่าว)
+## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+
+### [กัญวราคลินิก บริการ รักษาสิว หลุมสิว เลเซอร์รอยสิว ยกกระชับผิวหน้า โปรแกรม ultraformer โปรแกรม venusviva - Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+---
 
 ### [ทั่วประเทศ มีผู้ติดเชื้อเอชไอวีมากกว่า 192,000 คนที่กำลังได้รับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
 
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+---
+
+### [เปิด 5 สัญญาณเตือน เมื่อหน้าถูก ฝุ่น PM2.5 ทำลายผิว อย่าชะล่าใจคิดว่าเป็นแค่สิว | News In Thailand - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
 
 ---
 

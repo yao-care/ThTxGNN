@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [หุ้น Absci ผันผวนหนักหลังผลทดลองรักษาผมร่วง ดิ่งลบ 40% หลังพุ่งขึ้น 50%](https://news.google.com/rss/articles/CBMib0FVX3lxTE92SEZTWTlkMk5ya0J2Sl82cHVrMnNwR1QydjFNSDJJM1BuMjhzaEcyc3FoaDE0WnFNel9RREo3RmJ3VHBMekxSOTBlRjd3Y1BBckJnWG1lWmRuUmFsYjRzT1dQc3pPeG0wYUplSmxabw?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE92SEZTWTlkMk5ya0J2Sl82cHVrMnNwR1QydjFNSDJJM1BuMjhzaEcyc3FoaDE0WnFNel9RREo3RmJ3VHBMekxSOTBlRjd3Y1BBckJnWG1lWmRuUmFsYjRzT1dQc3pPeG0wYUplSmxabw?oc=5)
+
+---
 
 ### [แม้จะอายุเพียง 25 ปี เขาก็เริ่มหัวล้านแล้วเช่นเดียวกับพ่อของเขาที่อายุ 50 กว่าปี: แพทย์ผิวหนังเตือนถึงปัญหาผมร่วงก่อนวัยอันควรในกลุ่มคนหนุ่มสาว](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW51T2tQbDhqdDI4QjMzNHJ1RERHcU9zdndnUTNCTDl1djhTMGVWT0daZ2UwYTlJMWtlalBGQVlnTW5EMFJDQThteUxMT3pkZjlsVWNEajRtRXhpeFppbWE3MGJKZDhDcWNZc1B6X2ZzbkNIeVl0SXpPeGRuYXZtd1dfcElGanRHcmhidGgtY0w2ZGg3RWpmTVFTZDJkRnJjYW1GdU0xVGFPOTNfUXFzXzVabERHcDho?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+
+### [กัญวราคลินิก บริการ รักษาสิว หลุมสิว เลเซอร์รอยสิว ยกกระชับผิวหน้า โปรแกรม ultraformer โปรแกรม venusviva - Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+---
+
+### [เปิด 5 สัญญาณเตือน เมื่อหน้าถูก ฝุ่น PM2.5 ทำลายผิว อย่าชะล่าใจคิดว่าเป็นแค่สิว | News In Thailand - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+---
 
 ### [ข้อเข่าเสื่อมไม่ใช่เรื่องของคนสูงวัย ชวนคนทุกวัยตระหนักเรื่องสุขภาพข้อ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uM2RJb2lOel9mVnJuMDNfQnJidi04YXFfakFWTlRabHQyWUlXQTFNX01BYnFKMURxeWZQM2U2THRSTTBDQlVHNTQ1MFlULUVGamVaNVo1MXdEZEJuanVkVHNya2xjUQ?oc=5)
 

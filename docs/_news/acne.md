@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิว (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ สิว (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [กัญวราคลินิก บริการ รักษาสิว หลุมสิว เลเซอร์รอยสิว ยกกระชับผิวหน้า โปรแกรม ultraformer โปรแกรม venusviva - Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+---
+
+### [เปิด 5 สัญญาณเตือน เมื่อหน้าถูก ฝุ่น PM2.5 ทำลายผิว อย่าชะล่าใจคิดว่าเป็นแค่สิว | News In Thailand - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+---
 
 ### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 2](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52OFJ0VWxudVJVbnhTSGtLcmZEemcwTXp3UGJHUDRubGVsN2xES3Jtd0dsWU1sc0JEMzhRZWZ2a0MtOVhpNUg4VzFERTF2dGZkN3JNWThpN2s5cE0?oc=5)
 

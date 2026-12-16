@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Phenytoin ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Phenytoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Phenytoin บ้าง">
-ขณะนี้ <strong>Phenytoin</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Phenytoin</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [ทำไมนักท่องเที่ยวถึงทิ้งยาลงในชักโครกก่อนเดินทางมาถึงญี่ปุ่น?](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWlMV0F4bkJhRHRfbUxNTlp5Yk9nNUFLUl9zY0xqSDJFc0YxQUNLUFpseXVYaE1sdlg3Q2dyY19SUnNQV1pMUFFMYW1Dd01LMndDVFZMeTljZVRSMU1QUVlKM1BtZ2wyb0d5UDZzZ2lxYWFjSnNBT3J6aHhlX3pRVVRDZWhWOVNfZXl5SjVWZlRndw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWlMV0F4bkJhRHRfbUxNTlp5Yk9nNUFLUl9zY0xqSDJFc0YxQUNLUFpseXVYaE1sdlg3Q2dyY19SUnNQV1pMUFFMYW1Dd01LMndDVFZMeTljZVRSMU1QUVlKM1BtZ2wyb0d5UDZzZ2lxYWFjSnNBT3J6aHhlX3pRVVRDZWhWOVNfZXl5SjVWZlRndw?oc=5)
+
+---
+
+### [หุ้น Praxis ร่วง 14% หลัง FDA ปฏิเสธคำขออนุมัติยารักษาโรคลมชัก](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3VwMkc1VXJvcFBqcVUybjJHUjlaZzk5V0J2SExwQ0lnZUhOSlB3b08ycFRaQVpNUGF3R2hKUUVxSTNYSUlSOXpHSTZsWE5xTDROaTJUVVpYUFdiWGVoaHl5X0l4Y0k1RmNlcG1odw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">โรคลมชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคลมชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3VwMkc1VXJvcFBqcVUybjJHUjlaZzk5V0J2SExwQ0lnZUhOSlB3b08ycFRaQVpNUGF3R2hKUUVxSTNYSUlSOXpHSTZsWE5xTDROaTJUVVpYUFdiWGVoaHl5X0l4Y0k1RmNlcG1odw?oc=5)
+
+---
 
 ### [ยาหมดอายุ อย่าเทลงชักโครก! เปิด 5 กลุ่มยาที่ต้องระวัง เภสัชกรเผยวิธีที่ถูกต้อง](https://news.google.com/rss/articles/CBMiTEFVX3lxTE41bUZHTTd4aFVHRjV1STJNYWZkZjR2Tjk0ZFE1QjZPa3JNS2UwSkxkbkMtdUswMktTbXBwVjRXQnhUdjg3WUl3cTEzY2w?oc=5)
 
