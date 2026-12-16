@@ -32,6 +32,38 @@ last_modified_at: 2026-12-16
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ตรวจพบมะเร็งจากไฝในบริเวณที่บอบบาง การรักษาใช้เวลา 9 เดือน ค่าใช้จ่าย 700 ล้านดองเวียดนาม](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1czVllNRmlNODVoVGNfSUJoTUQtNDdUY0dtbndoVmJWMDR1by1OUFNvbkZqMlhQNzhWN3ExdGZPZTNuaDlCaU5od2V2aUVjWHV5NHdmMjdhaHVmWXlILVduVFpHclVxeGwzeFhaMktDejJhZ1VWZGg2QUVlTWszS0kxYnRIWVhrSnk1cVhhTnk4dThlT0F2SnhWM0RNSzBKMmRoWVdsbVc?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1czVllNRmlNODVoVGNfSUJoTUQtNDdUY0dtbndoVmJWMDR1by1OUFNvbkZqMlhQNzhWN3ExdGZPZTNuaDlCaU5od2V2aUVjWHV5NHdmMjdhaHVmWXlILVduVFpHclVxeGwzeFhaMktDejJhZ1VWZGg2QUVlTWszS0kxYnRIWVhrSnk1cVhhTnk4dThlT0F2SnhWM0RNSzBKMmRoWVdsbVc?oc=5)
+
+---
+
+### [ช่วยชีวิตเด็กชายวัย 6 เดือนที่มีภาวะแทรกซ้อนรุนแรงจากเนื้องอกในตับแตก](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWEZmTDIyLTk5bnU0Q0EwYkNTOF9PbXJyRkVpb011VUVjWVBEYTNLUUxTNG1BM1M3RloxNXVwNW5yQjVOaUQxVVJpQ0xRcllMQy1odTl5S1MtblhfSVY3eGl0aDBocUV2NTJjSXhvYUp4Z0VQWEY5MEYzWEo1bDVmMTlvNm0wRGR1Q3RVdUcxX0tjdGM?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWEZmTDIyLTk5bnU0Q0EwYkNTOF9PbXJyRkVpb011VUVjWVBEYTNLUUxTNG1BM1M3RloxNXVwNW5yQjVOaUQxVVJpQ0xRcllMQy1odTl5S1MtblhfSVY3eGl0aDBocUV2NTJjSXhvYUp4Z0VQWEY5MEYzWEo1bDVmMTlvNm0wRGR1Q3RVdUcxX0tjdGM?oc=5)
+
+---
+
+### [Vinmec ใช้เทคโนโลยีระบุตำแหน่ง 3 มิติและ 'เรดาร์' เพื่อช่วยให้ผู้ป่วยเนื้องอกในสมองกลับมาพูดได้อีกครั้ง](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JBeGYyMUdSV0oycWFBdnJhT3l1N0R4MzhVallFeEk1eEkwcVlLdjdRZVBzVUVOREpwVUFDMU5hQUV3dzJLQTFFNktfdS1BOUpRSFhnM2dqNVRIMlBrWUE1UWhPRFNuMFgzWWloZDc0Vm9wMm1Ha3NpRDU4TWd2bzR4R1lBcUtlYWVDazhmSkxPZjFsckFrbGF2X2ZPZw?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JBeGYyMUdSV0oycWFBdnJhT3l1N0R4MzhVallFeEk1eEkwcVlLdjdRZVBzVUVOREpwVUFDMU5hQUV3dzJLQTFFNktfdS1BOUpRSFhnM2dqNVRIMlBrWUE1UWhPRFNuMFgzWWloZDc0Vm9wMm1Ha3NpRDU4TWd2bzR4R1lBcUtlYWVDazhmSkxPZjFsckFrbGF2X2ZPZw?oc=5)
+
+---
+
+### [เนื้องอกขนาดเกือบ 10 เซนติเมตรแตกในช่องท้องของเด็กชายวัย 6 เดือน](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczVGekdHVFZoU1cxLXk5andqUEVPNWZMXzlWU1F4WEpyYzhHNTZaTy1mOHdkQTN5Zkh1NV9XT3Zkd3hyQlZfUG0yWFVHM3FuTEJjM1pTQVA4d2RMQmtRelRiRWRKRlRYWENGbXdpaUd3cUhfV0licVhLNHFleEpuaVhZZw?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczVGekdHVFZoU1cxLXk5andqUEVPNWZMXzlWU1F4WEpyYzhHNTZaTy1mOHdkQTN5Zkh1NV9XT3Zkd3hyQlZfUG0yWFVHM3FuTEJjM1pTQVA4d2RMQmtRelRiRWRKRlRYWENGbXdpaUd3cUhfV0licVhLNHFleEpuaVhZZw?oc=5)
+
+---
+
 ### [ข่าวดี FDA อนุมัติชุดตรวจเลือดคัดกรองมะเร็งตัวแรกในโลก คิดค้นโดย Grail บริษัทสตาร์ทอัพสายสุขภาพจากแคลิฟอร์เนีย](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFNYNXBSOWJ2eXZWZFdJZE1oRUlRQWRTaTU5c2lIaVVsSS1JUHZNYlJ5cFFNS0hXNlk3MEVMNG40MlVKXy04WUI3S0owTzFtN2FkbnZmWXdDbEZNNXdhaGJVQk1pVTJlMUotaDBjeEVyUkxoRnBSbENKN0JHZTc4QjlwOVltQQ?oc=5)
 
 2026-12-16
@@ -61,6 +93,22 @@ last_modified_at: 2026-12-16
 2026-12-16
 
 แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMiXkFVX3lxTE55VW1XaWloRkJvVnlIYlM2MWJTRjBaMGMycWNEakdOakJtYWxubWxXWUpfeVBiUXY1M21wVnhaWGhwN1FtQzk1cjdnTmZLUm9heXIxSUIzbGdubEpPSWc?oc=5)
+
+---
+
+### [หญิงวัย 47 ปีรายนี้มีเนื้องอกในมดลูกหนักเกือบ 5 กิโลกรัม](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFpfNlVaTG5odWxidVlvZGRLQ0VTRGJMWDFrZTF4M2xmS0VsYUV6Qi1fNU13eHBGRmg4T3plZ2dseDRSUU8zRzhvRDJGUDZTYTAxS3p0NFVxTDd5RHlhMjU3RUU4TjUxQUQzSmllVG0xUXd6RVRXMktyRGNVc29uYWhUdGhsV2NCWEE?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFpfNlVaTG5odWxidVlvZGRLQ0VTRGJMWDFrZTF4M2xmS0VsYUV6Qi1fNU13eHBGRmg4T3plZ2dseDRSUU8zRzhvRDJGUDZTYTAxS3p0NFVxTDd5RHlhMjU3RUU4TjUxQUQzSmllVG0xUXd6RVRXMktyRGNVc29uYWhUdGhsV2NCWEE?oc=5)
+
+---
+
+### [อนุมัติโครงการวิจัยเกี่ยวกับการปรับปรุงคุณภาพการถ่ายภาพด้วยคลื่นแม่เหล็กไฟฟ้าของสมองและการแยกเนื้องอก - คณะวิทยาศาสตร์ มหาวิทยาลัยแห่งชาติเวียดนาม-โฮจิมินห์](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVkVzbTB0aGdNbjN4dkpJcm5JcXpNVzhUd0kxOG1ZaDY2Q0NiaUh5NjRIcE1odGxMc1BPXzJfUUVVNlZ2bkJLb2xzcElGMVhua051MHpRLS02c3djNzloZGpscndZbkc3dDRmaFJwZ1VTcERmQ19Sa0ZRY3hXSkxEVWhmajRYTnZic24wZnI4ZmZrYl9mdy1acGZRb3hWOHRWODBlY3BzVVNlSUlHME81YWhvX1d6SnVxSjJXdkNuWEZSYTZnbnB4eWdRQTFCaC11Z2pxWXlmTVdmeW1aX1NuWmxVaDA4VDla?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVkVzbTB0aGdNbjN4dkpJcm5JcXpNVzhUd0kxOG1ZaDY2Q0NiaUh5NjRIcE1odGxMc1BPXzJfUUVVNlZ2bkJLb2xzcElGMVhua051MHpRLS02c3djNzloZGpscndZbkc3dDRmaFJwZ1VTcERmQ19Sa0ZRY3hXSkxEVWhmajRYTnZic24wZnI4ZmZrYl9mdy1acGZRb3hWOHRWODBlY3BzVVNlSUlHME81YWhvX1d6SnVxSjJXdkNuWEZSYTZnbnB4eWdRQTFCaC11Z2pxWXlmTVdmeW1aX1NuWmxVaDA4VDla?oc=5)
 
 ---
 
@@ -109,6 +157,30 @@ last_modified_at: 2026-12-16
 2026-12-16
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxNenRFWUhWbTY0M1puUC1EcDdGbi1ZMHNoQU1kUGxWckJpODV4OGtOSnE2cG1VQUhBc1czamo2bUowMmxGaXdudGN4eE5RTlk5dUlrOXlJQ2NKUTJ5NHVwdHRra3ljdExqMEhvNjhFbjhOYUZmRGZtb3g2aTk5dnBWVHZ6Q2xHX1QwallLNXBTRlNUNlZoakNZYlNZMXItWklCSl9OcHl1Z1dlSjBXY0ViRFpRS2Vpc3FpdkdJQ0Ewcw?oc=5)
+
+---
+
+### [เด็กหญิงอายุ 13 ปี มีอาการเหล่านี้มานานหนึ่งปีแต่ไม่ได้ไปพบแพทย์ จนกระทั่งได้รับการวินิจฉัยว่าเป็นมะเร็งระยะลุกลาม](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEE2bUh2V2l1UDhoNGdSTmVNSnhZZGlhOF9HMnFGMTgzRXE0X2FjcXhEaDgxVzgzRzhsdkw5S21WZ3oxYmI0Zm5OaG9CRFVxRlFOdEd2cWw4QjFFaDNERGhhb2YzWTMxZWNLOTI4VEVSbm9MOW5sb01yN1pHOXd0b19fcjAyNDJrZVhvb1NJcU11OGY2T25EU0hzbTlPOHNVTnV5d3dZb0lyX3lvcjR2cWhWVEg?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeEE2bUh2V2l1UDhoNGdSTmVNSnhZZGlhOF9HMnFGMTgzRXE0X2FjcXhEaDgxVzgzRzhsdkw5S21WZ3oxYmI0Zm5OaG9CRFVxRlFOdEd2cWw4QjFFaDNERGhhb2YzWTMxZWNLOTI4VEVSbm9MOW5sb01yN1pHOXd0b19fcjAyNDJrZVhvb1NJcU11OGY2T25EU0hzbTlPOHNVTnV5d3dZb0lyX3lvcjR2cWhWVEg?oc=5)
+
+---
+
+### [มะเร็งชนิดนี้สามารถลุกลามไปถึงระยะสุดท้ายได้ภายในเวลาเพียง 6 เดือน](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmp5d3g4Vkx4OGFFWDNTRDlZOUF4M0ZERXlBSHhRU2lQbWRULU41QTJ1dG5MbEotRmhUN2tIWlktOG1IUDJGRHlhdjF0QnE4al9vNHRZWU91ZFY5ZllXS2lGeUpVSjBpLTZPYTUyVV9SNk1HSml2UDZvSGhGa0NwekRWZmNaVUQ1bHF0VmhMT20tbkFY?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmp5d3g4Vkx4OGFFWDNTRDlZOUF4M0ZERXlBSHhRU2lQbWRULU41QTJ1dG5MbEotRmhUN2tIWlktOG1IUDJGRHlhdjF0QnE4al9vNHRZWU91ZFY5ZllXS2lGeUpVSjBpLTZPYTUyVV9SNk1HSml2UDZvSGhGa0NwekRWZmNaVUQ1bHF0VmhMT20tbkFY?oc=5)
+
+---
+
+### [ดงไน: การผ่าตัดผ่านกล้องช่วยเอาเนื้องอกรังไข่หนัก 6 กิโลกรัมออกได้สำเร็จ](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXFnUkUwakpxd3FSQ1BpeFUzamV3eE5rSFV2dzFaWjJ1RDc1RDRQOFBCWGVpR0FjOWoyV09sT0NsMHZBT2x3cGlJaEx0d0Z4MHozRV9GRnc3QUdMRGxMT2pEb0p3Vlp3aU44a0hlLUM1WGEyRGxNMmgwZXVFSHh4LS16UXRhdjNpU2YteFl5TDFOaVFNa2VsbGs4Wkw?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXFnUkUwakpxd3FSQ1BpeFUzamV3eE5rSFV2dzFaWjJ1RDc1RDRQOFBCWGVpR0FjOWoyV09sT0NsMHZBT2x3cGlJaEx0d0Z4MHozRV9GRnc3QUdMRGxMT2pEb0p3Vlp3aU44a0hlLUM1WGEyRGxNMmgwZXVFSHh4LS16UXRhdjNpU2YteFl5TDFOaVFNa2VsbGs4Wkw?oc=5)
 
 ---
 
@@ -357,78 +429,6 @@ last_modified_at: 2026-12-16
 2026-12-11
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmhnajJkU0lGT3lRRElHZ0ZVMGZUNkF3NnoxZHVKblhwVFdDdGlLdlhrcHNxREVUMkRvcXh2THhGZkFEUTZhSTVTdVRaQk5nRGRJYmpaUlA3UTZHMHY0WDU2dGhWVWRWOHdLMWhZM0kwZkx6UVI1N3U5QmZSbXVsTkNVR2d6VFY4LUg5UEJB?oc=5)
-
----
-
-### [ส่งกำลังใจ อดีตนางสาวไทย โกนผมทั้งหัว หลังป่วยมะเร็งซ้ำ รับเคมีบำบัด 4 เข็ม](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nZU9kRXVRQkxuWFRqekdGTU93Q0l4SmNHeHhnWlVGakdlMktKdElwMFlNTWFlTlNkbU9VYXcyWE01ZTBBSXk1MTlWQ3pHZ3Zj?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nZU9kRXVRQkxuWFRqekdGTU93Q0l4SmNHeHhnWlVGakdlMktKdElwMFlNTWFlTlNkbU9VYXcyWE01ZTBBSXk1MTlWQ3pHZ3Zj?oc=5)
-
----
-
-### [Allianz Ayudhya มอบเงินบริจาค 500,000 บาท แก่โรงพยาบาลเด็ก สนับสนุนการดูแลผู้ป่วยเด็กโรคมะเร็ง](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtd0k3UHFSU0ZwcXRfc25BRVFzdmd5RFN1NElKREF5SUcwYVp1OGNuU0FXdkNHZDRXbzJheW9OQ0lETlo4ZUw3U3dlZVBIcHhaZ1IwU0dR?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [มิติหุ้น](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtd0k3UHFSU0ZwcXRfc25BRVFzdmd5RFN1NElKREF5SUcwYVp1OGNuU0FXdkNHZDRXbzJheW9OQ0lETlo4ZUw3U3dlZVBIcHhaZ1IwU0dR?oc=5)
-
----
-
-### [กรุงเทพฯ จม 'ฝุ่น PM2.5' ทุกปี ใครรับผิดชอบ? เปิดสถิติ ‘คนป่วยมะเร็งปอด’ 41 ราย/วัน](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRUUpEYXRIOWFraVBrMDluTmtGOGZFQXdrNmZQVGNnQTN1Q0ZXT0hqcV9zdXUwa1lzR0Rjd1pBYk1SaEVOdlJYbXVBaVZTQWtYZ3Z0SUN5SWRCdXlUUUJfaEd3amROcDdoZ25FLWowRQ?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [springnews](https://news.google.com/rss/articles/CBMib0FVX3lxTFBRUUpEYXRIOWFraVBrMDluTmtGOGZFQXdrNmZQVGNnQTN1Q0ZXT0hqcV9zdXUwa1lzR0Rjd1pBYk1SaEVOdlJYbXVBaVZTQWtYZ3Z0SUN5SWRCdXlUUUJfaEd3amROcDdoZ25FLWowRQ?oc=5)
-
----
-
-### [หมอเผยคนไทยป่วยมะเร็งรายใหม่วันละ 400 คน ชี้ปัจจัยเสี่ยงก่อโรค ย้ำยังมี CA Anywhere](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MakM0VlF0dDdVak1TY3BBbGFVX2JvM1FSRGxfRWEzMmJsdXBEeGhwVEJLdklYcUlYZDU2S2VPeFFOSXA0MVFaQm5hSzgwbFVCUF8tbVBMRQ?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MakM0VlF0dDdVak1TY3BBbGFVX2JvM1FSRGxfRWEzMmJsdXBEeGhwVEJLdklYcUlYZDU2S2VPeFFOSXA0MVFaQm5hSzgwbFVCUF8tbVBMRQ?oc=5)
-
----
-
-### [มอบเงินสนับสนุน 300 ล้านดองเวียดนาม เพื่อช่วยเหลือเด็กป่วยมะเร็งที่ด้อยโอกาส](https://news.google.com/rss/articles/CBMilAFBVV95cUxQenliMVFydW9KelMyWnV0WE9TUTRDb3k2VDZJakFLMlVOZjJPQ1BicVFHS0pGbGNQRkNuSmpwcHhHX2x2MlBmU05tNkFqdHlpUjl3UUJScEhVbVAtbjJZdFhXcW1QVmZGZnkwOFNYM1gwV0NfU1F6b0JrR3R3dWg5UmFseHhrc2R1VDFjQnQ1SzlnVkhQ?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQenliMVFydW9KelMyWnV0WE9TUTRDb3k2VDZJakFLMlVOZjJPQ1BicVFHS0pGbGNQRkNuSmpwcHhHX2x2MlBmU05tNkFqdHlpUjl3UUJScEhVbVAtbjJZdFhXcW1QVmZGZnkwOFNYM1gwV0NfU1F6b0JrR3R3dWg5UmFseHhrc2R1VDFjQnQ1SzlnVkhQ?oc=5)
-
----
-
-### [ไทยป่วยมะเร็งปอดวันละ 57 ราย ราชวิทยาลัยจุฬาภรณ์ ผนึกภาคีเร่งคัดกรอง-เข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UQllnVzFFWVA3SmpMcnU0ZTF6dEF5N0dIVTVZV1RUazJaa1Z0Y0hpVFVfYkJkSVRXN2Nvd1Y0YzAxRjh1OVJEN1dnT05tcUVOT0FSYXNZWU5FNGpIS0tJQUt3?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [ประชาชาติธุรกิจ](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UQllnVzFFWVA3SmpMcnU0ZTF6dEF5N0dIVTVZV1RUazJaa1Z0Y0hpVFVfYkJkSVRXN2Nvd1Y0YzAxRjh1OVJEN1dnT05tcUVOT0FSYXNZWU5FNGpIS0tJQUt3?oc=5)
-
----
-
-### [กาแฟช่วยลดความเสี่ยงต่อการเกิดมะเร็งได้หรือไม่?](https://news.google.com/rss/articles/CBMickFVX3lxTFBzY21mUk9RWFFIOGV3VlZMNkxXTjNfaTJMQUhSQW9fekYzMjlUbmxlb0lwV3hMcXE0WUJ1N0RRUXlld2VZSl9iNUtXODhWNEFvS25OZHBrRllSUmMtTDluSWNXRlZTTU5ZalhRUzlCVm1idw?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTFBzY21mUk9RWFFIOGV3VlZMNkxXTjNfaTJMQUhSQW9fekYzMjlUbmxlb0lwV3hMcXE0WUJ1N0RRUXlld2VZSl9iNUtXODhWNEFvS25OZHBrRllSUmMtTDluSWNXRlZTTU5ZalhRUzlCVm1idw?oc=5)
-
----
-
-### [จอย ทีสเกิ๊ต กลับมาสู้ต่อ! เริ่มคีโมรอบ 2 รักษามะเร็ง เผยคำพูดลูกสุดซึ้ง](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOXVJODhYeXBjVmFDS0JVMmxfY19kVG9GRkJYRzNWT25CSmVYMXZUUEo3dHk4ZElJZkFGMWIwUVpHVXYzTWhGa3RHVnB0V0hDaHFLb3Y4dGROWFB3TEVMY0dNRQ?oc=5)
-
-2026-12-11
-
-แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOXVJODhYeXBjVmFDS0JVMmxfY19kVG9GRkJYRzNWT25CSmVYMXZUUEo3dHk4ZElJZkFGMWIwUVpHVXYzTWhGa3RHVnB0V0hDaHFLb3Y4dGROWFB3TEVMY0dNRQ?oc=5)
-
----
-
-### [ไม่มีคำว่าถอย! "จอย T-Skirt" เริ่มต้นทำคีโมรอบ 2 รักษามะเร็งอีกครั้ง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWZzBhdkQ1WFF0SkdPYXQ0OWEycjJ1dk1YN1hkRENpR2lEVk55aThma0x1MUZiVWllM2VGQ0RmbHk4V1BHUjdSSEVQOF9IYWxsUUtv?oc=5)
-
-2026-12-10
-
-แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWZzBhdkQ1WFF0SkdPYXQ0OWEycjJ1dk1YN1hkRENpR2lEVk55aThma0x1MUZiVWllM2VGQ0RmbHk4V1BHUjdSSEVQOF9IYWxsUUtv?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคข้อ (rheumatoid arthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อ (rheumatoid arthritis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อ (rheumatoid arthritis) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ โรคข้อ (rheumatoid arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อ (rheumatoid arthritis) บ้าง">
-ขณะนี้ <strong>โรคข้อ (rheumatoid arthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>โรคข้อ (rheumatoid arthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [โรคข้ออักเสบเรื้อรัง: ระวังอาหารที่หลายคนรับประทานทุกวัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+---
 
 ### [ตั้งแต่การตรวจวินิจฉัยไปจนถึงประสบการณ์ของผู้ป่วยในการรักษาโรคข้อเข่าเสื่อม](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
 

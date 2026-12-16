@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Morphine ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/morphine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Morphine บ้าง">
-ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [นั่งจ้องจอ-ก้มเล่นมือถือนาน เสี่ยง! "ออฟฟิศซินโดรม" ภัยเงียบของคนวัยทำงาน - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIYmVHUjlpdU5NUDhvYzE3blExYUxsTEpBMUx1TkxnaS1nbzBMdjBJMDdyVW5oay1naGp2Skd4ZWhZdmtYMVZ3TjV0NA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIYmVHUjlpdU5NUDhvYzE3blExYUxsTEpBMUx1TkxnaS1nbzBMdjBJMDdyVW5oay1naGp2Skd4ZWhZdmtYMVZ3TjV0NA?oc=5)
+
+---
+
+### [10 เบาะรองนั่งเพื่อสุขภาพ นั่งสบาย ไม่ปวดหลัง บอกลาออฟฟิศซินโดรม รูปที่ 7](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TdjFJOENEMk5yMVE1NUs0ejc5bUFBTXN3eS1QWDE1MnV6c1NtS2FOd0poZlExUk9DdHFmR3VhUXFydmsxa0k2SDJ0NTV2Zm80T05meXJ2YU8?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TdjFJOENEMk5yMVE1NUs0ejc5bUFBTXN3eS1QWDE1MnV6c1NtS2FOd0poZlExUk9DdHFmR3VhUXFydmsxa0k2SDJ0NTV2Zm80T05meXJ2YU8?oc=5)
+
+---
 
 ### [MODENA เผย ผลสำรวจ ‘คนรุ่นใหม่วัยทำงาน’ 60% เป็นออฟฟิศซินโดรม ดันสินค้าสุขภาพโต](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQWFEdld0Wkp3cGk1cHBlWFhCRlNueG5tUndGZzlGaDJoWGNyX2pJQkN1WndFd1Y1UjFucnY4LTVjclkyWE9xSWNQT3U2Znp1RXFlNHlEMmllcnJwWWc?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [เด็กหญิงวัย 13 ปี รอดชีวิตหลังถูกวางยาพิษด้วยยาฆ่าหนูและมีอาการหัวใจเต้นผิดจังหวะ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUttZ3hHUGZrUjQ0TTd5UjJRSElfaVQ3Tkt6aU5GaWVhV3NUMDJPelJtS3o2TEJOazVNTDJrQzNkV0hzM2RtTkFzaUlKV3VGU1RKX21GRUFRQ05teUt5LUltR3lnNkI2SmtKLU5Zd1R2VGhSS20yaHBnZ0lRWlNoamNGRVdteWlFRXBNLWJDbVRpTmdyMlBZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">หัวใจเต้นผิดจังหวะ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หัวใจเต้นผิดจังหวะ” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUttZ3hHUGZrUjQ0TTd5UjJRSElfaVQ3Tkt6aU5GaWVhV3NUMDJPelJtS3o2TEJOazVNTDJrQzNkV0hzM2RtTkFzaUlKV3VGU1RKX21GRUFRQ05teUt5LUltR3lnNkI2SmtKLU5Zd1R2VGhSS20yaHBnZ0lRWlNoamNGRVdteWlFRXBNLWJDbVRpTmdyMlBZ?oc=5)
+
+---
+
+### [โรคข้ออักเสบเรื้อรัง: ระวังอาหารที่หลายคนรับประทานทุกวัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">โรคข้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อ” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+---
+
+### [Chelsea ส่งสเกาต์ดู Jacobo Ramon เกม Como ชนะ Bologna ขณะ Real Madrid ย้อนซื้อได้ 9 ล้านยูโร - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham เผยราคา Destiny Udogie ราว 30 ล้านปอนด์ ท่ามกลางข่าว Man Utd - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+---
 
 ### [ช่วงเวลานี้เป็นช่วงที่หลายคนมีความเสี่ยงสูงที่จะเป็นโรคเกาต์](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
 

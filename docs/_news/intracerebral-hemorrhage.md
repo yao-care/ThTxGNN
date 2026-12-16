@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 11 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [เขามีสุขภาพแข็งแรงดีอยู่ก่อน จู่ๆ ก็มีอาการปวดหัว อาเจียน และหมดสติเนื่องจากเส้นเลือดในสมองแตก](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+---
+
+### [นครเว้: ตำรวจตำบลกวางเดียนให้ความช่วยเหลือผู้พักอาศัยที่ต้องสงสัยว่ามีอาการเส้นเลือดในสมองแตกอย่างรวดเร็ว](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+---
 
 ### [📣 คดี "มาดามหญิงอุ้ย" เจ้าของล้งทุเรียนชื่อดัง เสียชีวิตหลังเข้า ICU ผ่าสมอง 2 รอบ สามีร่ำไห้อ้างทะเลาะเรื่องเงิน และหึงหวง พลั้งมือผลักล้มหัวกระแทก ยันรักเมียมากไม่มีเจตนาฆ่า ขณะที่ญาติและพยานงัดวงจรปิด  แฉปมขังในห้องนานกว่า 6 ชม.
 

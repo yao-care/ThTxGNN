@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
+title: "ข่าวเกี่ยวกับ เกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# ข่าวเกี่ยวกับ โรคเกาต์ (gout)
+# ข่าวเกี่ยวกับ เกาต์ (gout)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เกาต์ (gout) บ้าง">
+ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [Chelsea ส่งสเกาต์ดู Jacobo Ramon เกม Como ชนะ Bologna ขณะ Real Madrid ย้อนซื้อได้ 9 ล้านยูโร - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham เผยราคา Destiny Udogie ราว 30 ล้านปอนด์ ท่ามกลางข่าว Man Utd - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+---
 
 ### [ช่วงเวลานี้เป็นช่วงที่หลายคนมีความเสี่ยงสูงที่จะเป็นโรคเกาต์](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
 

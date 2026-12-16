@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [เขามีสุขภาพแข็งแรงดีอยู่ก่อน จู่ๆ ก็มีอาการปวดหัว อาเจียน และหมดสติเนื่องจากเส้นเลือดในสมองแตก](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+---
+
+### [นครเว้: ตำรวจตำบลกวางเดียนให้ความช่วยเหลือผู้พักอาศัยที่ต้องสงสัยว่ามีอาการเส้นเลือดในสมองแตกอย่างรวดเร็ว](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+---
 
 ### [ผลไม้ราคาไม่แพงชนิดนี้ หาซื้อได้ง่ายตามตลาด และเหมาะสำหรับผู้ที่มีความดันโลหิตสูง](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
 
