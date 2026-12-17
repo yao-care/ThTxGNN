@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Simvastatin ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/simvastatin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # ข่าวเกี่ยวกับ Simvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Simvastatin บ้าง">
-ขณะนี้ <strong>Simvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Simvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/simvastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+2026-12-16 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+---
 
 ### [องค์การสหประชาชาติเตือนถึงความเป็นไปได้ที่การติดเชื้อเอชไอวีจะกลับมาแพร่ระบาดอีกครั้ง เริ่มตั้งแต่ปี 2027 เป็นต้นไป](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
 

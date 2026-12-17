@@ -37,6 +37,16 @@ last_modified_at: 2026-12-17
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### ["ชมรมบ้านท้าวแสนปม" ยื่นหนังสือ กมธ.สาธารณสุข ดัน "ยารักษาเนื้องอกเส้นประสาท" เข้าสิทธิการรักษา - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+2026-12-17 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+---
+
 ### [อาการปวดข้อเรื้อรัง: โปรดระวังสัญญาณเตือนของโรคมะเร็งเม็ดเลือดขาวเฉียบพลัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnR5VHlVZjIwTWhxcTlRRWFwbVJNdzZBcXQtdjM1SVJ0Tm9ydVF3N1NsUTVPdDhDS0s0UWFqbmhYSmprbkRuYzJDUlg4azI3alZvMXplaXF4Z1BUUnVGd0NLNER3M2ZqNjlIM2VtS3pIeDg2REk5aXNtYXo3Y1NvRmpHVXBxSU1ua01lbThHQjd1TnNLWXNDTThR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">โรคมะเร็ง</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
-
----
-
-### ["อร อรอนงค์" สู้โรคมะเร็ง! โกนผม หลังทำคีโม 4 เข็ม เผยจ้างงานได้ - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Loperamide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/loperamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # ข่าวเกี่ยวกับ Loperamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Loperamide บ้าง">
-ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-08
 <li><strong>ระดับหลักฐาน</strong>: L5</li>
 <li><strong>ข้อบ่งใช้ที่คาดการณ์ (10 รายการ)</strong>:<ul>
 <li>เยื่อบุตาอักเสบติดต่อเฉียบพลัน (acute contagious conjunctivitis)</li>
-<li>amebic dysentery</li>
+<li class="indication-matched">amebic dysentery<span class="indication-tag">📰 บิดมีตัว</span></li>
 <li>เยื่อบุตาอักเสบ (conjunctivitis)</li>
 <li>กระเพาะอาหารและลำไส้เล็กส่วนต้นอักเสบ (gastroduodenitis)</li>
 <li>pseudomembranous conjunctivitis</li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/loperamide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### ["โรคบิดมีตัว" จากการดื่มน้ำปนเปื้อน เชื้อก่อโรคใดเป็นสาเหตุ ? - Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hcjZHMDVZUE14eGhkSTlmMjNXN2M2YWdScktJdzB2Qll4SEszNHF1Q09GbmhfeXVGbWZnM0hzTUNRa0RTX0lUOVVRUkZMS080WWRfWlllbGt6RTFIR3FlWkpvSzA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">บิดมีตัว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “บิดมีตัว” → ข้อบ่งใช้ที่คาดการณ์ “amebic dysentery” (L5)</span>
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hcjZHMDVZUE14eGhkSTlmMjNXN2M2YWdScktJdzB2Qll4SEszNHF1Q09GbmhfeXVGbWZnM0hzTUNRa0RTX0lUOVVRUkZMS080WWRfWlllbGt6RTFIR3FlWkpvSzA?oc=5)
+
+---
 
 ### [แอฟ ทักษอร ยิ้มเศร้าถ่ายรูปคู่ ผจก. ตาแดงเบา ๆ ไม่ไหวบอกไหว เพราะเหตุนี้... รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdGZhRGk0TkdkbDAxM2pFS0xYNVFHREJKZWpXTG9janRyT0hmOHNTNFU2cG5qVWk1MWxzWU5JT3M0V3ltU25LMTV6aGFIUV9yNlpiUm15NDhqdw?oc=5)
 

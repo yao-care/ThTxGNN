@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [เด็กชายวัยรุ่นคนหนึ่งมีอาการคันและนอนไม่หลับ จึงไปพบแพทย์ และพบว่าติดพยาธิตัวกลมจากสุนัขและแมว รวมถึงพยาธิใบไม้ในตับ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHN3ZmVoaHZfbGJLWG9scXh3ZnRjd2FqaUhJel9mTlVSVnFUd3czQ3c4bVhSVEFrQmJ5SFZzRV9mOUViTU5ERW9hRmlKQzVIdWU2OV9CUTVaUnh1bWZObGhLUVVPUnlhejlDZFNpNkg3d1NIcGVHMzdBM1dUSlNFUEREMVdEV1ZoQXNhWkF6MnkyZFJ1TW50SHlRX3hxV3ZQc1FzQkxOeTBwR3Rk?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHN3ZmVoaHZfbGJLWG9scXh3ZnRjd2FqaUhJel9mTlVSVnFUd3czQ3c4bVhSVEFrQmJ5SFZzRV9mOUViTU5ERW9hRmlKQzVIdWU2OV9CUTVaUnh1bWZObGhLUVVPUnlhejlDZFNpNkg3d1NIcGVHMzdBM1dUSlNFUEREMVdEV1ZoQXNhWkF6MnkyZFJ1TW50SHlRX3hxV3ZQc1FzQkxOeTBwR3Rk?oc=5)
+
+---
 
 ### [อย่าคิดว่านอนไม่หลับ เป็นเรื่องธรรมดาของวัยทอง! หมอยกงานวิจัยเตือน นอนน้อยกว่า 6 ชม. เสี่ยงโรคสมองเสื่อม 22-37%](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CMXNPcl9TYjZMSzRKdllPN3JfUUpJaEt3T2NrMXVJMm5MbEtId2NyZnhUWjVGUUNBMS1TWVQxcW94ZUZULVM5c3BFc3NpSnpCNmpBNDB5QQ?oc=5)
 

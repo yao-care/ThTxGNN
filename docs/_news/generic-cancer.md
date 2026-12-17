@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ เนื้องอก"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-17
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ เนื้องอก
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เนื้องอก บ้าง">
+ขณะนี้ <strong>เนื้องอก</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เนื้องอก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### ["ชมรมบ้านท้าวแสนปม" ยื่นหนังสือ กมธ.สาธารณสุข ดัน "ยารักษาเนื้องอกเส้นประสาท" เข้าสิทธิการรักษา - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+---
 
 ### [อาการปวดข้อเรื้อรัง: โปรดระวังสัญญาณเตือนของโรคมะเร็งเม็ดเลือดขาวเฉียบพลัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnR5VHlVZjIwTWhxcTlRRWFwbVJNdzZBcXQtdjM1SVJ0Tm9ydVF3N1NsUTVPdDhDS0s0UWFqbmhYSmprbkRuYzJDUlg4azI3alZvMXplaXF4Z1BUUnVGd0NLNER3M2ZqNjlIM2VtS3pIeDg2REk5aXNtYXo3Y1NvRmpHVXBxSU1ua01lbThHQjd1TnNLWXNDTThR?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-12
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uak9TS21WN1JpejU1ZXM4UDk4Vm91VlpOZXhiR1YzUGtLakV5QzJkZlQxUmtqSzA1LTA4VWt4UkxyVTRHSTNsOEx5REMyc3VXTlpQc3FzZ3ByODVVNWc?oc=5)
-
----
-
-### [ลีเอน เชียว วอร์ด ให้บริการตรวจคัดกรองมะเร็งแก่สตรีที่อยู่ในสถานการณ์ยากลำบาก](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm13VVRjd0FhdWhJZ1ZaaVRtN3JKYVR4UFY3Z2lxSEJZVXJpandrQkVnbHBxM2lIcU1zUm03SVB0bUZTLUo2RXpWb05PdDNEcVNkRzdPZHVGTlRIQWJWYWpCZkxkazd1aFNrMVdjWTFrZERWSW5iZ2dBdnR2VmtlRW5ZR2hrYVNrT3M1NllPZW5aNnJCU1F5REMxbzB1Qnc?oc=5)
-
-2026-12-12
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm13VVRjd0FhdWhJZ1ZaaVRtN3JKYVR4UFY3Z2lxSEJZVXJpandrQkVnbHBxM2lIcU1zUm03SVB0bUZTLUo2RXpWb05PdDNEcVNkRzdPZHVGTlRIQWJWYWpCZkxkazd1aFNrMVdjWTFrZERWSW5iZ2dBdnR2VmtlRW5ZR2hrYVNrT3M1NllPZW5aNnJCU1F5REMxbzB1Qnc?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
 
 ### [ผู้ป่วยโรคเกาต์มักเกิดภาวะข้อผิดรูปและภาวะต่อมหมวกไตทำงานบกพร่องเนื่องจากการใช้ยาที่ไม่ได้รับการควบคุม](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+---
+
+### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+2026-12-16 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
 
 ---
 
