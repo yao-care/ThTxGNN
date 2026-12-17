@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
+title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
+# ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
-ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
+ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเอดส์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+
+### ["การยุติโรคเอดส์เริ่มต้นด้วยการเข้าถึง"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oWFBoZnY1S2hjME1mUU9NdG1oQ2NVRllyWFY2em52bkV2WV82WkYzSnE4UWFWSW5mSFJnLVZ1UFlzNFU0dlY0NnlKbFdrbHd2Q0VMcG5NZDVGd0dEZVlnMUxhSUlYdkk4WlY5Y2FmYzJ0UEdaa3NZ?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oWFBoZnY1S2hjME1mUU9NdG1oQ2NVRllyWFY2em52bkV2WV82WkYzSnE4UWFWSW5mSFJnLVZ1UFlzNFU0dlY0NnlKbFdrbHd2Q0VMcG5NZDVGd0dEZVlnMUxhSUlYdkk4WlY5Y2FmYzJ0UEdaa3NZ?oc=5)
+
+---
 
 ### [สธ.เปิดตัว ‘เลนาคาพาเวียร์’ ยาฉีดป้องกันเอชไอวีทุก 6 เดือน เร่งลดผู้ติดเชื้อรายใหม่เหลือไม่เกิน 1,000 คนในปี 73](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
 

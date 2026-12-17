@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Budesonide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-17
 ---
 
 # ข่าวเกี่ยวกับ Budesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Budesonide บ้าง">
-ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [ณัฏฐ์ เทพหัสดิน ปล่อยโฮ นาน่า หวิด แท้งลูก เพราะติ่งเนื้อในมดลูก พ้อ ผมจะตาย..ทำอะไรไม่ถูก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZkVhSTNVTTkxeUJndDJnVFJVa0FnS3VUYWF3SEtFZFBmVkI4bHl2bDlnWGhhZHktWEZTY3VTcUVUcDZoZTZUN2N1SEhuTi1qQWtJYU1VNWc2Zw?oc=5)
 
@@ -71,16 +71,6 @@ last_modified_at: 2026-12-06
 <span class="news-basis">ความเกี่ยวข้อง: “โรคหอบหืด” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNRVJwbVZKQmlmdG4tVkJmTmMtd1g3YjBtT1V3UnhfcEVSZTdYSzRVLXVERE1wTF9SWDFTNzc1ODF4NVkxOWIzQTFFbFJNWkY5bmJfWVg0VlpHLWVXTk9Zd0FUcDJrQ3NGRTlHbnp4WUJOa0p3SVpmSnhRRVctYnlSN0VWTm1rdDh5MGdEQ2RGbUdOZ0RaN2hzeW9hc2wwZHM5Rnl5Rg?oc=5)
-
----
-
-### [ร้านขายยา 3,000 แห่งในลองเชา ร่วมมือกับสมาคมโรคหอบหืด ภูมิแพ้ และภูมิคุ้มกันวิทยาทางคลินิกแห่งนครโฮจิมินห์ เพื่อป้องกันและจัดการโรคปอดอุดกั้นเรื้อรัง (COPD)](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUhZODNnbnJzamIySXdPcE96Y05vUkxNVEotdHNaYkFQc0NWVU9rcnNUa2l1QmMxSnlhVjdhQWhXdGpRWHpzTk5RdEFXNFhtZHdyTzlXU1YyLUNTR1p0Nk11QTdrRUpUN0RQWXl4RlNQbW5YU1owUlJTbzlVM1VtOU1Id1RNTmczY3JXeVJkSDUxVF9lWDJKTkxTRndhZEphN3ZxNThpVkxxblNRa2RfX01rV2lQRkh3UUN1bWNTRjN6Zw?oc=5)
-
-2026-11-17 <span class="news-indication-tag">โรคหอบหืด</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคหอบหืด” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUhZODNnbnJzamIySXdPcE96Y05vUkxNVEotdHNaYkFQc0NWVU9rcnNUa2l1QmMxSnlhVjdhQWhXdGpRWHpzTk5RdEFXNFhtZHdyTzlXU1YyLUNTR1p0Nk11QTdrRUpUN0RQWXl4RlNQbW5YU1owUlJTbzlVM1VtOU1Id1RNTmczY3JXeVJkSDUxVF9lWDJKTkxTRndhZEphN3ZxNThpVkxxblNRa2RfX01rV2lQRkh3UUN1bWNTRjN6Zw?oc=5)
 
 ---
 

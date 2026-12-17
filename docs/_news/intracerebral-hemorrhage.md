@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 11 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [อาการเส้นเลือดในสมองแตกสองครั้งทำให้แพทย์หนุ่มคนนี้ตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
+
+---
+
+### [หลังจากประสบภาวะเส้นเลือดในสมองแตกสองครั้งเมื่ออายุได้ 30 ต้นๆ แพทย์หนุ่มคนนี้จึงตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHpOWWhfLVNqd1FmSEx0WDl2VGZZXzV5d2hjc0dWTnFHZXkxeUtTS04xUnlLWVZ4dC1XZmhibVpkX0ZQVGY4eGlZNXRqU19nUnA4NENqemdMZG1yNzVrUUVWdG1YQmIxZzRfRkxOdEVwci1hNG5nR2l6RFpNMmlSb3UwOUpYbVFJQ09VNlYwYUVQZTNpLUtEc0N0X28?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHpOWWhfLVNqd1FmSEx0WDl2VGZZXzV5d2hjc0dWTnFHZXkxeUtTS04xUnlLWVZ4dC1XZmhibVpkX0ZQVGY4eGlZNXRqU19nUnA4NENqemdMZG1yNzVrUUVWdG1YQmIxZzRfRkxOdEVwci1hNG5nR2l6RFpNMmlSb3UwOUpYbVFJQ09VNlYwYUVQZTNpLUtEc0N0X28?oc=5)
+
+---
 
 ### [เขามีสุขภาพแข็งแรงดีอยู่ก่อน จู่ๆ ก็มีอาการปวดหัว อาเจียน และหมดสติเนื่องจากเส้นเลือดในสมองแตก](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
 

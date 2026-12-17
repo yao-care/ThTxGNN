@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เกาต์ (gout)"
+title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# ข่าวเกี่ยวกับ เกาต์ (gout)
+# ข่าวเกี่ยวกับ โรคเกาต์ (gout)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เกาต์ (gout) บ้าง">
-ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [ผู้ป่วยโรคเกาต์มักเกิดภาวะข้อผิดรูปและภาวะต่อมหมวกไตทำงานบกพร่องเนื่องจากการใช้ยาที่ไม่ได้รับการควบคุม](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+---
 
 ### [Chelsea ส่งสเกาต์ดู Jacobo Ramon เกม Como ชนะ Bologna ขณะ Real Madrid ย้อนซื้อได้ 9 ล้านยูโร - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
 
