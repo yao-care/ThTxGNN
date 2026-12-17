@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tenofovir บ้าง">
-ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Tenofovir</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (26 ข่าว)
 
 ### [ไทยเปิดตัวนวัตกรรมยาฉีดป้องกันเอชไอวี ปีละ 2 ครั้ง เพิ่มทางเลือก สานพลังทุกภาคส่วน เร่งรัดสู่เป้าหมายยุติเอดส์ ปี 2573](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVnFfS29IcjJzU3V4bzhqVVZBQmRfTUluZ0JlR0JRWEQ4eVhIU1MySVdKRi1pVW5QYWZONTBJZUF2M3R6MjNMNmQ3aW9MSjNMS3pIclZaM0wxblpabTBhVHp1WXlVdVZWdU9reUdva2Q0ai00VlE?oc=5)
 
@@ -97,6 +97,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [วันเอดส์โลก 1 ธันวาคม: เติมเต็มช่องว่างในการป้องกันและรักษาโรคเอดส์](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdxTVRncmFiamJmVU1UTFVIRjFWbFF3QUpJMFpHRWFQNV9hdzNhTmpyQ3hyU3hwTmRJWERKcndqelVaUzBZWVNNTzA3dV93bTRncWZNdFJKa2ZZakFwWk4xRmF2VzhpOWhzM3U3MGM3SnU1RThMUGI5S0VDcGRMVTZLMFg2WGJyczB5THpra3RfaHBCb3dMWTJoWTEwMm5kZXRmMk43VXBwaUtWWmh0dTRwaEU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdxTVRncmFiamJmVU1UTFVIRjFWbFF3QUpJMFpHRWFQNV9hdzNhTmpyQ3hyU3hwTmRJWERKcndqelVaUzBZWVNNTzA3dV93bTRncWZNdFJKa2ZZakFwWk4xRmF2VzhpOWhzM3U3MGM3SnU1RThMUGI5S0VDcGRMVTZLMFg2WGJyczB5THpra3RfaHBCb3dMWTJoWTEwMm5kZXRmMk43VXBwaUtWWmh0dTRwaEU?oc=5)
+
+---
+
 ### [สธ.ประชุมระดับชาติ มุ่งยุติเอดส์ปี 2573 เปิดตัวยาป้องกันเอชไอวีชนิดฉีดทุก 6 เดือน ลดภาระทานยา](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
@@ -104,6 +114,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
+
+---
+
+### [วันเอดส์โลก (1 ธันวาคม): การป้องกันการแพร่ระบาดของเชื้อเอชไอวี/เอดส์ในกลุ่มเยาวชน](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlA5Wld3TzNpYzIzUHBtanFsbzR3OTdlNU1YcDBxNzE4WU1SUVR4R1dxaXRsT3pMZzZ6NEE0dUpsQ2VCSXhIVDZHbkZtSEE4Z1FiNEp0a1p2WHFmQ0VhSjNFbjQ1TEZJclczVnZOanozZTBtTTFBYmREMUZsY0ZISWliZWVlM2xSUjk1aEs0VndFcVI2eDdLS1hHS2l0cDIxWTJzTTgyd25pQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlA5Wld3TzNpYzIzUHBtanFsbzR3OTdlNU1YcDBxNzE4WU1SUVR4R1dxaXRsT3pMZzZ6NEE0dUpsQ2VCSXhIVDZHbkZtSEE4Z1FiNEp0a1p2WHFmQ0VhSjNFbjQ1TEZJclczVnZOanozZTBtTTFBYmREMUZsY0ZISWliZWVlM2xSUjk1aEs0VndFcVI2eDdLS1hHS2l0cDIxWTJzTTgyd25pQQ?oc=5)
 
 ---
 

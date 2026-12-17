@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เนื้องอก"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-17
 ---
 
-# ข่าวเกี่ยวกับ เนื้องอก
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เนื้องอก บ้าง">
-ขณะนี้ <strong>เนื้องอก</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เนื้องอก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [เสียงแหบเรื้อรัง: สัญญาณเตือนของมะเร็งกล่องเสียง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
+
+---
 
 ### ["ชมรมบ้านท้าวแสนปม" ยื่นหนังสือ กมธ.สาธารณสุข ดัน "ยารักษาเนื้องอกเส้นประสาท" เข้าสิทธิการรักษา - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-12
 
 แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
-
----
-
-### ["อรอนงค์ ปัญญาวงศ์" เผยภาพล่าสุด หลังสู้กับโรคมะเร็งอีกครั้ง - TNN Thailand](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uak9TS21WN1JpejU1ZXM4UDk4Vm91VlpOZXhiR1YzUGtLakV5QzJkZlQxUmtqSzA1LTA4VWt4UkxyVTRHSTNsOEx5REMyc3VXTlpQc3FzZ3ByODVVNWc?oc=5)
-
-2026-12-12
-
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uak9TS21WN1JpejU1ZXM4UDk4Vm91VlpOZXhiR1YzUGtLakV5QzJkZlQxUmtqSzA1LTA4VWt4UkxyVTRHSTNsOEx5REMyc3VXTlpQc3FzZ3ByODVVNWc?oc=5)
 
 ---
 

@@ -37,6 +37,16 @@ last_modified_at: 2026-12-17
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [เสียงแหบเรื้อรัง: สัญญาณเตือนของมะเร็งกล่องเสียง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
+
+2026-12-17 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
+
+---
+
 ### ["ชมรมบ้านท้าวแสนปม" ยื่นหนังสือ กมธ.สาธารณสุข ดัน "ยารักษาเนื้องอกเส้นประสาท" เข้าสิทธิการรักษา - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
 
 2026-12-17 <span class="news-indication-tag">เนื้องอก</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
-
----
-
-### [ผู้อำนวยการโรงพยาบาลมะเร็งนครโฮจิมินห์ได้ระบุกลุ่มคน 6 กลุ่มที่จำเป็นต้องได้รับการตรวจคัดกรองมะเร็ง](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
-
-2026-12-12 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
 
 ---
 
