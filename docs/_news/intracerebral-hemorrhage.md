@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
 
 ### [อาการเส้นเลือดในสมองแตกสองครั้งทำให้แพทย์หนุ่มคนนี้ตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
 
@@ -61,6 +61,14 @@ last_modified_at: 2026-12-17
 2026-12-16
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+---
+
+### [ตำรวจจราจรฮานอยเร่งช่วยเหลือหญิงชราคนหนึ่งที่เกิดอาการเส้นเลือดในสมองแตกกลางถนน ท่ามกลางเวลาอันมีค่า](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJKT2hUYW1UZzROU1FITjQ0MGticWpSaFdMTHowYUxBZGhqN2Y4c09zRlhtVnVlZ2NwUXYzQ1poQTljUHlRSTB3RUdtU3VqdWN6akhuamExRTZRS00tN1cxYnRXYUo2OXpUTUdiM3BhXzlrNl95cU9WYk5yS1FpbWRkcmNCRVdmSnItMG82WmQteDdqNFJSRUZQZWc1ZkFkVzk1Um5OcUU?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJKT2hUYW1UZzROU1FITjQ0MGticWpSaFdMTHowYUxBZGhqN2Y4c09zRlhtVnVlZ2NwUXYzQ1poQTljUHlRSTB3RUdtU3VqdWN6akhuamExRTZRS00tN1cxYnRXYUo2OXpUTUdiM3BhXzlrNl95cU9WYk5yS1FpbWRkcmNCRVdmSnItMG82WmQteDdqNFJSRUZQZWc1ZkFkVzk1Um5OcUU?oc=5)
 
 ---
 

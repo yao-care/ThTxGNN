@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 11 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคจิต (psychotic disorder) บ้าง">
-ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [รวมซีรีส์ฆาตกรต่อเนื่อง ไซโคพาธ กับการตามล่าฆาตกรโรคจิต ! รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
+
+---
+
+### [ชาวบ้านร้อง ! ถูกโจรโรคจิตบุกรุกบ้านลักทรัพย์ ไม่พอยังดมกางเกงในสำเร็จความใคร่ ติดตามใน #จ้อข่าวเช้า](https://news.google.com/rss/articles/CBMihwJBVV95cUxQQmJZZU9sazVzel9LdDBTc0NVYVNKcEtackx3RGlpUHEtYlJYenJPakcyYkRVdGdJcVphLW91Q3ZDZlFHal9LVHY5SnZneUNLMjM4Y28tWmpqMUF6MXM1ZWFITTFxbXVZbWJFaW9YMlU4b3NMeDB0bkRlSzhnZHRlWGt6elRQSi13OC0yLW9tbTgyRmM5M0lRREZxUDhHU0t0UkpONEI3SF9HdEYwU2RfQnB3OGVpaVJGTGFZM0d4dHNqbkRmWXgxTTFmNjFnWXNOTEktYjF6aFBEQUpSR1RaYmZkeTN4OWJOdV9aSVZLMjdBRFZ4WkRQTDJVendHN085YnZYMmR3WQ?oc=5)
+
+2026-12-13
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMihwJBVV95cUxQQmJZZU9sazVzel9LdDBTc0NVYVNKcEtackx3RGlpUHEtYlJYenJPakcyYkRVdGdJcVphLW91Q3ZDZlFHal9LVHY5SnZneUNLMjM4Y28tWmpqMUF6MXM1ZWFITTFxbXVZbWJFaW9YMlU4b3NMeDB0bkRlSzhnZHRlWGt6elRQSi13OC0yLW9tbTgyRmM5M0lRREZxUDhHU0t0UkpONEI3SF9HdEYwU2RfQnB3OGVpaVJGTGFZM0d4dHNqbkRmWXgxTTFmNjFnWXNOTEktYjF6aFBEQUpSR1RaYmZkeTN4OWJOdV9aSVZLMjdBRFZ4WkRQTDJVendHN085YnZYMmR3WQ?oc=5)
+
+---
 
 ### [เตือนภัยสาวๆ! โจรโรคจิตบุกฉกชุดชั้นในถึงหน้าห้อง-สุดเนียนเดินสวนเจ้าของห้องทัก ‘ลืมกุญแจ’](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
 

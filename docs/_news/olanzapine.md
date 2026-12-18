@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [รวมซีรีส์ฆาตกรต่อเนื่อง ไซโคพาธ กับการตามล่าฆาตกรโรคจิต ! รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
+
+---
+
+### [ชาวบ้านร้อง ! ถูกโจรโรคจิตบุกรุกบ้านลักทรัพย์ ไม่พอยังดมกางเกงในสำเร็จความใคร่ ติดตามใน #จ้อข่าวเช้า](https://news.google.com/rss/articles/CBMihwJBVV95cUxQQmJZZU9sazVzel9LdDBTc0NVYVNKcEtackx3RGlpUHEtYlJYenJPakcyYkRVdGdJcVphLW91Q3ZDZlFHal9LVHY5SnZneUNLMjM4Y28tWmpqMUF6MXM1ZWFITTFxbXVZbWJFaW9YMlU4b3NMeDB0bkRlSzhnZHRlWGt6elRQSi13OC0yLW9tbTgyRmM5M0lRREZxUDhHU0t0UkpONEI3SF9HdEYwU2RfQnB3OGVpaVJGTGFZM0d4dHNqbkRmWXgxTTFmNjFnWXNOTEktYjF6aFBEQUpSR1RaYmZkeTN4OWJOdV9aSVZLMjdBRFZ4WkRQTDJVendHN085YnZYMmR3WQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMihwJBVV95cUxQQmJZZU9sazVzel9LdDBTc0NVYVNKcEtackx3RGlpUHEtYlJYenJPakcyYkRVdGdJcVphLW91Q3ZDZlFHal9LVHY5SnZneUNLMjM4Y28tWmpqMUF6MXM1ZWFITTFxbXVZbWJFaW9YMlU4b3NMeDB0bkRlSzhnZHRlWGt6elRQSi13OC0yLW9tbTgyRmM5M0lRREZxUDhHU0t0UkpONEI3SF9HdEYwU2RfQnB3OGVpaVJGTGFZM0d4dHNqbkRmWXgxTTFmNjFnWXNOTEktYjF6aFBEQUpSR1RaYmZkeTN4OWJOdV9aSVZLMjdBRFZ4WkRQTDJVendHN085YnZYMmR3WQ?oc=5)
+
+---
 
 ### [เตือนภัยสาวๆ! โจรโรคจิตบุกฉกชุดชั้นในถึงหน้าห้อง-สุดเนียนเดินสวนเจ้าของห้องทัก ‘ลืมกุญแจ’](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
 

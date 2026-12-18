@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง"
+title: "ข่าวเกี่ยวกับ เนื้องอก"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง
+# ข่าวเกี่ยวกับ เนื้องอก
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เนื้องอก บ้าง">
+ขณะนี้ <strong>เนื้องอก</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เนื้องอก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ชมรมท้าวแสนปมยื่นหนังสือถึงกรรมาธิการสาธารณสุข ขอให้ยารักษาเนื้องอกเส้นประสาทเข้าสิทธิ์รักษา](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [ผู้จัดการออนไลน์](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
+
+---
 
 ### [เสียงแหบเรื้อรัง: สัญญาณเตือนของมะเร็งกล่องเสียง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
 
@@ -45,6 +53,14 @@ last_modified_at: 2026-12-17
 2026-12-17
 
 แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+---
+
+### [การผ่าตัดจุลศัลยกรรมเพื่อฟื้นฟูลิ้นให้กับผู้ป่วยมะเร็งอายุ 36 ปี](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
 
 ---
 
@@ -413,22 +429,6 @@ last_modified_at: 2026-12-17
 2026-12-12
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
-
----
-
-### [ผู้อำนวยการโรงพยาบาลมะเร็งนครโฮจิมินห์ได้ระบุกลุ่มคน 6 กลุ่มที่จำเป็นต้องได้รับการตรวจคัดกรองมะเร็ง](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
-
-2026-12-12
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1o5S0lydGo2VkdqLTF2QXFHaWkzdDdab2hTakIzU0dkY1JRMmc1MVo5VV9POTRWd0JzWjVYcnE2dUFYYlRuTFdVY0otOEU4N0ZqcUVNSEIycElVeXA0NnJpaWl5dG1TSlFiOVhEc0tjclFlYXRMTW9pY0JKblRodndLazhrSVd5clRWa0l6c1hyUkJaRmZBLURfbGlCWWJCRld3M2pqSnVUbDVsR3c?oc=5)
-
----
-
-### ["อร อรอนงค์" สู้โรคมะเร็ง! โกนผม หลังทำคีโม 4 เข็ม เผยจ้างงานได้ - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
-
-2026-12-12
-
-แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VY0pFbGc3RUdqWE9famhMYTJFckZHX2Qxd2NJSThSYnJBMkVhVmtVYXRQRkM2ZXBMZmpFWHZXeHVoOVFFejVSS0IwQ3JYWG80QnJoRHdHMGQ4Zw?oc=5)
 
 ---
 

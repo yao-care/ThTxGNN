@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -37,6 +37,16 @@ last_modified_at: 2026-12-17
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ชมรมท้าวแสนปมยื่นหนังสือถึงกรรมาธิการสาธารณสุข ขอให้ยารักษาเนื้องอกเส้นประสาทเข้าสิทธิ์รักษา](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [ผู้จัดการออนไลน์](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
+
+---
+
 ### [เสียงแหบเรื้อรัง: สัญญาณเตือนของมะเร็งกล่องเสียง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
 
 2026-12-17 <span class="news-indication-tag">มะเร็ง</span>
@@ -54,6 +64,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
+
+---
+
+### [การผ่าตัดจุลศัลยกรรมเพื่อฟื้นฟูลิ้นให้กับผู้ป่วยมะเร็งอายุ 36 ปี](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBmOUxfaWdOWTBLcEtETU1NUXNXcXdlTzgzVU9UbGIwNTdYSnU1OEFnUmxxc3l3aS0yeVVNTzY3cy1mUzZpdzRlVHl0RXpzdU1TVC1zOUFvaEdQV1hHekM0eDlRd0tUU3dpS0lobS1WNUdIYW9F?oc=5)
-
----
-
-### [การรักษามดลูกโดยไม่ตัดทิ้งในหญิงอายุ 43 ปีที่มีเนื้องอกมดลูกขนาดใหญ่](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lxVnhYc21Ba0JzM3RobHNwdFZXUDNKeHVWRnZNUkFqMnhDX19VaEdVSlA4aFA0SEVtSkNneDhYeTNBSGllRHdYMmJ4MlB0T3paYUpmSWNrMjhNWGR4TXpfZTNWWVg5OEpjVzFEQ0JSS2U1ZFFZNTBKajg3TzdzYzRoc1FvZlFHeXhLTXlvWWtGUjhqOVdiZVFVdTA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2lxVnhYc21Ba0JzM3RobHNwdFZXUDNKeHVWRnZNUkFqMnhDX19VaEdVSlA4aFA0SEVtSkNneDhYeTNBSGllRHdYMmJ4MlB0T3paYUpmSWNrMjhNWGR4TXpfZTNWWVg5OEpjVzFEQ0JSS2U1ZFFZNTBKajg3TzdzYzRoc1FvZlFHeXhLTXlvWWtGUjhqOVdiZVFVdTA?oc=5)
-
----
-
-### [ชายคนหนึ่งตรวจพบเนื้องอกในกระเพาะปัสสาวะหลังจากปัสสาวะเป็นเลือดโดยไม่มีอาการปวด](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjFEYUlDcmdvd0RJcHNsZks1UWJ1UF9hWG1RV2F2cEtoWGZaOHJ1OVRFV090RkYxY0x6amN6YWtNRjc4bDFSZVlFVmF2VW9HVjhuLWRMdkxHZTJPX1JpNzNrX3hON0xLdzFJajR5b0NESVE3WWpIamZjbnhtV3RkWVZKeTMyMkdZWWx3QXBTd21LWU43ZmZJ?oc=5)
 
 ---
 

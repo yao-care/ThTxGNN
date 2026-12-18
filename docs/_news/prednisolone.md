@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Prednisolone ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/prednisolone/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Prednisolone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Prednisolone บ้าง">
-ขณะนี้ <strong>Prednisolone</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Prednisolone</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/prednisolone/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [โรคผมร่วงเป็นหย่อมคืออะไร? - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYzYtWVhEYkI0WmdTdFFMZmFsbGZ3WVBiaTBxODZtcFd1QWlkODdrZklwMFdYTDQwQzZ2UFBvTUY1YzNkdWM1NnZhWHNrWTBJa3RDMGJlei04Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคผมร่วงเป็นหย่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคผมร่วงเป็นหย่อม” → ข้อบ่งใช้ที่คาดการณ์ “โรคผมร่วงเป็นหย่อม (alopecia areata)” (L5)</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYzYtWVhEYkI0WmdTdFFMZmFsbGZ3WVBiaTBxODZtcFd1QWlkODdrZklwMFdYTDQwQzZ2UFBvTUY1YzNkdWM1NnZhWHNrWTBJa3RDMGJlei04Zw?oc=5)
+
+---
 
 ### [Thea Hail ตอบโต้ข้อกล่าวหาว่าแกล้งป่วยเป็นโรคผมร่วงเป็นหย่อม](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qcEdzWnhpWVB5aDVLeFNDNmtpR2s2SWRQUGM0dExXTGlxaGtsMi03Rk03SFJwbEswQmNGQ3pOQlNNX2RjQ2hXTVpQYlBQaWs?oc=5)
 
