@@ -53,7 +53,7 @@ last_modified_at: 2026-12-18
 
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [www.thairath.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
 
 ---
 

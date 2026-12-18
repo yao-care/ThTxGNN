@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ซึมเศร้า (depression)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/depression/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ ซึมเศร้า (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ซึมเศร้า (depression) บ้าง">
-ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [หมอแนะวิธีรับมือ Burnout ในคนทำงาน เด็กต่ำกว่า 18 ปี ซึมเศร้าเกิน 10% - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WXFfd3VlMzdGS1RCb0hwVEFjYkZiWWRwcXVpVm4wSXotbHd1SkY1STQ2TmlhOVBCUUpmeFYyU1A0eTBhNWxNUWV3WldEZHBQUFFGWW5YOXpMNDFoVlJYaHNRM21KX3hSbnpraDhn?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WXFfd3VlMzdGS1RCb0hwVEFjYkZiWWRwcXVpVm4wSXotbHd1SkY1STQ2TmlhOVBCUUpmeFYyU1A0eTBhNWxNUWV3WldEZHBQUFFGWW5YOXpMNDFoVlJYaHNRM21KX3hSbnpraDhn?oc=5)
+
+---
 
 ### [ปู ไปรยา เปิดใจป่วยซึมเศร้า-วิตกกังวล เผย OCD และ PMDD กระทบชีวิตหนัก - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dak91RGJMdVFYQzctRWpaQWFUd0o5Y1U2cU0wTkV1YU90ZXBOV0JTb3c2VXZuRXlHQnBQckJjanhyWldBZTVRcFBoZ1dtMjRCaFlRUw?oc=5)
 

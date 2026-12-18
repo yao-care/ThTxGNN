@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ โรคเกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [การผสมผสานการแพทย์แผนโบราณและการแพทย์แผนปัจจุบันในการรักษาโรคเกาต์และโรคหลอดเลือดสมอง](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+---
 
 ### [ผู้ป่วยโรคเกาต์มักเกิดภาวะข้อผิดรูปและภาวะต่อมหมวกไตทำงานบกพร่องเนื่องจากการใช้ยาที่ไม่ได้รับการควบคุม](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
 
