@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
+title: "ข่าวเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
-# ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)
+# ข่าวเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus) บ้าง">
+ขณะนี้ <strong>เบาหวานชนิดที่ 2 (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เบาหวาน” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เบาหวานชนิดที่ 2” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [WHO รับรองแล้ว!! ยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' เพิ่มโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [SondhiX](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+---
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [newswit](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+
+---
 
 ### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
 

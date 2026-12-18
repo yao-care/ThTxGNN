@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 26 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 28 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
-ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (26 ข่าว)
+## ข่าวที่เกี่ยวข้อง (28 ข่าว)
+
+### [UNAIDS เชิดชูเกียรติ สปสช. ผลักดัน 'PrEP' เข้าสิทธิบัตรทอง หนุนผู้มีพฤติกรรมเสี่ยงเข้าถึงบริการป้องกันเอชไอวี - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52a2VhS2c1SHNCeFFPRWVTZFBBS2ZTNDZUYWhzWWJoX2FZODdqdnVjeUxpdi1sQUd2d0hJNVJ4alNnSlE3cVE2dUlDa1RhR0p6SUNnN1A5UQ?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52a2VhS2c1SHNCeFFPRWVTZFBBS2ZTNDZUYWhzWWJoX2FZODdqdnVjeUxpdi1sQUd2d0hJNVJ4alNnSlE3cVE2dUlDa1RhR0p6SUNnN1A5UQ?oc=5)
+
+---
+
+### [ไทยเปิดตัวยาป้องกันเอชไอวี "LEN" ฉีดปีละ 2 ครั้ง นำร่อง 10 แห่ง มุ่งยุติเอดส์ปี 2573](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [www.thairath.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
+
+---
 
 ### [ไทยเปิดตัวนวัตกรรมยาฉีดป้องกันเอชไอวี ปีละ 2 ครั้ง เพิ่มทางเลือก สานพลังทุกภาคส่วน เร่งรัดสู่เป้าหมายยุติเอดส์ ปี 2573](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVnFfS29IcjJzU3V4bzhqVVZBQmRfTUluZ0JlR0JRWEQ4eVhIU1MySVdKRi1pVW5QYWZONTBJZUF2M3R6MjNMNmQ3aW9MSjNMS3pIclZaM0wxblpabTBhVHp1WXlVdVZWdU9reUdva2Q0ai00VlE?oc=5)
 

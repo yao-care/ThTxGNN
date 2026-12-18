@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ampicillin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ampicillin บ้าง">
-ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [ปล่อยผึ้งตาแดงเพื่อปกป้องสวนมะพร้าว 350 เฮกตาร์](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+---
+
+### [บอกลาไปอยู่วังเงิน! Azur Promilia / พิคอัพ Chiyo หัวดำ ตาแดง ชุดนักเรียน เบียวดาบ ✅ - Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+---
 
 ### [เลือดออกตามไรฟัน สัญญาณเตือน โรคเหงือกอักเสบ แนะวิธีป้องกันที่ทำได้ด้วยตัวเอง | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [WHO รับรองแล้ว!! ยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' เพิ่มโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [SondhiX](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+---
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [newswit](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+
+---
 
 ### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
 
