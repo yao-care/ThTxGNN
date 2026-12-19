@@ -59,7 +59,7 @@ last_modified_at: 2026-12-19
 
 <span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5)
+แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5) · [newswit](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
 
 ---
 

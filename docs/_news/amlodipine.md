@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [การประชุมวิชาการเกี่ยวกับการพัฒนาด้านการรักษาโรคหลอดเลือดหัวใจด้วยวิธีการแทรกแซง](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzdsZXJjeG9jdGhGS2dOMmxDRWxYNmxnVEYtMUhEQ2xLa1BhZXRYbWJIT2J1VU5QQ3BfVTVPRGhnb0hqb2V4ZGNSaWJHc2VrOUFWMGhkd3pLR0VIYnowTXZqNktyN0ZKVVZzMm5LVEVndFhTSTdVMlE5c0ZEUVRVWFFOU2tVQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">โรคหลอดเลือดหัวใจ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคหลอดเลือดหัวใจ” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzdsZXJjeG9jdGhGS2dOMmxDRWxYNmxnVEYtMUhEQ2xLa1BhZXRYbWJIT2J1VU5QQ3BfVTVPRGhnb0hqb2V4ZGNSaWJHc2VrOUFWMGhkd3pLR0VIYnowTXZqNktyN0ZKVVZzMm5LVEVndFhTSTdVMlE5c0ZEUVRVWFFOU2tVQQ?oc=5)
+
+---
 
 ### [อาการเส้นเลือดในสมองแตกสองครั้งทำให้แพทย์หนุ่มคนนี้ตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
 

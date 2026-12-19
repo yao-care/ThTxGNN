@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [สาวแชร์ประสบการณ์ ป่วย 'Insomnia' ขั้นรุนแรง หมอ 5 คนยังไม่รู็สาเหตุ 7 ปีลองแล้วทุกวิธี - LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “insomnia” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
+
+---
 
 ### [เด็กชายวัยรุ่นคนหนึ่งมีอาการคันและนอนไม่หลับ จึงไปพบแพทย์ และพบว่าติดพยาธิตัวกลมจากสุนัขและแมว รวมถึงพยาธิใบไม้ในตับ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHN3ZmVoaHZfbGJLWG9scXh3ZnRjd2FqaUhJel9mTlVSVnFUd3czQ3c4bVhSVEFrQmJ5SFZzRV9mOUViTU5ERW9hRmlKQzVIdWU2OV9CUTVaUnh1bWZObGhLUVVPUnlhejlDZFNpNkg3d1NIcGVHMzdBM1dUSlNFUEREMVdEV1ZoQXNhWkF6MnkyZFJ1TW50SHlRX3hxV3ZQc1FzQkxOeTBwR3Rk?oc=5)
 
