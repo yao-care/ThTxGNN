@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pioglitazone บ้าง">
-ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Pioglitazone</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว'​ ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sams1blB0T3pLajJYY291V2NKQV9vNHRMaFgtX1FFY2xwWnNYQUhaTGJldlJsQjJXWXZpb0ZnVU1WZ09xa1M5VDVjb3EyQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [MThai.com](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sams1blB0T3pLajJYY291V2NKQV9vNHRMaFgtX1FFY2xwWnNYQUhaTGJldlJsQjJXWXZpb0ZnVU1WZ09xa1M5VDVjb3EyQQ?oc=5)
+
+---
 
 ### [WHO รับรองแล้ว!! ยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' เพิ่มโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
 
