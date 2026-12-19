@@ -32,6 +32,14 @@ last_modified_at: 2026-12-19
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
+
+---
+
 ### [การย้อมผมสามารถนำไปสู่โรคมะเร็งเม็ดเลือดขาวได้หรือไม่?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbVZQYVpoVnRUVXBEdE9xblFKblNxdjV1YnVyalVXWjFpWWZwZTdTbDdMWnQ2dE44cnh6VjlVZU9zbzhVaks4YXY2V3phZjRVakllT1FhR1pLeUV2OWU1SC1BVTBuUnpFR0E?oc=5)
 
 2026-12-19
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-15
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUEYtdTNtaWxrajA4a2dvbTlQaWtHeHU1MFVWQk5TWkVaaklieU9pVnBvLWpmWXZwRFZMVy1zMEVxOG9zc0lCVXVWUWEzcDkzZU5jRTdR?oc=5)
-
----
-
-### [พบหนอนแมลงวันจำนวนมากในแผลรอบดวงตาของผู้ป่วยโรคมะเร็งรายหนึ่ง](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFR0QTM0cVNKdjQ4MnladjhMS0xQNnd3dUlrYm1relBXSEZfQjNhLUp6eDlhVndIdXc2aHh6cm5QTHVVQUlHWEZYTThmU05heEVpYm9fdkZXbU5qYno0a1dMSkpuRHJZLU5FZDN6VFUzQWo0VzZYSXJlN1dJaktZRGtaVmd6M0k0QkNPWGNFSElfU1pMdGpfMkJB?oc=5)
-
-2026-12-15
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeFR0QTM0cVNKdjQ4MnladjhMS0xQNnd3dUlrYm1relBXSEZfQjNhLUp6eDlhVndIdXc2aHh6cm5QTHVVQUlHWEZYTThmU05heEVpYm9fdkZXbU5qYno0a1dMSkpuRHJZLU5FZDN6VFUzQWo0VzZYSXJlN1dJaktZRGtaVmd6M0k0QkNPWGNFSElfU1pMdGpfMkJB?oc=5)
 
 ---
 

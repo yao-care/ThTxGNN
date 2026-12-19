@@ -37,6 +37,16 @@ last_modified_at: 2026-12-19
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
+
+---
+
 ### [การย้อมผมสามารถนำไปสู่โรคมะเร็งเม็ดเลือดขาวได้หรือไม่?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbVZQYVpoVnRUVXBEdE9xblFKblNxdjV1YnVyalVXWjFpWWZwZTdTbDdMWnQ2dE44cnh6VjlVZU9zbzhVaks4YXY2V3phZjRVakllT1FhR1pLeUV2OWU1SC1BVTBuUnpFR0E?oc=5)
 
 2026-12-19 <span class="news-indication-tag">โรคมะเร็ง</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdm5faVJqazVXcVBJUjRaOHAzMXdKa3RmM1I1dmlOX3k0NlpzelVER0w4RC1MZFFMQ0tKMXVCQlpTLVY4Y3k0aEdOZlVEUDFxbVJtU2IwVDJtQ2tmRGkzM0I4aUxFaVlrbDlnejZqTkdWVnRneDc4SnZjZ0lLNkNncTlmbTVWS2g5SXE4cjBSTnlObGV0MEwyS0I4V1BkTTQ3?oc=5)
-
----
-
-### [เหตุใดมะเร็งจึงสามารถพัฒนาอย่างเงียบๆ โดยไม่ก่อให้เกิดความเจ็บปวดในระยะเริ่มต้น?](https://news.google.com/rss/articles/CBMingFBVV95cUxNTl81eGotVTVYRjBfSUcteEVhVUdRbk4zYkNTRWE1ZGZFcFlkSDdSXzk0NHEzU0lLZ0ZQOVNkVHpSN2RrYW5ZXzhmTjRFSlU5Q2RSM2Q3VjFZUl9OVWlnbS1VbnJERFI5VjdRZUxIZHlESDdWWVl6bV9zQlVyX0YzaVQ2Yl9ES2dmRHBDLTh2NEtQNF9KVENqTlFLalY3dw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNTl81eGotVTVYRjBfSUcteEVhVUdRbk4zYkNTRWE1ZGZFcFlkSDdSXzk0NHEzU0lLZ0ZQOVNkVHpSN2RrYW5ZXzhmTjRFSlU5Q2RSM2Q3VjFZUl9OVWlnbS1VbnJERFI5VjdRZUxIZHlESDdWWVl6bV9zQlVyX0YzaVQ2Yl9ES2dmRHBDLTh2NEtQNF9KVENqTlFLalY3dw?oc=5)
 
 ---
 
