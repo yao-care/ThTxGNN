@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>40 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (36 ข่าว)
+## ข่าวที่เกี่ยวข้อง (40 ข่าว)
 
 ### [ปล่อยผึ้งตาแดงเพื่อปกป้องสวนมะพร้าว 350 เฮกตาร์](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
 
@@ -54,6 +54,36 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [“สิงโตกตัญญู” หนึ่งเดียวในไทย สมาคมกว๋องสิว นครสวรรค์ จัดพิธีเผาหัวสิงโตไว้อาลัยขั้นสูงสุด ถวายแด่สมเด็จพระพันปีหลวง | สวพ.FM91 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+---
+
+### [รวม 5 คลินิกรักษาหลุมสิว เพื่อผิวหน้าที่ดูเรียบเนียน](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+---
+
+### [ดูคลิป มอยส์เจอไรเซอร์ทำให้เกิดสิวได้จริงไหม เช็กสาเหตุและวิธีแก้ให้ตรงจุด](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+---
+
 ### [บอกลาไปอยู่วังเงิน! Azur Promilia / พิคอัพ Chiyo หัวดำ ตาแดง ชุดนักเรียน เบียวดาบ ✅ - Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ตาแดง</span>
@@ -61,6 +91,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
 
 แหล่งที่มา: [Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+---
+
+### [หญิงคนดังกล่าวเชื่อโฆษณาครีมรักษาสิวที่ออกฤทธิ์เร็ว จึงต้องไปขอความช่วยเหลือจากแพทย์](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
 
 ---
 

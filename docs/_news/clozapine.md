@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคสมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคสมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+---
 
 ### [‘เสก โลโซ’ เปิดใจสู้ซึมเศร้า-ไบโพลาร์นาน 20 ปี ชี้ ‘ก้อง ห้วยไร่’ เผชิญภาวะร็อกสตาร์ซินโดรม](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
 

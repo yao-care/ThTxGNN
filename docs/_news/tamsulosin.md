@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [ใคร "ผมร่วงเยอะผิดปกติ" หมอแนะลองเช็กผลเลือด 4 ค่านี้! - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNkZOUkdMdXEwcmJkT201UWtNdTI0amJjN28ydEpPcGd1ekpXVXFETWd6OGZOQ2pfV3p4d0FZY0o4S1VvRFdUcG43LU5xVHFLcldDNWk2QmdJZVBndUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNkZOUkdMdXEwcmJkT201UWtNdTI0amJjN28ydEpPcGd1ekpXVXFETWd6OGZOQ2pfV3p4d0FZY0o4S1VvRFdUcG43LU5xVHFLcldDNWk2QmdJZVBndUE?oc=5)
+
+---
 
 ### [ผมร่วงตั้งแต่อายุ 24 ปี](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMkJ4QTNKRVJLbGJLbE5mVWxHMnNLNTRhUXl5c3VYXzFsQ0xIdFFkODVTMkdJWmhidjU3MERYUlBRcFNMMENZa1FFV3RYZG1pYTg4bUFB?oc=5)
 

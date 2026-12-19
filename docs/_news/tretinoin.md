@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+## ข่าวที่เกี่ยวข้อง (29 ข่าว)
+
+### [“สิงโตกตัญญู” หนึ่งเดียวในไทย สมาคมกว๋องสิว นครสวรรค์ จัดพิธีเผาหัวสิงโตไว้อาลัยขั้นสูงสุด ถวายแด่สมเด็จพระพันปีหลวง | สวพ.FM91 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+---
+
+### [รวม 5 คลินิกรักษาหลุมสิว เพื่อผิวหน้าที่ดูเรียบเนียน](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+---
+
+### [ดูคลิป มอยส์เจอไรเซอร์ทำให้เกิดสิวได้จริงไหม เช็กสาเหตุและวิธีแก้ให้ตรงจุด](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+---
+
+### [หญิงคนดังกล่าวเชื่อโฆษณาครีมรักษาสิวที่ออกฤทธิ์เร็ว จึงต้องไปขอความช่วยเหลือจากแพทย์](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
+
+---
 
 ### [กัญวราคลินิก บริการ รักษาสิว หลุมสิว เลเซอร์รอยสิว ยกกระชับผิวหน้า โปรแกรม ultraformer โปรแกรม venusviva - Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
 

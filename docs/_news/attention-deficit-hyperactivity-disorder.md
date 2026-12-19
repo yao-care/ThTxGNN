@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)"
+title: "ข่าวเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
-# ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)
+# ข่าวเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) บ้าง">
-ขณะนี้ <strong>สมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder) บ้าง">
+ขณะนี้ <strong>โรคสมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “สมาธิสั้น” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคสมาธิสั้น” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+---
 
 ### [UrboyTJ เปิดใจอยู่กับซึมเศร้ามา 4 ปี ล่าสุดเป็นสมาธิสั้น สมองทำงานเร็วจนมือตามไม่ทัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR2lmMWozbDJGVFFuYUlvSjA1cDFpVk5zRVJacWltRkJIWWhDWVB4Vk1XNEx5ZU5pQ0xSakRWeFVnTTFSV2EtR2h3S3YxdVRhZmFldWNpVXlWUQ?oc=5)
 

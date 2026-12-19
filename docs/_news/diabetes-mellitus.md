@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ เบาหวานชนิดที่ 2 (diabetes mellitus)
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-18
 
 2026-12-18
 
-แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5) · [newswit](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5)
 
 ---
 

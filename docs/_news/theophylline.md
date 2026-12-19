@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Theophylline ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Theophylline บ้าง">
-ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
 
 ### [เด็กหญิงคนหนึ่งมีอาการปวดท้องและบวมทั่วร่างกาย แพทย์วินิจฉัยว่าเธอมีภาวะลิ่มเลือดอุดตันในหลอดเลือดดำไตเนื่องจากโรคแพ้ภูมิตัวเอง (ลูปัส)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM3prVkdkbUxIQ2pXakVlcEVOUmJtS0ExRTZSMzcwYU1XSElWTjdwTGFsSXdjSEF0REd3c082eUE2ZU9uanBXUDJsT0M2elZOYmN0bFROTVdlMmtYdVJuUVl0ZDZRR0lXT2FoR004R1dncWVvNjNpQjlHa2Q5VG1ReEVPS0FkemVfN0dRZXZlSDYzV285MElhdm1lZ0E2bHVYSFE?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">ความเกี่ยวข้อง: “ภาวะลิ่มเลือดอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “โรคหลอดเลือดอุดตัน (thrombotic disease)” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM3prVkdkbUxIQ2pXakVlcEVOUmJtS0ExRTZSMzcwYU1XSElWTjdwTGFsSXdjSEF0REd3c082eUE2ZU9uanBXUDJsT0M2elZOYmN0bFROTVdlMmtYdVJuUVl0ZDZRR0lXT2FoR004R1dncWVvNjNpQjlHa2Q5VG1ReEVPS0FkemVfN0dRZXZlSDYzV285MElhdm1lZ0E2bHVYSFE?oc=5)
+
+---
+
+### [การพัฒนาศักยภาพในการวินิจฉัยและรักษาภาวะลิ่มเลือดอุดตันในปอดเฉียบพลัน](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzJLb2tyMUt5YXhkaHdfOFlrUkNCM0ZBa3hxdmw2TGlpS2lRQjgyakxOV3N0VHQ3Ykx6WVNIektzN0ZHSE1maEkwRHJYM3FRMkUydnZiU243bHdIdVpmZkJ6clgySzJhMzMwYVRncFFHQmJIWFNpcUxmbFZfbnVIbUE4bXJfS2JRZkNvWlhR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ภาวะลิ่มเลือดอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ภาวะลิ่มเลือดอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “โรคหลอดเลือดอุดตัน (thrombotic disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRzJLb2tyMUt5YXhkaHdfOFlrUkNCM0ZBa3hxdmw2TGlpS2lRQjgyakxOV3N0VHQ3Ykx6WVNIektzN0ZHSE1maEkwRHJYM3FRMkUydnZiU243bHdIdVpmZkJ6clgySzJhMzMwYVRncFFHQmJIWFNpcUxmbFZfbnVIbUE4bXJfS2JRZkNvWlhR?oc=5)
 
 ---
 
