@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้ที่คาดการณ์ “bipolar disorder” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+---
+
+### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้ที่คาดการณ์ “bipolar disorder” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
+
+---
 
 ### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
 

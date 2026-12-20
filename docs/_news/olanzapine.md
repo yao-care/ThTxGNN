@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+---
 
 ### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xTjFYTlRJZ3NIMk0xMEVGZkFXR21pRVZzV0xobkhGYTM5Sk5QQ2NVbWVCWEtBdmZXSVNOa1djREN3c2Z4TTVBTHJqWmtIUFBhd01qNTRiQmVOdw?oc=5)
 
@@ -53,6 +63,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE51dS1CWjFKNnVRM09jLUowN2pUbjV1UVJGWW1JZEVwS1pLQjltZE9rZ0xFclNKUWlLamp5U2U0ODhkaGlWZjA3UXhYYUZfWjlTSkdydXBoVTA?oc=5)
+
+---
+
+### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
 
 ---
 

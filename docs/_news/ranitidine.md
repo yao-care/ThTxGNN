@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ranitidine ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/ranitidine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Ranitidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ranitidine บ้าง">
-ขณะนี้ <strong>Ranitidine</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Ranitidine</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/ranitidine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [มะปราง วิรากานต์ เปิดเหตุป่วยหัวใจทะลุ-กระเพาะทะลุ จากอารมณ์โกรธ อินตัวละคร !? รูปที่ 11](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4b3JSN2JBcHFkcm1HY1MxaGlqd2FwN0FrRkU1NkUtd1VycEJwZDZPSHI0NGhpTDZ2Q3Q5dW9FV2ZNVEgybFQ5SG1GRl91RlI5OFNQWEp1akRYMGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">กระเพาะทะลุ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “กระเพาะทะลุ” → ข้อบ่งใช้ที่คาดการณ์ “การทะลุของแผลเปปติก (peptic ulcer perforation)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4b3JSN2JBcHFkcm1HY1MxaGlqd2FwN0FrRkU1NkUtd1VycEJwZDZPSHI0NGhpTDZ2Q3Q5dW9FV2ZNVEgybFQ5SG1GRl91RlI5OFNQWEp1akRYMGc?oc=5)
+
+---
 
 ### [มะปราง วิรากานต์ เปิดเหตุป่วยหัวใจทะลุ-กระเพาะทะลุ จากอารมณ์โกรธ อินตัวละคร !? รูปที่ 10](https://news.google.com/rss/articles/CBMiW0FVX3lxTE50cG1PZXBzandia0N1ZVhjZ1ZuNWJpWC1xcVpqOWxjNzN1ZW1PSFVQa29YcEVBNkk4QXZKSWtHeHE5Uk5OOFlCZWNoUzNKLXFNcWxpUVlEMkZqMk0?oc=5)
 

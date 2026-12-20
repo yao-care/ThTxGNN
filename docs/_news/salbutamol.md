@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Salbutamol ข้อบ่งใช้ที่คาดการณ์ 8 รายการ"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Salbutamol
@@ -75,7 +75,7 @@ https://riskcomdev.github.io/ddc-portal/
 
 <span class="news-basis">ความเกี่ยวข้อง: “ไข้หวัดธรรมดา” → ข้อบ่งใช้ที่คาดการณ์ “ไข้หวัด (common cold)” (L5)</span>
 
-แหล่งที่มา: [www.thairath.co.th](https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMzBVRlhjSE1XSHNuXzQ2V1BkVmdFTHNscVB5Y1JoME1aUklmcUxEa09xQU5oYXRBREh2Uy1xOEFudmh1WnZlem03LVV3X0dZVV9yQnM1Tll2T3piZEdVSXFIcllvbVJDWUVTeXNHMA?oc=5)
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMzBVRlhjSE1XSHNuXzQ2V1BkVmdFTHNscVB5Y1JoME1aUklmcUxEa09xQU5oYXRBREh2Uy1xOEFudmh1WnZlem03LVV3X0dZVV9yQnM1Tll2T3piZEdVSXFIcllvbVJDWUVTeXNHMA?oc=5)
 
 ---
 

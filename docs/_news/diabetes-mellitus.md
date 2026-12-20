@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [ค่ายาข้าราชการ เกณฑ์ใหม่ ยาเบาหวาน-ความดัน อาจต้องร่วมจ่ายส่วนต่าง](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5VTdOWHdDa3NVb293UGI0NHcwOHloZmQwWmpNOG5sdVp1dTJyNDM3NFRfTnA5VVFEVzc1a21CbUtqUlZDVml1aFhHUUFMTlVE?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5VTdOWHdDa3NVb293UGI0NHcwOHloZmQwWmpNOG5sdVp1dTJyNDM3NFRfTnA5VVFEVzc1a21CbUtqUlZDVml1aFhHUUFMTlVE?oc=5)
+
+---
 
 ### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
 
@@ -79,6 +87,14 @@ last_modified_at: 2026-12-20
 2026-12-18
 
 แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DTEpVeEdaTUU5YXFEUlBnaXhodFNiVjhseVkzdDZ0X1BwakFOQjFGYU4tZzRsR18xNEY4aXI3eVVTUHJrTWduNUhaVWtKcnpQNWJsV3czdVhzUlNYNzRlT2FhaHRfSklHVGc?oc=5)
+
+---
+
+### [การใช้ชีวิตแบบไม่ค่อยเคลื่อนไหวร่างกายและความเสี่ยงต่อโรคอ้วนและโรคเบาหวาน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV082OU5XWFhuUnFUaFdZbThYdzhzOXVhRGV0MWs2TkYyTUhZX1NJZ3VjeklBRG1iYk80V3RjLWxGai1tdlNranRlY0dvVm9hY2lkVXRra29fQjdONWZsU2xVYlVRU0tOeU4yRlBmNUsyaXpxMTU3Q2RsdnZ2LVZLREJvcGZXZjkt?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV082OU5XWFhuUnFUaFdZbThYdzhzOXVhRGV0MWs2TkYyTUhZX1NJZ3VjeklBRG1iYk80V3RjLWxGai1tdlNranRlY0dvVm9hY2lkVXRra29fQjdONWZsU2xVYlVRU0tOeU4yRlBmNUsyaXpxMTU3Q2RsdnZ2LVZLREJvcGZXZjkt?oc=5)
 
 ---
 
