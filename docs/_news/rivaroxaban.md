@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,107 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+
+### [การผสมผสานการแพทย์แผนโบราณและการแพทย์แผนปัจจุบันในการรักษาโรคเกาต์และโรคหลอดเลือดสมอง](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+---
+
+### [ผู้ป่วยโรคเกาต์มักเกิดภาวะข้อผิดรูปและภาวะต่อมหมวกไตทำงานบกพร่องเนื่องจากการใช้ยาที่ไม่ได้รับการควบคุม](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+---
+
+### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+2026-12-16 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+---
+
+### [เด็กหญิงวัย 13 ปี รอดชีวิตหลังถูกวางยาพิษด้วยยาฆ่าหนูและมีอาการหัวใจเต้นผิดจังหวะ](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUttZ3hHUGZrUjQ0TTd5UjJRSElfaVQ3Tkt6aU5GaWVhV3NUMDJPelJtS3o2TEJOazVNTDJrQzNkV0hzM2RtTkFzaUlKV3VGU1RKX21GRUFRQ05teUt5LUltR3lnNkI2SmtKLU5Zd1R2VGhSS20yaHBnZ0lRWlNoamNGRVdteWlFRXBNLWJDbVRpTmdyMlBZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">หัวใจเต้นผิดจังหวะ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หัวใจเต้นผิดจังหวะ” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUttZ3hHUGZrUjQ0TTd5UjJRSElfaVQ3Tkt6aU5GaWVhV3NUMDJPelJtS3o2TEJOazVNTDJrQzNkV0hzM2RtTkFzaUlKV3VGU1RKX21GRUFRQ05teUt5LUltR3lnNkI2SmtKLU5Zd1R2VGhSS20yaHBnZ0lRWlNoamNGRVdteWlFRXBNLWJDbVRpTmdyMlBZ?oc=5)
+
+---
+
+### [โรคข้ออักเสบเรื้อรัง: ระวังอาหารที่หลายคนรับประทานทุกวัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">โรคข้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อ” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+---
+
+### [Chelsea ส่งสเกาต์ดู Jacobo Ramon เกม Como ชนะ Bologna ขณะ Real Madrid ย้อนซื้อได้ 9 ล้านยูโร - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham เผยราคา Destiny Udogie ราว 30 ล้านปอนด์ ท่ามกลางข่าว Man Utd - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+---
+
+### [ช่วงเวลานี้เป็นช่วงที่หลายคนมีความเสี่ยงสูงที่จะเป็นโรคเกาต์](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham ชี้ James Maddison ระดับเดียวกับ Matt Le Tissier](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+2026-12-12 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+---
+
+### [จักรวาลรสวิทย์ FOOD SCI FIGHT - ดื่มเบียร์ 4 วันสัปดาห์เสี่ยงให้เกิด โรคเกาต์ - Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
+
+2026-12-12 <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
+
+---
 
 ### [มือและเท้าผิดรูปหลังจากรับประทานยารักษาโรคเกาต์แผนโบราณที่ซื้อทางออนไลน์เป็นเวลา 10 ปี](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDRyYkpPbGpBSUpKdEJSNjd1NkRmQVlFX3JGcEpsb3VEZmhiN1llcnJEdUlrbEF4ZWR4UVM0SUdiNUR1djJWUHVMWGpUU3V4RzFwaEJsUDU4eGJhOTdSVXhpRG9vLTc0NTFWOVlfQUxET2lDUHFWVE1iVmRrbFAwcVhSRF9CLVZjNE42b3p3UkFIUmdDbTBodDBGeUY?oc=5)
 

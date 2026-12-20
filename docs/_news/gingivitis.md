@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ โรคเหงือกอักเสบ (gingivitis) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # ข่าวเกี่ยวกับ โรคเหงือกอักเสบ (gingivitis)
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-12
 
 ### [เลือดออกตามไรฟัน สัญญาณเตือน โรคเหงือกอักเสบ แนะวิธีป้องกันที่ทำได้ด้วยตัวเอง | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
 
-2026-12-12
+2026-12-11
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UbGN0VktEZF92TWJRSS1wTzdlNjhRTXNPLXk3MEZwX1R6elFhaHR3WHFfVEt3VGk2cmhQUkhkTXVsMGNjcThGaGszSlZlclNIZFY4VXZ3?oc=5)
 

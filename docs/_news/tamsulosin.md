@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+
+### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PcTNQMGh4YWxaSzVDem82ZTYtakV5RUdZMkg5Q1BIaVRMYXpTck9QMG9kSlBQekl2UE9IV3U0U3BhbXhuRjkxaV9acG1qcVNfbHk3OWtOek5WZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PcTNQMGh4YWxaSzVDem82ZTYtakV5RUdZMkg5Q1BIaVRMYXpTck9QMG9kSlBQekl2UE9IV3U0U3BhbXhuRjkxaV9acG1qcVNfbHk3OWtOek5WZw?oc=5)
+
+---
+
+### [ใคร "ผมร่วงเยอะผิดปกติ" หมอแนะลองเช็กผลเลือด 4 ค่านี้! - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNkZOUkdMdXEwcmJkT201UWtNdTI0amJjN28ydEpPcGd1ekpXVXFETWd6OGZOQ2pfV3p4d0FZY0o4S1VvRFdUcG43LU5xVHFLcldDNWk2QmdJZVBndUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiNkZOUkdMdXEwcmJkT201UWtNdTI0amJjN28ydEpPcGd1ekpXVXFETWd6OGZOQ2pfV3p4d0FZY0o4S1VvRFdUcG43LU5xVHFLcldDNWk2QmdJZVBndUE?oc=5)
+
+---
+
+### [ผมร่วงตั้งแต่อายุ 24 ปี](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMkJ4QTNKRVJLbGJLbE5mVWxHMnNLNTRhUXl5c3VYXzFsQ0xIdFFkODVTMkdJWmhidjU3MERYUlBRcFNMMENZa1FFV3RYZG1pYTg4bUFB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMkJ4QTNKRVJLbGJLbE5mVWxHMnNLNTRhUXl5c3VYXzFsQ0xIdFFkODVTMkdJWmhidjU3MERYUlBRcFNMMENZa1FFV3RYZG1pYTg4bUFB?oc=5)
+
+---
+
+### [หุ้น Absci ผันผวนหนักหลังผลทดลองรักษาผมร่วง ดิ่งลบ 40% หลังพุ่งขึ้น 50%](https://news.google.com/rss/articles/CBMib0FVX3lxTE92SEZTWTlkMk5ya0J2Sl82cHVrMnNwR1QydjFNSDJJM1BuMjhzaEcyc3FoaDE0WnFNel9RREo3RmJ3VHBMekxSOTBlRjd3Y1BBckJnWG1lWmRuUmFsYjRzT1dQc3pPeG0wYUplSmxabw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE92SEZTWTlkMk5ya0J2Sl82cHVrMnNwR1QydjFNSDJJM1BuMjhzaEcyc3FoaDE0WnFNel9RREo3RmJ3VHBMekxSOTBlRjd3Y1BBckJnWG1lWmRuUmFsYjRzT1dQc3pPeG0wYUplSmxabw?oc=5)
+
+---
+
+### [แม้จะอายุเพียง 25 ปี เขาก็เริ่มหัวล้านแล้วเช่นเดียวกับพ่อของเขาที่อายุ 50 กว่าปี: แพทย์ผิวหนังเตือนถึงปัญหาผมร่วงก่อนวัยอันควรในกลุ่มคนหนุ่มสาว](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW51T2tQbDhqdDI4QjMzNHJ1RERHcU9zdndnUTNCTDl1djhTMGVWT0daZ2UwYTlJMWtlalBGQVlnTW5EMFJDQThteUxMT3pkZjlsVWNEajRtRXhpeFppbWE3MGJKZDhDcWNZc1B6X2ZzbkNIeVl0SXpPeGRuYXZtd1dfcElGanRHcmhidGgtY0w2ZGg3RWpmTVFTZDJkRnJjYW1GdU0xVGFPOTNfUXFzXzVabERHcDho?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOW51T2tQbDhqdDI4QjMzNHJ1RERHcU9zdndnUTNCTDl1djhTMGVWT0daZ2UwYTlJMWtlalBGQVlnTW5EMFJDQThteUxMT3pkZjlsVWNEajRtRXhpeFppbWE3MGJKZDhDcWNZc1B6X2ZzbkNIeVl0SXpPeGRuYXZtd1dfcElGanRHcmhidGgtY0w2ZGg3RWpmTVFTZDJkRnJjYW1GdU0xVGFPOTNfUXFzXzVabERHcDho?oc=5)
+
+---
+
+### [“อร อรอนงค์” เผยภาพผมร่วงจนศีรษะโล้น หลังให้คีโมเข็มที่ 2 - LINE TODAY](https://news.google.com/rss/articles/CBMid0FVX3lxTFBWc0lrX0NYczltaUxDbElvX1pNQ2FEQnFhWWFPOE9vYTE3d2lYaVI0WDlfWl9Fc3FaUWF2WHBmdTF4Q2Q2aGMta0xTYUEzWWl1dzBzeTdnQnpMTnY3YUV1LVo2NVUtc1I1QXdSQzNQMUI4TlI0UkFj?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMid0FVX3lxTFBWc0lrX0NYczltaUxDbElvX1pNQ2FEQnFhWWFPOE9vYTE3d2lYaVI0WDlfWl9Fc3FaUWF2WHBmdTF4Q2Q2aGMta0xTYUEzWWl1dzBzeTdnQnpMTnY3YUV1LVo2NVUtc1I1QXdSQzNQMUI4TlI0UkFj?oc=5)
+
+---
 
 ### [“อร อรอนงค์” เผยภาพผมร่วงจนศีรษะโล้น หลังให้คีโมเข็มที่ 2](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8ybkthMmladzlWajluSzlFS0xoNUFFRy10WUM4RUl3MXJFNnZfdl9uUHRIVjk0WUQxalFadHJNb0stTnBjaU5ZbVFIVUN5aHVfWUgtRVA3MA?oc=5)
 

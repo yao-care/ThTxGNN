@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
+title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 28 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
-# ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
+# ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
-ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเอดส์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,103 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (28 ข่าว)
+
+### [UNAIDS เชิดชูเกียรติ สปสช. ผลักดัน 'PrEP' เข้าสิทธิบัตรทอง หนุนผู้มีพฤติกรรมเสี่ยงเข้าถึงบริการป้องกันเอชไอวี - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52a2VhS2c1SHNCeFFPRWVTZFBBS2ZTNDZUYWhzWWJoX2FZODdqdnVjeUxpdi1sQUd2d0hJNVJ4alNnSlE3cVE2dUlDa1RhR0p6SUNnN1A5UQ?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52a2VhS2c1SHNCeFFPRWVTZFBBS2ZTNDZUYWhzWWJoX2FZODdqdnVjeUxpdi1sQUd2d0hJNVJ4alNnSlE3cVE2dUlDa1RhR0p6SUNnN1A5UQ?oc=5)
+
+---
+
+### [ไทยเปิดตัวยาป้องกันเอชไอวี "LEN" ฉีดปีละ 2 ครั้ง นำร่อง 10 แห่ง มุ่งยุติเอดส์ปี 2573](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Sb2VlY3hsenZ1QlREVjdfRkdlUTQzZnBCWVdHLWJJdlUwRV9ZaS02V3ViV3NGSFhxMXk3Tzd2N0RmMnhoeWJEWnBfOUxnTThMaFI0R08wUjM?oc=5)
+
+---
+
+### [ไทยเปิดตัวนวัตกรรมยาฉีดป้องกันเอชไอวี ปีละ 2 ครั้ง เพิ่มทางเลือก สานพลังทุกภาคส่วน เร่งรัดสู่เป้าหมายยุติเอดส์ ปี 2573](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVnFfS29IcjJzU3V4bzhqVVZBQmRfTUluZ0JlR0JRWEQ4eVhIU1MySVdKRi1pVW5QYWZONTBJZUF2M3R6MjNMNmQ3aW9MSjNMS3pIclZaM0wxblpabTBhVHp1WXlVdVZWdU9reUdva2Q0ai00VlE?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMidkFVX3lxTE1IVnFfS29IcjJzU3V4bzhqVVZBQmRfTUluZ0JlR0JRWEQ4eVhIU1MySVdKRi1pVW5QYWZONTBJZUF2M3R6MjNMNmQ3aW9MSjNMS3pIclZaM0wxblpabTBhVHp1WXlVdVZWdU9reUdva2Q0ai00VlE?oc=5)
+
+---
+
+### ["การยุติโรคเอดส์เริ่มต้นด้วยการเข้าถึง"](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oWFBoZnY1S2hjME1mUU9NdG1oQ2NVRllyWFY2em52bkV2WV82WkYzSnE4UWFWSW5mSFJnLVZ1UFlzNFU0dlY0NnlKbFdrbHd2Q0VMcG5NZDVGd0dEZVlnMUxhSUlYdkk4WlY5Y2FmYzJ0UEdaa3NZ?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oWFBoZnY1S2hjME1mUU9NdG1oQ2NVRllyWFY2em52bkV2WV82WkYzSnE4UWFWSW5mSFJnLVZ1UFlzNFU0dlY0NnlKbFdrbHd2Q0VMcG5NZDVGd0dEZVlnMUxhSUlYdkk4WlY5Y2FmYzJ0UEdaa3NZ?oc=5)
+
+---
+
+### [ตำบลคานห์ซอนเปิดตัวโครงการเดือนแห่งการรณรงค์ระดับชาติเพื่อป้องกันและควบคุมโรคเอดส์ในปี 2026](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmRmWmhlLVNfajNsWktEM1ZTQWdZS0h1YjZvNXNINExUdzluM2dNeWRLUzN6R1RlZGhraHlwaHlJd2g3eXJvR3dnaXpQRzN6MGNndnNNa3lMeHRHSktvSE01YzUzZHJocHVud3dHSEl4N0ktdW1vZnRoSjdmbzhLYkFZX1VOVHR3dTVIbE5YWUgyRlJKVzlXbnNlZURDck0xdzhvMlJ3?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmRmWmhlLVNfajNsWktEM1ZTQWdZS0h1YjZvNXNINExUdzluM2dNeWRLUzN6R1RlZGhraHlwaHlJd2g3eXJvR3dnaXpQRzN6MGNndnNNa3lMeHRHSktvSE01YzUzZHJocHVud3dHSEl4N0ktdW1vZnRoSjdmbzhLYkFZX1VOVHR3dTVIbE5YWUgyRlJKVzlXbnNlZURDck0xdzhvMlJ3?oc=5)
+
+---
+
+### [ควรเพิ่มความหลากหลายของรูปแบบการสื่อสารเพื่อป้องกันและควบคุมโรคเอดส์สำหรับผู้ติดยาเสพติดที่เข้ารับการบำบัด](https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3RLbFpKWjZ2TUVRSzVDTkJQOW1HUTY2LWF5ZUNrZ0p4RWhadkF6dENmb1htV2h4Z3hERnN5ODVYbXhENFdfY0xINjh4WnZ6R3ZqU1gtOHBaVkpFMDNGeUFFU3Fic1phNUhmblVjTzNzZXJycHA0bVZDb3B5cERYcWZpVkFrMzdRbEY3ZXltOUxGRURfc0MzSTZ4OTFQalRfYjdaQ1BkaEdXZ25uSUE?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3RLbFpKWjZ2TUVRSzVDTkJQOW1HUTY2LWF5ZUNrZ0p4RWhadkF6dENmb1htV2h4Z3hERnN5ODVYbXhENFdfY0xINjh4WnZ6R3ZqU1gtOHBaVkpFMDNGeUFFU3Fic1phNUhmblVjTzNzZXJycHA0bVZDb3B5cERYcWZpVkFrMzdRbEY3ZXltOUxGRURfc0MzSTZ4OTFQalRfYjdaQ1BkaEdXZ25uSUE?oc=5)
+
+---
+
+### [องค์การอนามัยโลกเตือนถึงความเสี่ยงที่จะไม่บรรลุเป้าหมายในการยุติโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzNpN1d0dmR5dHdZT2ZrOUQtb1F6R3MyZmxGVDJkbXUzSG8yZ3JtZS1uWEVEdjlkNzdPTTFkamlFR3hWeGhiYUlrdC1iVGRYaTlQOWdrbUR0RlZZeHpKdXBaYl9GWlR0bHMzUnl4N2EtekFPSHJReXZPbEw2eU9OTDRPSnhaY2JiT0RHbGVoWm1jYmNBU0Zn?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUzNpN1d0dmR5dHdZT2ZrOUQtb1F6R3MyZmxGVDJkbXUzSG8yZ3JtZS1uWEVEdjlkNzdPTTFkamlFR3hWeGhiYUlrdC1iVGRYaTlQOWdrbUR0RlZZeHpKdXBaYl9GWlR0bHMzUnl4N2EtekFPSHJReXZPbEw2eU9OTDRPSnhaY2JiT0RHbGVoWm1jYmNBU0Zn?oc=5)
+
+---
+
+### [จังหวัดเตย์นิงกำลังเร่งดำเนินกิจกรรมต่างๆ เพื่อตอบสนองต่อเดือนแห่งการรณรงค์ป้องกันและควบคุมโรคเอดส์แห่งชาติในปี 2026](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2VHYzFFekhFU2c2UzVUcHNMUFVzTjlLSlFFVTV0eFpTTlVlOC1pLWF2YzNBM19BZkU1cWs3YTBCUWg5R3c2UjBCbUdLc2RQd2o0a2JUeG9kSzdVSzFySVUza1Zlby1EZDViVkRUdG53MjNLNE5ldWdqTnJ3MHJXRDJZOU1vUm9hbVViWVJ1VnF5VEhKUlByLU5XRVRsMzdRZUx3QVZCRkZoSnRrNk5CeUZSeWw3LVpUZmU4WGVIbw?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2VHYzFFekhFU2c2UzVUcHNMUFVzTjlLSlFFVTV0eFpTTlVlOC1pLWF2YzNBM19BZkU1cWs3YTBCUWg5R3c2UjBCbUdLc2RQd2o0a2JUeG9kSzdVSzFySVUza1Zlby1EZDViVkRUdG53MjNLNE5ldWdqTnJ3MHJXRDJZOU1vUm9hbVViWVJ1VnF5VEhKUlByLU5XRVRsMzdRZUx3QVZCRkZoSnRrNk5CeUZSeWw3LVpUZmU4WGVIbw?oc=5)
+
+---
+
+### [วันเอดส์โลก 1 ธันวาคม: เติมเต็มช่องว่างในการป้องกันและรักษาโรคเอดส์](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdxTVRncmFiamJmVU1UTFVIRjFWbFF3QUpJMFpHRWFQNV9hdzNhTmpyQ3hyU3hwTmRJWERKcndqelVaUzBZWVNNTzA3dV93bTRncWZNdFJKa2ZZakFwWk4xRmF2VzhpOWhzM3U3MGM3SnU1RThMUGI5S0VDcGRMVTZLMFg2WGJyczB5THpra3RfaHBCb3dMWTJoWTEwMm5kZXRmMk43VXBwaUtWWmh0dTRwaEU?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVdxTVRncmFiamJmVU1UTFVIRjFWbFF3QUpJMFpHRWFQNV9hdzNhTmpyQ3hyU3hwTmRJWERKcndqelVaUzBZWVNNTzA3dV93bTRncWZNdFJKa2ZZakFwWk4xRmF2VzhpOWhzM3U3MGM3SnU1RThMUGI5S0VDcGRMVTZLMFg2WGJyczB5THpra3RfaHBCb3dMWTJoWTEwMm5kZXRmMk43VXBwaUtWWmh0dTRwaEU?oc=5)
+
+---
+
+### [สธ.ประชุมระดับชาติ มุ่งยุติเอดส์ปี 2573 เปิดตัวยาป้องกันเอชไอวีชนิดฉีดทุก 6 เดือน ลดภาระทานยา](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
+
+---
+
+### [วันเอดส์โลก (1 ธันวาคม): การป้องกันการแพร่ระบาดของเชื้อเอชไอวี/เอดส์ในกลุ่มเยาวชน](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlA5Wld3TzNpYzIzUHBtanFsbzR3OTdlNU1YcDBxNzE4WU1SUVR4R1dxaXRsT3pMZzZ6NEE0dUpsQ2VCSXhIVDZHbkZtSEE4Z1FiNEp0a1p2WHFmQ0VhSjNFbjQ1TEZJclczVnZOanozZTBtTTFBYmREMUZsY0ZISWliZWVlM2xSUjk1aEs0VndFcVI2eDdLS1hHS2l0cDIxWTJzTTgyd25pQQ?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlA5Wld3TzNpYzIzUHBtanFsbzR3OTdlNU1YcDBxNzE4WU1SUVR4R1dxaXRsT3pMZzZ6NEE0dUpsQ2VCSXhIVDZHbkZtSEE4Z1FiNEp0a1p2WHFmQ0VhSjNFbjQ1TEZJclczVnZOanozZTBtTTFBYmREMUZsY0ZISWliZWVlM2xSUjk1aEs0VndFcVI2eDdLS1hHS2l0cDIxWTJzTTgyd25pQQ?oc=5)
+
+---
+
+### [สธ.เปิดตัว ‘เลนาคาพาเวียร์’ ยาฉีดป้องกันเอชไอวีทุก 6 เดือน เร่งลดผู้ติดเชื้อรายใหม่เหลือไม่เกิน 1,000 คนในปี 73](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+---
 
 ### [ดงไนเสริมสร้างการป้องกันและควบคุมโรคเอดส์และโรคอื่นๆ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVExN0Y5N0I5S0gyRml5VEF4ZnVjd0NXcEJsc2MxVFlrLTlDT20wVm9ad2pLb1JaWlBuY0ljVWNFZzZacVdGbWRCOVRMT2tIUlVrUmkzVU9mT2tOc29vRlRhcGUwWUVYVWU2dnhST2hEY2RNa0ttekhZV1hUTnpWbFNlVjNxUQ?oc=5)
 

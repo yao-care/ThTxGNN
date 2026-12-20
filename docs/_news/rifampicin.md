@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>43 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,137 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (29 ข่าว)
+## ข่าวที่เกี่ยวข้อง (43 ข่าว)
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
+
+---
+
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+
+---
+
+### [กสม. ชี้บริษัทประกันเลือกปฏิบัติ ไม่รับผู้ติดเชื้อเอชไอวีเข้าทำงาน](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+---
+
+### [ปล่อยผึ้งตาแดงเพื่อปกป้องสวนมะพร้าว 350 เฮกตาร์](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+---
+
+### [“สิงโตกตัญญู” หนึ่งเดียวในไทย สมาคมกว๋องสิว นครสวรรค์ จัดพิธีเผาหัวสิงโตไว้อาลัยขั้นสูงสุด ถวายแด่สมเด็จพระพันปีหลวง | สวพ.FM91 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
+
+---
+
+### [รวม 5 คลินิกรักษาหลุมสิว เพื่อผิวหน้าที่ดูเรียบเนียน](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZGVIcnViRkJJc1kxU19BVVlGVGd2MDRnYW9SZThHcnJJUXVncTRMSzNieU44TWhDaEVITFNBaTlWdEJydlZBaFJ1eFVwY1Y2Ync?oc=5)
+
+---
+
+### [ดูคลิป มอยส์เจอไรเซอร์ทำให้เกิดสิวได้จริงไหม เช็กสาเหตุและวิธีแก้ให้ตรงจุด](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4VzZRV2ZBbUdxUUZiR184djk0T0dYNkMwQVYwSG42V21Hb1RjME9RME5BS0hLZVhOLWU5MER3bm9DZDhSWlJobnNnbll6Q2pDRlI4V2wwbw?oc=5)
+
+---
+
+### [บอกลาไปอยู่วังเงิน! Azur Promilia / พิคอัพ Chiyo หัวดำ ตาแดง ชุดนักเรียน เบียวดาบ ✅ - Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+---
+
+### [หญิงคนดังกล่าวเชื่อโฆษณาครีมรักษาสิวที่ออกฤทธิ์เร็ว จึงต้องไปขอความช่วยเหลือจากแพทย์](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeWhXYTBMblhEOU5BVUdZdzF3QjU4ckxRQTVuSjlfNDFTd2pwbGJoalJmSnlnQW1rWG0zQ1J6UDY0VGEzYmI2ZURsSk5rcGs4YWVVdWlaMEdweWVpYXlnR3VfekJTN2I3QmRPeno5SlJBSlJHVTgtN01JSEhtYlZaNmd0YlplOU1rMjBYQjd6SDBzQjl3ZUd0cWRkVHhCUQ?oc=5)
+
+---
+
+### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+2026-12-16 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+---
+
+### [โรคข้ออักเสบเรื้อรัง: ระวังอาหารที่หลายคนรับประทานทุกวัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">โรคข้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อ” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
+
+---
+
+### [กัญวราคลินิก บริการ รักษาสิว หลุมสิว เลเซอร์รอยสิว ยกกระชับผิวหน้า โปรแกรม ultraformer โปรแกรม venusviva - Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Google Business Profile](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYW1BUFF1Mm5PaFBKUTRxTU45bDZleFFPY2VsMnRuSWdkODd2dEZ0S2RUM2JnajdkTDlmdXE0SXFHNmpvWFpwYjZidTU1M1dPcDhpWDJhRmxzVG9XQW5YRS00UFJldkVLMFIxSENJSzBLT2laSlhOM1k2eGN4aG0tZC10emlIX1JzamlOb3dfS0VLSmpkdUE0T0RkbnlPQVhFbjBXX1JHanNZUllH?oc=5)
+
+---
+
+### [ทั่วประเทศ มีผู้ติดเชื้อเอชไอวีมากกว่า 192,000 คนที่กำลังได้รับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+---
 
 ### [เด็กที่ติดเชื้อเอชไอวีต้องได้รับการดูแลและสนับสนุนโดยตรงจากผู้ปกครอง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
 
@@ -51,6 +181,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
+
+---
+
+### [เปิด 5 สัญญาณเตือน เมื่อหน้าถูก ฝุ่น PM2.5 ทำลายผิว อย่าชะล่าใจคิดว่าเป็นแค่สิว | News In Thailand - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veW1YNjRzd2VWbDhuZkNXaG5QYWx4RWVaeWExam95WGZnQXlzd0VTT0ltSm5vVWpEYlQtOENUNGtEZ09vTV9MeXVrM1htM0JLeUdhTlRR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Metoprolol ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Metoprolol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Metoprolol บ้าง">
-ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">โรคเบาหวาน</span> <span class="news-indication-tag">ความดันโลหิตสูง</span> <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+---
 
 ### [ผลไม้ราคาไม่แพงชนิดนี้ หาซื้อได้ง่ายตามตลาด และเหมาะสำหรับผู้ที่มีความดันโลหิตสูง](https://news.google.com/rss/articles/CBMihwFBVV95cUxQNkVtZjdkN2FGZ3ZpREF0V21ONW43Z2RqNHM0TFVweEZFbDkwUldicU5NNkNJVlRLTGtvSEtzdk1wOXZBeDJ3RzhoWGE3S2s0bVFLUkpuNDI2MHJETm9VYUE5RHJFT2J2WEYycEpJVEQtdFV2ZlVtYkJ5ekN6UHI3WjlNQk5xUEE?oc=5)
 

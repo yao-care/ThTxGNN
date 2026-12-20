@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [หมอแนะวิธีรับมือ Burnout ในคนทำงาน เด็กต่ำกว่า 18 ปี ซึมเศร้าเกิน 10% - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WXFfd3VlMzdGS1RCb0hwVEFjYkZiWWRwcXVpVm4wSXotbHd1SkY1STQ2TmlhOVBCUUpmeFYyU1A0eTBhNWxNUWV3WldEZHBQUFFGWW5YOXpMNDFoVlJYaHNRM21KX3hSbnpraDhn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WXFfd3VlMzdGS1RCb0hwVEFjYkZiWWRwcXVpVm4wSXotbHd1SkY1STQ2TmlhOVBCUUpmeFYyU1A0eTBhNWxNUWV3WldEZHBQUFFGWW5YOXpMNDFoVlJYaHNRM21KX3hSbnpraDhn?oc=5)
+
+---
+
+### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคสมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคสมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+---
 
 ### [ปู ไปรยา เปิดใจป่วยซึมเศร้า-วิตกกังวล เผย OCD และ PMDD กระทบชีวิตหนัก - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Dak91RGJMdVFYQzctRWpaQWFUd0o5Y1U2cU0wTkV1YU90ZXBOV0JTb3c2VXZuRXlHQnBQckJjanhyWldBZTVRcFBoZ1dtMjRCaFlRUw?oc=5)
 

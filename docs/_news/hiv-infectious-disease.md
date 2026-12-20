@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [กสม. ชี้บริษัทประกันเลือกปฏิบัติ ไม่รับผู้ติดเชื้อเอชไอวีเข้าทำงาน](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+---
+
+### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
+
+---
+
+### [ทั่วประเทศ มีผู้ติดเชื้อเอชไอวีมากกว่า 192,000 คนที่กำลังได้รับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+2026-12-14
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnNlVXJnYTViczJSNFA5YW9xdU05UG1ieGNhWXVCVkk5ZXpzTEdDYjU4OUdnTjZxNGdsaVdtNU8xeUROQ0d2VWdfZElpdUYxTEhZS2tNVmZLbE1GUE9Zb2VRRGc0Njg4V0NKbzdEczBieWJRb3hnNzhINmZaQnZFbEFkcS0ySDExdWc?oc=5)
+
+---
 
 ### [เด็กที่ติดเชื้อเอชไอวีต้องได้รับการดูแลและสนับสนุนโดยตรงจากผู้ปกครอง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazZqUks5c3paMWl2S1A2c0VETDBHN0ZMeHZvRkJ0emVaSUFFMGhmZlNiU0NMNW9Kdk5yZDF1T1VfZW9QRkpuVVlpWEdZZUh2dlNwTV82Nzl5Y05lUVVZSVhiczZjOElnRm1hNmFIZjU1dWlDWnB4TDVuR2ZNaUstNTYwbUZaQjYz?oc=5)
 

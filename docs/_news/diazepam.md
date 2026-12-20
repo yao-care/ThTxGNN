@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+
+### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 15](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
+
+---
+
+### [สาวแชร์ประสบการณ์ ป่วย 'Insomnia' ขั้นรุนแรง หมอ 5 คนยังไม่รู็สาเหตุ 7 ปีลองแล้วทุกวิธี - LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “insomnia” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
+
+---
+
+### [สาวแชร์ประสบการณ์ ป่วย 'Insomnia' ขั้นรุนแรง หมอ 5 คนยังไม่รู้สาเหตุ 7 ปีลองแล้วทุกวิธี](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcUxnczBQMURsZHY4M1BvaFg3NElaLWhvOXQ5YzVrU2xLbVVMZXVHTlJJZlBjRy1sbllEZ01tRzdUVV9KZHZUdk5vXzY1Ti00ZTA0MlZ3MTFTcnVRLXFRWmxDWDBodw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “insomnia” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcUxnczBQMURsZHY4M1BvaFg3NElaLWhvOXQ5YzVrU2xLbVVMZXVHTlJJZlBjRy1sbllEZ01tRzdUVV9KZHZUdk5vXzY1Ti00ZTA0MlZ3MTFTcnVRLXFRWmxDWDBodw?oc=5)
+
+---
+
+### [เด็กชายวัยรุ่นคนหนึ่งมีอาการคันและนอนไม่หลับ จึงไปพบแพทย์ และพบว่าติดพยาธิตัวกลมจากสุนัขและแมว รวมถึงพยาธิใบไม้ในตับ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHN3ZmVoaHZfbGJLWG9scXh3ZnRjd2FqaUhJel9mTlVSVnFUd3czQ3c4bVhSVEFrQmJ5SFZzRV9mOUViTU5ERW9hRmlKQzVIdWU2OV9CUTVaUnh1bWZObGhLUVVPUnlhejlDZFNpNkg3d1NIcGVHMzdBM1dUSlNFUEREMVdEV1ZoQXNhWkF6MnkyZFJ1TW50SHlRX3hxV3ZQc1FzQkxOeTBwR3Rk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOOHN3ZmVoaHZfbGJLWG9scXh3ZnRjd2FqaUhJel9mTlVSVnFUd3czQ3c4bVhSVEFrQmJ5SFZzRV9mOUViTU5ERW9hRmlKQzVIdWU2OV9CUTVaUnh1bWZObGhLUVVPUnlhejlDZFNpNkg3d1NIcGVHMzdBM1dUSlNFUEREMVdEV1ZoQXNhWkF6MnkyZFJ1TW50SHlRX3hxV3ZQc1FzQkxOeTBwR3Rk?oc=5)
+
+---
+
+### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">โรคสมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคสมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
+
+---
+
+### [อย่าคิดว่านอนไม่หลับ เป็นเรื่องธรรมดาของวัยทอง! หมอยกงานวิจัยเตือน นอนน้อยกว่า 6 ชม. เสี่ยงโรคสมองเสื่อม 22-37%](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CMXNPcl9TYjZMSzRKdllPN3JfUUpJaEt3T2NrMXVJMm5MbEtId2NyZnhUWjVGUUNBMS1TWVQxcW94ZUZULVM5c3BFc3NpSnpCNmpBNDB5QQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CMXNPcl9TYjZMSzRKdllPN3JfUUpJaEt3T2NrMXVJMm5MbEtId2NyZnhUWjVGUUNBMS1TWVQxcW94ZUZULVM5c3BFc3NpSnpCNmpBNDB5QQ?oc=5)
+
+---
 
 ### [ณ ศูนย์ฉุกเฉินโรคหลอดเลือดสมอง: ค่ำคืนที่นอนไม่หลับในห้องทำการรักษา](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUhUaTVhNzZKMjNySE9jY0hWeW1GRFZNM3l5Q2d0UTJzTUk3T3lMNlJ5Z3daZWl4UzhYS1A3UGFZemdMQm0yWTkyNTRrMWFTck51NXVFTXoxRVdFUlYyNFhodGdxVGVuOVh6ei1QQWs0U3JyNk92X09HcEZjdDlKU2c2akJqTEQtdlJkZlVmWHR1akU?oc=5)
 

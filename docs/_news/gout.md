@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ โรคเกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [การผสมผสานการแพทย์แผนโบราณและการแพทย์แผนปัจจุบันในการรักษาโรคเกาต์และโรคหลอดเลือดสมอง](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
+
+---
+
+### [ผู้ป่วยโรคเกาต์มักเกิดภาวะข้อผิดรูปและภาวะต่อมหมวกไตทำงานบกพร่องเนื่องจากการใช้ยาที่ไม่ได้รับการควบคุม](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMERKYmZCbUtDd1p5bllDWmR2RlJObTVoYkdzdkhTdEFkajNlaVU5ZWYyWmFQd2p6RnpUWUloRTJWUV9XVlplaXFrUFlteURhZGppZDlaMTRfRGpzUmZiQVZtckZvaWFuWl9HS05CNTc1UWc4QXNabDFxQTRxdTluU1B4QTVhZzdUUnZ3S2JhRzVpbmM?oc=5)
+
+---
+
+### [Chelsea ส่งสเกาต์ดู Jacobo Ramon เกม Como ชนะ Bologna ขณะ Real Madrid ย้อนซื้อได้ 9 ล้านยูโร - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fbmVOSGc4VC1uNnFNaS1DXzZSdmRQSGI4Zld5VnRZZVNUa2ZrUDhYSWM3MVIxcmM2UjhRN0p6dGFKTVkyeTdNck10ejB0VGR3YTJJ?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham เผยราคา Destiny Udogie ราว 30 ล้านปอนด์ ท่ามกลางข่าว Man Utd - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaWhnZ3VKS25nX2VtOFpWQUNoSl9mQnJrYUhXNVVuZ1liMV95YWo0djE1UFRNUTh2OWhfeGtjUWxjUC12X1lCeWpkSWhtYlptYXNz?oc=5)
+
+---
+
+### [ช่วงเวลานี้เป็นช่วงที่หลายคนมีความเสี่ยงสูงที่จะเป็นโรคเกาต์](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+2026-12-13
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE4tU3ZFUTFCVExTamNJRUNDZDljdnpDV1VOdGs0bHBndDUyNkllODFpSnR6bkM2dFBjRmJ6VXlIcUdwZlJ5Z3FFQ0JLNjB1b2pUeDMyVGhuWlY1SG92eDhFR2MtWEpkNDFpOWZIU05DOGlOa25yV0dnc2xR?oc=5)
+
+---
+
+### [อดีตสเกาต์ Tottenham ชี้ James Maddison ระดับเดียวกับ Matt Le Tissier](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcldXRkhRTC1jdG5US0xCb3dfaFZuNlNwb01jZzhZYmZpbjFCRVY0RkdUOVBiOWh4eFM3NUcxWjJkRFBUZHg1X3NRSWhPV2c?oc=5)
+
+---
+
+### [จักรวาลรสวิทย์ FOOD SCI FIGHT - ดื่มเบียร์ 4 วันสัปดาห์เสี่ยงให้เกิด โรคเกาต์ - Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
+
+2026-12-12
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwUEFtNTExTjhaTVdNNVhEU0FhaTEyWWxTTWIxbzhDbTVINUtDSnZxVjVXbVd4MG1VZ0JZd2dXa1hySDRQdjdpOVlBY1BlRkZGXzFDYWR5a3pUQThSM3lfejN4M3g?oc=5)
+
+---
 
 ### [มือและเท้าผิดรูปหลังจากรับประทานยารักษาโรคเกาต์แผนโบราณที่ซื้อทางออนไลน์เป็นเวลา 10 ปี](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDRyYkpPbGpBSUpKdEJSNjd1NkRmQVlFX3JGcEpsb3VEZmhiN1llcnJEdUlrbEF4ZWR4UVM0SUdiNUR1djJWUHVMWGpUU3V4RzFwaEJsUDU4eGJhOTdSVXhpRG9vLTc0NTFWOVlfQUxET2lDUHFWVE1iVmRrbFAwcVhSRF9CLVZjNE42b3p3UkFIUmdDbTBodDBGeUY?oc=5)
 

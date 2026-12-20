@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ตาแดง (conjunctivitis) บ้าง">
-ขณะนี้ <strong>ตาแดง (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>ตาแดง (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,39 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
+
+---
+
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+
+---
+
+### [ปล่อยผึ้งตาแดงเพื่อปกป้องสวนมะพร้าว 350 เฮกตาร์](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OdUFfbEVpdnpnWTZwbEVnV0RMYWdVUEtnbUY3aGRIVVBzMy1mWmVOVUlvRFA0WWJnRlFiR0cyUlVCbzl0dWV2UDNvMTBnV29ZSHRWZEhOQU1Nc200VllYZERGall4eEQ5VmhBYTA5UVNWdHBkb3R1bzNXcnJQRVU?oc=5)
+
+---
+
+### [บอกลาไปอยู่วังเงิน! Azur Promilia / พิคอัพ Chiyo หัวดำ ตาแดง ชุดนักเรียน เบียวดาบ ✅ - Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Online Station](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBERWplVnNGR1VTOEU4UWZyal9KREtlOFBieUNZMVFIWGx5VVc0bUphbDk5S3NVY3JhMVhvX0hMR1dGaFVZYXdWdDU4dk5hbms5QzBQWmxkczFVOWdudXhEMEcyLVA?oc=5)
+
+---
 
 ### [แอฟ ทักษอร ยิ้มเศร้าถ่ายรูปคู่ ผจก. ตาแดงเบา ๆ ไม่ไหวบอกไหว เพราะเหตุนี้... รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GdGZhRGk0TkdkbDAxM2pFS0xYNVFHREJKZWpXTG9janRyT0hmOHNTNFU2cG5qVWk1MWxzWU5JT3M0V3ltU25LMTV6aGFIUV9yNlpiUm15NDhqdw?oc=5)
 

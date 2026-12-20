@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,77 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เบาหวาน</span> <span class="news-indication-tag">ติ่งเนื้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+---
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว'​ ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sams1blB0T3pLajJYY291V2NKQV9vNHRMaFgtX1FFY2xwWnNYQUhaTGJldlJsQjJXWXZpb0ZnVU1WZ09xa1M5VDVjb3EyQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [MThai.com](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sams1blB0T3pLajJYY291V2NKQV9vNHRMaFgtX1FFY2xwWnNYQUhaTGJldlJsQjJXWXZpb0ZnVU1WZ09xa1M5VDVjb3EyQQ?oc=5)
+
+---
+
+### [WHO รับรองแล้ว!! ยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' เพิ่มโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [SondhiX](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+---
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">โรคเบาหวาน</span> <span class="news-indication-tag">ความดันโลหิตสูง</span> <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+---
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว' ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1waE01aEp5WlFRU1hUZXJRcFZhUC0wSFRSc0FLaHExZW41clhrN0lpbTloQWc5ellIODZRaTlfSVd5WE1sN3Jzd1FqNzVtdw?oc=5) · [newswit](https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTUxJNGkyYk1IODZyQlIyRk5PQlFiNHJyMjBCWUxaYXFXZWhwZEZPNk4xLVp0NlFlQ01CaG9Lc3F5eUstYk9DZ0Q0UWM5d0ltY2dTVlNXRHMyZ0ZOMm9HMTQ0bXhjNXp4Mklv?oc=5)
+
+---
+
+### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ ‘โนโว’ ผ่านมาตรฐานสากล](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DTEpVeEdaTUU5YXFEUlBnaXhodFNiVjhseVkzdDZ0X1BwakFOQjFGYU4tZzRsR18xNEY4aXI3eVVTUHJrTWduNUhaVWtKcnpQNWJsV3czdVhzUlNYNzRlT2FhaHRfSklHVGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เบาหวานชนิดที่ 2</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE1DTEpVeEdaTUU5YXFEUlBnaXhodFNiVjhseVkzdDZ0X1BwakFOQjFGYU4tZzRsR18xNEY4aXI3eVVTUHJrTWduNUhaVWtKcnpQNWJsV3czdVhzUlNYNzRlT2FhaHRfSklHVGc?oc=5)
+
+---
+
+### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+
+---
 
 ### [แห่ชื่นชม เภสัชฯ สังเกตอาการ คว้าตัวลุงป่วยเบาหวาน น้ำตาลตกทัน ก่อนวูบเป็นลม](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45dVlEd2lrLWkyNnFYaWxUTWIyQS1CdFpJSjdVS0ExdDlUSDJfdG5TVGs4NEVRSlRHWGZSMG9zdVM2UXVTak45MEswMkhWdUxBZVpkR2xQaFp1QjQ?oc=5)
 

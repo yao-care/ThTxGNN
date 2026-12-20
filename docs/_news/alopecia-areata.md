@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-18
 ---
 
 # ข่าวเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) บ้าง">
-ขณะนี้ <strong>โรคผมร่วงเป็นหย่อม (alopecia areata)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคผมร่วงเป็นหย่อม (alopecia areata)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+
+### [โรคผมร่วงเป็นหย่อมคืออะไร? - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYzYtWVhEYkI0WmdTdFFMZmFsbGZ3WVBiaTBxODZtcFd1QWlkODdrZklwMFdYTDQwQzZ2UFBvTUY1YzNkdWM1NnZhWHNrWTBJa3RDMGJlei04Zw?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYzYtWVhEYkI0WmdTdFFMZmFsbGZ3WVBiaTBxODZtcFd1QWlkODdrZklwMFdYTDQwQzZ2UFBvTUY1YzNkdWM1NnZhWHNrWTBJa3RDMGJlei04Zw?oc=5)
+
+---
 
 ### [Thea Hail ตอบโต้ข้อกล่าวหาว่าแกล้งป่วยเป็นโรคผมร่วงเป็นหย่อม](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qcEdzWnhpWVB5aDVLeFNDNmtpR2s2SWRQUGM0dExXTGlxaGtsMi03Rk03SFJwbEswQmNGQ3pOQlNNX2RjQ2hXTVpQYlBQaWs?oc=5)
 

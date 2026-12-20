@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ last_modified_at: 2026-12-12
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [พ่อแม่หนูน้อย ซึ้งน้ำใจ ริต้า - กรณ์ ช่วยค่าผ่าตัดลูก หลังตกรถซาเล้งเลือดออกในสมอง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+---
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+---
+
+### [หลังจากเกิดอาการเส้นเลือดในสมองแตกเนื่องจากอากาศหนาวจัด ชายคนนั้นจึงพักอยู่ที่บ้านเป็นเวลา 3 วันและทายาหม่องเมนทอลทั่วร่างกาย](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
+
+---
+
+### [อาการเส้นเลือดในสมองแตกสองครั้งทำให้แพทย์หนุ่มคนนี้ตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
+
+---
+
+### [หลังจากประสบภาวะเส้นเลือดในสมองแตกสองครั้งเมื่ออายุได้ 30 ต้นๆ แพทย์หนุ่มคนนี้จึงตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHpOWWhfLVNqd1FmSEx0WDl2VGZZXzV5d2hjc0dWTnFHZXkxeUtTS04xUnlLWVZ4dC1XZmhibVpkX0ZQVGY4eGlZNXRqU19nUnA4NENqemdMZG1yNzVrUUVWdG1YQmIxZzRfRkxOdEVwci1hNG5nR2l6RFpNMmlSb3UwOUpYbVFJQ09VNlYwYUVQZTNpLUtEc0N0X28?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxORHpOWWhfLVNqd1FmSEx0WDl2VGZZXzV5d2hjc0dWTnFHZXkxeUtTS04xUnlLWVZ4dC1XZmhibVpkX0ZQVGY4eGlZNXRqU19nUnA4NENqemdMZG1yNzVrUUVWdG1YQmIxZzRfRkxOdEVwci1hNG5nR2l6RFpNMmlSb3UwOUpYbVFJQ09VNlYwYUVQZTNpLUtEc0N0X28?oc=5)
+
+---
+
+### [เขามีสุขภาพแข็งแรงดีอยู่ก่อน จู่ๆ ก็มีอาการปวดหัว อาเจียน และหมดสติเนื่องจากเส้นเลือดในสมองแตก](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOTUk1N3NoSUFidFNLOG5CaDZ5NDRieGJ1Wk0zbDliRGZFdElvVUxZNmdkVTR3bHlfcFJYY19KOURwQnNLWGNjbl84Z29JSWZLZmo3YnlZOGlDWjNPNmlqNkVzVER5UWwyNUNKczl5VnNhd3VBejA4VGprZGhNN3owNDNRNDRUODh2Zk9OX1l4cnNYUFpyWTloUkREVUlYUQ?oc=5)
+
+---
+
+### [นครเว้: ตำรวจตำบลกวางเดียนให้ความช่วยเหลือผู้พักอาศัยที่ต้องสงสัยว่ามีอาการเส้นเลือดในสมองแตกอย่างรวดเร็ว](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+2026-12-16
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FabGpLX3k4YnY5Q3pHR2V3LTlHLUcwOFVQZGxtSDVoYWstMzM0R1RoUm9XcVBUcVBlTTgtTXJUOVN4b3ZVbWUwWHctYzRZT0RKOEtpYkdMbzVudWhOTkh3RVNIcEUwWGlLZjdtMWY5YWpwSkhpMnhySDkxdHIyWUpUeEVUdFNBTzFKVms3YjdkNmJqWVZPZWJuYy0?oc=5)
+
+---
+
+### [ตำรวจจราจรฮานอยเร่งช่วยเหลือหญิงชราคนหนึ่งที่เกิดอาการเส้นเลือดในสมองแตกกลางถนน ท่ามกลางเวลาอันมีค่า](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJKT2hUYW1UZzROU1FITjQ0MGticWpSaFdMTHowYUxBZGhqN2Y4c09zRlhtVnVlZ2NwUXYzQ1poQTljUHlRSTB3RUdtU3VqdWN6akhuamExRTZRS00tN1cxYnRXYUo2OXpUTUdiM3BhXzlrNl95cU9WYk5yS1FpbWRkcmNCRVdmSnItMG82WmQteDdqNFJSRUZQZWc1ZkFkVzk1Um5OcUU?oc=5)
+
+2026-12-15
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJKT2hUYW1UZzROU1FITjQ0MGticWpSaFdMTHowYUxBZGhqN2Y4c09zRlhtVnVlZ2NwUXYzQ1poQTljUHlRSTB3RUdtU3VqdWN6akhuamExRTZRS00tN1cxYnRXYUo2OXpUTUdiM3BhXzlrNl95cU9WYk5yS1FpbWRkcmNCRVdmSnItMG82WmQteDdqNFJSRUZQZWc1ZkFkVzk1Um5OcUU?oc=5)
+
+---
 
 ### [📣 คดี "มาดามหญิงอุ้ย" เจ้าของล้งทุเรียนชื่อดัง เสียชีวิตหลังเข้า ICU ผ่าสมอง 2 รอบ สามีร่ำไห้อ้างทะเลาะเรื่องเงิน และหึงหวง พลั้งมือผลักล้มหัวกระแทก ยันรักเมียมากไม่มีเจตนาฆ่า ขณะที่ญาติและพยานงัดวงจรปิด  แฉปมขังในห้องนานกว่า 6 ชม.
 
@@ -63,6 +127,14 @@ last_modified_at: 2026-12-12
 2026-12-08
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWRkRmJCa3FXLUV3d3BEMFNVVi15LUF3ZVEtWHZicDZOako5TjJpV3ZlY2ctQllqeFYwa3F6SW9fbWlBV3d1eWZwNnVDMnJEX3JOdS1ZbVR5TXR2ZlM1X0xnSlJQcm9XVlYteFFQQmt0VFRzNkY2dnVTYlp4a2tqTw?oc=5)
+
+---
+
+### [นักท่องเที่ยวได้รับการช่วยเหลือทันท่วงทีหลังจากเกิดอาการเส้นเลือดในสมองแตกขณะเล่นน้ำทะเลที่หาดหอนชอง](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXZzOGJyaTRTeFNzRmNVUmlMU20yTVpBU2RBUGg4VExOR21EVFlIekF0RkdzSU1WZWlaaDJEYnFCRWxSdlNIY1c1eS1JSTR5T2hqLWhoTXBLcWl3dlpQRjUweFl0YV9wbjRROXk1TXM3MS1uRGEybVZ5czMwZEtmWmtVbUI?oc=5)
+
+2026-12-08
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXZzOGJyaTRTeFNzRmNVUmlMU20yTVpBU2RBUGg4VExOR21EVFlIekF0RkdzSU1WZWlaaDJEYnFCRWxSdlNIY1c1eS1JSTR5T2hqLWhoTXBLcWl3dlpQRjUweFl0YV9wbjRROXk1TXM3MS1uRGEybVZ5czMwZEtmWmtVbUI?oc=5)
 
 ---
 
