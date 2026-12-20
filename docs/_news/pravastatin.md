@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Pravastatin ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Pravastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pravastatin บ้าง">
-ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [กสม. ชี้บริษัทประกันเลือกปฏิบัติ ไม่รับผู้ติดเชื้อเอชไอวีเข้าทำงาน](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L4)</span>
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+---
 
 ### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
 

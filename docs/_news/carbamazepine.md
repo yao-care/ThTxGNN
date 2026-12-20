@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-19
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ผู้เชี่ยวชาญกล่าวว่ามะเร็งระบบทางเดินอาหารในระยะเริ่มต้นสามารถรักษาให้หายขาดได้](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2dQZjN3a0pJOXg3RHpUQ1Z6MFdqX0wtcWdOQmZnaDM0d2JjLXJCZjVuLUxLRTA2blp6YmxUcWFUQVNrX1ZHbGU0RVI0RXlzUjJBNEk5bHdxTVJUNWNoMWNWRnVaVW9DRDhBV2RhMzlnRWF2cFdCbnVManM2cEZJUmpiVm5rMFFhLVFSS2xtd2JKbHgtZW1hVXgzRmYtbnZBd3c?oc=5)
+
+2026-12-20 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2dQZjN3a0pJOXg3RHpUQ1Z6MFdqX0wtcWdOQmZnaDM0d2JjLXJCZjVuLUxLRTA2blp6YmxUcWFUQVNrX1ZHbGU0RVI0RXlzUjJBNEk5bHdxTVJUNWNoMWNWRnVaVW9DRDhBV2RhMzlnRWF2cFdCbnVManM2cEZJUmpiVm5rMFFhLVFSS2xtd2JKbHgtZW1hVXgzRmYtbnZBd3c?oc=5)
+
+---
 
 ### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6MVd3UWFCd29HUG9oUThIaGNYNEx2Z2hoSXRYUHNkSEdwcVRKaks4ZUhfTkRiZ1J1cUFPLUh6T0IzX2ZrWXEtemprLXh5dw?oc=5)
-
----
-
-### [การผ่าตัดมะเร็งเต้านมร่วมกับการสร้างเต้านมใหม่ทันที สำหรับผู้ป่วยหญิงอายุ 60 ปี](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdm5faVJqazVXcVBJUjRaOHAzMXdKa3RmM1I1dmlOX3k0NlpzelVER0w4RC1MZFFMQ0tKMXVCQlpTLVY4Y3k0aEdOZlVEUDFxbVJtU2IwVDJtQ2tmRGkzM0I4aUxFaVlrbDlnejZqTkdWVnRneDc4SnZjZ0lLNkNncTlmbTVWS2g5SXE4cjBSTnlObGV0MEwyS0I4V1BkTTQ3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdm5faVJqazVXcVBJUjRaOHAzMXdKa3RmM1I1dmlOX3k0NlpzelVER0w4RC1MZFFMQ0tKMXVCQlpTLVY4Y3k0aEdOZlVEUDFxbVJtU2IwVDJtQ2tmRGkzM0I4aUxFaVlrbDlnejZqTkdWVnRneDc4SnZjZ0lLNkNncTlmbTVWS2g5SXE4cjBSTnlObGV0MEwyS0I4V1BkTTQ3?oc=5)
 
 ---
 

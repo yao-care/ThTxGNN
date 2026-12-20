@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-19
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ผู้เชี่ยวชาญกล่าวว่ามะเร็งระบบทางเดินอาหารในระยะเริ่มต้นสามารถรักษาให้หายขาดได้](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2dQZjN3a0pJOXg3RHpUQ1Z6MFdqX0wtcWdOQmZnaDM0d2JjLXJCZjVuLUxLRTA2blp6YmxUcWFUQVNrX1ZHbGU0RVI0RXlzUjJBNEk5bHdxTVJUNWNoMWNWRnVaVW9DRDhBV2RhMzlnRWF2cFdCbnVManM2cEZJUmpiVm5rMFFhLVFSS2xtd2JKbHgtZW1hVXgzRmYtbnZBd3c?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2dQZjN3a0pJOXg3RHpUQ1Z6MFdqX0wtcWdOQmZnaDM0d2JjLXJCZjVuLUxLRTA2blp6YmxUcWFUQVNrX1ZHbGU0RVI0RXlzUjJBNEk5bHdxTVJUNWNoMWNWRnVaVW9DRDhBV2RhMzlnRWF2cFdCbnVManM2cEZJUmpiVm5rMFFhLVFSS2xtd2JKbHgtZW1hVXgzRmYtbnZBd3c?oc=5)
+
+---
 
 ### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-19
 2026-12-15
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNTl81eGotVTVYRjBfSUcteEVhVUdRbk4zYkNTRWE1ZGZFcFlkSDdSXzk0NHEzU0lLZ0ZQOVNkVHpSN2RrYW5ZXzhmTjRFSlU5Q2RSM2Q3VjFZUl9OVWlnbS1VbnJERFI5VjdRZUxIZHlESDdWWVl6bV9zQlVyX0YzaVQ2Yl9ES2dmRHBDLTh2NEtQNF9KVENqTlFLalY3dw?oc=5)
-
----
-
-### [ภาพล่าสุด ‘อรอนงค์ ปัญญาวงศ์’ หลังเข้ารักษาตัว สู้มะเร็งรอบที่ 2 | The Bangkok Insight - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUEYtdTNtaWxrajA4a2dvbTlQaWtHeHU1MFVWQk5TWkVaaklieU9pVnBvLWpmWXZwRFZMVy1zMEVxOG9zc0lCVXVWUWEzcDkzZU5jRTdR?oc=5)
-
-2026-12-15
-
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUEYtdTNtaWxrajA4a2dvbTlQaWtHeHU1MFVWQk5TWkVaaklieU9pVnBvLWpmWXZwRFZMVy1zMEVxOG9zc0lCVXVWUWEzcDkzZU5jRTdR?oc=5)
 
 ---
 

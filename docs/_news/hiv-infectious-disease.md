@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ การติดเชื้อเอชไอวี (hiv infectious disease)"
+title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ การติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
-# ข่าวเกี่ยวกับ การติดเชื้อเอชไอวี (hiv infectious disease)
+# ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ การติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>การติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “การติดเชื้อเอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ติดเชื้อเอชไอวี” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [กสม. ชี้บริษัทประกันเลือกปฏิบัติ ไม่รับผู้ติดเชื้อเอชไอวีเข้าทำงาน](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
+
+---
 
 ### [การพัฒนานวัตกรรมในการป้องกันการติดเชื้อเอชไอวีในชุมชน](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEkxVF96UktLUm5lQXRTWm4zZGZwNlhJUkpEcW1ybXNJRFFEa2JGSUJOc1dLRFFFbzBSeXhvZy13ZjBxV0lndXFmb3RRUzVzaUI2T3pUMHhxWE45OFpSNzRkZ3kyQzh5ZEdIRjJhNjdmTUJIVGtpZm1yZHl1MlNRR2c3MlBsZThG?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เบาหวาน</span> <span class="news-indication-tag">ติ่งเนื้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+---
 
 ### [WHO ไฟเขียวรับรองยาฉีดเซมากลูไทด์ รักษาเบาหวานชนิดที่ 2 ของ 'โนโว'​ ผ่านมาตรฐานสากล เข้าสู่ WHO Prequalification ขยายโอกาสเข้าถึงการรักษา](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Sams1blB0T3pLajJYY291V2NKQV9vNHRMaFgtX1FFY2xwWnNYQUhaTGJldlJsQjJXWXZpb0ZnVU1WZ09xa1M5VDVjb3EyQQ?oc=5)
 

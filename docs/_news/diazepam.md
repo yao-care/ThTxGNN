@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 15](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
+
+---
 
 ### [สาวแชร์ประสบการณ์ ป่วย 'Insomnia' ขั้นรุนแรง หมอ 5 คนยังไม่รู็สาเหตุ 7 ปีลองแล้วทุกวิธี - LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
 

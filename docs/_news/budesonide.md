@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Budesonide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Budesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Budesonide บ้าง">
-ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เบาหวาน</span> <span class="news-indication-tag">ติ่งเนื้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติ่งเนื้อ” → ข้อบ่งใช้ที่คาดการณ์ “fibroepithelial polyp” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
+
+---
 
 ### [ณัฏฐ์ เทพหัสดิน ปล่อยโฮ นาน่า หวิด แท้งลูก เพราะติ่งเนื้อในมดลูก พ้อ ผมจะตาย..ทำอะไรไม่ถูก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZkVhSTNVTTkxeUJndDJnVFJVa0FnS3VUYWF3SEtFZFBmVkI4bHl2bDlnWGhhZHktWEZTY3VTcUVUcDZoZTZUN2N1SEhuTi1qQWtJYU1VNWc2Zw?oc=5)
 
