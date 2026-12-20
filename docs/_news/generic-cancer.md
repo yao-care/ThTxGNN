@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง"
+title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-20
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง
+# ข่าวเกี่ยวกับ โรคมะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
+ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-20
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ผู้ป่วยโรคมะเร็งเม็ดเลือดขาวใช้ชีวิตอยู่ไปวันต่อวันใช่หรือไม่?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
+
+---
 
 ### [รพ.ขอนแก่น รับอุปกรณ์ดูแลกล้องส่องตรวจมูลค่า 590,000 บาท เสริมงานดูแลผู้ป่วยมะเร็ง - ขอนแก่นลิงก์ Khon Kaen Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaTV4c24tWmVMQkJWNTRzaXV0Tk1mZDFiU3JaTnJua21TMjlBQUJNWEtDNV84WHpUSTlYeEpiWG53VEZQMGdhbGZWd0dELW5RTlNTZQ?oc=5)
 
@@ -48,11 +56,11 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
+### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
 
 2026-12-20
 
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
 
 ---
 
@@ -421,14 +429,6 @@ last_modified_at: 2026-12-20
 2026-12-16
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLXNoSVlHUjBrbmxoYURrcDAyQXl0TFZBMGpYSkk4alB2RWRZcWx3b0hvc080RS1oai1WRmV2TnJVNDlPRDVyTVd5d0lXeTNqOERicDVrdHBYTFhoOEMyZ3N3b1BDNmFJQmVfNHZ0S2o2SGp6UUN2SDhra1lUOF9WczdFTmNqcURJQ0pkWE43TGdmQQ?oc=5)
-
----
-
-### [ไวรัลสะเทือนใจ สาวจีนวัย 22 ป่วยมะเร็งระยะสุดท้าย จัดงานแต่งให้ตัวเอง พร้อมพิธีศพ](https://news.google.com/rss/articles/CBMibkFVX3lxTE5OeENjYmRDMHNuc0JKcU5oRER5dzlIZ2ZPSDhrOXg0VmdiU2xLMHpLR0RjTl91TTZXazBaQy1LalFUbEpOWkdISWV6US03ZmR3blNZZGNLaDdSZC0xYXdpOHluVkZYc3djY1FOaUR3?oc=5)
-
-2026-12-16
-
-แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMibkFVX3lxTE5OeENjYmRDMHNuc0JKcU5oRER5dzlIZ2ZPSDhrOXg0VmdiU2xLMHpLR0RjTl91TTZXazBaQy1LalFUbEpOWkdISWV6US03ZmR3blNZZGNLaDdSZC0xYXdpOHluVkZYc3djY1FOaUR3?oc=5)
 
 ---
 

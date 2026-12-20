@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [ความคิดเห็น ช็อก ! หาญส์ หิมะทองคำ ผ่าตัดด่วนหลังเส้นเลือดในสมองแตก - ปู มัณฑนา พูดแล้ว](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
+
+---
 
 ### [พ่อแม่หนูน้อย ซึ้งน้ำใจ ริต้า - กรณ์ ช่วยค่าผ่าตัดลูก หลังตกรถซาเล้งเลือดออกในสมอง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
 

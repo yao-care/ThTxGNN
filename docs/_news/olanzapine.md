@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [ig ส้ม ธัญสินี อดีตดารา 7 สี เจ้าของฉายา นางร้ายโรคจิต ส่งภาพเซ็กซี่เขย่าไอจี ! รูปที่ 15](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
+
+---
+
+### [หมิว สิริลภัส เจอโรคจิตโทร. ป่วนตั้งแต่ยังไม่ตื่น เลยเอาคืนแบบเฟียร์ซ ๆ มาสิมา !! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZktYQ201alZCYnZ2dGh3SHROdW1BWm5PVS1pLWllN1BXaWdUSGxsNjhqMlFDazdPZmh4M2FJLUJ6bTY4bF82aEYxclNTbTRNWUZGYURwYnZqUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZktYQ201alZCYnZ2dGh3SHROdW1BWm5PVS1pLWllN1BXaWdUSGxsNjhqMlFDazdPZmh4M2FJLUJ6bTY4bF82aEYxclNTbTRNWUZGYURwYnZqUQ?oc=5)
+
+---
 
 ### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
 

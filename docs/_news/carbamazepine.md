@@ -37,6 +37,16 @@ last_modified_at: 2026-12-20
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ผู้ป่วยโรคมะเร็งเม็ดเลือดขาวใช้ชีวิตอยู่ไปวันต่อวันใช่หรือไม่?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
+
+---
+
 ### [รพ.ขอนแก่น รับอุปกรณ์ดูแลกล้องส่องตรวจมูลค่า 590,000 บาท เสริมงานดูแลผู้ป่วยมะเร็ง - ขอนแก่นลิงก์ Khon Kaen Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaTV4c24tWmVMQkJWNTRzaXV0Tk1mZDFiU3JaTnJua21TMjlBQUJNWEtDNV84WHpUSTlYeEpiWG53VEZQMGdhbGZWd0dELW5RTlNTZQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">มะเร็ง</span>
@@ -57,13 +67,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
+### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">โรคมะเร็ง</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
 
 ---
 
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE56RmxYMWhYVW8tS28tdng2YllLcTk5MkJNUzVlWkJKWGZGdTBFbG40YXNPdmpyS3BxVlR6OFNiWFRXdmprMEdFckV5UmFndlpPbE5ncnJmcjNQQQ?oc=5)
-
----
-
-### [เด็กสามคนยังคงมีมะเร็งอัณฑะซ่อนอยู่ในช่องท้อง โดยมีเนื้องอกขนาด 8 เซนติเมตร](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLXNoSVlHUjBrbmxoYURrcDAyQXl0TFZBMGpYSkk4alB2RWRZcWx3b0hvc080RS1oai1WRmV2TnJVNDlPRDVyTVd5d0lXeTNqOERicDVrdHBYTFhoOEMyZ3N3b1BDNmFJQmVfNHZ0S2o2SGp6UUN2SDhra1lUOF9WczdFTmNqcURJQ0pkWE43TGdmQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLXNoSVlHUjBrbmxoYURrcDAyQXl0TFZBMGpYSkk4alB2RWRZcWx3b0hvc080RS1oai1WRmV2TnJVNDlPRDVyTVd5d0lXeTNqOERicDVrdHBYTFhoOEMyZ3N3b1BDNmFJQmVfNHZ0S2o2SGp6UUN2SDhra1lUOF9WczdFTmNqcURJQ0pkWE43TGdmQQ?oc=5)
 
 ---
 

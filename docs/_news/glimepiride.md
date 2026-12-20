@@ -123,13 +123,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+### [ยาเบาหวานอาจเป็นความหวังใหม่ของการปกป้องหัวใจ - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">เบาหวาน</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [TNN](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jbmtub0RFNGstSk5tbkN6ZVlITkF6VzZrV0g1aEFxZEJBTnFnQmJIS3FIa0F4MkFpQVVHZlN2N2YzbE8wZUFSM0g5aGJuWk1zdUp3WQ?oc=5)
 
 ---
 
