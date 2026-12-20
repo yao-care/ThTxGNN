@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xTjFYTlRJZ3NIMk0xMEVGZkFXR21pRVZzV0xobkhGYTM5Sk5QQ2NVbWVCWEtBdmZXSVNOa1djREN3c2Z4TTVBTHJqWmtIUFBhd01qNTRiQmVOdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xTjFYTlRJZ3NIMk0xMEVGZkFXR21pRVZzV0xobkhGYTM5Sk5QQ2NVbWVCWEtBdmZXSVNOa1djREN3c2Z4TTVBTHJqWmtIUFBhd01qNTRiQmVOdw?oc=5)
+
+---
+
+### [ปู ไปรยา โดนลุงโรคจิตคุกคาม มาเต็มทั้งข้อความ-คลิป ลั่น จะเตือนเป็นครั้งสุดท้าย ! รูปที่ 9](https://news.google.com/rss/articles/CBMiWEFVX3lxTE51dS1CWjFKNnVRM09jLUowN2pUbjV1UVJGWW1JZEVwS1pLQjltZE9rZ0xFclNKUWlLamp5U2U0ODhkaGlWZjA3UXhYYUZfWjlTSkdydXBoVTA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE51dS1CWjFKNnVRM09jLUowN2pUbjV1UVJGWW1JZEVwS1pLQjltZE9rZ0xFclNKUWlLamp5U2U0ODhkaGlWZjA3UXhYYUZfWjlTSkdydXBoVTA?oc=5)
+
+---
 
 ### [รวมซีรีส์ฆาตกรต่อเนื่อง ไซโคพาธ กับการตามล่าฆาตกรโรคจิต ! รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
 
@@ -43,6 +63,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZ0NtZ1I5TlZ2eWhVOXFMYTlqMFJySmVzcGlfRlNwOUc5Tk95QjIxMC1EM1lvb1pJU2hvTjFhRXJJLS1peVZySUgyY0R5YzZSUUJUV2pva3l3Zw?oc=5)
+
+---
+
+### [ไม่รอด! ชายโรคจิต ล้วงอกสาวบนรถเมล์ มุดหน้าต่างเผ่นหนี สุดท้ายโดนรวบ](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
 
 ---
 
@@ -63,16 +93,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNUJLaWVPMFczOFNtbFA2NVg3cW5GTnZ3YTVzb0xHTjA0YUJUWEx3UlZZbEM3U0FNM0xEc05ibGxKWHlwLWcwdDdnbF9XZS1XQVYwcDl2WXpDQQ?oc=5)
-
----
-
-### [ไม่รอด! ชายโรคจิต ล้วงอกสาวบนรถเมล์ มุดหน้าต่างเผ่นหนี สุดท้ายโดนรวบ](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
-
-2026-12-10 <span class="news-indication-tag">โรคจิต</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbkNJNWN1eWoydllYMVFBYkRMU2ZRUTlkZi13aEh6MkZZelBlUl9ZdmZTQ3VMZ1lfMEI2ZGtRaUJoMk1iMi1JRWU1M1ZvMFo4?oc=5)
 
 ---
 

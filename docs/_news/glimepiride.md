@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
 
 ### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUDF5ZW9wM3B6VXFNU1dEQlU1R2F5TjY4WGVUYjBRNVo4am12TWthV3hrV0tGVWZTcnAzbVNPMnVpcVZxSEc3WnduV0tnRkI1S2tHdU95WmFGZw?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">ความเกี่ยวข้อง: “เบาหวานชนิดที่ 2” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [SondhiX](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WNWEwS0p5NURlUjROTUFpS3FzbS1xZkdDNXlaX3VzREVqbm5vUVVfV0RxUy0wdll6ZURhRFpDOVRHSkVoRzNHYUNCNWlzSDUxS2pwVlZB?oc=5)
+
+---
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">โรคเบาหวาน</span> <span class="news-indication-tag">ความดันโลหิตสูง</span> <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
 
 ---
 

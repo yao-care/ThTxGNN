@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
-# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [พ่อแม่หนูน้อย ซึ้งน้ำใจ ริต้า - กรณ์ ช่วยค่าผ่าตัดลูก หลังตกรถซาเล้งเลือดออกในสมอง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+---
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+---
+
+### [หลังจากเกิดอาการเส้นเลือดในสมองแตกเนื่องจากอากาศหนาวจัด ชายคนนั้นจึงพักอยู่ที่บ้านเป็นเวลา 3 วันและทายาหม่องเมนทอลทั่วร่างกาย](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
+
+---
 
 ### [อาการเส้นเลือดในสมองแตกสองครั้งทำให้แพทย์หนุ่มคนนี้ตัดสินใจเปลี่ยนวิถีชีวิตของตนเอง](https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXNaUDZLN2Nwak42VUZIQmZjMm5qVVR4Z3VudUdsRzU2U1ludlkyMng0Q0J5Z1pQZXNMRlo0TEFIcVgyVG1rWEFCWENScklITHdYSTlkU1NDTUZKeEFSX2pIcFBzVy1QM29idHJEZ2ZfTXVCYV9LVlUtMEQzc3c1dUNGcjZTQUhTT1hSYXlCcw?oc=5)
 

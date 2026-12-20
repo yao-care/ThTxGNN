@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
 
 ### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 15](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
 
@@ -53,6 +53,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">ความเกี่ยวข้อง: “insomnia” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiggFBVV95cUxONjAxR29DQ09lZ1gxbGlsekZ5UWFPaHpEazM4d0JwaDJCTDZKQS1MTE13U3p5T01IcmJIRnkzUGEtLU9hSG5iNjEybXVTMndNVXpLWEFPTmRhcG9PelNkUXNrYXpuVHdhdGVQYkVsNjY3ckxsX3htZ3ljUnNyMG5WaEV3?oc=5)
+
+---
+
+### [สาวแชร์ประสบการณ์ ป่วย 'Insomnia' ขั้นรุนแรง หมอ 5 คนยังไม่รู้สาเหตุ 7 ปีลองแล้วทุกวิธี](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcUxnczBQMURsZHY4M1BvaFg3NElaLWhvOXQ5YzVrU2xLbVVMZXVHTlJJZlBjRy1sbllEZ01tRzdUVV9KZHZUdk5vXzY1Ti00ZTA0MlZ3MTFTcnVRLXFRWmxDWDBodw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “insomnia” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qcUxnczBQMURsZHY4M1BvaFg3NElaLWhvOXQ5YzVrU2xLbVVMZXVHTlJJZlBjRy1sbllEZ01tRzdUVV9KZHZUdk5vXzY1Ti00ZTA0MlZ3MTFTcnVRLXFRWmxDWDBodw?oc=5)
 
 ---
 

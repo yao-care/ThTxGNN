@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+
+### [พ่อแม่หนูน้อย ซึ้งน้ำใจ ริต้า - กรณ์ ช่วยค่าผ่าตัดลูก หลังตกรถซาเล้งเลือดออกในสมอง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
+
+---
+
+### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">โรคเบาหวาน</span> <span class="news-indication-tag">ความดันโลหิตสูง</span> <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม; “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
+
+---
 
 ### [การประชุมวิชาการเกี่ยวกับการพัฒนาด้านการรักษาโรคหลอดเลือดหัวใจด้วยวิธีการแทรกแซง](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzdsZXJjeG9jdGhGS2dOMmxDRWxYNmxnVEYtMUhEQ2xLa1BhZXRYbWJIT2J1VU5QQ3BfVTVPRGhnb0hqb2V4ZGNSaWJHc2VrOUFWMGhkd3pLR0VIYnowTXZqNktyN0ZKVVZzMm5LVEVndFhTSTdVMlE5c0ZEUVRVWFFOU2tVQQ?oc=5)
 
@@ -50,6 +70,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">ความเกี่ยวข้อง: “โรคหลอดเลือดหัวใจ” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzdsZXJjeG9jdGhGS2dOMmxDRWxYNmxnVEYtMUhEQ2xLa1BhZXRYbWJIT2J1VU5QQ3BfVTVPRGhnb0hqb2V4ZGNSaWJHc2VrOUFWMGhkd3pLR0VIYnowTXZqNktyN0ZKVVZzMm5LVEVndFhTSTdVMlE5c0ZEUVRVWFFOU2tVQQ?oc=5)
+
+---
+
+### [หลังจากเกิดอาการเส้นเลือดในสมองแตกเนื่องจากอากาศหนาวจัด ชายคนนั้นจึงพักอยู่ที่บ้านเป็นเวลา 3 วันและทายาหม่องเมนทอลทั่วร่างกาย](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2g4eXFZbEo1WnFrNk5CY3UwWWk3WUgza3pIVmw0U2QxT3NvNi1rZ3VZc2FjT1B2VDBlVGt3aGNVVWpqMk5fZFVDNVJ3ZDJCaXRHMHV2V3ZjTThzLVJwQ2tuVEdVanhxZm41QklGQWdVZzRWUkdGRmdCUU5CbUw0SlB6RGtoQi1Ua2x1MTdSdTdEZw?oc=5)
 
 ---
 
