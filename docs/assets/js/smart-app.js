@@ -173,7 +173,7 @@
     const seenMeds = new Set();
     mappingResults = mappingResults.filter(function (r) {
       const key = [
-        (r.twtxgnnMatch && r.twtxgnnMatch.name) || '',
+        (r.thtxgnnMatch && r.thtxgnnMatch.name) || '',
         r.displayName || r.ingredientName || ''
       ].join('|').toLowerCase().replace(/\s+/g, ' ').trim();
       if (!key) return true;
@@ -282,9 +282,18 @@
 
     let html = '';
 
+    // One card per distinct drug: two brands of the same medicine would
+    // otherwise repeat the same predictions.
+    const shownDrugs = new Set();
+
     selectedIndices.forEach(index => {
       const result = mappingResults[index];
       if (!result.thtxgnnMatch) return;
+      const drugKey = (result.thtxgnnMatch.slug || result.thtxgnnMatch.name || '').toLowerCase();
+      if (drugKey) {
+        if (shownDrugs.has(drugKey)) return;
+        shownDrugs.add(drugKey);
+      }
 
       const drug = result.thtxgnnMatch;
       const indications = drug.indications || [];
