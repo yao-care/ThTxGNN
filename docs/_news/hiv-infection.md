@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 28 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 31 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
-ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>31 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,37 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (28 ข่าว)
+## ข่าวที่เกี่ยวข้อง (31 ข่าว)
+
+### [ข้อมูลเกี่ยวกับการตรวจและการรักษาเอชไอวีถูกเก็บเป็นความลับอย่างไร?](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJSVTdhWGJPZFJ1a0wxeDVwOGNybHlfM1FMNHg4R3I3dWs2aHVhVmpaTEJtVGM2cS1RcExJeTNUSVc5Q3kyOE80eDNuRjVDM2NrbzRncEpDdGpTWWE3Y3g4ZlN1aUF4eWJrZUJ4NWo3b0dCSTNRMHJiMHoySEFUUVhjdDVDMmw1NFJmNHA2QWs?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJSVTdhWGJPZFJ1a0wxeDVwOGNybHlfM1FMNHg4R3I3dWs2aHVhVmpaTEJtVGM2cS1RcExJeTNUSVc5Q3kyOE80eDNuRjVDM2NrbzRncEpDdGpTWWE3Y3g4ZlN1aUF4eWJrZUJ4NWo3b0dCSTNRMHJiMHoySEFUUVhjdDVDMmw1NFJmNHA2QWs?oc=5)
+
+---
+
+### [การป้องกันและควบคุมโรคติดต่อและเอชไอวี/เอดส์เชิงรุก](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTml0Mi1PMVpjR2wzVVJ4QkMxdTN1NDVBcFJYcExBQzNYNWMxUG44bmNDYm9KVm1YbDdTSFpIbzg4M2FrM05fZkhKUV9SODVQVjhXdUxDaTlDcHBSV3pIenM3STVpeGtOaFgzQXNYbS1lU0c4bjN0MDYwTDVScWMwNGRn?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPTml0Mi1PMVpjR2wzVVJ4QkMxdTN1NDVBcFJYcExBQzNYNWMxUG44bmNDYm9KVm1YbDdTSFpIbzg4M2FrM05fZkhKUV9SODVQVjhXdUxDaTlDcHBSV3pIenM3STVpeGtOaFgzQXNYbS1lU0c4bjN0MDYwTDVScWMwNGRn?oc=5)
+
+---
+
+### [UPDATE :​ ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ
+
+วันนี้ (19 ธันวาคม) อภิวัฒน์ กวางแก้ว รองประธานเครือข่ายผู้ติดเชื้อเอชไอวี/เอดส์ ประเทศไทย เปิดเผยถึงความกังวลต่อการยกร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ หรือกฎหมายบัตรทอง ของคณะกรรมาธิการ (กมธ.) การสาธารณสุข สภาผู้แทนราษฎร โดยระบุว่า รู้สึกผิดหวังที่กระบวนการยกร่างกฎหมายไม่มีตัวแทนภาคประชาชนเข้าร่วม พร้อมตั้งข้อสังเกตว่า การเปิดให้ผู้ป่วยจ่ายส่วนต่างเพื่อรับบริการหรืออุปกรณ์ทางการแพทย์นอกเหนือจากสิทธิประโยชน์หลัก อาจนำไปสู่ความเหลื่อมล้ำในการเข้าถึงการรักษาพยาบาลตามกำลังซื้อ
+
+กรณีดังกล่าวสืบเนื่องจากเมื่อวันที่ 17 ธันวาคมที่ผ่านมา สกลธี ภัททิยกุล ประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร ให้สัมภาษณ์ยืนยันว่า ร่างแก้ไขกฎหมายบัตรทองจะไม่ลดทอนสิทธิเดิมของประชาชน และไม่มีการบังคับร่วมจ่าย ณ หน่วยบริการ แต่จะเปิดให้ผู้ป่วยสามารถเลือกจ่ายส่วนต่าง หรือ ‘ออนท็อป’ (On Top) เพื่อรับอุปกรณ์ทางการแพทย์นอกเหนือจากบริการมาตรฐานได้
+
+อภิวัฒน์กล่าวว่า ก่อนหน้านี้ เมื่อวันที่ 22 ต](https://news.google.com/rss/articles/CBMiugdBVV95cUxNQVJLM1M5d0Yzbm5wUV9UV1RManlmdV83MjFkSjlhUFZwVDVxN0taWlpYSVc2V1pQR21kelpGNmpfYVVsY2tkVzM2UHFiSWFKVzVNUFRwSE4yODlzd2c3bDVIdzNvNmIzUmhlcW1GWUFzTVRMRkdLR0o3WUtWTWhDb0FhOTRCS0ZodkRGTXBPcmxUVEhtYXh2djNaVUFUZUh0ZEgzcndWdzk1ZGF5MDI0SFFoSE16M1NnZWZTZkxYS0NlWkJON1pUR041QXNCR0w3OW81b2JqSUZZYjBEb0Nob29YX3ktX2NSWUdtcWRIZU8zZWFHUXNuMFh0Vi1SSFBhRnU1NUF4YmFRS2NBTEQyZGgyUThzaUZrNjNhSTV2eWozQVluMEZDeGFiU2lwc3Z6WkFUd1AtcU9LUFhiNjFzMTM0N2VILUdxbUVYNlRUcmFWYXNMcGlzemt5bnlRUEtVaXpfYm5zdXNSZFpVazU3aWdRMFpvMTRJR0VZNkNOUnhMdWpQakRDNGRXWWlEakp2bVdkaFg4RWxRYnBXZTd4UTBfX0YzUlNXMlVmQk5hSnA2WWdIbWJYZ1VPcjhqWFhYS1oyWnN0a2dWTFVQRmhzZzJGeUowS0l0LUVXV29oZEwtZ3JLVk1uUDhVYzRQQm9Gc3ZLb3Q3V1FBd24ya2pJSWVxUTV2cjJLbnpjM2xaT1ZnWVJ3VG5QMXdzV0gzbDV5Z2ZIZ3B0ZDV5UGpkQloySW9nUzRsOFJJcHo2SnZObGEyNUhSZVVIbERhUkc3UmtTWTVyZ0VIbm02eHRrVXdpSTR0bWdWRE5YZ1J2ZXpXVkhJdldFRFRfbG9PQXFnU3R4VlBMV0xRU3g3Z21rU0VxaFc0TDVGY3AxVG5wRjZmeUhXOWVvcWphR2dqakhReUxXZDJ4S3FxTzhsb3JOY2hjTnNicUlzWE1uaVJqT3UwZU5jbVNxWWlNaEZpTzYzcVI1d3N5NmFXZHZyOGxnemF2allCRHRJNi1xZVFFZW5RXy1JcmV5V1d0UHc2U0M0ZkpsTE55UjU3dWNPNHNLWDFGM0JKWW1RQUtQeTJfRXpMUkFqNDRFNTRabWpBNXNfMC1mQ01ySVB2V1RVODlud0NXRlRnVW9MQWhTX0stNFdqZGg1YmwyaUE3M1ZoTzlMd1Z2d0d6UFZQTllQVzhNak1waVR1NnQ4M0JKQ3FtME1hbDBBRld3Z2wxdFZKZDJxbkFha2IyUUFKX2IySXZvRTdKdzhSUW0ybUtZZ3c?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiugdBVV95cUxNQVJLM1M5d0Yzbm5wUV9UV1RManlmdV83MjFkSjlhUFZwVDVxN0taWlpYSVc2V1pQR21kelpGNmpfYVVsY2tkVzM2UHFiSWFKVzVNUFRwSE4yODlzd2c3bDVIdzNvNmIzUmhlcW1GWUFzTVRMRkdLR0o3WUtWTWhDb0FhOTRCS0ZodkRGTXBPcmxUVEhtYXh2djNaVUFUZUh0ZEgzcndWdzk1ZGF5MDI0SFFoSE16M1NnZWZTZkxYS0NlWkJON1pUR041QXNCR0w3OW81b2JqSUZZYjBEb0Nob29YX3ktX2NSWUdtcWRIZU8zZWFHUXNuMFh0Vi1SSFBhRnU1NUF4YmFRS2NBTEQyZGgyUThzaUZrNjNhSTV2eWozQVluMEZDeGFiU2lwc3Z6WkFUd1AtcU9LUFhiNjFzMTM0N2VILUdxbUVYNlRUcmFWYXNMcGlzemt5bnlRUEtVaXpfYm5zdXNSZFpVazU3aWdRMFpvMTRJR0VZNkNOUnhMdWpQakRDNGRXWWlEakp2bVdkaFg4RWxRYnBXZTd4UTBfX0YzUlNXMlVmQk5hSnA2WWdIbWJYZ1VPcjhqWFhYS1oyWnN0a2dWTFVQRmhzZzJGeUowS0l0LUVXV29oZEwtZ3JLVk1uUDhVYzRQQm9Gc3ZLb3Q3V1FBd24ya2pJSWVxUTV2cjJLbnpjM2xaT1ZnWVJ3VG5QMXdzV0gzbDV5Z2ZIZ3B0ZDV5UGpkQloySW9nUzRsOFJJcHo2SnZObGEyNUhSZVVIbERhUkc3UmtTWTVyZ0VIbm02eHRrVXdpSTR0bWdWRE5YZ1J2ZXpXVkhJdldFRFRfbG9PQXFnU3R4VlBMV0xRU3g3Z21rU0VxaFc0TDVGY3AxVG5wRjZmeUhXOWVvcWphR2dqakhReUxXZDJ4S3FxTzhsb3JOY2hjTnNicUlzWE1uaVJqT3UwZU5jbVNxWWlNaEZpTzYzcVI1d3N5NmFXZHZyOGxnemF2allCRHRJNi1xZVFFZW5RXy1JcmV5V1d0UHc2U0M0ZkpsTE55UjU3dWNPNHNLWDFGM0JKWW1RQUtQeTJfRXpMUkFqNDRFNTRabWpBNXNfMC1mQ01ySVB2V1RVODlud0NXRlRnVW9MQWhTX0stNFdqZGg1YmwyaUE3M1ZoTzlMd1Z2d0d6UFZQTllQVzhNak1waVR1NnQ4M0JKQ3FtME1hbDBBRld3Z2wxdFZKZDJxbkFha2IyUUFKX2IySXZvRTdKdzhSUW0ybUtZZ3c?oc=5)
+
+---
 
 ### [UNAIDS เชิดชูเกียรติ สปสช. ผลักดัน 'PrEP' เข้าสิทธิบัตรทอง หนุนผู้มีพฤติกรรมเสี่ยงเข้าถึงบริการป้องกันเอชไอวี - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE52a2VhS2c1SHNCeFFPRWVTZFBBS2ZTNDZUYWhzWWJoX2FZODdqdnVjeUxpdi1sQUd2d0hJNVJ4alNnSlE3cVE2dUlDa1RhR0p6SUNnN1A5UQ?oc=5)
 

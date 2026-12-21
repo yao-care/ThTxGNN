@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ตาแดง (conjunctivitis) บ้าง">
-ขณะนี้ <strong>ตาแดง (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>ตาแดง (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+---
 
 ### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
 

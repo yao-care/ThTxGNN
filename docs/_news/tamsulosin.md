@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+
+### [ยิปโซ เล่าชีวิตสุดโต่ง ลดน้ำหนักจนผมร่วง ประจำเดือนไม่มา เยียวยาจนกลับมาได้ รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+---
+
+### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+---
 
 ### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRzB5MWowUGw0OW95RDYwWHRZeFJ4c1lUQnVtZVZrZC15Z2Z4M2ZoQktyZFZ1eklYWkhYdS0xdHJOa3htTGVOSUJzWV96bUV5ei03VjlIOUdRUQ?oc=5)
 

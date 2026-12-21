@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
 
 ### [ig ส้ม ธัญสินี อดีตดารา 7 สี เจ้าของฉายา นางร้ายโรคจิต ส่งภาพเซ็กซี่เขย่าไอจี ! รูปที่ 15](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
+
+---
+
+### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">จิตเภท</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “จิตเภท” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
 
 ---
 

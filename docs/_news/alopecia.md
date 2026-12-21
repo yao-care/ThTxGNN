@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 22 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 24 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+
+### [ยิปโซ เล่าชีวิตสุดโต่ง ลดน้ำหนักจนผมร่วง ประจำเดือนไม่มา เยียวยาจนกลับมาได้ รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+---
+
+### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+---
 
 ### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRzB5MWowUGw0OW95RDYwWHRZeFJ4c1lUQnVtZVZrZC15Z2Z4M2ZoQktyZFZ1eklYWkhYdS0xdHJOa3htTGVOSUJzWV96bUV5ei03VjlIOUdRUQ?oc=5)
 
