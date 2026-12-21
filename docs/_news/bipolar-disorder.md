@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ไบโพลาร์ (bipolar disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ไบโพลาร์ (bipolar disorder) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ไบโพลาร์ (bipolar disorder) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ ไบโพลาร์ (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ไบโพลาร์ (bipolar disorder) บ้าง">
-ขณะนี้ <strong>ไบโพลาร์ (bipolar disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>ไบโพลาร์ (bipolar disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+---
+
+### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xV0VJZ0k5R2JtQVNvVlNiN2k4VDVxbno4TkxibVJtakVQalc1MF9jYTh1a0JPQ0gzOHlpbmhrY1dzNGFXVjVId1BNbllVVlVDNzVPazZ6VXVFdw?oc=5)
+
+---
 
 ### [‘เสก โลโซ’ เปิดใจสู้ซึมเศร้า-ไบโพลาร์นาน 20 ปี ชี้ ‘ก้อง ห้วยไร่’ เผชิญภาวะร็อกสตาร์ซินโดรม](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmNjJxRFRITzVGTGgzTzVqSi1LejhwQjRvdG90MlRUTExMQk1GS1JXY3RoeFZMN0NhUXl5MkNoUmdIUkdUWGgxRFJ4aFBOQkFIRWk4?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Atorvastatin ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ Atorvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Atorvastatin บ้าง">
-ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,23 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [UPDATE :​ ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ
+
+วันนี้ (19 ธันวาคม) อภิวัฒน์ กวางแก้ว รองประธานเครือข่ายผู้ติดเชื้อเอชไอวี/เอดส์ ประเทศไทย เปิดเผยถึงความกังวลต่อการยกร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ หรือกฎหมายบัตรทอง ของคณะกรรมาธิการ (กมธ.) การสาธารณสุข สภาผู้แทนราษฎร โดยระบุว่า รู้สึกผิดหวังที่กระบวนการยกร่างกฎหมายไม่มีตัวแทนภาคประชาชนเข้าร่วม พร้อมตั้งข้อสังเกตว่า การเปิดให้ผู้ป่วยจ่ายส่วนต่างเพื่อรับบริการหรืออุปกรณ์ทางการแพทย์นอกเหนือจากสิทธิประโยชน์หลัก อาจนำไปสู่ความเหลื่อมล้ำในการเข้าถึงการรักษาพยาบาลตามกำลังซื้อ
+
+กรณีดังกล่าวสืบเนื่องจากเมื่อวันที่ 17 ธันวาคมที่ผ่านมา สกลธี ภัททิยกุล ประธาน กมธ.การสาธารณสุข สภาผู้แทนราษฎร ให้สัมภาษณ์ยืนยันว่า ร่างแก้ไขกฎหมายบัตรทองจะไม่ลดทอนสิทธิเดิมของประชาชน และไม่มีการบังคับร่วมจ่าย ณ หน่วยบริการ แต่จะเปิดให้ผู้ป่วยสามารถเลือกจ่ายส่วนต่าง หรือ ‘ออนท็อป’ (On Top) เพื่อรับอุปกรณ์ทางการแพทย์นอกเหนือจากบริการมาตรฐานได้
+
+อภิวัฒน์กล่าวว่า ก่อนหน้านี้ เมื่อวันที่ 22 ต](https://news.google.com/rss/articles/CBMiugdBVV95cUxNQVJLM1M5d0Yzbm5wUV9UV1RManlmdV83MjFkSjlhUFZwVDVxN0taWlpYSVc2V1pQR21kelpGNmpfYVVsY2tkVzM2UHFiSWFKVzVNUFRwSE4yODlzd2c3bDVIdzNvNmIzUmhlcW1GWUFzTVRMRkdLR0o3WUtWTWhDb0FhOTRCS0ZodkRGTXBPcmxUVEhtYXh2djNaVUFUZUh0ZEgzcndWdzk1ZGF5MDI0SFFoSE16M1NnZWZTZkxYS0NlWkJON1pUR041QXNCR0w3OW81b2JqSUZZYjBEb0Nob29YX3ktX2NSWUdtcWRIZU8zZWFHUXNuMFh0Vi1SSFBhRnU1NUF4YmFRS2NBTEQyZGgyUThzaUZrNjNhSTV2eWozQVluMEZDeGFiU2lwc3Z6WkFUd1AtcU9LUFhiNjFzMTM0N2VILUdxbUVYNlRUcmFWYXNMcGlzemt5bnlRUEtVaXpfYm5zdXNSZFpVazU3aWdRMFpvMTRJR0VZNkNOUnhMdWpQakRDNGRXWWlEakp2bVdkaFg4RWxRYnBXZTd4UTBfX0YzUlNXMlVmQk5hSnA2WWdIbWJYZ1VPcjhqWFhYS1oyWnN0a2dWTFVQRmhzZzJGeUowS0l0LUVXV29oZEwtZ3JLVk1uUDhVYzRQQm9Gc3ZLb3Q3V1FBd24ya2pJSWVxUTV2cjJLbnpjM2xaT1ZnWVJ3VG5QMXdzV0gzbDV5Z2ZIZ3B0ZDV5UGpkQloySW9nUzRsOFJJcHo2SnZObGEyNUhSZVVIbERhUkc3UmtTWTVyZ0VIbm02eHRrVXdpSTR0bWdWRE5YZ1J2ZXpXVkhJdldFRFRfbG9PQXFnU3R4VlBMV0xRU3g3Z21rU0VxaFc0TDVGY3AxVG5wRjZmeUhXOWVvcWphR2dqakhReUxXZDJ4S3FxTzhsb3JOY2hjTnNicUlzWE1uaVJqT3UwZU5jbVNxWWlNaEZpTzYzcVI1d3N5NmFXZHZyOGxnemF2allCRHRJNi1xZVFFZW5RXy1JcmV5V1d0UHc2U0M0ZkpsTE55UjU3dWNPNHNLWDFGM0JKWW1RQUtQeTJfRXpMUkFqNDRFNTRabWpBNXNfMC1mQ01ySVB2V1RVODlud0NXRlRnVW9MQWhTX0stNFdqZGg1YmwyaUE3M1ZoTzlMd1Z2d0d6UFZQTllQVzhNak1waVR1NnQ4M0JKQ3FtME1hbDBBRld3Z2wxdFZKZDJxbkFha2IyUUFKX2IySXZvRTdKdzhSUW0ybUtZZ3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">เอดส์</span> <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L2)</span>
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMiugdBVV95cUxNQVJLM1M5d0Yzbm5wUV9UV1RManlmdV83MjFkSjlhUFZwVDVxN0taWlpYSVc2V1pQR21kelpGNmpfYVVsY2tkVzM2UHFiSWFKVzVNUFRwSE4yODlzd2c3bDVIdzNvNmIzUmhlcW1GWUFzTVRMRkdLR0o3WUtWTWhDb0FhOTRCS0ZodkRGTXBPcmxUVEhtYXh2djNaVUFUZUh0ZEgzcndWdzk1ZGF5MDI0SFFoSE16M1NnZWZTZkxYS0NlWkJON1pUR041QXNCR0w3OW81b2JqSUZZYjBEb0Nob29YX3ktX2NSWUdtcWRIZU8zZWFHUXNuMFh0Vi1SSFBhRnU1NUF4YmFRS2NBTEQyZGgyUThzaUZrNjNhSTV2eWozQVluMEZDeGFiU2lwc3Z6WkFUd1AtcU9LUFhiNjFzMTM0N2VILUdxbUVYNlRUcmFWYXNMcGlzemt5bnlRUEtVaXpfYm5zdXNSZFpVazU3aWdRMFpvMTRJR0VZNkNOUnhMdWpQakRDNGRXWWlEakp2bVdkaFg4RWxRYnBXZTd4UTBfX0YzUlNXMlVmQk5hSnA2WWdIbWJYZ1VPcjhqWFhYS1oyWnN0a2dWTFVQRmhzZzJGeUowS0l0LUVXV29oZEwtZ3JLVk1uUDhVYzRQQm9Gc3ZLb3Q3V1FBd24ya2pJSWVxUTV2cjJLbnpjM2xaT1ZnWVJ3VG5QMXdzV0gzbDV5Z2ZIZ3B0ZDV5UGpkQloySW9nUzRsOFJJcHo2SnZObGEyNUhSZVVIbERhUkc3UmtTWTVyZ0VIbm02eHRrVXdpSTR0bWdWRE5YZ1J2ZXpXVkhJdldFRFRfbG9PQXFnU3R4VlBMV0xRU3g3Z21rU0VxaFc0TDVGY3AxVG5wRjZmeUhXOWVvcWphR2dqakhReUxXZDJ4S3FxTzhsb3JOY2hjTnNicUlzWE1uaVJqT3UwZU5jbVNxWWlNaEZpTzYzcVI1d3N5NmFXZHZyOGxnemF2allCRHRJNi1xZVFFZW5RXy1JcmV5V1d0UHc2U0M0ZkpsTE55UjU3dWNPNHNLWDFGM0JKWW1RQUtQeTJfRXpMUkFqNDRFNTRabWpBNXNfMC1mQ01ySVB2V1RVODlud0NXRlRnVW9MQWhTX0stNFdqZGg1YmwyaUE3M1ZoTzlMd1Z2d0d6UFZQTllQVzhNak1waVR1NnQ4M0JKQ3FtME1hbDBBRld3Z2wxdFZKZDJxbkFha2IyUUFKX2IySXZvRTdKdzhSUW0ybUtZZ3c?oc=5)
+
+---
 
 ### [กสม. ชี้บริษัทประกันเลือกปฏิบัติ ไม่รับผู้ติดเชื้อเอชไอวีเข้าทำงาน](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pVVFaLUdJRU9GRHhSM3FhckJ0d3RrT0trdWtycVZoMFBLUHBJTWQzX0ppTnlKN2xPaWtiSTlIUmdnUVA4dGNKVzVVWU5QLWs5elpB?oc=5)
 

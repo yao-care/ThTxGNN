@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ซึมเศร้า (depression)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 11 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/depression/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ ซึมเศร้า (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ซึมเศร้า (depression) บ้าง">
-ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
+
+---
 
 ### [หมอแนะวิธีรับมือ Burnout ในคนทำงาน เด็กต่ำกว่า 18 ปี ซึมเศร้าเกิน 10% - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTFA1WXFfd3VlMzdGS1RCb0hwVEFjYkZiWWRwcXVpVm4wSXotbHd1SkY1STQ2TmlhOVBCUUpmeFYyU1A0eTBhNWxNUWV3WldEZHBQUFFGWW5YOXpMNDFoVlJYaHNRM21KX3hSbnpraDhn?oc=5)
 

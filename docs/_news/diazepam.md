@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [ซี ศิวัฒน์ เล่ารักต้องห้าม ! ทนทุกข์ 3 ปี กินไม่ได้ นอนไม่หลับ ต้องรอเขา โทร. หา รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTUxaZTcwczRJNXo4Z3AtQkYtRVVmaTZsU1YxUUJPVExTMVdHTmVXVER1QmJ2Wk9HWnVzdlN5UU1GMnpELXh5SnE0dUpISU1laUFNU2RKT28xdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTUxaZTcwczRJNXo4Z3AtQkYtRVVmaTZsU1YxUUJPVExTMVdHTmVXVER1QmJ2Wk9HWnVzdlN5UU1GMnpELXh5SnE0dUpISU1laUFNU2RKT28xdw?oc=5)
+
+---
+
+### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUnZoRFZINmNXZlZtc1B4SEtxaXN3dE9tOXNaclJGSU9nQ2M0akhRWHhFSjFVTVVTLThZWWltRHdXSHJ4SFN5Y2U1WVkxT0dodEQ0LTlpRDdmQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUnZoRFZINmNXZlZtc1B4SEtxaXN3dE9tOXNaclJGSU9nQ2M0akhRWHhFSjFVTVVTLThZWWltRHdXSHJ4SFN5Y2U1WVkxT0dodEQ0LTlpRDdmQQ?oc=5)
+
+---
 
 ### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 15](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
 

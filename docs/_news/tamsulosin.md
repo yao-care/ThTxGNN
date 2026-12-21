@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+
+### [ยิปโซ เล่าชีวิตสุดโต่ง ลดน้ำหนักจนผมร่วง ประจำเดือนไม่มา เยียวยาจนกลับมาได้ รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YRkkxbHJSNWZ1RHQ1UFo3MUo5YXRtUHhfVXFkZXhnQTU1WGl4YXF5cnlfWFhoVzN4R2FZckViVzJmLVM1R3pnRGlCUEtQdlc5emVsWkd5WVdxRkk?oc=5)
+
+---
+
+### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQckRWaVZrUzJORXZ6dVZpLVF2ZndDR2xnN003dHdxTDdhMElnREFXTy1WS19uWUxWRFlYZFVuOFFmVVVtZGcxTXliRDBCR3VKTFptSnR1NGlBdw?oc=5)
+
+---
+
+### [บอกต่อ ! 7 แชมพูพิชิตผมร่วงที่ชาวผมบาง 2022 ไม่ควรพลาด รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRzB5MWowUGw0OW95RDYwWHRZeFJ4c1lUQnVtZVZrZC15Z2Z4M2ZoQktyZFZ1eklYWkhYdS0xdHJOa3htTGVOSUJzWV96bUV5ei03VjlIOUdRUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRzB5MWowUGw0OW95RDYwWHRZeFJ4c1lUQnVtZVZrZC15Z2Z4M2ZoQktyZFZ1eklYWkhYdS0xdHJOa3htTGVOSUJzWV96bUV5ei03VjlIOUdRUQ?oc=5)
+
+---
+
+### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdERreVlJR2xnYnpRNTJ4TzJkLTlnQjRBMmNpdVZHcHB1Q3E5aDNoNlpnYnliNWFFZ0VPQURVeENUR2FhWTZsdW9xN2wtMVVaVFZLN2FtQTBqdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdERreVlJR2xnYnpRNTJ4TzJkLTlnQjRBMmNpdVZHcHB1Q3E5aDNoNlpnYnliNWFFZ0VPQURVeENUR2FhWTZsdW9xN2wtMVVaVFZLN2FtQTBqdw?oc=5)
+
+---
+
+### [ยิปโซ เล่าชีวิตสุดโต่ง ลดน้ำหนักจนผมร่วง ประจำเดือนไม่มา เยียวยาจนกลับมาได้ รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWC1XNHVpN18zMUlyZkpjUThHRk5WVmtCenI5cGVsejh4WHViUUNXZU11YnN4aTZDUXVKWDUwRHVuUDRpUWV2TkU0Wk5xYmZKU2taVEZ2X3EtMU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWC1XNHVpN18zMUlyZkpjUThHRk5WVmtCenI5cGVsejh4WHViUUNXZU11YnN4aTZDUXVKWDUwRHVuUDRpUWV2TkU0Wk5xYmZKU2taVEZ2X3EtMU0?oc=5)
+
+---
+
+### [ผมร่วงขาดวิตามินอะไร เช็ก 5 สารอาหารสำคัญและวิธีดูแลผม](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEZ0Y0d25NOTlvUndDdUNsZTNxeXBLcXY5WmZfNl92VUwzOXpWNWhqcnNqLVFwbldjUFlrQ2tYUFFNaDZEU2JwVHdNcXdHVV8y?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEZ0Y0d25NOTlvUndDdUNsZTNxeXBLcXY5WmZfNl92VUwzOXpWNWhqcnNqLVFwbldjUFlrQ2tYUFFNaDZEU2JwVHdNcXdHVV8y?oc=5)
+
+---
 
 ### [ผมร่วงเยอะมาก ! ต้องเจอ 10 แชมพูแก้ผมร่วง บำรุงหนังศีรษะแข็งแรง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PcTNQMGh4YWxaSzVDem82ZTYtakV5RUdZMkg5Q1BIaVRMYXpTck9QMG9kSlBQekl2UE9IV3U0U3BhbXhuRjkxaV9acG1qcVNfbHk3OWtOek5WZw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [ซี ศิวัฒน์ เล่ารักต้องห้าม ! ทนทุกข์ 3 ปี กินไม่ได้ นอนไม่หลับ ต้องรอเขา โทร. หา รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTUxaZTcwczRJNXo4Z3AtQkYtRVVmaTZsU1YxUUJPVExTMVdHTmVXVER1QmJ2Wk9HWnVzdlN5UU1GMnpELXh5SnE0dUpISU1laUFNU2RKT28xdw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTUxaZTcwczRJNXo4Z3AtQkYtRVVmaTZsU1YxUUJPVExTMVdHTmVXVER1QmJ2Wk9HWnVzdlN5UU1GMnpELXh5SnE0dUpISU1laUFNU2RKT28xdw?oc=5)
+
+---
+
+### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 13](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUnZoRFZINmNXZlZtc1B4SEtxaXN3dE9tOXNaclJGSU9nQ2M0akhRWHhFSjFVTVVTLThZWWltRHdXSHJ4SFN5Y2U1WVkxT0dodEQ0LTlpRDdmQQ?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUnZoRFZINmNXZlZtc1B4SEtxaXN3dE9tOXNaclJGSU9nQ2M0akhRWHhFSjFVTVVTLThZWWltRHdXSHJ4SFN5Y2U1WVkxT0dodEQ0LTlpRDdmQQ?oc=5)
+
+---
 
 ### [ใบเตย อาร์สยาม เครียด ! นอนคุกคืนแรก กินไม่ได้-นอนไม่หลับ ดีเจแมน ยังปกติดี รูปที่ 15](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcTQyU09Sd0VaZE9vTHBlNjd6V01DTFh0OUxLS19EZmpIRTRYT1dyLVRmWk9MbHlMVnFRdndYMzdZQnFhOXo0YWhIODlkNmVvZGtTQjZkdEk1dw?oc=5)
 

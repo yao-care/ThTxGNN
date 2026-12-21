@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
 last_modified_at: 2026-12-20
 ---
 
-# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+
+### [ความคิดเห็น ช็อก ! หาญส์ หิมะทองคำ ผ่าตัดด่วนหลังเส้นเลือดในสมองแตก - ปู มัณฑนา พูดแล้ว](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
+
+---
 
 ### [พ่อแม่หนูน้อย ซึ้งน้ำใจ ริต้า - กรณ์ ช่วยค่าผ่าตัดลูก หลังตกรถซาเล้งเลือดออกในสมอง รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dXk3Sld1VlFfR3RrOWRxY3VJcThQRWVJcnRwR1ZHSHdYVXdwYk5SRVd0OHJBSWlqbFJGTHlHUXZobVEyMlY5dFBNSXE3clBVVVdVRFhJQnpYdw?oc=5)
 

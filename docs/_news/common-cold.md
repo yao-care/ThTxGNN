@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ ไข้หวัดธรรมดา (common cold) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/common-cold/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # ข่าวเกี่ยวกับ ไข้หวัดธรรมดา (common cold)
@@ -61,7 +61,7 @@ https://riskcomdev.github.io/ddc-portal/
 
 2026-12-16
 
-แหล่งที่มา: [www.thairath.co.th](https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMzBVRlhjSE1XSHNuXzQ2V1BkVmdFTHNscVB5Y1JoME1aUklmcUxEa09xQU5oYXRBREh2Uy1xOEFudmh1WnZlem03LVV3X0dZVV9yQnM1Tll2T3piZEdVSXFIcllvbVJDWUVTeXNHMA?oc=5)
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMzBVRlhjSE1XSHNuXzQ2V1BkVmdFTHNscVB5Y1JoME1aUklmcUxEa09xQU5oYXRBREh2Uy1xOEFudmh1WnZlem03LVV3X0dZVV9yQnM1Tll2T3piZEdVSXFIcllvbVJDWUVTeXNHMA?oc=5)
 
 ---
 

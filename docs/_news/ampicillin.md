@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ampicillin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # ข่าวเกี่ยวกับ Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ampicillin บ้าง">
-ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+---
 
 ### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
 
