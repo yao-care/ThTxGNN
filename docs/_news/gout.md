@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ โรคเกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [สาเหตุหลักของการกำเริบของโรคเกาต์อย่างเฉียบพลันในช่วงปลายปี](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjRJcmswNkRYdnlYa1hva2FVV05ZZzFaQllzTVZfQzR2SUk2ZjlMQUU4UlRwVVlVRnRmYVJFWExIZTFLeUdTY1FTaVM2Q091LUVIdWtrdHpYNTZUNmpHLWNEa0JXTXRWUXVqNzVoUk5abjRJNGpKUnN0THppcXY4ODNpV19lM1VEM2ZJTFRn?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjRJcmswNkRYdnlYa1hva2FVV05ZZzFaQllzTVZfQzR2SUk2ZjlMQUU4UlRwVVlVRnRmYVJFWExIZTFLeUdTY1FTaVM2Q091LUVIdWtrdHpYNTZUNmpHLWNEa0JXTXRWUXVqNzVoUk5abjRJNGpKUnN0THppcXY4ODNpV19lM1VEM2ZJTFRn?oc=5)
+
+---
 
 ### [การผสมผสานการแพทย์แผนโบราณและการแพทย์แผนปัจจุบันในการรักษาโรคเกาต์และโรคหลอดเลือดสมอง](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGgzXzI2Qm16b1htenFTTk90WE12Y0U0Z1dGZmxRN25EenZEZzVMTHVlU3dYX25jYWpDaXlJTTgtTF84WUpSdVBRc1ZDQ2VfWjFIVUYzUjdkaWJmQmQzZi1zb1FZWHFMOUpncmFoUGpQMnlvYXlQTFVwUzY5UHRBSVJNQ3dFb3ZDa3ZoeHJzSW5pMzQ?oc=5)
 

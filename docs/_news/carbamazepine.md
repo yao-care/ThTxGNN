@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -37,6 +37,36 @@ last_modified_at: 2026-12-21
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ภาพสุดท้าย อุ้ม พรรษวุฒิ ลูกชายสมบัติ เมทะนี ก่อนจากไปอย่างสงบด้วยโรคมะเร็ง รูปที่ 13](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
+
+---
+
+### [ความก้าวหน้าที่โดดเด่นในการรักษาโรคมะเร็งภายในปี 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUktPazZaVS1mQnl2QjRvNkZ6SWJuckhPcTVsTVZTYm05dVRjMHNTQUQ5SXVDS2w1T3ZlZjJwY3pVZ1FQUTNhVFV4RDl4MHhDWHFSbS02ekxFS3J1Q2h6Mm9NaFhpS2JLaHdGQW4yMG9nb2tnQVVPdWl2WDhIbXRPVE5wX2ZaYVgyOVE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUktPazZaVS1mQnl2QjRvNkZ6SWJuckhPcTVsTVZTYm05dVRjMHNTQUQ5SXVDS2w1T3ZlZjJwY3pVZ1FQUTNhVFV4RDl4MHhDWHFSbS02ekxFS3J1Q2h6Mm9NaFhpS2JLaHdGQW4yMG9nb2tnQVVPdWl2WDhIbXRPVE5wX2ZaYVgyOVE?oc=5)
+
+---
+
+### [พบกลุ่มผู้ป่วยมะเร็งกระดูกในเด็กจำนวนมากผิดปกติในสหรัฐอเมริกา](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0ZZUlRlc1d0LVMtdUo0Z29NQzBkYzlqbVpOYXpSTUVJbEt1M2hVYlktd2staS01RXl2bFY1a3BoRDF2OUtxZDVablk1WTlHdHRuSVpyblU5aDBrZHJ2RXZuVjdWMHlBME1ockxSellfOHphQ20wenh5YXRpb0VIX1ZySlJLZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0ZZUlRlc1d0LVMtdUo0Z29NQzBkYzlqbVpOYXpSTUVJbEt1M2hVYlktd2staS01RXl2bFY1a3BoRDF2OUtxZDVablk1WTlHdHRuSVpyblU5aDBrZHJ2RXZuVjdWMHlBME1ockxSellfOHphQ20wenh5YXRpb0VIX1ZySlJLZw?oc=5)
+
+---
+
 ### [ท้องของหญิงสาวใหญ่มากจนดูเหมือนตั้งครรภ์ได้เก้าเดือน ศัลยแพทย์ได้ผ่าตัดเนื้องอกขนาดใหญ่ในรังไข่ออก](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjdud3MzVEF6Vkg4TjAzR1N4S1pmdmhfYnFoRHY5SkVReDEtX2JFLWVYa1NlS0Y1SlFWVFc0SXg5dHpTczRNNVJaNHdsUzlTSFhtQU9XRGI1UlEySWk0VzFnZG9qcVFpT2lrVVo2ZjF0OXc2MGw0a0NUUzNuMnIzMHFyZDItVWJRRDhYSGZzb1k1cFBzRXNyWmxfcXgwalV5U0ZwUHlhZjlIX0ZDczAtSy1EZ2JpZGV2?oc=5)
 
 2026-12-21 <span class="news-indication-tag">เนื้องอก</span>
@@ -47,6 +77,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [ติ๋ง วัน จากภาพยนตร์เรื่อง 'ความฝันในหอแดง' เสียชีวิตแล้วด้วยโรคมะเร็ง](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUGtDSjFPM1NYeC16ckY3SVRWbWN4Y09OcG9pc1dNbjZ4U3NhN0NfSEhUU29UemFtNjBjbkVzVjFtSDBDa1pqZ29Ib2M1SXlLNXNKcDdMQTZibVVTSFl1SUx5aXloVXl2bE1LOXlQN3lIdHkxVGZfV0ZTVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUGtDSjFPM1NYeC16ckY3SVRWbWN4Y09OcG9pc1dNbjZ4U3NhN0NfSEhUU29UemFtNjBjbkVzVjFtSDBDa1pqZ29Ib2M1SXlLNXNKcDdMQTZibVVTSFl1SUx5aXloVXl2bE1LOXlQN3lIdHkxVGZfV0ZTVQ?oc=5)
+
+---
+
 ### [ภูเก็ตระดมทุน “ศูนย์มะเร็งอันดามัน ระยะที่ 2” 200 ลบ.- Smart Hospital](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJtTEVFb3NRWmhKR3Z2T2FxeWU1S2JhZkoycllqTFZEVXJHcFNtd053Q3V6REtkMEFmX0VsYlcySUt0V3VDOHVpU184VEFPa25NNnFhNDBxckM1Z0xrNWtOQktIXzM2MkJ5U1VtbG41QUw2ZU0ycDNHYW4zdzdmRWZHckpFdw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">มะเร็ง</span>
@@ -54,6 +94,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Phuketindex.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJtTEVFb3NRWmhKR3Z2T2FxeWU1S2JhZkoycllqTFZEVXJHcFNtd053Q3V6REtkMEFmX0VsYlcySUt0V3VDOHVpU184VEFPa25NNnFhNDBxckM1Z0xrNWtOQktIXzM2MkJ5U1VtbG41QUw2ZU0ycDNHYW4zdzdmRWZHckpFdw?oc=5)
+
+---
+
+### [เจินเจิน บุญสูงเนิน คุณป้าเดอะทอยส์ สุดอาลัย สูญเสียสามี หลังป่วยโรคมะเร็ง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGhTOWpCZFdzMG15d0R4UHpFd0hxdmlxTEVUZkZKUW5fWkN4bDh3bmU4UUhQenZtNGs5MDhLNGpPZW1wcWJCdW5kcXlwd0p5aUp1S0stSnVtQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGhTOWpCZFdzMG15d0R4UHpFd0hxdmlxTEVUZkZKUW5fWkN4bDh3bmU4UUhQenZtNGs5MDhLNGpPZW1wcWJCdW5kcXlwd0p5aUp1S0stSnVtQQ?oc=5)
 
 ---
 
@@ -74,6 +124,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXlJRU5ZOFFHajg1Y3V4TGZZekFDU0twUmZkdEJUUm9JalFfbWdvaGFWSDNaMmplT1RzMldVOHh4amo0Y256TUV2MndVeDdqTlN3WkUzMDkwaTFrSlVReEMyYXJWNHQ1NGxNaURockY2NFZWU08wUUZWdEJ6VlRMcWdEbEc2ajFhektKU2hzZG83cllrZlFVMHVOWnU0aGRZUGlMaWRHcWc5QXNFYkhV?oc=5)
+
+---
+
+### [วงการเพลงเศร้า อ๊อด คีรีบูน ศิลปินดังยุค 80 เสียชีวิตแล้ว จากโรคมะเร็งสมอง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SbnkxUDdLd1RsOHFuTUxyYnk1YzV5WVktMVNBZEtWbF8ybThHTlFMdUVzUzdqWkh2UWQ4ZUJfUm0waDQ1TWxsZW0yaFpHaC1oRXZyT25aVk1xZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SbnkxUDdLd1RsOHFuTUxyYnk1YzV5WVktMVNBZEtWbF8ybThHTlFMdUVzUzdqWkh2UWQ4ZUJfUm0waDQ1TWxsZW0yaFpHaC1oRXZyT25aVk1xZw?oc=5)
 
 ---
 
@@ -121,6 +181,16 @@ last_modified_at: 2026-12-21
 
 ---
 
+### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
+
+---
+
 ### [ตรวจพบว่าเป็นมะเร็งตับโดยไม่คาดคิด ทั้งที่การทำงานของตับปกติ](https://news.google.com/rss/articles/CBMikgFBVV95cUxPczljR3FvVzZ4dklWZUFYOUN0YVZ4d29aQ0RNQkZKNnVSSDU5cENpR0IyVUtCWURzSnh0NDRWTFlHZzZwZFF1YVZfYkZHTnhTai0ya0hLeDVkdjd4VWpKQWI1NjBHQmRjWVUzWnVLci05YzVDU1dnM2xic3FrUmRSbTVta2hTTTVDVGE1Yk5wWVVidw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">มะเร็ง</span>
@@ -148,16 +218,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNm5WSmdvUTZwaTJJSzhHLVMtWGFrZC1YYmlKVHJmbHF2R21aaXNjai1MNHczZFRYUzNDeHlkLUc4MlJZTWZSemk2dHdXUzJrODY1a0c0WVh3SDlWbnptNmg3WjVoSDRxaXRzWjh2ZGtzeEszMDg4TlZSNDJXM2gtakZEMmJZRkpWZDB6SjFLNThYaG1fNmc4TU1aNA?oc=5)
-
----
-
-### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVG5fbmtGS1R5ODZxUEpKOEhlRlI1MS1DUFE4SERXTERmNW03d1BGTllIN3lxb2VJam91elFOSm5YR1JwbnpZV1Zjc21xbHpwYVVEUmdJY0xiUQ?oc=5)
 
 ---
 
@@ -478,66 +538,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHVRTkRwZ3BOYkpYOWdGLVl6RDNfZnRqMEk0S2lMNU9jRTExVlE3alVLUUlaMDVpNVFFb2VSODd6VHdrdU1TWmltWk9XZW5RYWhpeWtnb0xUYy1ZSUtJS2lBbWFtWnlLUklvMXlpcHBZWmZlU1dld0lzQWxRUWJTWTBYNHpKLWczemxr?oc=5)
-
----
-
-### [ช่วยชีวิตเด็กชายวัย 6 เดือนที่มีภาวะแทรกซ้อนรุนแรงจากเนื้องอกในตับแตก](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWEZmTDIyLTk5bnU0Q0EwYkNTOF9PbXJyRkVpb011VUVjWVBEYTNLUUxTNG1BM1M3RloxNXVwNW5yQjVOaUQxVVJpQ0xRcllMQy1odTl5S1MtblhfSVY3eGl0aDBocUV2NTJjSXhvYUp4Z0VQWEY5MEYzWEo1bDVmMTlvNm0wRGR1Q3RVdUcxX0tjdGM?oc=5)
-
-2026-12-16 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWEZmTDIyLTk5bnU0Q0EwYkNTOF9PbXJyRkVpb011VUVjWVBEYTNLUUxTNG1BM1M3RloxNXVwNW5yQjVOaUQxVVJpQ0xRcllMQy1odTl5S1MtblhfSVY3eGl0aDBocUV2NTJjSXhvYUp4Z0VQWEY5MEYzWEo1bDVmMTlvNm0wRGR1Q3RVdUcxX0tjdGM?oc=5)
-
----
-
-### [มะเร็งชนิดนี้กำลังเพิ่มขึ้นอย่างรวดเร็วในเวียดนาม และพบในผู้ป่วยที่อายุน้อยลงเรื่อยๆ](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0E3cnRaUWRndmowVUV3ekl6QVBmckJMTXRSUzU4ajZlTE55SE9KSHh3TFVtQXpOZTdtaWhlUUdLbVhyLWJjQVZTdGU4a1pjeThncUtxdFE2M0NPTlEwcWI1Qkt6MnZmYV96bVluVVBCX290by0xUXRKZ2dxeGNmdml5cnE1djdTUkNyRDBGNVNQTWs?oc=5)
-
-2026-12-16 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0E3cnRaUWRndmowVUV3ekl6QVBmckJMTXRSUzU4ajZlTE55SE9KSHh3TFVtQXpOZTdtaWhlUUdLbVhyLWJjQVZTdGU4a1pjeThncUtxdFE2M0NPTlEwcWI1Qkt6MnZmYV96bVluVVBCX290by0xUXRKZ2dxeGNmdml5cnE1djdTUkNyRDBGNVNQTWs?oc=5)
-
----
-
-### [ความร่วมมือเพื่อเสริมสร้างศักยภาพของบุคลากรทางการแพทย์และปรับปรุงคุณภาพการรักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMioAFBVV95cUxNallNeG1YOExSSW1vQ3FKQmsxTFpwZDZGUjdlYmRsWTJTQzE3cnIzSnhyeXJ1bmNuOGNuM2ZPWWhBNGNmTnFLVmRvX0RNMVVoU0ZKLUNITjhaVEFlV2ExOUJsamQ2WWszWW9vczMxb19zbkNKSERCSkN4dVpsdWEtWmFpRlJnNEJKNWtOeEVqUjkyd01PMlp6UWlvQmdQNWMy?oc=5)
-
-2026-12-16 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNallNeG1YOExSSW1vQ3FKQmsxTFpwZDZGUjdlYmRsWTJTQzE3cnIzSnhyeXJ1bmNuOGNuM2ZPWWhBNGNmTnFLVmRvX0RNMVVoU0ZKLUNITjhaVEFlV2ExOUJsamQ2WWszWW9vczMxb19zbkNKSERCSkN4dVpsdWEtWmFpRlJnNEJKNWtOeEVqUjkyd01PMlp6UWlvQmdQNWMy?oc=5)
-
----
-
-### [Vinmec ใช้เทคโนโลยีระบุตำแหน่ง 3 มิติและ 'เรดาร์' เพื่อช่วยให้ผู้ป่วยเนื้องอกในสมองกลับมาพูดได้อีกครั้ง](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JBeGYyMUdSV0oycWFBdnJhT3l1N0R4MzhVallFeEk1eEkwcVlLdjdRZVBzVUVOREpwVUFDMU5hQUV3dzJLQTFFNktfdS1BOUpRSFhnM2dqNVRIMlBrWUE1UWhPRFNuMFgzWWloZDc0Vm9wMm1Ha3NpRDU4TWd2bzR4R1lBcUtlYWVDazhmSkxPZjFsckFrbGF2X2ZPZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNd3JBeGYyMUdSV0oycWFBdnJhT3l1N0R4MzhVallFeEk1eEkwcVlLdjdRZVBzVUVOREpwVUFDMU5hQUV3dzJLQTFFNktfdS1BOUpRSFhnM2dqNVRIMlBrWUE1UWhPRFNuMFgzWWloZDc0Vm9wMm1Ha3NpRDU4TWd2bzR4R1lBcUtlYWVDazhmSkxPZjFsckFrbGF2X2ZPZw?oc=5)
-
----
-
-### [หุ้น Praxis ร่วง 14% หลัง FDA ปฏิเสธคำขออนุมัติยารักษาโรคลมชัก](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3VwMkc1VXJvcFBqcVUybjJHUjlaZzk5V0J2SExwQ0lnZUhOSlB3b08ycFRaQVpNUGF3R2hKUUVxSTNYSUlSOXpHSTZsWE5xTDROaTJUVVpYUFdiWGVoaHl5X0l4Y0k1RmNlcG1odw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">โรคลมชัก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคลมชัก” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Investing.com](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3VwMkc1VXJvcFBqcVUybjJHUjlaZzk5V0J2SExwQ0lnZUhOSlB3b08ycFRaQVpNUGF3R2hKUUVxSTNYSUlSOXpHSTZsWE5xTDROaTJUVVpYUFdiWGVoaHl5X0l4Y0k1RmNlcG1odw?oc=5)
-
----
-
-### [เนื้องอกขนาดเกือบ 10 เซนติเมตรแตกในช่องท้องของเด็กชายวัย 6 เดือน](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczVGekdHVFZoU1cxLXk5andqUEVPNWZMXzlWU1F4WEpyYzhHNTZaTy1mOHdkQTN5Zkh1NV9XT3Zkd3hyQlZfUG0yWFVHM3FuTEJjM1pTQVA4d2RMQmtRelRiRWRKRlRYWENGbXdpaUd3cUhfV0licVhLNHFleEpuaVhZZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">เนื้องอก</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPczVGekdHVFZoU1cxLXk5andqUEVPNWZMXzlWU1F4WEpyYzhHNTZaTy1mOHdkQTN5Zkh1NV9XT3Zkd3hyQlZfUG0yWFVHM3FuTEJjM1pTQVA4d2RMQmtRelRiRWRKRlRYWENGbXdpaUd3cUhfV0licVhLNHFleEpuaVhZZw?oc=5)
 
 ---
 
