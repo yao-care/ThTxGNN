@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 20
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 monitor_inn: "Aripiprazole"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
 description: "Aripiprazole: ข้อบ่งใช้ใหม่ที่คาดการณ์ อัมพาตการมองระดับแนวนอนแบบครอบครัวร่วมกับกระดูกสันหลังคดแบบก้าวหน้า (gaze palsy, familial horizontal, with progressive scoliosis) (ระดับหลักฐาน L5)."
@@ -48,8 +48,8 @@ Aripiprazole เป็นยาต้านโรคจิตที่มีใ�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | อัมพาตการมองระดับแนวนอนแบบครอบครัวร่วมกับกระดูกสันหลังคดแบบก้าวหน้า (gaze palsy, familial horizontal, with progressive scoliosis) |
 | คะแนนการทำนาย TxGNN | 0.9960 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 22 จาก 39 รายการ) |
-| จำนวนทะเบียนตำรับยา | 39 รายการ (ยังมีผล 22) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 24 จาก 41 รายการ) |
+| จำนวนทะเบียนตำรับยา | 41 รายการ (ยังมีผล 24) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -94,20 +94,20 @@ Aripiprazole เป็นยาต้านโรคจิตที่มีใ�
 | 1C 86/52 (NC) | ABILIFY ORAL SOLUTION | AQUEOUS SOLUTION | ปลด SMP(28 พฤศจิกายน 2559) |
 | 1C 9/55 (N) | ABILIFY DISCMELT (ARIPIPRAZOLE) ORALLY DISINTEGRATING TABLET | ORALLY DISINTEGRATING TABLET | คงอยู่ |
 | 1C 9/55 (NC) | ABILIFY DISCMELT (ARIPIPRAZOLE) ORALLY DISINTEGRATING TABLET | ORALLY DISINTEGRATING TABLET | ปลด SMP(11 ตุลาคม 2560) |
+| 1A 546/69 (NG) | RIPIFY ODT 10 | ORODISPERSIBLE TABLET | คงอยู่ |
+| 1A 547/69 (NG) | RIPIFY ODT 15 | ORODISPERSIBLE TABLET | คงอยู่ |
 | 1A 36/59 (E) | ARIP - 5 | COMPRESSED TABLET | ยกเลิก |
 | 1B 3/59 (NC) | ABILIFY ORAL SOLUTION | AQUEOUS SOLUTION | ยกเลิก |
 | 1B 7/49 (N) | ABILIFY (ARIPIPRAZOLE) TABLETS 10 MG | COMPRESSED TABLET | ยกเลิก(5 พฤษภาคม 2557) |
 | 1B 7/49 (NC) | ABILIFY (ARIPIPRAZOLE) TABLETS 10 MG | COMPRESSED TABLET | ยกเลิก(25 ตุลาคม 2550) |
 | 1B 8/49 (N) | ABILIFY (ARIPIPRAZOLE) TABLETS 15 MG | COMPRESSED TABLET | ยกเลิก(5 พฤษภาคม 2557) |
 | 1B 8/49 (NC) | ABILIFY (ARIPIPRAZOLE) TABLETS 15 MG | COMPRESSED TABLET | ยกเลิก(25 ตุลาคม 2550) |
-| 1C 107/51 (N) | ABILIFY (ARIPIPRAZOLE) TABLETS 5 MG | COMPRESSED TABLET | ยกเลิก(28 มกราคม 2552) |
-| 1C 17/48 (NC) | ABILIFY (ARIPIPRAZOLE ) TABLETS 10 MG | COMPRESSED TABLET | ยกเลิก(9 เมษายน 2556) |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 39 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 41 รายการ
 
 <!-- licenses:end -->
 
-จากข้อมูลที่รวบรวมไว้ ยานี้มีสถานะวางจำหน่ายแล้ว โดยมีใบอนุญาตที่ยังใช้ได้ 22 ใบ และใบอนุญาตที่ยกเลิกแล้ว 17 ใบ รวม 39 ใบ
+จากข้อมูลที่รวบรวมไว้ ยานี้มีสถานะวางจำหน่ายแล้ว โดยมีใบอนุญาตที่ยังใช้ได้ 24 ใบ และใบอนุญาตที่ยกเลิกแล้ว 17 ใบ รวม 41 ใบ
 
 <!-- review:begin th-fab-20261112-aripiprazole-1 -->
 
