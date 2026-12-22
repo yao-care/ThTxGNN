@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Fluoxetine"
 predicted_indications: ["schizoid personality disorder", "paranoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "benign paroxysmal torticollis of infancy", "manic bipolar affective disorder", "phobic disorder", "Ohdo syndrome and variants"]
-last_modified_at: 2026-11-25
-description: "Fluoxetine: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคบุคลิกภาพผิดปกติแบบหลีกหนีสังคม (schizoid personality disorder) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 147 รายการ (ยังมีผล 31)"
+last_modified_at: 2026-12-22
+description: "Fluoxetine: ข้อบ่งใช้ใหม่ที่คาดการณ์ โรคบุคลิกภาพผิดปกติแบบหลีกหนีสังคม (schizoid personality disorder) (ระดับหลักฐาน L5) ทะเบียนตำรับยาในระบบของ อย.: 147 รายการ (ยังมีผล 30)"
 ---
 
 # Fluoxetine
@@ -49,8 +49,8 @@ Fluoxetine เป็นยากลุ่ม SSRI ที่ใช้ในปร
 | ข้อบ่งใช้ใหม่ที่ทำนาย | โรคบุคลิกภาพผิดปกติแบบหลีกหนีสังคม (schizoid personality disorder) |
 | คะแนนการทำนาย TxGNN | 0.9992 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 31 จาก 147 รายการ) |
-| จำนวนทะเบียนตำรับยา | 147 รายการ (ยังมีผล 31) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 30 จาก 147 รายการ) |
+| จำนวนทะเบียนตำรับยา | 147 รายการ (ยังมีผล 30) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?

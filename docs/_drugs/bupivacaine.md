@@ -5,7 +5,7 @@ parent: เฉพาะการคาดการณ์ (L5)
 nav_order: 29
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 description: "Bupivacaine: ข้อบ่งใช้ใหม่ที่คาดการณ์ acrodermatitis chronica atrophicans (ระดับหลักฐาน L5) ข้อบ่งใช้เดิม: ยาชา"
 monitor_inn: "Bupivacaine"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
@@ -48,8 +48,8 @@ Bupivacaine เป็นยาชาเฉพาะที่ ใช้ทำใ�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | acrodermatitis chronica atrophicans |
 | คะแนนการทำนาย TxGNN | 0.9923 |
 | ระดับหลักฐาน | L5 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 9 จาก 48 รายการ) |
-| จำนวนทะเบียนตำรับยา | 48 รายการ (ยังมีผล 9) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 10 จาก 49 รายการ) |
+| จำนวนทะเบียนตำรับยา | 49 รายการ (ยังมีผล 10) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -89,6 +89,7 @@ Bupivacaine เป็นยาชาเฉพาะที่ ใช้ทำใ�
 | 1C 70/62 | MARCAINE SPINAL, SOLUTION 5 MG/ML | SOLUTION FOR INJECTION | คงอยู่ |
 | 1C 9/64 | BUPITROY HEAVY INJ | SOLUTION FOR INJECTION | คงอยู่ |
 | 1C 92/61 | REGIVELL SPINAL 0.5% HEAVY | SOLUTION FOR INJECTION | คงอยู่ |
+| 1A 527/69 | BARICAINE HEAVY | SOLUTION FOR INJECTION | คงอยู่ |
 | 1A 163/53 | BUVACAINE 0.5% (HEAVY) | STERILE SOLUTION | ยกเลิก(29 ธันวาคม 2563) |
 | 1A 243/63 | BUVACAINE 0.5% (HEAVY) | SOLUTION FOR INJECTION | ยกเลิก |
 | 1A 387/52 | BUVACAINE | STERILE SOLUTION | ยกเลิก(9 มีนาคม 2564) |
@@ -109,9 +110,8 @@ Bupivacaine เป็นยาชาเฉพาะที่ ใช้ทำใ�
 | 1C 229/51 | BUPI VACAINE HCL INJ. (USP 0.75%) | STERILE SOLUTION | ยกเลิก(9 เมษายน 2556) |
 | 1C 231/51 | BUPIVACAINE HCL INJ. (USP,0.25%) | STERILE SOLUTION | ยกเลิก(9 เมษายน 2556) |
 | 1C 244/52 | BUPITROY (0.5%) | STERILE SOLUTION | ยกเลิก |
-| 1C 313/46 | HANA BUPIVACAINE 0.5% INJECTION | STERILE SOLUTION | ยกเลิก(27 มีนาคม 2552) |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 48 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 49 รายการ
 
 <!-- licenses:end -->
 
