@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [“นพ.ศิระ” แนะวิธีรับมือ Burnout ในคนทำงาน เผยผลสำรวจเด็กต่ำกว่า 18 ปี พบภาวะซึมเศร้าเกิน 10% | tvpoolonline.com - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52Q0I3WFpKdW1EV3lKMFhMbnR0aWxkMlZQSzFOeDFMTFJ1OFdDZkFTRGRwb0JqSHZ0WVR6UnZ1ZkdfRDFZdHpuX1JkdDFjTC00cjJkTUl3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52Q0I3WFpKdW1EV3lKMFhMbnR0aWxkMlZQSzFOeDFMTFJ1OFdDZkFTRGRwb0JqSHZ0WVR6UnZ1ZkdfRDFZdHpuX1JkdDFjTC00cjJkTUl3?oc=5)
+
+---
 
 ### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rdkd0MU1HTUN2YXByOHFQcElIWUh2RmpZQk5UaXdFUnI5eWlLbEtlVWEta2VxRWpxSThYVGQ3V0wyMnlaMUtxeFZIWmhSTXlvYzA4OF9vLUhadw?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [ปรับเกณฑ์เบิกยาข้าราชการใหม่ นำร่อง เบาหวาน ความดัน ไขมัน เริ่ม 1 มี.ค.70 - Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
+
+---
 
 ### [ค่ายาข้าราชการ เกณฑ์ใหม่ ยาเบาหวาน-ความดัน อาจต้องร่วมจ่ายส่วนต่าง](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5VTdOWHdDa3NVb293UGI0NHcwOHloZmQwWmpNOG5sdVp1dTJyNDM3NFRfTnA5VVFEVzc1a21CbUtqUlZDVml1aFhHUUFMTlVE?oc=5)
 
