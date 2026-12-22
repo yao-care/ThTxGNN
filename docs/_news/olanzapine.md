@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
+
+---
+
+### [หมิว สิริลภัส เจอโรคจิตโทร. ป่วนตั้งแต่ยังไม่ตื่น เลยเอาคืนแบบเฟียร์ซ ๆ มาสิมา !! รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
 
 ---
 
@@ -73,6 +83,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZktYQ201alZCYnZ2dGh3SHROdW1BWm5PVS1pLWllN1BXaWdUSGxsNjhqMlFDazdPZmh4M2FJLUJ6bTY4bF82aEYxclNTbTRNWUZGYURwYnZqUQ?oc=5)
+
+---
+
+### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfMHBuTk95RFNHMzc1Y1lvWXRjZ2N4cEFERTliNktfMm80UGd6TWh4MHh1Ul9fVEtpd3BXMmdMUlhUVmg1ZzdKM1lWak8tMHV0a3RxMG5JTmRFdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfMHBuTk95RFNHMzc1Y1lvWXRjZ2N4cEFERTliNktfMm80UGd6TWh4MHh1Ul9fVEtpd3BXMmdMUlhUVmg1ZzdKM1lWak8tMHV0a3RxMG5JTmRFdw?oc=5)
 
 ---
 

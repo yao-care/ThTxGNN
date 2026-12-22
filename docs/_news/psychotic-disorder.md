@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคจิต (psychotic disorder) บ้าง">
-ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [หมิว สิริลภัส เจอโรคจิตโทร. ป่วนตั้งแต่ยังไม่ตื่น เลยเอาคืนแบบเฟียร์ซ ๆ มาสิมา !! รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
+
+---
 
 ### [ig ส้ม ธัญสินี อดีตดารา 7 สี เจ้าของฉายา นางร้ายโรคจิต ส่งภาพเซ็กซี่เขย่าไอจี ! รูปที่ 15](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
 
@@ -45,6 +53,14 @@ last_modified_at: 2026-12-20
 2026-12-20
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zZktYQ201alZCYnZ2dGh3SHROdW1BWm5PVS1pLWllN1BXaWdUSGxsNjhqMlFDazdPZmh4M2FJLUJ6bTY4bF82aEYxclNTbTRNWUZGYURwYnZqUQ?oc=5)
+
+---
+
+### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfMHBuTk95RFNHMzc1Y1lvWXRjZ2N4cEFERTliNktfMm80UGd6TWh4MHh1Ul9fVEtpd3BXMmdMUlhUVmg1ZzdKM1lWak8tMHV0a3RxMG5JTmRFdw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfMHBuTk95RFNHMzc1Y1lvWXRjZ2N4cEFERTliNktfMm80UGd6TWh4MHh1Ul9fVEtpd3BXMmdMUlhUVmg1ZzdKM1lWak8tMHV0a3RxMG5JTmRFdw?oc=5)
 
 ---
 

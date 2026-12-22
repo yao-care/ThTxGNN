@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+
+### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
+
+---
+
+### [ชายวัย 56 ปี มีความดันโลหิต 200/100 มิลลิเมตรปรอท และเกิดภาวะเลือดออกในสมองอย่างรุนแรง](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2hKWVJ2dGNPUW9PeWNXZElOMVVGaE9lMGpLNmtHTGhZN3ZoUWludVNxeVpJRXJlVHpPa0hFUW9rZlNnVGh2VmFDVEFlYnd3dkM5Z0FSdWNUX2VBbHIzMU5JLVQ0cVgzTG82UjZucHZWNThEOF9SN1lqT08yYnp4eFZYQUpWU1VVS3d4MEt4UzlKSmQxNHh3ZkJR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2hKWVJ2dGNPUW9PeWNXZElOMVVGaE9lMGpLNmtHTGhZN3ZoUWludVNxeVpJRXJlVHpPa0hFUW9rZlNnVGh2VmFDVEFlYnd3dkM5Z0FSdWNUX2VBbHIzMU5JLVQ0cVgzTG82UjZucHZWNThEOF9SN1lqT08yYnp4eFZYQUpWU1VVS3d4MEt4UzlKSmQxNHh3ZkJR?oc=5)
+
+---
 
 ### [ความคิดเห็น ช็อก ! หาญส์ หิมะทองคำ ผ่าตัดด่วนหลังเส้นเลือดในสมองแตก - ปู มัณฑนา พูดแล้ว](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
 
