@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [ปรับเกณฑ์เบิกยาข้าราชการใหม่ นำร่อง เบาหวาน ความดัน ไขมัน เริ่ม 1 มี.ค.70 - Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
+
+---
 
 ### [ค่ายาข้าราชการ เกณฑ์ใหม่ ยาเบาหวาน-ความดัน อาจต้องร่วมจ่ายส่วนต่าง](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5VTdOWHdDa3NVb293UGI0NHcwOHloZmQwWmpNOG5sdVp1dTJyNDM3NFRfTnA5VVFEVzc1a21CbUtqUlZDVml1aFhHUUFMTlVE?oc=5)
 

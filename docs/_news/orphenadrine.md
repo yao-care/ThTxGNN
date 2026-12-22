@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Orphenadrine ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/orphenadrine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ Orphenadrine
@@ -41,13 +41,13 @@ last_modified_at: 2026-12-21
 
 ## ข่าวที่เกี่ยวข้อง (1 ข่าว)
 
-### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
+### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">จิตเภท</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “จิตเภท” → ข้อบ่งใช้ที่คาดการณ์ “โรคจิตเภท (schizophrenia)” (L5)</span>
 
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
 
 ---
 

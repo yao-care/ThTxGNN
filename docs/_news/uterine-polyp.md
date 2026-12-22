@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติ่งเนื้อในมดลูก (uterine polyp)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติ่งเนื้อในมดลูก (uterine polyp) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติ่งเนื้อในมดลูก (uterine polyp) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/uterine-polyp/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-22
 ---
 
 # ข่าวเกี่ยวกับ ติ่งเนื้อในมดลูก (uterine polyp)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติ่งเนื้อในมดลูก (uterine polyp) บ้าง">
-ขณะนี้ <strong>ติ่งเนื้อในมดลูก (uterine polyp)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>ติ่งเนื้อในมดลูก (uterine polyp)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ณัฏฐ์ เทพหัสดิน ปล่อยโฮ นาน่า หวิด แท้งลูก เพราะติ่งเนื้อในมดลูก พ้อ ผมจะตาย..ทำอะไรไม่ถูก รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lQXI3Y21fY0VlX1ZZcy0tTFlTMGFQcEFqME5uRGxjX2VhajZzZW8yWHVIc29kUERMZW9NSy16TlhhNENfdk1acnI3M2hsLUNGaUlua2JoNnk5Zw?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lQXI3Y21fY0VlX1ZZcy0tTFlTMGFQcEFqME5uRGxjX2VhajZzZW8yWHVIc29kUERMZW9NSy16TlhhNENfdk1acnI3M2hsLUNGaUlua2JoNnk5Zw?oc=5)
+
+---
 
 ### [ณัฏฐ์ เทพหัสดิน ปล่อยโฮ นาน่า หวิด แท้งลูก เพราะติ่งเนื้อในมดลูก พ้อ ผมจะตาย..ทำอะไรไม่ถูก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZkVhSTNVTTkxeUJndDJnVFJVa0FnS3VUYWF3SEtFZFBmVkI4bHl2bDlnWGhhZHktWEZTY3VTcUVUcDZoZTZUN2N1SEhuTi1qQWtJYU1VNWc2Zw?oc=5)
 

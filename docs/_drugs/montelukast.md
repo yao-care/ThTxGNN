@@ -5,10 +5,10 @@ parent: หลักฐานระดับกลาง (L3-L4)
 nav_order: 111
 evidence_level: L3
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 monitor_inn: "Montelukast"
 predicted_indications: ["bronchitis", "atopic eczema"]
-description: "Montelukast: ข้อบ่งใช้ใหม่ที่คาดการณ์ หลอดลมอักเสบ (bronchitis) (ระดับหลักฐาน L3) ทะเบียนตำรับยาในระบบของ อย.: 46 รายการ (ยังมีผล 24)"
+description: "Montelukast: ข้อบ่งใช้ใหม่ที่คาดการณ์ หลอดลมอักเสบ (bronchitis) (ระดับหลักฐาน L3) ทะเบียนตำรับยาในระบบของ อย.: 47 รายการ (ยังมีผล 25)"
 ---
 
 # Montelukast
@@ -50,8 +50,8 @@ Montelukast เป็นยาในกลุ่มต้านตัวรั�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | หลอดลมอักเสบ (bronchitis) |
 | คะแนนการทำนาย TxGNN | 0.9995 |
 | ระดับหลักฐาน | L3 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 24 จาก 46 รายการ) |
-| จำนวนทะเบียนตำรับยา | 46 รายการ (ยังมีผล 24) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 25 จาก 47 รายการ) |
+| จำนวนทะเบียนตำรับยา | 47 รายการ (ยังมีผล 25) |
 | คำแนะนำในการตัดสินใจ | Hold |
 
 ## ทำไมการคาดการณ์นี้จึงสมเหตุสมผล?
@@ -122,18 +122,18 @@ Montelukast เป็นยาในกลุ่มต้านตัวรั�
 | 1C 44/55 (N) | SINGULAIR (5 MG) | CHEWABLE TABLET | คงอยู่ |
 | 1C 49/62 (NG) | MONTELUKAST SANDOZ | CHEWABLE TABLET | คงอยู่ |
 | 1C 51/55 (N) | SINGULAIR (10 MG) | FILM - COATED TABLET | คงอยู่ |
+| 1C 521/69 (NG) | MONTEVIV 10 | FILM-COATED TABLET | คงอยู่ |
 | 1A 10/51 (NG) | MONTEK 10 | FILM - COATED TABLET | ยกเลิก(5 มกราคม 2554) |
 | 1A 15008/65 (NG) | MONKAST-10 | FILM-COATED TABLET | ยกเลิก(18 กรกฎาคม 2565) |
 | 1A 15123/65 (NG) | MONKAST-5 | FILM-COATED TABLET | ยกเลิก(7 ตุลาคม 2565) |
 | 1A 2/54 (NG) | MONTEK 10 | FILM - COATED TABLET | ยกเลิก(17 มิถุนายน 2564) |
 | 1A 3/57 (NG) | ASTAIR | FILM - COATED TABLET | ยกเลิก |
-| 1C 13/60 (NG) | SINGKAST CHEWABLE TABLET 4 MG | CHEWABLE TABLET | ยกเลิก(21 มิถุนายน 2560) |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 46 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 47 รายการ
 
 <!-- licenses:end -->
 
-สถานะการวางจำหน่าย: วางจำหน่ายแล้ว มีใบอนุญาตทั้งหมด 46 รายการ ที่ยังมีผลบังคับใช้ 24 รายการ และถูกยกเลิก 22 รายการ
+สถานะการวางจำหน่าย: วางจำหน่ายแล้ว มีใบอนุญาตทั้งหมด 47 รายการ ที่ยังมีผลบังคับใช้ 25 รายการ และถูกยกเลิก 22 รายการ
 
 <!-- review:begin th-fab-20261112-montelukast-1 -->
 

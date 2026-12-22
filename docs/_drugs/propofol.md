@@ -5,7 +5,7 @@ parent: หลักฐานระดับสูง (L1-L2)
 nav_order: 131
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 description: "Propofol: ข้อบ่งใช้ใหม่ที่คาดการณ์ ไมเกรน (Migraine Disorder) (ระดับหลักฐาน L2) ข้อบ่งใช้เดิม: ยาสลบ"
 monitor_inn: "Propofol"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Prinzmetal angina", "nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
@@ -50,8 +50,8 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 | ข้อบ่งใช้ใหม่ที่ทำนาย | ไมเกรน (Migraine Disorder) |
 | คะแนนการทำนาย TxGNN | 0.9969 |
 | ระดับหลักฐาน | L2 |
-| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 9 จาก 42 รายการ) |
-| จำนวนทะเบียนตำรับยา | 42 รายการ (ยังมีผล 9) |
+| สถานะการวางจำหน่ายในไทย | วางจำหน่าย (ทะเบียนที่ยังมีผล 10 จาก 43 รายการ) |
+| จำนวนทะเบียนตำรับยา | 43 รายการ (ยังมีผล 10) |
 | คำแนะนำในการตัดสินใจ | Proceed with Guardrails |
 
 ---
@@ -114,6 +114,7 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 | 1C 360/49 | FRESOFOL 1% MCT/LCT | STERILE EMULSION | คงอยู่ |
 | 1C 54/68 | QUIFOL | EMULSION FOR INJECTION/INFUSION | คงอยู่ |
 | 1C 60/67 | NUPOVEL | EMULSION FOR INJECTION/INFUSION | คงอยู่ |
+| 1C 536/69 | PROPOFOL INJECTION 1% W/V | EMULSION FOR INJECTION | คงอยู่ |
 | 1C 106/57 | FRESOFOL 1% MCT/LCT | STERILE EMULSION | ยกเลิก(8 พฤษภาคม 2561) |
 | 1C 108/35 | DIPRIVAN | EMULSION | ยกเลิก(24 มีนาคม 2543) |
 | 1C 11/50 | PROPOFOL INJECTION | STERILE EMULSION | ยกเลิก(7 พฤษภาคม 2561) |
@@ -134,9 +135,8 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 | 1C 227/51 | PROPOFOL | STERILE EMULSION | ยกเลิก(9 เมษายน 2556) |
 | 1C 240/42 | DIPRIVAN | STERILE EMULSION | ยกเลิก(3 กุมภาพันธ์ 2546) |
 | 1C 254/41 | PROPOFOL | STERILE EMULSION | ยกเลิก(16 กุมภาพันธ์ 2549) |
-| 1C 261/50 | PROPOFOL INJECTION 1% | STERILE EMULSION | ยกเลิก(30 กันยายน 2551) |
 
-ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 42 รายการ
+ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 43 รายการ
 
 <!-- licenses:end -->
 
