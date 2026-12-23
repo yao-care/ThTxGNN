@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-22
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [แนวโน้มการเกิดมะเร็งลำไส้ใหญ่และทวารหนักในกลุ่มผู้ที่มีอายุน้อยลง](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
+
+---
 
 ### [ภาพสุดท้าย อุ้ม พรรษวุฒิ ลูกชายสมบัติ เมทะนี ก่อนจากไปอย่างสงบด้วยโรคมะเร็ง รูปที่ 13](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
 
@@ -252,6 +260,14 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [การตรวจเลือดแบบใหม่ช่วยตรวจพบมะเร็งลำไส้ใหญ่ได้ถึง 89%](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzhidk9hbnBWWTlHREpUR3hBWnQ5ME5DVThvbllZbHlLYml1NGVVa3pxOTh6NGRNMFBkNDhlWHZKSkQ2OG4wRFZYV1JjNk1XODljMFk1SGpCR0R4Ul9YTnBsbVhXYVo2dkhsaXhoRS14RW1EaWVLMHQtMjcxS25WeGZ5RmFWQ0F5bFNMNVliSlFhRTBYcGtoekNZZ1I?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzhidk9hbnBWWTlHREpUR3hBWnQ5ME5DVThvbllZbHlLYml1NGVVa3pxOTh6NGRNMFBkNDhlWHZKSkQ2OG4wRFZYV1JjNk1XODljMFk1SGpCR0R4Ul9YTnBsbVhXYVo2dkhsaXhoRS14RW1EaWVLMHQtMjcxS25WeGZ5RmFWQ0F5bFNMNVliSlFhRTBYcGtoekNZZ1I?oc=5)
+
+---
+
 ### [การย้อมผมสามารถนำไปสู่โรคมะเร็งเม็ดเลือดขาวได้หรือไม่?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbVZQYVpoVnRUVXBEdE9xblFKblNxdjV1YnVyalVXWjFpWWZwZTdTbDdMWnQ2dE44cnh6VjlVZU9zbzhVaks4YXY2V3phZjRVakllT1FhR1pLeUV2OWU1SC1BVTBuUnpFR0E?oc=5)
 
 2026-12-19
@@ -417,22 +433,6 @@ last_modified_at: 2026-12-22
 2026-12-17
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnJIa2c5cDduZkt0ZWx2bTZPYmRJVHlzM1dGdkdrTEhMYzNJbHgxRXhLemFaTlZ6XzlSZ1FBbGFBZXBxdWotMm9lc3FxMjYyTld0NHVEem0xRDhXa1NQRW9lZnE5TGRTamFjcU9OcXFkZTdLRWNGbWM1WXhjYUFfUDkyaFM5VlJT?oc=5)
-
----
-
-### [ตรวจพบมะเร็งจากไฝในบริเวณที่บอบบาง การรักษาใช้เวลา 9 เดือน ค่าใช้จ่าย 700 ล้านดองเวียดนาม](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1czVllNRmlNODVoVGNfSUJoTUQtNDdUY0dtbndoVmJWMDR1by1OUFNvbkZqMlhQNzhWN3ExdGZPZTNuaDlCaU5od2V2aUVjWHV5NHdmMjdhaHVmWXlILVduVFpHclVxeGwzeFhaMktDejJhZ1VWZGg2QUVlTWszS0kxYnRIWVhrSnk1cVhhTnk4dThlT0F2SnhWM0RNSzBKMmRoWVdsbVc?oc=5)
-
-2026-12-16
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1czVllNRmlNODVoVGNfSUJoTUQtNDdUY0dtbndoVmJWMDR1by1OUFNvbkZqMlhQNzhWN3ExdGZPZTNuaDlCaU5od2V2aUVjWHV5NHdmMjdhaHVmWXlILVduVFpHclVxeGwzeFhaMktDejJhZ1VWZGg2QUVlTWszS0kxYnRIWVhrSnk1cVhhTnk4dThlT0F2SnhWM0RNSzBKMmRoWVdsbVc?oc=5)
-
----
-
-### [5 'ตัวการ' ที่อยู่เบื้องหลังมะเร็งร้ายแรงที่สุด 4 ชนิด](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHVRTkRwZ3BOYkpYOWdGLVl6RDNfZnRqMEk0S2lMNU9jRTExVlE3alVLUUlaMDVpNVFFb2VSODd6VHdrdU1TWmltWk9XZW5RYWhpeWtnb0xUYy1ZSUtJS2lBbWFtWnlLUklvMXlpcHBZWmZlU1dld0lzQWxRUWJTWTBYNHpKLWczemxr?oc=5)
-
-2026-12-16
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHVRTkRwZ3BOYkpYOWdGLVl6RDNfZnRqMEk0S2lMNU9jRTExVlE3alVLUUlaMDVpNVFFb2VSODd6VHdrdU1TWmltWk9XZW5RYWhpeWtnb0xUYy1ZSUtJS2lBbWFtWnlLUklvMXlpcHBZWmZlU1dld0lzQWxRUWJTWTBYNHpKLWczemxr?oc=5)
 
 ---
 
