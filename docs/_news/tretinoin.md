@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (29 ข่าว)
+## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+
+### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+---
+
+### [ฉีดสิวที่ไหนดี ? แนะนำ 12 คลินิกฉีดสิวยอดนิยม รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+---
+
+### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิวอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+---
 
 ### [“สิงโตกตัญญู” หนึ่งเดียวในไทย สมาคมกว๋องสิว นครสวรรค์ จัดพิธีเผาหัวสิงโตไว้อาลัยขั้นสูงสุด ถวายแด่สมเด็จพระพันปีหลวง | สวพ.FM91 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
 

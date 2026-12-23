@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
+title: "ข่าวเกี่ยวกับ เกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# ข่าวเกี่ยวกับ โรคเกาต์ (gout)
+# ข่าวเกี่ยวกับ เกาต์ (gout)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เกาต์ (gout) บ้าง">
+ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคเกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เกาต์” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+
+### [5 ข้อผิดพลาดในสภาพอากาศหนาวเย็นที่กระตุ้นให้เกิดอาการเกาต์กำเริบเฉียบพลัน](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNzZ2VmbVA5aXplbjJtVURKcHRKS21MTW9NcUZ0aEdFNWhnWlVUWkdTZWZwQ3JJZnM3bUdtendobEpUTnNIX0N3Ml9MVVowOHRiSUpQMjY4NlNIM3VFcEJybzdtWk5lWmQ2VjJlNUxoVHRLbnJ2cEJaTXFMcVliU0dlS3ZCQ3BuTXdF?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNzZ2VmbVA5aXplbjJtVURKcHRKS21MTW9NcUZ0aEdFNWhnWlVUWkdTZWZwQ3JJZnM3bUdtendobEpUTnNIX0N3Ml9MVVowOHRiSUpQMjY4NlNIM3VFcEJybzdtWk5lWmQ2VjJlNUxoVHRLbnJ2cEJaTXFMcVliU0dlS3ZCQ3BuTXdF?oc=5)
+
+---
+
+### [สเกาต์เผย เอซี มิลาน จับตากองกลางดาวรุ่งนีซ ดีบรีล กูลีบาลี วัย 18 ปี](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtMzAyMm9qeW5haWhNRUJiVnBOUTFWejI0ZGFvd3lEaDVDZmVrbDY0TmJDT0JVLXpNcWMyWkdoTDJoV3lNYVFaUERTVDNlYjFYWEZVdFdaUQ?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtMzAyMm9qeW5haWhNRUJiVnBOUTFWejI0ZGFvd3lEaDVDZmVrbDY0TmJDT0JVLXpNcWMyWkdoTDJoV3lNYVFaUERTVDNlYjFYWEZVdFdaUQ?oc=5)
+
+---
 
 ### [สาเหตุหลักของการกำเริบของโรคเกาต์อย่างเฉียบพลันในช่วงปลายปี](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjRJcmswNkRYdnlYa1hva2FVV05ZZzFaQllzTVZfQzR2SUk2ZjlMQUU4UlRwVVlVRnRmYVJFWExIZTFLeUdTY1FTaVM2Q091LUVIdWtrdHpYNTZUNmpHLWNEa0JXTXRWUXVqNzVoUk5abjRJNGpKUnN0THppcXY4ODNpV19lM1VEM2ZJTFRn?oc=5)
 

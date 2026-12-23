@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rifampicin บ้าง">
-ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>47 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Rifampicin</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (47 ข่าว)
+## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+---
 
 ### [การแบ่งปันกับผู้หญิงที่ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
 
@@ -51,6 +61,26 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
+
+---
+
+### [ฉีดสิวที่ไหนดี ? แนะนำ 12 คลินิกฉีดสิวยอดนิยม รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+---
+
+### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิวอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
 
 ---
 
@@ -100,13 +130,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น - Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
 
-แหล่งที่มา: [Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 ---
 

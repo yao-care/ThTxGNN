@@ -65,13 +65,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น - Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
 
-แหล่งที่มา: [Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 ---
 

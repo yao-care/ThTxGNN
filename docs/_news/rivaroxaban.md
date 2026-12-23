@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [5 ข้อผิดพลาดในสภาพอากาศหนาวเย็นที่กระตุ้นให้เกิดอาการเกาต์กำเริบเฉียบพลัน](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNzZ2VmbVA5aXplbjJtVURKcHRKS21MTW9NcUZ0aEdFNWhnWlVUWkdTZWZwQ3JJZnM3bUdtendobEpUTnNIX0N3Ml9MVVowOHRiSUpQMjY4NlNIM3VFcEJybzdtWk5lWmQ2VjJlNUxoVHRLbnJ2cEJaTXFMcVliU0dlS3ZCQ3BuTXdF?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNzZ2VmbVA5aXplbjJtVURKcHRKS21MTW9NcUZ0aEdFNWhnWlVUWkdTZWZwQ3JJZnM3bUdtendobEpUTnNIX0N3Ml9MVVowOHRiSUpQMjY4NlNIM3VFcEJybzdtWk5lWmQ2VjJlNUxoVHRLbnJ2cEJaTXFMcVliU0dlS3ZCQ3BuTXdF?oc=5)
+
+---
+
+### [สเกาต์เผย เอซี มิลาน จับตากองกลางดาวรุ่งนีซ ดีบรีล กูลีบาลี วัย 18 ปี](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtMzAyMm9qeW5haWhNRUJiVnBOUTFWejI0ZGFvd3lEaDVDZmVrbDY0TmJDT0JVLXpNcWMyWkdoTDJoV3lNYVFaUERTVDNlYjFYWEZVdFdaUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtMzAyMm9qeW5haWhNRUJiVnBOUTFWejI0ZGFvd3lEaDVDZmVrbDY0TmJDT0JVLXpNcWMyWkdoTDJoV3lNYVFaUERTVDNlYjFYWEZVdFdaUQ?oc=5)
+
+---
 
 ### [สาเหตุหลักของการกำเริบของโรคเกาต์อย่างเฉียบพลันในช่วงปลายปี](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUjRJcmswNkRYdnlYa1hva2FVV05ZZzFaQllzTVZfQzR2SUk2ZjlMQUU4UlRwVVlVRnRmYVJFWExIZTFLeUdTY1FTaVM2Q091LUVIdWtrdHpYNTZUNmpHLWNEa0JXTXRWUXVqNzVoUk5abjRJNGpKUnN0THppcXY4ODNpV19lM1VEM2ZJTFRn?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิว (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 24 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 27 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ สิว (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,31 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (27 ข่าว)
+
+### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+---
+
+### [ฉีดสิวที่ไหนดี ? แนะนำ 12 คลินิกฉีดสิวยอดนิยม รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
+
+---
+
+### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+---
 
 ### [“สิงโตกตัญญู” หนึ่งเดียวในไทย สมาคมกว๋องสิว นครสวรรค์ จัดพิธีเผาหัวสิงโตไว้อาลัยขั้นสูงสุด ถวายแด่สมเด็จพระพันปีหลวง | สวพ.FM91 - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TkRoN0h0bUpRUlpCMUxfVXRPVWJMSDZ3ZHM3WTFwaHdteDFfRDI2U3Rzd2xIV0pDT3VqcjI1bkpMYVBuamdPbzliOUlfWU9rSXQ0andn?oc=5)
 

@@ -37,6 +37,16 @@ last_modified_at: 2026-12-23
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ไทยประกันชีวิต แจงดราม่า! ยันยังไม่ปฏิเสธเคลมยามะเร็ง คุ้มครองตามเงื่อนไข](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
+
+---
+
 ### [“มะเร็งเต้านมรู้เร็ว รักษาไว” กรมอนามัยเสริมทักษะบุคลากรในการคัดกรองมะเร็งเต้านม มุ่งค้นพบเร็ว รักษาไว ลดการสูญเสีย เพิ่มการเข้าถึงบริการเฝ้าระวังมะเร็งเต้านมอย่างทั่วถึง - สำนัก สารนิเทศ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50NlB0ZmpONmczdVNIZGhxYlJPU2ZDS2JiRzdGdTRlMnhqWE8tcUNnN01WYWtTa3Z2aHZVeHdPOUNiZTJSZFF0Tk01cVNka21kT09ZaFJWWnBJUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">มะเร็ง</span>
@@ -47,6 +57,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [หญิง 50 ไตวายเฉียบพลัน หมอสงสัยต้นเหตุคือ "ของใช้ในบ้าน" สกปรกยิ่งกว่าชักโครก](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Sanook](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
+
+---
+
 ### [เปิดทางสู่การรักษาโรคมะเร็งโดยใช้เภสัชภัณฑ์รังสีที่โรงพยาบาล 19-8](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
 
 2026-12-23 <span class="news-indication-tag">โรคมะเร็ง</span>
@@ -54,6 +74,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
+
+---
+
+### [ความหวังใหม่ผู้ป่วย เนื้องอกสมอง งานวิจัย ม.อ. ชี้เป้า ยีนกลายพันธุ์ ตัวการชัก ต่อยอดสู่ ยาต้านชักตรงจุด ในอนาคต - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">เนื้องอก</span> <span class="news-indication-tag">ชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4); “ชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5) · [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13XzdiblZzZ0t5YlVzWTlpcEpzdVQ5Q3RoUUJYQTZHcURaT0JKRXNIWGt4U01icndxazJZMHRObjAydnhQTUdHRGNzVFlUeTE3c3RubjFR?oc=5)
 
 ---
 
@@ -87,6 +117,46 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [นักแสดงสาว คิม นา เผชิญหน้ากับเนื้องอกในสมองด้วยทัศนคติเชิงบวก](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjk1cG12c3NsRjRvaDhXeHdkLXh0ZGdGYkUwMGloUHZGeGJ3M3N1S3JJcHk4bUdtd21GdzJ3bFBzQzJfSWphVllpeGZzcFpKTzRXYUpEWXpuaTJhaU00TUlzTnhrbWJUX2pMamxUUlZwSnljaW1wYm9XRUxBdUdMVGFGU1k2aXFIWDFRS2V3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjk1cG12c3NsRjRvaDhXeHdkLXh0ZGdGYkUwMGloUHZGeGJ3M3N1S3JJcHk4bUdtd21GdzJ3bFBzQzJfSWphVllpeGZzcFpKTzRXYUpEWXpuaTJhaU00TUlzTnhrbWJUX2pMamxUUlZwSnljaW1wYm9XRUxBdUdMVGFGU1k2aXFIWDFRS2V3?oc=5)
+
+---
+
+### [หญิงวัย 49 ปีคิดว่าอาการหูอื้อของเธอเกิดจากอายุ แต่ต่อมาพบว่ามีเนื้องอกที่เส้นประสาทสมองคู่ที่ 8](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQm9XdU9GRDRFNlZCN0hBLU8xM1plSHhKQ2NPZDFZVnNFRlQ0N1RtM1lRYjNUODlJUVlEUDJCVmJjbkpDVEhHUlNpdFljXzE0S25ZZ05KLWZ0VS1BY1ZkeFlKZWRYTFdyUU1sUlVsRWsxOWllaElES0c5OG4yWXB1dXFob0hKNkdWTXNhLUJMemRka2Z6cHVqRXFPV3dBbVI1czI4Nk16WQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQm9XdU9GRDRFNlZCN0hBLU8xM1plSHhKQ2NPZDFZVnNFRlQ0N1RtM1lRYjNUODlJUVlEUDJCVmJjbkpDVEhHUlNpdFljXzE0S25ZZ05KLWZ0VS1BY1ZkeFlKZWRYTFdyUU1sUlVsRWsxOWllaElES0c5OG4yWXB1dXFob0hKNkdWTXNhLUJMemRka2Z6cHVqRXFPV3dBbVI1czI4Nk16WQ?oc=5)
+
+---
+
+### [หญิงคนนั้นคิดว่าอาการหูอื้อของเธอเกิดจากอายุ แต่เธอก็ต้องประหลาดใจเมื่อพบว่าตัวเองเป็นเนื้องอกในสมอง](https://news.google.com/rss/articles/CBMingFBVV95cUxQUWQyd0hIaEE5ZDc0V3o0UzZmRUNfNWN1bjdrcTBCMVJteDB1VWNOUkdvSGZUWVRETjRZU3R0U1FMbDhaa1ozZFJPQS1jYm13RXotQTN5eS1VVHNWUFBVNVhxMnVpYkNLaG1JeFNndDFrdGwzaktjbW1BWk9fN0JZellpdll6M3JIckVEYk81c3ZQNDJWaHhZZWEycWxyQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQUWQyd0hIaEE5ZDc0V3o0UzZmRUNfNWN1bjdrcTBCMVJteDB1VWNOUkdvSGZUWVRETjRZU3R0U1FMbDhaa1ozZFJPQS1jYm13RXotQTN5eS1VVHNWUFBVNVhxMnVpYkNLaG1JeFNndDFrdGwzaktjbW1BWk9fN0JZellpdll6M3JIckVEYk81c3ZQNDJWaHhZZWEycWxyQQ?oc=5)
+
+---
+
+### [ตรวจพบมะเร็งผิวหนังชนิดเมลาโนมา จากรอยดำที่นิ้วเท้าข้างขวา](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWlnU1NldFBJZlhJTFNsRzJ1MGRIbXJKajB1eW8zSnE1Y0hmNmxMZUI1VGJoT1ZEWHp6Q0E5di1DNndpT2tGd1lGc3JqRmVTVzVvM1l1d2tsemI0R3Vqd05wcTM2N19aUXRyR192NGpEWDlnVVlMT1FfbTVHdExrLWEzZmJFSlpSOUtCVVRuTi0zX2FzMXRaSC12UDBZVHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWlnU1NldFBJZlhJTFNsRzJ1MGRIbXJKajB1eW8zSnE1Y0hmNmxMZUI1VGJoT1ZEWHp6Q0E5di1DNndpT2tGd1lGc3JqRmVTVzVvM1l1d2tsemI0R3Vqd05wcTM2N19aUXRyR192NGpEWDlnVVlMT1FfbTVHdExrLWEzZmJFSlpSOUtCVVRuTi0zX2FzMXRaSC12UDBZVHc?oc=5)
+
+---
+
 ### [เด็กหญิงอายุ 15 ปีเสียชีวิตด้วยโรคมะเร็ง โดยมีอาการ "แปลก ๆ" เหล่านี้เป็นเวลาหนึ่งปีโดยที่พ่อแม่ของเธอไม่ทันสังเกตเห็น](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">โรคมะเร็ง</span>
@@ -107,6 +177,26 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [คิม ญา เป็นเนื้องอกในสมอง](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVzBLUjBLa0RuZXkzLURndGRJczg0RkhxN25oaXVjUm9IYS03NXRDVWxxSG5ReWxPZ1dveHl6c1R2SndiM0thNGZxLTFENWphbExsTlFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVzBLUjBLa0RuZXkzLURndGRJczg0RkhxN25oaXVjUm9IYS03NXRDVWxxSG5ReWxPZ1dveHl6c1R2SndiM0thNGZxLTFENWphbExsTlFn?oc=5)
+
+---
+
+### [นักแสดงหญิง คิม ญา กล่าวว่าเธอเป็นเนื้องอกในสมอง](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOSm5fSHdQUVRfLWZKalFNdjMzUy16b3kxTVpCQVZER2RjLWRLQTA5RHJnNHJiYXBJaW5Cc0t0Z0xpTlNTOUN3ajhkX1pBTzM1RF9sVExkc3RkYV9YT3pwUUhRYnh4YmM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOSm5fSHdQUVRfLWZKalFNdjMzUy16b3kxTVpCQVZER2RjLWRLQTA5RHJnNHJiYXBJaW5Cc0t0Z0xpTlNTOUN3ajhkX1pBTzM1RF9sVExkc3RkYV9YT3pwUUhRYnh4YmM?oc=5)
+
+---
+
 ### [ภาพสุดท้าย อุ้ม พรรษวุฒิ ลูกชายสมบัติ เมทะนี ก่อนจากไปอย่างสงบด้วยโรคมะเร็ง รูปที่ 13](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
 
 2026-12-21 <span class="news-indication-tag">โรคมะเร็ง</span>
@@ -114,6 +204,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
+
+---
+
+### [ตั๊ก บงกช เผยภาพ MRI สมอง เหตุปวดหัวหนัก ลุ้นสุดตัว กลัวเป็นเนื้องอก ! รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZS0FDTUx1c2l1M2ZsejIyX0FTMjFtMkVXQlBudFFyeXVLTE5TeHlqSEZIelFlUGhiQmpub2NUazhsSlkyclNQV0cxZmhOVVhzTE95d2FjZ0Zqdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZS0FDTUx1c2l1M2ZsejIyX0FTMjFtMkVXQlBudFFyeXVLTE5TeHlqSEZIelFlUGhiQmpub2NUazhsSlkyclNQV0cxZmhOVVhzTE95d2FjZ0Zqdw?oc=5)
 
 ---
 
@@ -438,106 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEw0aDlnY1FLUEROTHViMVYydmtEQmpjMEhTcjRrUXYyRm1WeUJDbVRRb1lwQk5tWXkwOVlhYWl4OHZhZVJXZERwVWpFWk9vOXY4eUZoSXdXNktnTVJkZmI2ang3dXJrVzZOZGpTWkhhc0RkdGNEOHlIUF9yamZRRGo3c0tUZkhTUFFGeDhZY1E?oc=5)
-
----
-
-### [ผู้ป่วยมะเร็งไม่ควรปฏิบัติตามอาหารที่เข้มงวดมากเกินไป](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1NQdlJCSDVIRzJvNFgxVjZrcnNqSm15WEdsb210ZjBIRUxSWjdtVl9VNkNHcndpTmZmVmVMMldPZkozRGw1bm5KU2lFYTEtanZtNzVIZnB4U1oxTHdaeG9Od2tGUlpFYVNYem80bjl0S0RXSGVZRGozQXJIRHdkRnA2cXQ1OWhsYVZ1ZQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1NQdlJCSDVIRzJvNFgxVjZrcnNqSm15WEdsb210ZjBIRUxSWjdtVl9VNkNHcndpTmZmVmVMMldPZkozRGw1bm5KU2lFYTEtanZtNzVIZnB4U1oxTHdaeG9Od2tGUlpFYVNYem80bjl0S0RXSGVZRGozQXJIRHdkRnA2cXQ1OWhsYVZ1ZQ?oc=5)
-
----
-
-### [หมอเจด เผยมะเร็งลำไส้ ไม่ได้แค่อาการถ่ายผิดปกติ เปิด 6 สัญญาณที่หลายคนพลาด | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrODEzNnE5eGhfV2xwWHptVnVKM2pGcGRISlAzUExLamhyU3Z4blNNaTlQRGsyb2pFWXdWa2txejJZSUZKbFFGRTNLMDktZEtjLTVEajZR?oc=5)
-
-2026-12-19 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrODEzNnE5eGhfV2xwWHptVnVKM2pGcGRISlAzUExLamhyU3Z4blNNaTlQRGsyb2pFWXdWa2txejJZSUZKbFFGRTNLMDktZEtjLTVEajZR?oc=5)
-
----
-
-### [มะเร็งคร่าชีวิตคนไทย 8.6 หมื่นรายต่อปี ปส. ชูเทคโนโลยีนิวเคลียร์ เพิ่มโอกาสรอดชีวิต](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFdWNLZ2hMWWY1cDV0LXVEZ1FaLXktS0JGX0Q3YXVNanZvaExPMWZhcTNRU3B4VzVoeUptV2FMSGlmaHF6OG94cmJETFRmUzlsOXIySk45NA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFdWNLZ2hMWWY1cDV0LXVEZ1FaLXktS0JGX0Q3YXVNanZvaExPMWZhcTNRU3B4VzVoeUptV2FMSGlmaHF6OG94cmJETFRmUzlsOXIySk45NA?oc=5)
-
----
-
-### [มะเร็งเม็ดเลือด: การรู้จักสัญญาณและสาเหตุของโรค](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHNpTEF0eUpjY1RsQjRRWFJudDZRbnVubjJScFozalZXQk45VDBQaE1HdXFNOGVnTFUzTzhtUGdxZzZWaE9obUliWHJTUEpHUkxnYUlfS1VFdHdNcmtYYXY4ZmFLWTZWV214c1Y1OFVNOHAzVm1HOHFsYlI2MENlSmR2QmZEMGM?oc=5)
-
-2026-12-19 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHNpTEF0eUpjY1RsQjRRWFJudDZRbnVubjJScFozalZXQk45VDBQaE1HdXFNOGVnTFUzTzhtUGdxZzZWaE9obUliWHJTUEpHUkxnYUlfS1VFdHdNcmtYYXY4ZmFLWTZWV214c1Y1OFVNOHAzVm1HOHFsYlI2MENlSmR2QmZEMGM?oc=5)
-
----
-
-### [อัตรามะเร็งสูงที่สุดในประเทศ ! อยู่ในภาคตะวันออก #มีเรื่องต้องคุย #Ch...](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWcxTlVaUnFSZVhaRlp1dlRhMG82RmZlN2lDWFNUamZiTzhaNEhHcGpLU2NIcmN6NFNEclFYb1V1T1VoWnNmdGZNdm9wcEdGQVdmNmlORGJPS0cyaFpwSFlDQ0szTkE0SFJRamJhaDF3WWZTUFRaYmE1NTJuX0RraUFVem9RZFl6?oc=5)
-
-2026-12-18 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWcxTlVaUnFSZVhaRlp1dlRhMG82RmZlN2lDWFNUamZiTzhaNEhHcGpLU2NIcmN6NFNEclFYb1V1T1VoWnNmdGZNdm9wcEdGQVdmNmlORGJPS0cyaFpwSFlDQ0szTkE0SFJRamJhaDF3WWZTUFRaYmE1NTJuX0RraUFVem9RZFl6?oc=5)
-
----
-
-### [หญิงอายุ 52 ปี ป่วยเป็นมะเร็งระยะที่ 4 แพทย์เตือนเธอเกี่ยวกับ "พฤติกรรมการออมที่ผิดพลาด"](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzJwcmVTRnBXZjNRendFWTlDMGgyLUY5WS1HQ1JaOXByb2VsaEN1OENkaUE0aVJrSG85WmJCZXp1b2JJX1dETEhRV1hwclRXY0hjeURjb2E4SklQLUZjQmJGbElaNmpGUTl4Wi1MU3pHRExKZ1dlanRmcW1BRlFjNHFHVGtzT3dBaE5tamY4N3lEZzN1UGU4OGZOcW9lV0w1clFpWUJHMUowVjVvRXc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzJwcmVTRnBXZjNRendFWTlDMGgyLUY5WS1HQ1JaOXByb2VsaEN1OENkaUE0aVJrSG85WmJCZXp1b2JJX1dETEhRV1hwclRXY0hjeURjb2E4SklQLUZjQmJGbElaNmpGUTl4Wi1MU3pHRExKZ1dlanRmcW1BRlFjNHFHVGtzT3dBaE5tamY4N3lEZzN1UGU4OGZOcW9lV0w1clFpWUJHMUowVjVvRXc?oc=5)
-
----
-
-### [“ยศชนัน” หนุนวิทยาลัยชุมชน อัตลักษณ์ท้องถิ่น สร้างงาน-สร้างรายได้ให้เยาวชน ดันเทคโนโลยีการแพทย์สู้กับโรคมะเร็ง - NBT CONNEXT](https://news.google.com/rss/articles/CBMibEFVX3lxTFBYWTV0VVJlWERlY3ppSG80dHdNdkRQT2xBdDNEZzFwY09HbExkeTFQZXUxSThxQ0lxX1gtc1pqbk1oM1haeHlrR3RSSjBGT1dxMzFrMl9KMW1EZEkyeFRLaU9uRFBVY2plMW5PQg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [NBT CONNEXT](https://news.google.com/rss/articles/CBMibEFVX3lxTFBYWTV0VVJlWERlY3ppSG80dHdNdkRQT2xBdDNEZzFwY09HbExkeTFQZXUxSThxQ0lxX1gtc1pqbk1oM1haeHlrR3RSSjBGT1dxMzFrMl9KMW1EZEkyeFRLaU9uRFBVY2plMW5PQg?oc=5)
-
----
-
-### [นักออกแบบแฟชั่น Nguyen Quoc Vuong ป่วยเป็นมะเร็งเม็ดเลือดขาว](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SUFJJaHB3SFNCa2ZnNEtLVC1sa3VxVXRia3VrWkVubEFZV2ViU2NNWGphQ3o5VHB6MVgzUXNqTE1VeDFVUExnSnJmUV9FdEp2U3JYYnhyQ2RVMF90N0R2TkdieTE0c2tWTFVxcFdiWXRzd19FWXlFZ3V5YmQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9SUFJJaHB3SFNCa2ZnNEtLVC1sa3VxVXRia3VrWkVubEFZV2ViU2NNWGphQ3o5VHB6MVgzUXNqTE1VeDFVUExnSnJmUV9FdEp2U3JYYnhyQ2RVMF90N0R2TkdieTE0c2tWTFVxcFdiWXRzd19FWXlFZ3V5YmQ?oc=5)
-
----
-
-### [สาววัย 41 ป่วยมะเร็ง เสียชีวิตคาลานวัด แฟนเผยปฏิเสธการรักษา พบสุนัขวัดนอนเฝ้าไม่ห่าง](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90RDZiTmlVNGRfQVNkOWM4VTlDNmZpQ05nRXRDV3luOVNlbEo3Nzg1RmZCaTZqVVhGaVU0UHg1Q0VtTUdTMXd6SjAyY05SaE0?oc=5)
-
-2026-12-18 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE90RDZiTmlVNGRfQVNkOWM4VTlDNmZpQ05nRXRDV3luOVNlbEo3Nzg1RmZCaTZqVVhGaVU0UHg1Q0VtTUdTMXd6SjAyY05SaE0?oc=5)
-
----
-
-### [อลิอันซ์ อยุธยา มอบเงินบริจาค 500,000 บาท แก่โรงพยาบาลเด็ก สนับสนุนการดูแลผู้ป่วยเด็กโรคมะเร็ง](https://news.google.com/rss/articles/CBMiUkFVX3lxTE85QTZyekVaSGdKUUdSNXV2RzloWmdNY3VvYmNMdTM3amthUzVEWlJVb3pxaVZoWE9oR0VqejEzZEFtWV9YemU2ZGVuTzZ2OTBpb3c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiUkFVX3lxTE85QTZyekVaSGdKUUdSNXV2RzloWmdNY3VvYmNMdTM3amthUzVEWlJVb3pxaVZoWE9oR0VqejEzZEFtWV9YemU2ZGVuTzZ2OTBpb3c?oc=5)
 
 ---
 
