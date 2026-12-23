@@ -32,6 +32,54 @@ last_modified_at: 2026-12-23
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [“มะเร็งเต้านมรู้เร็ว รักษาไว” กรมอนามัยเสริมทักษะบุคลากรในการคัดกรองมะเร็งเต้านม มุ่งค้นพบเร็ว รักษาไว ลดการสูญเสีย เพิ่มการเข้าถึงบริการเฝ้าระวังมะเร็งเต้านมอย่างทั่วถึง - สำนัก สารนิเทศ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50NlB0ZmpONmczdVNIZGhxYlJPU2ZDS2JiRzdGdTRlMnhqWE8tcUNnN01WYWtTa3Z2aHZVeHdPOUNiZTJSZFF0Tk01cVNka21kT09ZaFJWWnBJUQ?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [สำนัก สารนิเทศ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50NlB0ZmpONmczdVNIZGhxYlJPU2ZDS2JiRzdGdTRlMnhqWE8tcUNnN01WYWtTa3Z2aHZVeHdPOUNiZTJSZFF0Tk01cVNka21kT09ZaFJWWnBJUQ?oc=5)
+
+---
+
+### [เปิดทางสู่การรักษาโรคมะเร็งโดยใช้เภสัชภัณฑ์รังสีที่โรงพยาบาล 19-8](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
+
+---
+
+### [5 กลุ่มผู้หญิงที่ควรระวังโรคมะเร็ง](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EaURmYTNNYjhaN2xTOFFSWGZOSGlvLXZqaExpYThBdkl0dmRnOTJFbzBmVWExd3BSekdEaU9CWG5BamdEakFmMVdmQlF0dEZleVlhbHJoY3A1Z0otcXpDZDRlUzB0QTA5bkJDM3Z1MHlEams?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EaURmYTNNYjhaN2xTOFFSWGZOSGlvLXZqaExpYThBdkl0dmRnOTJFbzBmVWExd3BSekdEaU9CWG5BamdEakFmMVdmQlF0dEZleVlhbHJoY3A1Z0otcXpDZDRlUzB0QTA5bkJDM3Z1MHlEams?oc=5)
+
+---
+
+### [โรคมะเร็งเป็นสาเหตุการเสียชีวิตอันดับหนึ่งในกลุ่มหญิงสาวในเมืองโฮจิมินห์](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGlZX3ljaWM5Z3BvQUIxcWhhZE1ubE11a0VnZXJJd0hIWkt2T1lWZzF5bDlIT2lqY242dzBRb0FUcW5oelRUUGxQNHFYZ3Z4XzYyT3ZmRThLbkJJa2NldDl6ZFcwOFZjeGY0NkxHUEdiY0tyc3JCTjVWUjRJUVcxaW1XejVtdE5fb29SeTY5X2MxWXRx?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGlZX3ljaWM5Z3BvQUIxcWhhZE1ubE11a0VnZXJJd0hIWkt2T1lWZzF5bDlIT2lqY242dzBRb0FUcW5oelRUUGxQNHFYZ3Z4XzYyT3ZmRThLbkJJa2NldDl6ZFcwOFZjeGY0NkxHUEdiY0tyc3JCTjVWUjRJUVcxaW1XejVtdE5fb29SeTY5X2MxWXRx?oc=5)
+
+---
+
+### [กลุ่มบริษัทศรีตรัง ส่งต่อพลังแห่งการให้จาก “สมหวังคัพ 2569” มอบเงินบริจาค 105,000 บาท สนับสนุนศูนย์มะเร็ง โรงพยาบาลหาดใหญ่ จ.สงขลา - NBT CONNEXT](https://news.google.com/rss/articles/CBMib0FVX3lxTE41UDhuVXVUaEVBc3FEb2JKT2lwdVBZS0kxYU96dHNRVVlxV0FLNl9KeEhLZVk0aDNBU2RTMlFmb2NibU1pNVBTUHpURWU2SVU5QTlFNU12NHZRX2Y1VF90bl95QUtfc0dJazI5LVZvVQ?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [NBT CONNEXT](https://news.google.com/rss/articles/CBMib0FVX3lxTE41UDhuVXVUaEVBc3FEb2JKT2lwdVBZS0kxYU96dHNRVVlxV0FLNl9KeEhLZVk0aDNBU2RTMlFmb2NibU1pNVBTUHpURWU2SVU5QTlFNU12NHZRX2Y1VF90bl95QUtfc0dJazI5LVZvVQ?oc=5)
+
+---
+
+### [เด็กหญิงอายุ 15 ปีเสียชีวิตด้วยโรคมะเร็ง โดยมีอาการ "แปลก ๆ" เหล่านี้เป็นเวลาหนึ่งปีโดยที่พ่อแม่ของเธอไม่ทันสังเกตเห็น](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
+
+---
+
 ### [แนวโน้มการเกิดมะเร็งลำไส้ใหญ่และทวารหนักในกลุ่มผู้ที่มีอายุน้อยลง](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
 
 2026-12-22
@@ -385,54 +433,6 @@ last_modified_at: 2026-12-23
 2026-12-18
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiUkFVX3lxTE85QTZyekVaSGdKUUdSNXV2RzloWmdNY3VvYmNMdTM3amthUzVEWlJVb3pxaVZoWE9oR0VqejEzZEFtWV9YemU2ZGVuTzZ2OTBpb3c?oc=5)
-
----
-
-### [ชมรมท้าวแสนปมยื่นหนังสือถึงกรรมาธิการสาธารณสุข ขอให้ยารักษาเนื้องอกเส้นประสาทเข้าสิทธิ์รักษา](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [ผู้จัดการออนไลน์](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82dWJNZ0RKNGhPcFZKdHVfZFRRMm9WaU9xX1VfeFVxRWRieHRSa0VONUpSQWwyaEpNQ3FuYWwyMTNLSE10YUx2dWpNWU1FX3VLcEZTVWpNN0RsMGJLcXZsNno4dWkwRkE?oc=5)
-
----
-
-### [เสียงแหบเรื้อรัง: สัญญาณเตือนของมะเร็งกล่องเสียง](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYmxjdnhaYThUYXBBZlljMDd5OEtkcEJnN3c3Y1kzZXBZQWdwZmdnWUNJb2t5eVBpM3VhVjV5YXJpZXJ3YlVORWFFczJBd2JFeGFKN1pXVkZncGU2Vm1qa3ZhRlAxc2dUd0w2NjIxMjEyUU54YjA2TkpHbmFCc0xDanNYMkJxZW45?oc=5)
-
----
-
-### ["ชมรมบ้านท้าวแสนปม" ยื่นหนังสือ กมธ.สาธารณสุข ดัน "ยารักษาเนื้องอกเส้นประสาท" เข้าสิทธิการรักษา - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTVd4R0pSZWR5blRLb1N0ZURuTFYxcEpkZ3FnWFQ4U1JWOEl5cklPUlJkcjVSTDFjT3ZJRk15eHN4Q1I2dzcxMEVQcmJTTnI3QV9nMHc5RjI?oc=5)
-
----
-
-### [การผ่าตัดจุลศัลยกรรมเพื่อฟื้นฟูลิ้นให้กับผู้ป่วยมะเร็งอายุ 36 ปี](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVmQmVlNi12TlJNWk1pX3hidXJZQ2xCb3I5SmhxUjdPSGZ5RWhsNm10SDVMNlAzLU9Vc3o4WnZoLXpkaThyWGJxYU5zMWEyRTRERWV6cWJLVjMyMElSNlI2UjVURTdvUWp3dHpMOGxyZEFHdV9OXzRtc0JJdk9SSFFJaWxlZw?oc=5)
-
----
-
-### [อาการปวดข้อเรื้อรัง: โปรดระวังสัญญาณเตือนของโรคมะเร็งเม็ดเลือดขาวเฉียบพลัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnR5VHlVZjIwTWhxcTlRRWFwbVJNdzZBcXQtdjM1SVJ0Tm9ydVF3N1NsUTVPdDhDS0s0UWFqbmhYSmprbkRuYzJDUlg4azI3alZvMXplaXF4Z1BUUnVGd0NLNER3M2ZqNjlIM2VtS3pIeDg2REk5aXNtYXo3Y1NvRmpHVXBxSU1ua01lbThHQjd1TnNLWXNDTThR?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnR5VHlVZjIwTWhxcTlRRWFwbVJNdzZBcXQtdjM1SVJ0Tm9ydVF3N1NsUTVPdDhDS0s0UWFqbmhYSmprbkRuYzJDUlg4azI3alZvMXplaXF4Z1BUUnVGd0NLNER3M2ZqNjlIM2VtS3pIeDg2REk5aXNtYXo3Y1NvRmpHVXBxSU1ua01lbThHQjd1TnNLWXNDTThR?oc=5)
-
----
-
-### [สัญญาณเชิงบวกเกี่ยวกับการรักษาโรคมะเร็งในเวียดนาม](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnJIa2c5cDduZkt0ZWx2bTZPYmRJVHlzM1dGdkdrTEhMYzNJbHgxRXhLemFaTlZ6XzlSZ1FBbGFBZXBxdWotMm9lc3FxMjYyTld0NHVEem0xRDhXa1NQRW9lZnE5TGRTamFjcU9OcXFkZTdLRWNGbWM1WXhjYUFfUDkyaFM5VlJT?oc=5)
-
-2026-12-17
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnJIa2c5cDduZkt0ZWx2bTZPYmRJVHlzM1dGdkdrTEhMYzNJbHgxRXhLemFaTlZ6XzlSZ1FBbGFBZXBxdWotMm9lc3FxMjYyTld0NHVEem0xRDhXa1NQRW9lZnE5TGRTamFjcU9OcXFkZTdLRWNGbWM1WXhjYUFfUDkyaFM5VlJT?oc=5)
 
 ---
 

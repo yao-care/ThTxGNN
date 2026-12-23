@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Metformin ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/metformin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ Metformin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Metformin บ้าง">
-ขณะนี้ <strong>Metformin</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Metformin</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [‘กรมบัญชีกลาง’ปรับเกณฑ์เบิกค่ายา‘ขรก.’ นำร่อง‘เบาหวาน-ความดัน-ไขมันสูง’เริ่ม 1 มี.ค.70](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRQTjFsaGk0TkZOa1dWMmRUVEIwYlo5WEhua0d4aTQwWXRObXJSdWxCcW5pWHR3YTJjMTQ5OFdYSGlBYWI4ZzNmWUdUTDZmNV9GSXgxYnVQQjFpUmN2R19sc2FmaHVkMkJvSC1Ed2ZHUExfQ2NRQ0RmS01aSlZDeUZYMG55WVQ3Qk9MdWRQdGt6Vi1PU0NYXzZqOFdIR0dNeUtrNVNwOWR2VEVuVFpIcENEZElyaUl4SlFyazBn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [สำนักข่าวอิศรา](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRQTjFsaGk0TkZOa1dWMmRUVEIwYlo5WEhua0d4aTQwWXRObXJSdWxCcW5pWHR3YTJjMTQ5OFdYSGlBYWI4ZzNmWUdUTDZmNV9GSXgxYnVQQjFpUmN2R19sc2FmaHVkMkJvSC1Ed2ZHUExfQ2NRQ0RmS01aSlZDeUZYMG55WVQ3Qk9MdWRQdGt6Vi1PU0NYXzZqOFdIR0dNeUtrNVNwOWR2VEVuVFpIcENEZElyaUl4SlFyazBn?oc=5)
+
+---
 
 ### [ปรับเกณฑ์เบิกยาข้าราชการใหม่ นำร่อง เบาหวาน ความดัน ไขมัน เริ่ม 1 มี.ค.70 - Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
 
