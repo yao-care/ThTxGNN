@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)
@@ -59,11 +59,11 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น - Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 2026-12-19
 
-แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+แหล่งที่มา: [Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 ---
 

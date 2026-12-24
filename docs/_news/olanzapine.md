@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (26 ข่าว)
+## ข่าวที่เกี่ยวข้อง (27 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -103,6 +103,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">ความเกี่ยวข้อง: “จิตเภท” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
+
+---
+
+### [ปู ไปรยา โดนลุงโรคจิตคุกคาม มาเต็มทั้งข้อความ-คลิป ลั่น จะเตือนเป็นครั้งสุดท้าย ! รูปที่ 12](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQXZ0T0RHOWhyOHdKamdTeFluMUlGQzJMZHdfamNKRkFCeHdDN1JBZWRhUzZMUV9heFA3aXJ4Mkx4cHhyeUtvSnhtN1dTNlNUQ2trRVF4VTU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQXZ0T0RHOWhyOHdKamdTeFluMUlGQzJMZHdfamNKRkFCeHdDN1JBZWRhUzZMUV9heFA3aXJ4Mkx4cHhyeUtvSnhtN1dTNlNUQ2trRVF4VTU?oc=5)
 
 ---
 

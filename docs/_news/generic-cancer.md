@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
+title: "ข่าวเกี่ยวกับ มะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
 last_modified_at: 2026-12-24
 ---
 
-# ข่าวเกี่ยวกับ โรคมะเร็ง
+# ข่าวเกี่ยวกับ มะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
-ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
+ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,11 +32,27 @@ last_modified_at: 2026-12-24
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [หมอลิลลี่ ตัดพ้อ ต้องตื่นแต่เช้ามืดไป รพ.รัฐ เพื่อรักษามะเร็ง ลั่นจะทำประกันทำไม](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZkQzeU9lNkdnN2x0SEFvdVdsODIyckcwZ2d6dFlDSzY3ZUpOdzJxZ2g5elVkVEkwbGxWV25FelV6U1NtVTJPZkwxM1FxUnpv?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZkQzeU9lNkdnN2x0SEFvdVdsODIyckcwZ2d6dFlDSzY3ZUpOdzJxZ2g5elVkVEkwbGxWV25FelV6U1NtVTJPZkwxM1FxUnpv?oc=5)
+
+---
+
 ### [ไทยประกันชีวิต ชี้แจงกรณี "หมอลิลลี่" ปัดปฏิเสธคุ้มครอง ยารักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
 
 2026-12-24
 
 แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+---
+
+### [ข่าวสารทางการแพทย์ประจำวันที่ 24 ธันวาคม: อย่าประมาทความเสี่ยงของเนื้องอกเส้นประสาท](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGg5cmRGNk1lZVNoYzR5VmI0bm5aUlNHczQ5R2o4SUFXTTVrZnBFMDNCbERqMlFvUDRuTkEyeGE1REpEemZraWlnZlNJdV9xaWNpVUJ1UzROMW5UTWtDQjNHMk5LY2Z2Mmw3SFZnWmlpTFJDSTkzd2Zwb2Y4aERBS21rcUIyVS1XbmZVUjVkaTFZbms3ajlxNHZ3?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGg5cmRGNk1lZVNoYzR5VmI0bm5aUlNHczQ5R2o4SUFXTTVrZnBFMDNCbERqMlFvUDRuTkEyeGE1REpEemZraWlnZlNJdV9xaWNpVUJ1UzROMW5UTWtDQjNHMk5LY2Z2Mmw3SFZnWmlpTFJDSTkzd2Zwb2Y4aERBS21rcUIyVS1XbmZVUjVkaTFZbms3ajlxNHZ3?oc=5)
 
 ---
 
@@ -248,6 +264,14 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [อัปเดตอาการ ทับทิม หลังผ่าเนื้องอกในสมอง รอบ 2 หมอชี้ใหญ่กว่าก้อนแรกมาก รูปที่ 9](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dVgxWnpoRzVDWHI3RzFOOHlINC1uSWhNY0NhclJ2N2JJNFpvUUtJN2VNSmJoTE9WeUNlSE9qRllsdzhWd3hpQ3Vhcy1ua2RJc3hzc2Vtd094RzA?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dVgxWnpoRzVDWHI3RzFOOHlINC1uSWhNY0NhclJ2N2JJNFpvUUtJN2VNSmJoTE9WeUNlSE9qRllsdzhWd3hpQ3Vhcy1ua2RJc3hzc2Vtd094RzA?oc=5)
+
+---
+
 ### [วงการเพลงเศร้า อ๊อด คีรีบูน ศิลปินดังยุค 80 เสียชีวิตแล้ว จากโรคมะเร็งสมอง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SbnkxUDdLd1RsOHFuTUxyYnk1YzV5WVktMVNBZEtWbF8ybThHTlFMdUVzUzdqWkh2UWQ4ZUJfUm0waDQ1TWxsZW0yaFpHaC1oRXZyT25aVk1xZw?oc=5)
 
 2026-12-20
@@ -269,6 +293,14 @@ last_modified_at: 2026-12-24
 2026-12-20
 
 แหล่งที่มา: [ขอนแก่นลิงก์ Khon Kaen Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaTV4c24tWmVMQkJWNTRzaXV0Tk1mZDFiU3JaTnJua21TMjlBQUJNWEtDNV84WHpUSTlYeEpiWG53VEZQMGdhbGZWd0dELW5RTlNTZQ?oc=5)
+
+---
+
+### [แอน ทองประสม อัปเดตหลังผ่าตัดครั้งแรก เหตุเจอเนื้องอก 6 ซม. ที่มดลูก รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qVThsQ1JhQk5iRWgzaTR0VXNRdzRGRklyQ3ZhTDFKNDRVMExkY1lCbjZwNUFUdGpzMEtWQVloWnhqNTBaMXc2MGpyUHFVbG9BSmdiS3djOXlGQQ?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qVThsQ1JhQk5iRWgzaTR0VXNRdzRGRklyQ3ZhTDFKNDRVMExkY1lCbjZwNUFUdGpzMEtWQVloWnhqNTBaMXc2MGpyUHFVbG9BSmdiS3djOXlGQQ?oc=5)
 
 ---
 
@@ -305,6 +337,14 @@ last_modified_at: 2026-12-24
 2026-12-20
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPczljR3FvVzZ4dklWZUFYOUN0YVZ4d29aQ0RNQkZKNnVSSDU5cENpR0IyVUtCWURzSnh0NDRWTFlHZzZwZFF1YVZfYkZHTnhTai0ya0hLeDVkdjd4VWpKQWI1NjBHQmRjWVUzWnVLci05YzVDU1dnM2xic3FrUmRSbTVta2hTTTVDVGE1Yk5wWVVidw?oc=5)
+
+---
+
+### [ค้นพบ "ดาวฤกษ์" ที่ช่วยให้สมองต่อสู้กับการแพร่กระจายของมะเร็ง](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVVMtWVJBTUpQdmwxMnUtR0o0Yy13LV9hNFg5NVg2NWdpN1o1WFhYVWRGWllxREdBdEFWb3U4MTJKaHJtUTFrYTdQbTdMVmFKcnFXY0ZPZHdwWktGQ1BUb3hOUFRLUWxYcEJZRFZrYklDOENrN3JEUXg2Z2hGQTA?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVVMtWVJBTUpQdmwxMnUtR0o0Yy13LV9hNFg5NVg2NWdpN1o1WFhYVWRGWllxREdBdEFWb3U4MTJKaHJtUTFrYTdQbTdMVmFKcnFXY0ZPZHdwWktGQ1BUb3hOUFRLUWxYcEJZRFZrYklDOENrN3JEUXg2Z2hGQTA?oc=5)
 
 ---
 
@@ -393,46 +433,6 @@ last_modified_at: 2026-12-24
 2026-12-19
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BZDFMX2hOU1hrN0lSSmRaQlVXa25BTGIxLTB2Q0NDU2dSNWNTemxDanEyNkFPbTFCdVU4amF1TVlSSW0tS29xZzhSSEhvekVuemhUQmItQ2sxQQ?oc=5)
-
----
-
-### [การตรวจเลือดแบบใหม่ช่วยตรวจพบมะเร็งลำไส้ใหญ่ได้ถึง 89%](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzhidk9hbnBWWTlHREpUR3hBWnQ5ME5DVThvbllZbHlLYml1NGVVa3pxOTh6NGRNMFBkNDhlWHZKSkQ2OG4wRFZYV1JjNk1XODljMFk1SGpCR0R4Ul9YTnBsbVhXYVo2dkhsaXhoRS14RW1EaWVLMHQtMjcxS25WeGZ5RmFWQ0F5bFNMNVliSlFhRTBYcGtoekNZZ1I?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzhidk9hbnBWWTlHREpUR3hBWnQ5ME5DVThvbllZbHlLYml1NGVVa3pxOTh6NGRNMFBkNDhlWHZKSkQ2OG4wRFZYV1JjNk1XODljMFk1SGpCR0R4Ul9YTnBsbVhXYVo2dkhsaXhoRS14RW1EaWVLMHQtMjcxS25WeGZ5RmFWQ0F5bFNMNVliSlFhRTBYcGtoekNZZ1I?oc=5)
-
----
-
-### [การย้อมผมสามารถนำไปสู่โรคมะเร็งเม็ดเลือดขาวได้หรือไม่?](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbVZQYVpoVnRUVXBEdE9xblFKblNxdjV1YnVyalVXWjFpWWZwZTdTbDdMWnQ2dE44cnh6VjlVZU9zbzhVaks4YXY2V3phZjRVakllT1FhR1pLeUV2OWU1SC1BVTBuUnpFR0E?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZbVZQYVpoVnRUVXBEdE9xblFKblNxdjV1YnVyalVXWjFpWWZwZTdTbDdMWnQ2dE44cnh6VjlVZU9zbzhVaks4YXY2V3phZjRVakllT1FhR1pLeUV2OWU1SC1BVTBuUnpFR0E?oc=5)
-
----
-
-### [การประชุมเชิงปฏิบัติการเกี่ยวกับบทบาทของการถ่ายภาพด้วยคลื่นแม่เหล็กไฟฟ้าสมัยใหม่ในการวินิจฉัยและรักษาโรคมะเร็งในช่องท้องและอุ้งเชิงกราน](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNExpZjFFX1NvTGtkVHVBalBEU3dJM3RLS0tyQnpzQlk4N1Q4R2hRZmdaVUNSYWVYcmstdWpsODR5T2tpZHRNckZIbjlLR3hZQ2dJU1JaWTVTYUZUM2xZYWlxM0NvclJYaUI0V2t1VVlpNXozeTR2R2xVb0l4TnFzUm8xNGNaN243MFl2MUdLcFRBem1sR0lBVUt3TzdINWlXbGxIbDhQQmRaSy1JYVJHSFZ5X1paUQ?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNNExpZjFFX1NvTGtkVHVBalBEU3dJM3RLS0tyQnpzQlk4N1Q4R2hRZmdaVUNSYWVYcmstdWpsODR5T2tpZHRNckZIbjlLR3hZQ2dJU1JaWTVTYUZUM2xZYWlxM0NvclJYaUI0V2t1VVlpNXozeTR2R2xVb0l4TnFzUm8xNGNaN243MFl2MUdLcFRBem1sR0lBVUt3TzdINWlXbGxIbDhQQmRaSy1JYVJHSFZ5X1paUQ?oc=5)
-
----
-
-### [ทำไมผู้ป่วยโรคมะเร็งเม็ดเลือดขาวบางรายที่วันหนึ่งยังรู้สึกตัวดี กลับมีอาการหนักในวันถัดมา?](https://news.google.com/rss/articles/CBMingFBVV95cUxQeGpBSmw2QWk5SS05VmktM0tURjMyRUlvTzNTWkwzWWoyd2UtVWV5c0FVcTIzM3ZTR3QyUjZsT3lOVXpEeHNCcXNackNqWkdrS2M0dk5LLUlkS19ncVNZTnp2bklEb1cwaWQ2ZDRhRlhrY09nbzg4RWp3MlVvWDh1TjAxVXNfbXp1REMydDRiVVo5Wi1jSkZwbi1WRjlmQQ?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQeGpBSmw2QWk5SS05VmktM0tURjMyRUlvTzNTWkwzWWoyd2UtVWV5c0FVcTIzM3ZTR3QyUjZsT3lOVXpEeHNCcXNackNqWkdrS2M0dk5LLUlkS19ncVNZTnp2bklEb1cwaWQ2ZDRhRlhrY09nbzg4RWp3MlVvWDh1TjAxVXNfbXp1REMydDRiVVo5Wi1jSkZwbi1WRjlmQQ?oc=5)
-
----
-
-### [มีวิธีการใดบ้างที่ช่วยให้ผู้ป่วยโรคมะเร็งเม็ดเลือดขาวมีชีวิตอยู่ได้นานหลายสิบปี?](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHRLQTJrQVk0UFZudC04TldGV1dzMnVydFFSMER2X3FoVmluSGV1WndVdmxERWxLZExOdWFNX21SSGpTQlN4eTMtTTI0TzJMdF8tUkFySWg1SGtWZEt0emNKT0dRekZIUlJrRGlVcDR6NUlVUExhRTlaNHhjWnFZUEVLcmRPR1lDY2VORlMwbEtSWFhueF9BNkhqNnh6SW5x?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHRLQTJrQVk0UFZudC04TldGV1dzMnVydFFSMER2X3FoVmluSGV1WndVdmxERWxLZExOdWFNX21SSGpTQlN4eTMtTTI0TzJMdF8tUkFySWg1SGtWZEt0emNKT0dRekZIUlJrRGlVcDR6NUlVUExhRTlaNHhjWnFZUEVLcmRPR1lDY2VORlMwbEtSWFhueF9BNkhqNnh6SW5x?oc=5)
 
 ---
 

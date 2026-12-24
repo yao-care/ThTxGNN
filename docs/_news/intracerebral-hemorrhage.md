@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+---
 
 ### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
 

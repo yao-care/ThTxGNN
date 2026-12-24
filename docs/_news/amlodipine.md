@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+
+### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+---
 
 ### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
 
