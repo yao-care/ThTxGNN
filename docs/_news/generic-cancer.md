@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง"
+title: "ข่าวเกี่ยวกับ โรคมะเร็ง"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคมะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง
+# ข่าวเกี่ยวกับ โรคมะเร็ง
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคมะเร็ง บ้าง">
+ขณะนี้ <strong>โรคมะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคมะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -32,9 +32,17 @@ last_modified_at: 2026-12-23
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ไทยประกันชีวิต ชี้แจงกรณี "หมอลิลลี่" ปัดปฏิเสธคุ้มครอง ยารักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+---
+
 ### [ไทยประกันชีวิต แจงดราม่า! ยันยังไม่ปฏิเสธเคลมยามะเร็ง คุ้มครองตามเงื่อนไข](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
 
-2026-12-23
+2026-12-24
 
 แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
 
@@ -181,6 +189,14 @@ last_modified_at: 2026-12-23
 2026-12-21
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0ZZUlRlc1d0LVMtdUo0Z29NQzBkYzlqbVpOYXpSTUVJbEt1M2hVYlktd2staS01RXl2bFY1a3BoRDF2OUtxZDVablk1WTlHdHRuSVpyblU5aDBrZHJ2RXZuVjdWMHlBME1ockxSellfOHphQ20wenh5YXRpb0VIX1ZySlJLZw?oc=5)
+
+---
+
+### [หญิงชราวัย 92 ปี กำลังฟื้นตัวได้ดีหลังจากการผ่าตัดรักษามะเร็งลำไส้ใหญ่ส่วนปลาย](https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1djRG50WFlQZEU1QXFRRkNsSGdHdlpSd2FKdWdlYVp5TnBwY2RqUXUxWW1DRHNxUTVpV05WRGFCS2dxaFBPbnRaS0gzSVNMUURhMkRnUklOUHNQeWo1ZjBlVmc1NVdsX3VvYWRtQVYxTVM3bHBuS05CeVQ2NVFEV2hRb3h4aDQyLUs2MU1Hcw?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1djRG50WFlQZEU1QXFRRkNsSGdHdlpSd2FKdWdlYVp5TnBwY2RqUXUxWW1DRHNxUTVpV05WRGFCS2dxaFBPbnRaS0gzSVNMUURhMkRnUklOUHNQeWo1ZjBlVmc1NVdsX3VvYWRtQVYxTVM3bHBuS05CeVQ2NVFEV2hRb3h4aDQyLUs2MU1Hcw?oc=5)
 
 ---
 
@@ -417,22 +433,6 @@ last_modified_at: 2026-12-23
 2026-12-19
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHRLQTJrQVk0UFZudC04TldGV1dzMnVydFFSMER2X3FoVmluSGV1WndVdmxERWxLZExOdWFNX21SSGpTQlN4eTMtTTI0TzJMdF8tUkFySWg1SGtWZEt0emNKT0dRekZIUlJrRGlVcDR6NUlVUExhRTlaNHhjWnFZUEVLcmRPR1lDY2VORlMwbEtSWFhueF9BNkhqNnh6SW5x?oc=5)
-
----
-
-### [การลดน้ำหนัก 18 กิโลกรัมภายในเวลาเพียงไม่กี่เดือน ทำให้การรักษาโรคมะเร็งเป็นไปได้ยาก](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEw0aDlnY1FLUEROTHViMVYydmtEQmpjMEhTcjRrUXYyRm1WeUJDbVRRb1lwQk5tWXkwOVlhYWl4OHZhZVJXZERwVWpFWk9vOXY4eUZoSXdXNktnTVJkZmI2ang3dXJrVzZOZGpTWkhhc0RkdGNEOHlIUF9yamZRRGo3c0tUZkhTUFFGeDhZY1E?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEw0aDlnY1FLUEROTHViMVYydmtEQmpjMEhTcjRrUXYyRm1WeUJDbVRRb1lwQk5tWXkwOVlhYWl4OHZhZVJXZERwVWpFWk9vOXY4eUZoSXdXNktnTVJkZmI2ang3dXJrVzZOZGpTWkhhc0RkdGNEOHlIUF9yamZRRGo3c0tUZkhTUFFGeDhZY1E?oc=5)
-
----
-
-### [ผู้ป่วยมะเร็งไม่ควรปฏิบัติตามอาหารที่เข้มงวดมากเกินไป](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1NQdlJCSDVIRzJvNFgxVjZrcnNqSm15WEdsb210ZjBIRUxSWjdtVl9VNkNHcndpTmZmVmVMMldPZkozRGw1bm5KU2lFYTEtanZtNzVIZnB4U1oxTHdaeG9Od2tGUlpFYVNYem80bjl0S0RXSGVZRGozQXJIRHdkRnA2cXQ1OWhsYVZ1ZQ?oc=5)
-
-2026-12-19
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1NQdlJCSDVIRzJvNFgxVjZrcnNqSm15WEdsb210ZjBIRUxSWjdtVl9VNkNHcndpTmZmVmVMMldPZkozRGw1bm5KU2lFYTEtanZtNzVIZnB4U1oxTHdaeG9Od2tGUlpFYVNYem80bjl0S0RXSGVZRGozQXJIRHdkRnA2cXQ1OWhsYVZ1ZQ?oc=5)
 
 ---
 

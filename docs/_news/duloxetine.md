@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Duloxetine ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Duloxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Duloxetine บ้าง">
-ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [น้องกวาง ลูกเสก - กานต์ เปิดใจครั้งแรก รับป่วยโรควิตกกังวล - ซึมเศร้า - ไบโพลาร์ รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lRy1paUVCS2NlWmhaYlpxa2xaNURLMW5UQkZoeEhxQWR0M0xDNTZvUHREc052OXlHa2NEV1Zra3h5NDlVM0tlTmVDcmdpUzQ2UUhjTWp5Uksydw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lRy1paUVCS2NlWmhaYlpxa2xaNURLMW5UQkZoeEhxQWR0M0xDNTZvUHREc052OXlHa2NEV1Zra3h5NDlVM0tlTmVDcmdpUzQ2UUhjTWp5Uksydw?oc=5)
+
+---
+
 ### [“นพ.ศิระ” แนะวิธีรับมือ Burnout ในคนทำงาน เผยผลสำรวจเด็กต่ำกว่า 18 ปี พบภาวะซึมเศร้าเกิน 10% | tvpoolonline.com - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52Q0I3WFpKdW1EV3lKMFhMbnR0aWxkMlZQSzFOeDFMTFJ1OFdDZkFTRGRwb0JqSHZ0WVR6UnZ1ZkdfRDFZdHpuX1JkdDFjTC00cjJkTUl3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">ซึมเศร้า</span>
@@ -61,6 +71,26 @@ last_modified_at: 2026-12-22
 <span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE52Q0I3WFpKdW1EV3lKMFhMbnR0aWxkMlZQSzFOeDFMTFJ1OFdDZkFTRGRwb0JqSHZ0WVR6UnZ1ZkdfRDFZdHpuX1JkdDFjTC00cjJkTUl3?oc=5)
+
+---
+
+### [UrboyTJ ขอโทษแล้ว หลังโวยค่ารักษาป่วย โรคซึมเศร้า 6 แสน ผลข้างเคียงภาวะไบโพลาร์ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZEwzSXpxblpGcGJDd0drSmJwQ29ONnpIWS0xLVZiMURncDYzWmZ1Y2U2cXdBb2dEU0Z4am5maWtuTzVQT1FmNzExNXFtNVB6UlhWUmhwWXpQUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZEwzSXpxblpGcGJDd0drSmJwQ29ONnpIWS0xLVZiMURncDYzWmZ1Y2U2cXdBb2dEU0Z4am5maWtuTzVQT1FmNzExNXFtNVB6UlhWUmhwWXpQUQ?oc=5)
+
+---
+
+### [UrboyTJ เปิดใจป่วยซึมเศร้า-ไบโพลาร์ ขอไปรักษาตัว หลังทำสิ่งที่ไม่ควรทำ รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zY0g5Z0xqaGVFTXVCUW14REhEWjZCS2VtU1NMc2szRHBhZGptQWU5MnZxcVFTUkl2cUM1RXB6eXNna2lHcWk4UUdPeldmdWNlVTJwVmFtZVhjUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zY0g5Z0xqaGVFTXVCUW14REhEWjZCS2VtU1NMc2szRHBhZGptQWU5MnZxcVFTUkl2cUM1RXB6eXNna2lHcWk4UUdPeldmdWNlVTJwVmFtZVhjUQ?oc=5)
 
 ---
 

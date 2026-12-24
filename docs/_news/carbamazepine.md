@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -37,9 +37,19 @@ last_modified_at: 2026-12-23
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ไทยประกันชีวิต ชี้แจงกรณี "หมอลิลลี่" ปัดปฏิเสธคุ้มครอง ยารักษาโรคมะเร็ง](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+---
+
 ### [ไทยประกันชีวิต แจงดราม่า! ยันยังไม่ปฏิเสธเคลมยามะเร็ง คุ้มครองตามเงื่อนไข](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
 
-2026-12-23 <span class="news-indication-tag">มะเร็ง</span>
+2026-12-24 <span class="news-indication-tag">มะเร็ง</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
@@ -234,6 +244,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0ZZUlRlc1d0LVMtdUo0Z29NQzBkYzlqbVpOYXpSTUVJbEt1M2hVYlktd2staS01RXl2bFY1a3BoRDF2OUtxZDVablk1WTlHdHRuSVpyblU5aDBrZHJ2RXZuVjdWMHlBME1ockxSellfOHphQ20wenh5YXRpb0VIX1ZySlJLZw?oc=5)
+
+---
+
+### [หญิงชราวัย 92 ปี กำลังฟื้นตัวได้ดีหลังจากการผ่าตัดรักษามะเร็งลำไส้ใหญ่ส่วนปลาย](https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1djRG50WFlQZEU1QXFRRkNsSGdHdlpSd2FKdWdlYVp5TnBwY2RqUXUxWW1DRHNxUTVpV05WRGFCS2dxaFBPbnRaS0gzSVNMUURhMkRnUklOUHNQeWo1ZjBlVmc1NVdsX3VvYWRtQVYxTVM3bHBuS05CeVQ2NVFEV2hRb3h4aDQyLUs2MU1Hcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">มะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1djRG50WFlQZEU1QXFRRkNsSGdHdlpSd2FKdWdlYVp5TnBwY2RqUXUxWW1DRHNxUTVpV05WRGFCS2dxaFBPbnRaS0gzSVNMUURhMkRnUklOUHNQeWo1ZjBlVmc1NVdsX3VvYWRtQVYxTVM3bHBuS05CeVQ2NVFEV2hRb3h4aDQyLUs2MU1Hcw?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQeGpBSmw2QWk5SS05VmktM0tURjMyRUlvTzNTWkwzWWoyd2UtVWV5c0FVcTIzM3ZTR3QyUjZsT3lOVXpEeHNCcXNackNqWkdrS2M0dk5LLUlkS19ncVNZTnp2bklEb1cwaWQ2ZDRhRlhrY09nbzg4RWp3MlVvWDh1TjAxVXNfbXp1REMydDRiVVo5Wi1jSkZwbi1WRjlmQQ?oc=5)
-
----
-
-### [มีวิธีการใดบ้างที่ช่วยให้ผู้ป่วยโรคมะเร็งเม็ดเลือดขาวมีชีวิตอยู่ได้นานหลายสิบปี?](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHRLQTJrQVk0UFZudC04TldGV1dzMnVydFFSMER2X3FoVmluSGV1WndVdmxERWxLZExOdWFNX21SSGpTQlN4eTMtTTI0TzJMdF8tUkFySWg1SGtWZEt0emNKT0dRekZIUlJrRGlVcDR6NUlVUExhRTlaNHhjWnFZUEVLcmRPR1lDY2VORlMwbEtSWFhueF9BNkhqNnh6SW5x?oc=5)
-
-2026-12-19 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORHRLQTJrQVk0UFZudC04TldGV1dzMnVydFFSMER2X3FoVmluSGV1WndVdmxERWxLZExOdWFNX21SSGpTQlN4eTMtTTI0TzJMdF8tUkFySWg1SGtWZEt0emNKT0dRekZIUlJrRGlVcDR6NUlVUExhRTlaNHhjWnFZUEVLcmRPR1lDY2VORlMwbEtSWFhueF9BNkhqNnh6SW5x?oc=5)
-
----
-
-### [การลดน้ำหนัก 18 กิโลกรัมภายในเวลาเพียงไม่กี่เดือน ทำให้การรักษาโรคมะเร็งเป็นไปได้ยาก](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEw0aDlnY1FLUEROTHViMVYydmtEQmpjMEhTcjRrUXYyRm1WeUJDbVRRb1lwQk5tWXkwOVlhYWl4OHZhZVJXZERwVWpFWk9vOXY4eUZoSXdXNktnTVJkZmI2ang3dXJrVzZOZGpTWkhhc0RkdGNEOHlIUF9yamZRRGo3c0tUZkhTUFFGeDhZY1E?oc=5)
-
-2026-12-19 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEw0aDlnY1FLUEROTHViMVYydmtEQmpjMEhTcjRrUXYyRm1WeUJDbVRRb1lwQk5tWXkwOVlhYWl4OHZhZVJXZERwVWpFWk9vOXY4eUZoSXdXNktnTVJkZmI2ang3dXJrVzZOZGpTWkhhc0RkdGNEOHlIUF9yamZRRGo3c0tUZkhTUFFGeDhZY1E?oc=5)
 
 ---
 
