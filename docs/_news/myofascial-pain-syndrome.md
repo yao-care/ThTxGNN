@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/myofascial-pain-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) บ้าง">
-ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [สำนักงานพัฒนาฝีมือแรงงานตรัง จัดฝึกอบรมหลักสูตร เทคนิคการนวดออฟฟิศซินโดรม (Office Syndrome Massage Technique) รุ่นที่ 1/2570](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcFJFSlh0b1lDSlFVd0NuTXRlNU5nNno1Z3RxeVpNNDM0REk5aUZqNDVkUUJCblNJM0pXYWI3YUlmLTdTVGhrVnU1cUpyakRiRlZZajBKVDh5V2VUQjVHM25NMjRvdzE1ZzhnTnowR1NSTkpVbHc?oc=5)
+
+2026-12-19
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcFJFSlh0b1lDSlFVd0NuTXRlNU5nNno1Z3RxeVpNNDM0REk5aUZqNDVkUUJCblNJM0pXYWI3YUlmLTdTVGhrVnU1cUpyakRiRlZZajBKVDh5V2VUQjVHM25NMjRvdzE1ZzhnTnowR1NSTkpVbHc?oc=5)
+
+---
+
+### [สำนักงานพัฒนาฝีมือแรงงานตรัง จัดฝึกอบรมหลักสูตร เทคนิคการนวดออฟฟิศซินโดรม (Office Syndrome Massage Technique) รุ่นที่ 1/2570](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYUVQVkFRUmVQOEZNRWpJeUpURkxBLXhsc244SGRUTWdhNTF4LWZNQXo1bVVfTVBlaHREdE1ldlpzSUxLZUppTEttTkwxWC1sZGY1Tk5aVURNX0w4c2M5Y3BmZmZGOTFLTVFXQjNfc2tUZWlrOEE?oc=5)
+
+2026-12-18
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYUVQVkFRUmVQOEZNRWpJeUpURkxBLXhsc244SGRUTWdhNTF4LWZNQXo1bVVfTVBlaHREdE1ldlpzSUxLZUppTEttTkwxWC1sZGY1Tk5aVURNX0w4c2M5Y3BmZmZGOTFLTVFXQjNfc2tUZWlrOEE?oc=5)
+
+---
+
+### [10 เบาะรองนั่งเพื่อสุขภาพ นั่งสบาย ไม่ปวดหลัง บอกลาออฟฟิศซินโดรม รูปที่ 11](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TS0FtZnUtelBaMWpHZVA0cnU5U2kycTVLejM4dmQxSU45SXJjVEl5V0JmSUVnbW8zUzdraDRYTmE4Q2RFbDh6RE03bTVtMl93aGdDWTdOY0U?oc=5)
+
+2026-12-17
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TS0FtZnUtelBaMWpHZVA0cnU5U2kycTVLejM4dmQxSU45SXJjVEl5V0JmSUVnbW8zUzdraDRYTmE4Q2RFbDh6RE03bTVtMl93aGdDWTdOY0U?oc=5)
+
+---
 
 ### [นั่งจ้องจอ-ก้มเล่นมือถือนาน เสี่ยง! "ออฟฟิศซินโดรม" ภัยเงียบของคนวัยทำงาน - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIYmVHUjlpdU5NUDhvYzE3blExYUxsTEpBMUx1TkxnaS1nbzBMdjBJMDdyVW5oay1naGp2Skd4ZWhZdmtYMVZ3TjV0NA?oc=5)
 

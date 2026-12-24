@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Loperamide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/loperamide/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Loperamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Loperamide บ้าง">
-ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/loperamide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
 
 ### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+---
+
+### [แอฟ ทักษอร ยิ้มเศร้าถ่ายรูปคู่ ผจก. ตาแดงเบา ๆ ไม่ไหวบอกไหว เพราะเหตุนี้... รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KVUhrYWNVQ0JZcEwwSXk2eV8wVGZ4TnNGckNfWHJ6dzBaS1VCajdEdHlFUU1ScU52WGRBYkdlb3VES1U1TV9XejM5UzlLMGl3X0dJVFBIMXU1QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KVUhrYWNVQ0JZcEwwSXk2eV8wVGZ4TnNGckNfWHJ6dzBaS1VCajdEdHlFUU1ScU52WGRBYkdlb3VES1U1TV9XejM5UzlLMGl3X0dJVFBIMXU1QQ?oc=5)
 
 ---
 
@@ -64,13 +74,13 @@ last_modified_at: 2026-12-21
 
 ---
 
-### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+### [กรมการแพทย์เตือน PM2.5 ทำร้ายดวงตา เสี่ยงตาแดง-เยื่อบุตาอักเสบ แนะสวมแว่นมีขอบกันฝุ่น - Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
 
 <span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
 
-แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
+แหล่งที่มา: [Matichon Online](https://news.google.com/rss/articles/CBMiakFVX3lxTFByUlZoSlotZm5KRk5GWFZZX3lzQVFvRS1ZN3F6OUNpQkxVdTZQeFZQRGYtb3dkOHI5aHhmSzRMU3RpSDQwSDJVY3F0ejZMTG1DaUJGaE9YRzU2bWxnQU90dW9iQWlaMzlQRnc?oc=5)
 
 ---
 

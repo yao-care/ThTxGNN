@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
+
+---
+
+### [ออฟฟี่ แม็กซิม นอนหลับไป 2 วัน เพิ่งฟื้น-บ่นปวดหัว ก่อนพบเลือดออกในสมอง ! รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByV09Hbi1rT0ZQa0UyVXBvcEJtaTltdHRjZk9xTEJUMzdRZFdEalVjVW4xd2RZa29BWjdwMDd6VHJQbjhrcmxReC1IaDNycFpzTG1lXzNtRnlGQQ?oc=5)
+
+---
+
+### [ชายวัย 56 ปี มีความดันโลหิต 200/100 มิลลิเมตรปรอท และเกิดภาวะเลือดออกในสมองอย่างรุนแรง](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2hKWVJ2dGNPUW9PeWNXZElOMVVGaE9lMGpLNmtHTGhZN3ZoUWludVNxeVpJRXJlVHpPa0hFUW9rZlNnVGh2VmFDVEFlYnd3dkM5Z0FSdWNUX2VBbHIzMU5JLVQ0cVgzTG82UjZucHZWNThEOF9SN1lqT08yYnp4eFZYQUpWU1VVS3d4MEt4UzlKSmQxNHh3ZkJR?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2hKWVJ2dGNPUW9PeWNXZElOMVVGaE9lMGpLNmtHTGhZN3ZoUWludVNxeVpJRXJlVHpPa0hFUW9rZlNnVGh2VmFDVEFlYnd3dkM5Z0FSdWNUX2VBbHIzMU5JLVQ0cVgzTG82UjZucHZWNThEOF9SN1lqT08yYnp4eFZYQUpWU1VVS3d4MEt4UzlKSmQxNHh3ZkJR?oc=5)
+
+---
 
 ### [ความคิดเห็น ช็อก ! หาญส์ หิมะทองคำ ผ่าตัดด่วนหลังเส้นเลือดในสมองแตก - ปู มัณฑนา พูดแล้ว](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Xc1JKSTNpVHVQTHZqdkpQV3ZOY0p1NzN0Nlo3eXVuVWZMNnBmZ21vLXhFNjlsZjkyRV9rcWg3ZVlhUExWZHE5Y2l4Uk54WVBJ?oc=5)
 

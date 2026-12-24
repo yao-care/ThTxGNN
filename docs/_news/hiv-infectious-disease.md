@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [การแบ่งปันกับผู้หญิงที่ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
+
+---
 
 ### [UPDATE :​ ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ
 

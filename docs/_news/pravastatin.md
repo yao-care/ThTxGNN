@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Pravastatin ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/pravastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ Pravastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Pravastatin บ้าง">
-ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Pravastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/pravastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [การแบ่งปันกับผู้หญิงที่ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
+
+---
 
 ### [UPDATE :​ ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ
 

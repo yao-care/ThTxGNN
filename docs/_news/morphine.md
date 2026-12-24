@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Morphine ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/morphine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Morphine บ้าง">
-ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Morphine</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [สำนักงานพัฒนาฝีมือแรงงานตรัง จัดฝึกอบรมหลักสูตร เทคนิคการนวดออฟฟิศซินโดรม (Office Syndrome Massage Technique) รุ่นที่ 1/2570](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcFJFSlh0b1lDSlFVd0NuTXRlNU5nNno1Z3RxeVpNNDM0REk5aUZqNDVkUUJCblNJM0pXYWI3YUlmLTdTVGhrVnU1cUpyakRiRlZZajBKVDh5V2VUQjVHM25NMjRvdzE1ZzhnTnowR1NSTkpVbHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcFJFSlh0b1lDSlFVd0NuTXRlNU5nNno1Z3RxeVpNNDM0REk5aUZqNDVkUUJCblNJM0pXYWI3YUlmLTdTVGhrVnU1cUpyakRiRlZZajBKVDh5V2VUQjVHM25NMjRvdzE1ZzhnTnowR1NSTkpVbHc?oc=5)
+
+---
+
+### [สำนักงานพัฒนาฝีมือแรงงานตรัง จัดฝึกอบรมหลักสูตร เทคนิคการนวดออฟฟิศซินโดรม (Office Syndrome Massage Technique) รุ่นที่ 1/2570](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYUVQVkFRUmVQOEZNRWpJeUpURkxBLXhsc244SGRUTWdhNTF4LWZNQXo1bVVfTVBlaHREdE1ldlpzSUxLZUppTEttTkwxWC1sZGY1Tk5aVURNX0w4c2M5Y3BmZmZGOTFLTVFXQjNfc2tUZWlrOEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYUVQVkFRUmVQOEZNRWpJeUpURkxBLXhsc244SGRUTWdhNTF4LWZNQXo1bVVfTVBlaHREdE1ldlpzSUxLZUppTEttTkwxWC1sZGY1Tk5aVURNX0w4c2M5Y3BmZmZGOTFLTVFXQjNfc2tUZWlrOEE?oc=5)
+
+---
+
+### [10 เบาะรองนั่งเพื่อสุขภาพ นั่งสบาย ไม่ปวดหลัง บอกลาออฟฟิศซินโดรม รูปที่ 11](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TS0FtZnUtelBaMWpHZVA0cnU5U2kycTVLejM4dmQxSU45SXJjVEl5V0JmSUVnbW8zUzdraDRYTmE4Q2RFbDh6RE03bTVtMl93aGdDWTdOY0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ออฟฟิศซินโดรม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ออฟฟิศซินโดรม” → ข้อบ่งใช้ที่คาดการณ์ “กลุ่มอาการปวดกล้ามเนื้อและพังผืด (myofascial pain syndrome)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TS0FtZnUtelBaMWpHZVA0cnU5U2kycTVLejM4dmQxSU45SXJjVEl5V0JmSUVnbW8zUzdraDRYTmE4Q2RFbDh6RE03bTVtMl93aGdDWTdOY0U?oc=5)
+
+---
 
 ### [นั่งจ้องจอ-ก้มเล่นมือถือนาน เสี่ยง! "ออฟฟิศซินโดรม" ภัยเงียบของคนวัยทำงาน - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIYmVHUjlpdU5NUDhvYzE3blExYUxsTEpBMUx1TkxnaS1nbzBMdjBJMDdyVW5oay1naGp2Skd4ZWhZdmtYMVZ3TjV0NA?oc=5)
 

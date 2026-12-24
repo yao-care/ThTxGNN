@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [‘กรมบัญชีกลาง’ปรับเกณฑ์เบิกค่ายา‘ขรก.’ นำร่อง‘เบาหวาน-ความดัน-ไขมันสูง’เริ่ม 1 มี.ค.70](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRQTjFsaGk0TkZOa1dWMmRUVEIwYlo5WEhua0d4aTQwWXRObXJSdWxCcW5pWHR3YTJjMTQ5OFdYSGlBYWI4ZzNmWUdUTDZmNV9GSXgxYnVQQjFpUmN2R19sc2FmaHVkMkJvSC1Ed2ZHUExfQ2NRQ0RmS01aSlZDeUZYMG55WVQ3Qk9MdWRQdGt6Vi1PU0NYXzZqOFdIR0dNeUtrNVNwOWR2VEVuVFpIcENEZElyaUl4SlFyazBn?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [สำนักข่าวอิศรา](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlRQTjFsaGk0TkZOa1dWMmRUVEIwYlo5WEhua0d4aTQwWXRObXJSdWxCcW5pWHR3YTJjMTQ5OFdYSGlBYWI4ZzNmWUdUTDZmNV9GSXgxYnVQQjFpUmN2R19sc2FmaHVkMkJvSC1Ed2ZHUExfQ2NRQ0RmS01aSlZDeUZYMG55WVQ3Qk9MdWRQdGt6Vi1PU0NYXzZqOFdIR0dNeUtrNVNwOWR2VEVuVFpIcENEZElyaUl4SlFyazBn?oc=5)
+
+---
 
 ### [ปรับเกณฑ์เบิกยาข้าราชการใหม่ นำร่อง เบาหวาน ความดัน ไขมัน เริ่ม 1 มี.ค.70 - Thai PBS](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Wc1ZueWg1TldObEMxSU9WSW8yVW5FLV9td2N6cHVWalFyclFwNzBiWGZmSjJVSkF2SVJpTWdVeUdxZkJ5QUZ0TGp5X0lKNzZCQUpkOFN6VzM?oc=5)
 

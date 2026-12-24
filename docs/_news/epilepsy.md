@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคลมชัก (epilepsy)"
+title: "ข่าวเกี่ยวกับ ชัก (epilepsy)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคลมชัก (epilepsy) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ชัก (epilepsy) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-23
 ---
 
-# ข่าวเกี่ยวกับ โรคลมชัก (epilepsy)
+# ข่าวเกี่ยวกับ ชัก (epilepsy)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคลมชัก (epilepsy) บ้าง">
-ขณะนี้ <strong>โรคลมชัก (epilepsy)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ชัก (epilepsy) บ้าง">
+ขณะนี้ <strong>ชัก (epilepsy)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคลมชัก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ชัก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [หญิง 50 ไตวายเฉียบพลัน หมอสงสัยต้นเหตุคือ "ของใช้ในบ้าน" สกปรกยิ่งกว่าชักโครก](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [Sanook](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
+
+---
+
+### [ความหวังใหม่ผู้ป่วย เนื้องอกสมอง งานวิจัย ม.อ. ชี้เป้า ยีนกลายพันธุ์ ตัวการชัก ต่อยอดสู่ ยาต้านชักตรงจุด ในอนาคต - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5) · [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13XzdiblZzZ0t5YlVzWTlpcEpzdVQ5Q3RoUUJYQTZHcURaT0JKRXNIWGt4U01icndxazJZMHRObjAydnhQTUdHRGNzVFlUeTE3c3RubjFR?oc=5)
+
+---
 
 ### [หุ้น Praxis ร่วง 14% หลัง FDA ปฏิเสธคำขออนุมัติยารักษาโรคลมชัก](https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3VwMkc1VXJvcFBqcVUybjJHUjlaZzk5V0J2SExwQ0lnZUhOSlB3b08ycFRaQVpNUGF3R2hKUUVxSTNYSUlSOXpHSTZsWE5xTDROaTJUVVpYUFdiWGVoaHl5X0l4Y0k1RmNlcG1odw?oc=5)
 
