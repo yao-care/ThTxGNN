@@ -64,6 +64,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [ชี้เป้า 7 โทนเนอร์สำหรับผิวมัน ลดสิว กู้ผิวใสสุขภาพดี รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVE11SHVYMWlFT0ZFbW5naWd4SWx5SjdtRDJPZW5EMXBOZmpqWEJ0eHdoVHZ2dVVaV3hVMkNPdTJNZ01lYmRwMzdvUDczTEIySlNGNDRaU0RQS1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVE11SHVYMWlFT0ZFbW5naWd4SWx5SjdtRDJPZW5EMXBOZmpqWEJ0eHdoVHZ2dVVaV3hVMkNPdTJNZ01lYmRwMzdvUDczTEIySlNGNDRaU0RQS1E?oc=5)
+
+---
+
 ### [ฉีดสิวที่ไหนดี ? แนะนำ 12 คลินิกฉีดสิวยอดนิยม รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaOUxWSk5BbmhnTjZuTUV1MHNQVTNNd0pFcktmREYyMjFFM0dyLW85dXJkRjl2NHZCVnNJOHRhdHUtb1VENGo4QjEtZU1yX1pBVldsUTNNcDh0QQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">สิว</span>
@@ -84,6 +94,26 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [เซรั่มลดรอยสิว ยี่ห้อไหนดี ปี 2026 รวมตัวฮิตน่าใช้ เพื่อผิวดูเรียบเนียน รูปที่ 9](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wa1BNVWI2RFBubVROeE5UR29NTWJPNjdFZEx2SHFLSVZobXVDOGJBZUhLczBLRUREd0tIcDNSVTY0WWh4clZweDRZajdhSGZqZnBWdlRTLS1aWU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wa1BNVWI2RFBubVROeE5UR29NTWJPNjdFZEx2SHFLSVZobXVDOGJBZUhLczBLRUREd0tIcDNSVTY0WWh4clZweDRZajdhSGZqZnBWdlRTLS1aWU0?oc=5)
+
+---
+
+### [8 โฟมล้างหน้าสำหรับคนเป็นสิว ผิวแพ้ง่าย ใช้แล้วหน้าใสหายห่วง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGF4SktRRkRyVkkyMzBRc0hGQXAyT1JVaXBObUw1MUxRd3JtRXpQb2NJX29nZWFuY0tFclNvenVtOF9BVEdwcVBYWExXX20tOXdHZThvQ0lhdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGF4SktRRkRyVkkyMzBRc0hGQXAyT1JVaXBObUw1MUxRd3JtRXpQb2NJX29nZWFuY0tFclNvenVtOF9BVEdwcVBYWExXX20tOXdHZThvQ0lhdw?oc=5)
+
+---
+
 ### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
 
 2026-12-20 <span class="news-indication-tag">ตาแดง</span>
@@ -91,6 +121,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
+
+---
+
+### [10 ครีมซองแต้มสิวตัวท็อป เคลียร์สิวทันใจ ในราคาเบา ๆ รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yOEZDQURpZzItNjZfZEFRalA4NFVIVy1oZ1FqamU1SFRLcHI0R3lhbjNpUzJRelU1d24tZ0JSZFBMS0JHUjJ2cnNNcldMSzZMSTdPelBlWm5ZUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yOEZDQURpZzItNjZfZEFRalA4NFVIVy1oZ1FqamU1SFRLcHI0R3lhbjNpUzJRelU1d24tZ0JSZFBMS0JHUjJ2cnNNcldMSzZMSTdPelBlWm5ZUQ?oc=5)
 
 ---
 
@@ -111,6 +151,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtckI0MzFhZzhFMmJXR3lLT2gzQzN3MDFVaU5peDdQMHF5dm40Y3ZzdG5nSm1OWnJydXBKazJmVnpjV3pCQllZUjJQcHRoUjJnYUV5dGF5X0dMQQ?oc=5)
+
+---
+
+### [10 เซรั่มลดรอยสิว ช่วยผิวเนียน ดูกระจ่างใส ไร้จุดด่างดำ รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TFBvbUVtQWVyWDVYSW9HU0R4TlhVWGhXaGd3aXo5QTZVemotNElDNjhUMTlOQVVGTUJQQ2YtdGFCQVJ6LXRoYlpFZVBSQ3BrUGI1TXVuSld0Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TFBvbUVtQWVyWDVYSW9HU0R4TlhVWGhXaGd3aXo5QTZVemotNElDNjhUMTlOQVVGTUJQQ2YtdGFCQVJ6LXRoYlpFZVBSQ3BrUGI1TXVuSld0Zw?oc=5)
 
 ---
 
@@ -497,56 +547,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
-
----
-
-### [10 Insight ตลาดแผ่นแปะสิวและครีมแต้มสิว 2027 ที่แบรนด์ต้องรู้ก่อนลงสนาม](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
----
-
-### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
-
-2026-12-02 <span class="news-indication-tag">สิว</span> <span class="news-indication-tag">ผมร่วง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
-
----
-
-### [องค์การสหประชาชาติเตือนถึงความเป็นไปได้ที่การติดเชื้อเอชไอวีจะกลับมาแพร่ระบาดอีกครั้ง เริ่มตั้งแต่ปี 2027 เป็นต้นไป](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
-
----
-
-### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 11](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeTNxVGZXYXBtWVVBZ2l1ckNDeGN3UF8xZVJnSlN3OVVJZkhTRVZtcEUwcjBkTk9xWTlZaFZiSm00UEJ3QTZYSzNEYkV4c0tNOXZSQ2RfMERCbWs?oc=5)
-
-2026-12-01 <span class="news-indication-tag">สิว</span> <span class="news-indication-tag">ผมร่วง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeTNxVGZXYXBtWVVBZ2l1ckNDeGN3UF8xZVJnSlN3OVVJZkhTRVZtcEUwcjBkTk9xWTlZaFZiSm00UEJ3QTZYSzNEYkV4c0tNOXZSQ2RfMERCbWs?oc=5)
-
----
-
-### [ชมรมผู้ป่วยโรครูมาตอยด์ เปิดลงทะเบียนฟรีร่วมงาน 'เมื่อฉันต้องอยู่กับรูมาตอยด์ ซีซั่น6' 13 ธ.ค.นี้](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">โรครูมาตอยด์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรครูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>37 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+## ข่าวที่เกี่ยวข้อง (37 ข่าว)
 
 ### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+
+---
+
+### [ชี้เป้า 7 โทนเนอร์สำหรับผิวมัน ลดสิว กู้ผิวใสสุขภาพดี รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVE11SHVYMWlFT0ZFbW5naWd4SWx5SjdtRDJPZW5EMXBOZmpqWEJ0eHdoVHZ2dVVaV3hVMkNPdTJNZ01lYmRwMzdvUDczTEIySlNGNDRaU0RQS1E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVE11SHVYMWlFT0ZFbW5naWd4SWx5SjdtRDJPZW5EMXBOZmpqWEJ0eHdoVHZ2dVVaV3hVMkNPdTJNZ01lYmRwMzdvUDczTEIySlNGNDRaU0RQS1E?oc=5)
 
 ---
 
@@ -70,6 +80,46 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
+
+---
+
+### [เซรั่มลดรอยสิว ยี่ห้อไหนดี ปี 2026 รวมตัวฮิตน่าใช้ เพื่อผิวดูเรียบเนียน รูปที่ 9](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wa1BNVWI2RFBubVROeE5UR29NTWJPNjdFZEx2SHFLSVZobXVDOGJBZUhLczBLRUREd0tIcDNSVTY0WWh4clZweDRZajdhSGZqZnBWdlRTLS1aWU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Wa1BNVWI2RFBubVROeE5UR29NTWJPNjdFZEx2SHFLSVZobXVDOGJBZUhLczBLRUREd0tIcDNSVTY0WWh4clZweDRZajdhSGZqZnBWdlRTLS1aWU0?oc=5)
+
+---
+
+### [8 โฟมล้างหน้าสำหรับคนเป็นสิว ผิวแพ้ง่าย ใช้แล้วหน้าใสหายห่วง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGF4SktRRkRyVkkyMzBRc0hGQXAyT1JVaXBObUw1MUxRd3JtRXpQb2NJX29nZWFuY0tFclNvenVtOF9BVEdwcVBYWExXX20tOXdHZThvQ0lhdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGF4SktRRkRyVkkyMzBRc0hGQXAyT1JVaXBObUw1MUxRd3JtRXpQb2NJX29nZWFuY0tFclNvenVtOF9BVEdwcVBYWExXX20tOXdHZThvQ0lhdw?oc=5)
+
+---
+
+### [10 ครีมซองแต้มสิวตัวท็อป เคลียร์สิวทันใจ ในราคาเบา ๆ รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yOEZDQURpZzItNjZfZEFRalA4NFVIVy1oZ1FqamU1SFRLcHI0R3lhbjNpUzJRelU1d24tZ0JSZFBMS0JHUjJ2cnNNcldMSzZMSTdPelBlWm5ZUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yOEZDQURpZzItNjZfZEFRalA4NFVIVy1oZ1FqamU1SFRLcHI0R3lhbjNpUzJRelU1d24tZ0JSZFBMS0JHUjJ2cnNNcldMSzZMSTdPelBlWm5ZUQ?oc=5)
+
+---
+
+### [10 เซรั่มลดรอยสิว ช่วยผิวเนียน ดูกระจ่างใส ไร้จุดด่างดำ รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TFBvbUVtQWVyWDVYSW9HU0R4TlhVWGhXaGd3aXo5QTZVemotNElDNjhUMTlOQVVGTUJQQ2YtdGFCQVJ6LXRoYlpFZVBSQ3BrUGI1TXVuSld0Zw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TFBvbUVtQWVyWDVYSW9HU0R4TlhVWGhXaGd3aXo5QTZVemotNElDNjhUMTlOQVVGTUJQQ2YtdGFCQVJ6LXRoYlpFZVBSQ3BrUGI1TXVuSld0Zw?oc=5)
 
 ---
 

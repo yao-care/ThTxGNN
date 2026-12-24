@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Acyclovir ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Acyclovir บ้าง">
-ขณะนี้ <strong>Acyclovir</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Acyclovir</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [น้ำชา ชีรณัฐ ตรวจ ATK ขึ้น 2 ขีดไม่หยุด ประสบการณ์แอดมิต เป็นลองโควิดหัวใจจะวาย รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvSS0yS3NES2F1NGtNUlBwZmp0dm5NRXFaRUc1M1lfeml4MDR3V1B2UTg3YTZ3bmRtNW50RzU4ZWpMM0FlcTVSbWNPR1lucnlhSWRRU1F6eFJiZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ลองโควิด</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ลองโควิด” → ข้อบ่งใช้ที่คาดการณ์ “sequela of COVID-19” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvSS0yS3NES2F1NGtNUlBwZmp0dm5NRXFaRUc1M1lfeml4MDR3V1B2UTg3YTZ3bmRtNW50RzU4ZWpMM0FlcTVSbWNPR1lucnlhSWRRU1F6eFJiZw?oc=5)
+
+---
 
 ### [ผู้ใหญ่ในสหรัฐฯ ราว 18 ล้านคนมีอาการลองโควิด จุดเริ่มต้นของ Novo ในการรักษา: เรื่องเล่าจากผู้ป่วย](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcm96a3kyRi0xM0luN184OUFsT1BfX0pPdTdZUXp3a3VKSU1oLWlTSDhhSXV4dmdING15UEgzRldPODQ2NDg4dGhfS2lUc01qeHQ0cmpTRW1qdWJDRTVoTGg0bmZFV2lMQWhGaS1wX1BmNlFPYzdZc2lyVDBGYVctVHBfNm1qUUlaN1dMZWRwblRsVFh4M19nR2tYRmFuOF90N056QTIzNkNmUQ?oc=5)
 

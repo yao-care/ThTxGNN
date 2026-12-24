@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Theophylline ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/theophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # ข่าวเกี่ยวกับ Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Theophylline บ้าง">
-ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Theophylline</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [โรงพยาบาล 19-8 ช่วยชีวิตหญิงตั้งครรภ์ที่ประสบภาวะลิ่มเลือดอุดตันในน้ำคร่ำและภาวะหัวใจหยุดเต้นได้อย่างน่าทึ่ง](https://news.google.com/rss/articles/CBMinwFBVV95cUxONlVfaVZBS3J6eHRhWXNHWU1VRXJqTmdpcjEtbWJCb3JpalVvc2NRT190REJHRkhwTFhtLWlsODBLUXM2LVA2OWItU25XcVJ1NzhDWXNCRmZJUzZ0R3hPY1B3ZXVpelBVSWJ4eFBoazVWU1QxVGdLX0tnWmtIZlNzLWVrOVplOGZyZ3ZHMzdGdVRFdXlNX2o3Rzk4LXB3bDQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ภาวะลิ่มเลือดอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ภาวะลิ่มเลือดอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “โรคหลอดเลือดอุดตัน (thrombotic disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxONlVfaVZBS3J6eHRhWXNHWU1VRXJqTmdpcjEtbWJCb3JpalVvc2NRT190REJHRkhwTFhtLWlsODBLUXM2LVA2OWItU25XcVJ1NzhDWXNCRmZJUzZ0R3hPY1B3ZXVpelBVSWJ4eFBoazVWU1QxVGdLX0tnWmtIZlNzLWVrOVplOGZyZ3ZHMzdGdVRFdXlNX2o3Rzk4LXB3bDQ?oc=5)
+
+---
 
 ### [เด็กหญิงคนหนึ่งมีอาการปวดท้องและบวมทั่วร่างกาย แพทย์วินิจฉัยว่าเธอมีภาวะลิ่มเลือดอุดตันในหลอดเลือดดำไตเนื่องจากโรคแพ้ภูมิตัวเอง (ลูปัส)](https://news.google.com/rss/articles/CBMiogFBVV95cUxQM3prVkdkbUxIQ2pXakVlcEVOUmJtS0ExRTZSMzcwYU1XSElWTjdwTGFsSXdjSEF0REd3c082eUE2ZU9uanBXUDJsT0M2elZOYmN0bFROTVdlMmtYdVJuUVl0ZDZRR0lXT2FoR004R1dncWVvNjNpQjlHa2Q5VG1ReEVPS0FkemVfN0dRZXZlSDYzV285MElhdm1lZ0E2bHVYSFE?oc=5)
 
