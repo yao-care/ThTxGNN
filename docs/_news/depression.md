@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ซึมเศร้า (depression)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 17 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/depression/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ ซึมเศร้า (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ซึมเศร้า (depression) บ้าง">
-ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [ภาวะซึมเศร้าในผู้ใหญ่: อย่าพยายาม "รักษา" ด้วยวิธีที่ผิด](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
+
+2026-12-23
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
+
+---
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 

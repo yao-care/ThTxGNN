@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
 
 ### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
 
 แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
+
+---
+
+### [ภาวะซึมเศร้าในผู้ใหญ่: อย่าพยายาม "รักษา" ด้วยวิธีที่ผิด](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
 
 ---
 

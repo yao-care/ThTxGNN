@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Duloxetine ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ Duloxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Duloxetine บ้าง">
-ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+
+### [ภาวะซึมเศร้าในผู้ใหญ่: อย่าพยายาม "รักษา" ด้วยวิธีที่ผิด](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEg5NnVsRVFPVnBhbG1RVjdNWENrOG9MSXJQR0MxeDZVVU1xR1lhSmhJUTRWc291V1NJREttWnNLTngzdFJNdzR5RlpWcGdKbHZHbWdCMXVMTUQyR0dzYzA5ZU9YbzlqU2lraThpVFk2YkRYeGstVWZXRGtTTXZYYS1aczU0VkRiSnc?oc=5)
+
+---
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
