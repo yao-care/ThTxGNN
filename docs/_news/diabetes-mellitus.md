@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-25
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+
+### [อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจัยรองรับ มีคนกินแล้วเสียชีวิต](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeTJSOEdRc3hMT3dvY3NRVnQtRUQ5VE94aVlTYkhYRVUwM3gyMnNyZzU3aVJFOURzb3BrYl9DcVg5VU5FcDhmblp3OUEzT1VObV94c3Vqbzc4TkxGUC12NGdsYjhhdw?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeTJSOEdRc3hMT3dvY3NRVnQtRUQ5VE94aVlTYkhYRVUwM3gyMnNyZzU3aVJFOURzb3BrYl9DcVg5VU5FcDhmblp3OUEzT1VObV94c3Vqbzc4TkxGUC12NGdsYjhhdw?oc=5)
+
+---
 
 ### [ผู้ป่วยเบาหวานกับการเดินทางสู่การเล่นกีฬา: "เชือกเส้นเดียว 500 จุดหมายปลายทางทั่วเวียดนาม"](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSnFRMlVOTTRuVm9yT3JVLWJOUXhHdTFFMHg0T2lqYzVsYXZtNmFfdmdvbVlyWUJONTZUVkV4U0tPMXkzS0VrdWh4UFdwaHJYT08yYmdIRXZEZmNIVi1kRGhMcGtXaF9HTU82cWtHdFY2ckFwUXgydU1weURtNDJhR3R1eHhuYV9kcUMwM01sM1djWmo5UEJtR1lnTGhGbmk3RHNRNnVmQkE?oc=5)
 

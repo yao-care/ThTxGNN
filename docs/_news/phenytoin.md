@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Phenytoin ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ Phenytoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Phenytoin บ้าง">
-ขณะนี้ <strong>Phenytoin</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Phenytoin</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/phenytoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [เด็กชายวัย 11 ปีมีอาการชักติดต่อกันเป็นเวลาสามเดือน และแพทย์ตรวจพบเนื้องอกขนาดใหญ่ในสมองของเขา](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เนื้องอก</span> <span class="news-indication-tag">ชัก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ชัก” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+---
 
 ### [หญิง 50 ไตวายเฉียบพลัน หมอสงสัยต้นเหตุคือ "ของใช้ในบ้าน" สกปรกยิ่งกว่าชักโครก](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
 

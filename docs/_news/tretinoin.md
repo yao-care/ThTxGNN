@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>37 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>38 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (37 ข่าว)
+## ข่าวที่เกี่ยวข้อง (38 ข่าว)
+
+### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
+
+---
 
 ### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
 

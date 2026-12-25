@@ -32,6 +32,94 @@ last_modified_at: 2026-12-25
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [แพทย์ มช. ชี้ฝุ่น PM2.5 กระทบหญิงตั้งครรภ์-ผู้ป่วยมะเร็งปอดพุ่ง เปิด 4 มิติรับมือปี 2570](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CYk1rTEhfSHFNcVdDVVZxbUR6anl3WFhDYkVvb0FGY1A0bW5yZmkwQnE1blhYSEdSazhvamstMGVZN1NRMGRNNFBEaWFiQ2g5WlE3cS1GVEc?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Thairath](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CYk1rTEhfSHFNcVdDVVZxbUR6anl3WFhDYkVvb0FGY1A0bW5yZmkwQnE1blhYSEdSazhvamstMGVZN1NRMGRNNFBEaWFiQ2g5WlE3cS1GVEc?oc=5)
+
+---
+
+### [สาววัย 22 ป่วยมะเร็ง จัดงานแต่งพร้อมงานอำลา ลงนอนในโลงแก้ว ให้คนที่รักได้บอกลา](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSkJrYlc5NzlBanI0S01Edy04Mi1XRUg4eFIyWUJ4NFQwSzlfNmFGSFNCVHZoQzhkU2dwNUYySDNjYkFwLVNrNlBnT2xhcWM?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSkJrYlc5NzlBanI0S01Edy04Mi1XRUg4eFIyWUJ4NFQwSzlfNmFGSFNCVHZoQzhkU2dwNUYySDNjYkFwLVNrNlBnT2xhcWM?oc=5)
+
+---
+
+### [FV กำจัดเนื้องอกในลำไส้ใหญ่ที่มีขนาดใหญ่กว่า 5 ซม. ด้วยวิธี ESD ผ่านกล้องส่องตรวจภายใน 30 นาที](https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1gxTzEtTGpsUjB3b2JITHVveXpSRjJ1b0NoUEI4T2pwa1dSYldkR2ZvRWtJQzlJNlYwVUM2djZvbi1MOFJpTU96S3RQeE5ISW9ybE1SbFpTWFNLaHYxY1VSeHZJUFAxZGpibnJacGZhLUI1cnNKUFNJbVB4NWc3V2dWOWo1XzdDU3VreFlhR0NyVnhYNGtoUDNTNlQ2Ylk?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1gxTzEtTGpsUjB3b2JITHVveXpSRjJ1b0NoUEI4T2pwa1dSYldkR2ZvRWtJQzlJNlYwVUM2djZvbi1MOFJpTU96S3RQeE5ISW9ybE1SbFpTWFNLaHYxY1VSeHZJUFAxZGpibnJacGZhLUI1cnNKUFNJbVB4NWc3V2dWOWo1XzdDU3VreFlhR0NyVnhYNGtoUDNTNlQ2Ylk?oc=5)
+
+---
+
+### [เนื่องจากมีโอกาสในการรักษาโรคมะเร็งเม็ดเลือดขาวเพิ่มมากขึ้น เยาวชนจึงจำเป็นต้องใส่ใจกับสัญญาณเริ่มต้นของโรค](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnZvbDNXcEhjYi1FNkZmbjgyMU5PNXNKcmZjbzh6elBJSE5tT0JtNWl6VFZSQ1Q5NmlzYV9aWTROUTlRX01NOS1tZ1lyYUhLZlltLWQtcG91eUVJZXU1bjcwRDRfRTI2NDRJZHFTVnhmNmNtTTZSbzQyMTlqMmoyVEI3VXNNZlpTcnRpYXlhWGk5NzViQlE?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNWnZvbDNXcEhjYi1FNkZmbjgyMU5PNXNKcmZjbzh6elBJSE5tT0JtNWl6VFZSQ1Q5NmlzYV9aWTROUTlRX01NOS1tZ1lyYUhLZlltLWQtcG91eUVJZXU1bjcwRDRfRTI2NDRJZHFTVnhmNmNtTTZSbzQyMTlqMmoyVEI3VXNNZlpTcnRpYXlhWGk5NzViQlE?oc=5)
+
+---
+
+### ["ไอซ์ รักชนก" มะเร็งระยะสุดท้าย! นับถอยหลัง...สัตว์โลกต้องเป็นไปตามกรรม!](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVkNlbWZ1ZHZEZ1pMN1o1R05Hb2gydkUwOEx2Tk5ndXNpNktNVk9adHhONHhXZGc3S3hNLTUxZG9HRmlaRk1nb28zREdOdkR1N0NrWmQ4aFpOTW8?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVkNlbWZ1ZHZEZ1pMN1o1R05Hb2gydkUwOEx2Tk5ndXNpNktNVk9adHhONHhXZGc3S3hNLTUxZG9HRmlaRk1nb28zREdOdkR1N0NrWmQ4aFpOTW8?oc=5)
+
+---
+
+### [ใครอยู่ๆ เป็นมะเร็ง ผมแนะนำไปฟ้อง คนในสภาฯ กระทรวงเกษตร-มหาดไทย | TOJO NEWS - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bU5qMGFEOUxEQm9UNTJaRnFCbUw3eXRHcDU2VGtDaVl6T2hSak9RTUdPV1huMFI1eTZ1QVB6cWtINklBU3I2LWhOZmJZR2g0dWdzbkRB?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5bU5qMGFEOUxEQm9UNTJaRnFCbUw3eXRHcDU2VGtDaVl6T2hSak9RTUdPV1huMFI1eTZ1QVB6cWtINklBU3I2LWhOZmJZR2g0dWdzbkRB?oc=5)
+
+---
+
+### [สสส. แนะ 5 วิธีเปลี่ยนชีวิตต้อนรับปี 2570 พร้อมถอดบทเรียนน้ำเมา สู่ความรุนแรงในบ้าน และมะเร็งร้าย](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWGFJcW5Nc1BwcXdUMHo5YXctV0VsSU5YOXNFb2NyY3FDQ2gxVmk0X3dmWDd1VVhVdmtkN1FsSk1WcmI3VnNha1VULXRMemhEbGV5OVN6LXVuZ3VjX2FaUUctTUROdWFOOXc?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWGFJcW5Nc1BwcXdUMHo5YXctV0VsSU5YOXNFb2NyY3FDQ2gxVmk0X3dmWDd1VVhVdmtkN1FsSk1WcmI3VnNha1VULXRMemhEbGV5OVN6LXVuZ3VjX2FaUUctTUROdWFOOXc?oc=5)
+
+---
+
+### [อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจัยรองรับ มีคนกินแล้วเสียชีวิต](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeTJSOEdRc3hMT3dvY3NRVnQtRUQ5VE94aVlTYkhYRVUwM3gyMnNyZzU3aVJFOURzb3BrYl9DcVg5VU5FcDhmblp3OUEzT1VObV94c3Vqbzc4TkxGUC12NGdsYjhhdw?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeTJSOEdRc3hMT3dvY3NRVnQtRUQ5VE94aVlTYkhYRVUwM3gyMnNyZzU3aVJFOURzb3BrYl9DcVg5VU5FcDhmblp3OUEzT1VObV94c3Vqbzc4TkxGUC12NGdsYjhhdw?oc=5)
+
+---
+
+### [การตรวจคัดกรองเชิงรุกและการตรวจพบมะเร็งในระยะเริ่มต้น](https://news.google.com/rss/articles/CBMic0FVX3lxTE9kTEFLREJ3VGtoYVdhQjczcnhQRFV0NkpqMWZEeDcwc2VpczZTWDVwOUZDTnBfUnNoekNUemR2NzVrSmtSMmdDM0dZbmh5U090TDRmVGdZcVZSS1o3Rjd5OGJMTmNYS3ZEWnBWUlZ2bTE0SzA?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE9kTEFLREJ3VGtoYVdhQjczcnhQRFV0NkpqMWZEeDcwc2VpczZTWDVwOUZDTnBfUnNoekNUemR2NzVrSmtSMmdDM0dZbmh5U090TDRmVGdZcVZSS1o3Rjd5OGJMTmNYS3ZEWnBWUlZ2bTE0SzA?oc=5)
+
+---
+
+### [ครูสอนวรรณคดีผู้ป่วยเป็นมะเร็งกระเพาะอาหารได้รับของขวัญล้ำค่าจากคนแปลกหน้า](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVljVXFPVExUUmVpSzhUYjhWdWxaeWVTUEJ0WHE2azBRTkE4bVJNTXVEVGs0TFoyRkM1cVU3TmFnLTlhdERkNWFSdjBmdExmSTJmRVR4NlJtQ0JPcVJlOEhDcWlDTG9zclEybDhzbmxhY1I2SWxONl93M0l0eVFvUFZ2MEQxZlk1c3M3Q014MUltMVhVeWFjdkl3?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVljVXFPVExUUmVpSzhUYjhWdWxaeWVTUEJ0WHE2azBRTkE4bVJNTXVEVGs0TFoyRkM1cVU3TmFnLTlhdERkNWFSdjBmdExmSTJmRVR4NlJtQ0JPcVJlOEhDcWlDTG9zclEybDhzbmxhY1I2SWxONl93M0l0eVFvUFZ2MEQxZlk1c3M3Q014MUltMVhVeWFjdkl3?oc=5)
+
+---
+
+### [TLI แจงปมประกันสุขภาพรักษามะเร็ง ย้ำคุ้มครองตามมาตรฐานใหม่-เงื่อนไขกรมธรรม์ | ข่าวหุ้นธุรกิจ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1Rjg5b2JLeHNyeVlOV25oY2o4Z0FHREdYTGo1OUJvaVlPaUt2VlQ2UG5pZHBVancxY2pLSEl2TmV3NGJ6bFZOTzB0d1hTemVRWU1WOHp3?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1Rjg5b2JLeHNyeVlOV25oY2o4Z0FHREdYTGo1OUJvaVlPaUt2VlQ2UG5pZHBVancxY2pLSEl2TmV3NGJ6bFZOTzB0d1hTemVRWU1WOHp3?oc=5)
+
+---
+
 ### ["กรุงไทย" ควัก 4.28 ล้านบาท หนุนสถาบันมะเร็งแห่งชาติ](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xdHFDa2h1RmxhR2x5ZHVocWZVdVJ4MnRVVTRpOVZja1c0X1RPRzB4ajdSeXZZRHRPU0MydVA5VktNbHRzUmZtemxsdw?oc=5)
 
 2026-12-25
@@ -40,19 +128,27 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [เด็กชายวัย 11 ปีมีอาการชักติดต่อกันเป็นเวลาสามเดือน และแพทย์ตรวจพบเนื้องอกขนาดใหญ่ในสมองของเขา](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+---
+
+### [ไทยประกันชีวิต แจงปมประกันสุขภาพ ‘มะเร็ง-ยายับยั้งฮอร์โมน’ ยึดเกณฑ์ New Health Standard](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0c3hXeXB4SnpXLUlVNHFfVG5YZnNIVmRkYXJUV0l3YTdKTjNja1d5SzU1OWwwaFVlYWRIa29JTlFuM1ljZ3VQa0x0Q3dTRTZXRGdKVFpMVjdTT2hzc09OSFN3Vmt6cFg0?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0c3hXeXB4SnpXLUlVNHFfVG5YZnNIVmRkYXJUV0l3YTdKTjNja1d5SzU1OWwwaFVlYWRIa29JTlFuM1ljZ3VQa0x0Q3dTRTZXRGdKVFpMVjdTT2hzc09OSFN3Vmt6cFg0?oc=5)
+
+---
+
 ### [ได้รับการวินิจฉัยว่าเป็นมะเร็งลำไส้ใหญ่และทวารหนักเมื่ออายุ 17 ปี](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbXA2cU5mYW9qVHUta0FrOU1fUGR6NGpJNFU0eVBJN1otb2R5WHFZaklqWHVnMUlGVHU1QUxOc2htRHk2OW41bXozbXpJNGJLSllsZ25haEQ0T0lIZTJ0TmpJeUEwQ2FMb0otTg?oc=5)
 
 2026-12-25
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMibEFVX3lxTE5LbXA2cU5mYW9qVHUta0FrOU1fUGR6NGpJNFU0eVBJN1otb2R5WHFZaklqWHVnMUlGVHU1QUxOc2htRHk2OW41bXozbXpJNGJLSllsZ25haEQ0T0lIZTJ0TmpJeUEwQ2FMb0otTg?oc=5)
-
----
-
-### [สาววัย 22 ป่วยมะเร็ง จัดงานแต่งพร้อมงานอำลา ลงนอนในโลงแก้ว ให้คนที่รักได้บอกลา](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSkJrYlc5NzlBanI0S01Edy04Mi1XRUg4eFIyWUJ4NFQwSzlfNmFGSFNCVHZoQzhkU2dwNUYySDNjYkFwLVNrNlBnT2xhcWM?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSkJrYlc5NzlBanI0S01Edy04Mi1XRUg4eFIyWUJ4NFQwSzlfNmFGSFNCVHZoQzhkU2dwNUYySDNjYkFwLVNrNlBnT2xhcWM?oc=5)
 
 ---
 
@@ -153,6 +249,14 @@ last_modified_at: 2026-12-25
 2026-12-24
 
 แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aNVozN25zdUZfYUY5aFJkSTZCbFA1dE5kYWE3X2xKcWZ1bUxtcmJ3d2xjcmhUbkxoZ2pKQXlfeFJxS1Vyb3FmR09SOXlUcnI4?oc=5)
+
+---
+
+### [นักแสดงหญิง คิม นา เปิดเผยว่าเธอเป็นเนื้องอกในสมองชนิดร้ายแรง และเคยเข้ารับการผ่าตัดสมองมาแล้ว 2 ครั้ง รวมถึงการทำเคมีบำบัด 6 รอบ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0JaU0Q2b3JmMVhkNmpUVnNROUZHLWhsVzFrdjRSU2RJV19XdUV0TTZTZ1k4NXh6UlYtNWtpVC1ZTDVoYVhEX3ZtOXNBcEIwVS1OVXUwUlNGRDhWU3ZBNGxwYmNKWHNnbm5uUUl4Rk1fWElUR3pIUVN4QW1iRGY2eWI2LVlRX2hQV29tRTZXQ25LTzEwUUQxZ3ZFbVhPTWk1dS1UeHBKbw?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0JaU0Q2b3JmMVhkNmpUVnNROUZHLWhsVzFrdjRSU2RJV19XdUV0TTZTZ1k4NXh6UlYtNWtpVC1ZTDVoYVhEX3ZtOXNBcEIwVS1OVXUwUlNGRDhWU3ZBNGxwYmNKWHNnbm5uUUl4Rk1fWElUR3pIUVN4QW1iRGY2eWI2LVlRX2hQV29tRTZXQ25LTzEwUUQxZ3ZFbVhPTWk1dS1UeHBKbw?oc=5)
 
 ---
 
@@ -337,114 +441,6 @@ last_modified_at: 2026-12-25
 2026-12-21
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjdud3MzVEF6Vkg4TjAzR1N4S1pmdmhfYnFoRHY5SkVReDEtX2JFLWVYa1NlS0Y1SlFWVFc0SXg5dHpTczRNNVJaNHdsUzlTSFhtQU9XRGI1UlEySWk0VzFnZG9qcVFpT2lrVVo2ZjF0OXc2MGw0a0NUUzNuMnIzMHFyZDItVWJRRDhYSGZzb1k1cFBzRXNyWmxfcXgwalV5U0ZwUHlhZjlIX0ZDczAtSy1EZ2JpZGV2?oc=5)
-
----
-
-### [ติ๋ง วัน จากภาพยนตร์เรื่อง 'ความฝันในหอแดง' เสียชีวิตแล้วด้วยโรคมะเร็ง](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUGtDSjFPM1NYeC16ckY3SVRWbWN4Y09OcG9pc1dNbjZ4U3NhN0NfSEhUU29UemFtNjBjbkVzVjFtSDBDa1pqZ29Ib2M1SXlLNXNKcDdMQTZibVVTSFl1SUx5aXloVXl2bE1LOXlQN3lIdHkxVGZfV0ZTVQ?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUGtDSjFPM1NYeC16ckY3SVRWbWN4Y09OcG9pc1dNbjZ4U3NhN0NfSEhUU29UemFtNjBjbkVzVjFtSDBDa1pqZ29Ib2M1SXlLNXNKcDdMQTZibVVTSFl1SUx5aXloVXl2bE1LOXlQN3lIdHkxVGZfV0ZTVQ?oc=5)
-
----
-
-### [ภูเก็ตระดมทุน “ศูนย์มะเร็งอันดามัน ระยะที่ 2” 200 ลบ.- Smart Hospital](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJtTEVFb3NRWmhKR3Z2T2FxeWU1S2JhZkoycllqTFZEVXJHcFNtd053Q3V6REtkMEFmX0VsYlcySUt0V3VDOHVpU184VEFPa25NNnFhNDBxckM1Z0xrNWtOQktIXzM2MkJ5U1VtbG41QUw2ZU0ycDNHYW4zdzdmRWZHckpFdw?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [Phuketindex.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJtTEVFb3NRWmhKR3Z2T2FxeWU1S2JhZkoycllqTFZEVXJHcFNtd053Q3V6REtkMEFmX0VsYlcySUt0V3VDOHVpU184VEFPa25NNnFhNDBxckM1Z0xrNWtOQktIXzM2MkJ5U1VtbG41QUw2ZU0ycDNHYW4zdzdmRWZHckpFdw?oc=5)
-
----
-
-### [เจินเจิน บุญสูงเนิน คุณป้าเดอะทอยส์ สุดอาลัย สูญเสียสามี หลังป่วยโรคมะเร็ง รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGhTOWpCZFdzMG15d0R4UHpFd0hxdmlxTEVUZkZKUW5fWkN4bDh3bmU4UUhQenZtNGs5MDhLNGpPZW1wcWJCdW5kcXlwd0p5aUp1S0stSnVtQQ?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGhTOWpCZFdzMG15d0R4UHpFd0hxdmlxTEVUZkZKUW5fWkN4bDh3bmU4UUhQenZtNGs5MDhLNGpPZW1wcWJCdW5kcXlwd0p5aUp1S0stSnVtQQ?oc=5)
-
----
-
-### [หมอยง สะท้อนเรื่องเศร้า ผู้ตรวจกรองรู้เป็นไวรัสตับอักเสบซี ไม่ได้รับการรักษา จนเป็นมะเร็งตับ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE03NTZUM2tOLWNHTjdDUjYwRVpqZFNwRFJZRlhURmNOQlpTY2l1ZzNVeEdwRzNucWo0Ym1WSTdXNUJBVnR0bUVGLXRrVkN5MVFhQV9sUlc5Nks?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [ไทยโพสต์](https://news.google.com/rss/articles/CBMiWEFVX3lxTE03NTZUM2tOLWNHTjdDUjYwRVpqZFNwRFJZRlhURmNOQlpTY2l1ZzNVeEdwRzNucWo0Ym1WSTdXNUJBVnR0bUVGLXRrVkN5MVFhQV9sUlc5Nks?oc=5)
-
----
-
-### [หญิงวัย 27 ปี เลี้ยงดูบุตรที่มีภาวะสมองพิการและดูแลมารดาที่เป็นมะเร็ง กล่าวว่า "เมื่อฉันเหนื่อย ฉันจะพัก แล้วฉันก็จะเดินหน้าต่อไป"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXlJRU5ZOFFHajg1Y3V4TGZZekFDU0twUmZkdEJUUm9JalFfbWdvaGFWSDNaMmplT1RzMldVOHh4amo0Y256TUV2MndVeDdqTlN3WkUzMDkwaTFrSlVReEMyYXJWNHQ1NGxNaURockY2NFZWU08wUUZWdEJ6VlRMcWdEbEc2ajFhektKU2hzZG83cllrZlFVMHVOWnU0aGRZUGlMaWRHcWc5QXNFYkhV?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXlJRU5ZOFFHajg1Y3V4TGZZekFDU0twUmZkdEJUUm9JalFfbWdvaGFWSDNaMmplT1RzMldVOHh4amo0Y256TUV2MndVeDdqTlN3WkUzMDkwaTFrSlVReEMyYXJWNHQ1NGxNaURockY2NFZWU08wUUZWdEJ6VlRMcWdEbEc2ajFhektKU2hzZG83cllrZlFVMHVOWnU0aGRZUGlMaWRHcWc5QXNFYkhV?oc=5)
-
----
-
-### [อัปเดตอาการ ทับทิม หลังผ่าเนื้องอกในสมอง รอบ 2 หมอชี้ใหญ่กว่าก้อนแรกมาก รูปที่ 9](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dVgxWnpoRzVDWHI3RzFOOHlINC1uSWhNY0NhclJ2N2JJNFpvUUtJN2VNSmJoTE9WeUNlSE9qRllsdzhWd3hpQ3Vhcy1ua2RJc3hzc2Vtd094RzA?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE52dVgxWnpoRzVDWHI3RzFOOHlINC1uSWhNY0NhclJ2N2JJNFpvUUtJN2VNSmJoTE9WeUNlSE9qRllsdzhWd3hpQ3Vhcy1ua2RJc3hzc2Vtd094RzA?oc=5)
-
----
-
-### [วงการเพลงเศร้า อ๊อด คีรีบูน ศิลปินดังยุค 80 เสียชีวิตแล้ว จากโรคมะเร็งสมอง รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SbnkxUDdLd1RsOHFuTUxyYnk1YzV5WVktMVNBZEtWbF8ybThHTlFMdUVzUzdqWkh2UWQ4ZUJfUm0waDQ1TWxsZW0yaFpHaC1oRXZyT25aVk1xZw?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SbnkxUDdLd1RsOHFuTUxyYnk1YzV5WVktMVNBZEtWbF8ybThHTlFMdUVzUzdqWkh2UWQ4ZUJfUm0waDQ1TWxsZW0yaFpHaC1oRXZyT25aVk1xZw?oc=5)
-
----
-
-### [ผู้ป่วยโรคมะเร็งเม็ดเลือดขาวใช้ชีวิตอยู่ไปวันต่อวันใช่หรือไม่?](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1mWTdncFBfem9jczNaT1FCNGNVdEpXVC1EbHV3OFp6OUwtSW5IQ1ppem1HNWFZWnJ3OUxNLTVFR1Qxamo1cjVkQ2xFa0pJQkxzUUpiNHVMRDBrTUF2OG1fVFd2UHFNaFBJN2VpT0xfc3YzVi1HZmh3S2JULVVkUQ?oc=5)
-
----
-
-### [รพ.ขอนแก่น รับอุปกรณ์ดูแลกล้องส่องตรวจมูลค่า 590,000 บาท เสริมงานดูแลผู้ป่วยมะเร็ง - ขอนแก่นลิงก์ Khon Kaen Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaTV4c24tWmVMQkJWNTRzaXV0Tk1mZDFiU3JaTnJua21TMjlBQUJNWEtDNV84WHpUSTlYeEpiWG53VEZQMGdhbGZWd0dELW5RTlNTZQ?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [ขอนแก่นลิงก์ Khon Kaen Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KaTV4c24tWmVMQkJWNTRzaXV0Tk1mZDFiU3JaTnJua21TMjlBQUJNWEtDNV84WHpUSTlYeEpiWG53VEZQMGdhbGZWd0dELW5RTlNTZQ?oc=5)
-
----
-
-### [แอน ทองประสม อัปเดตหลังผ่าตัดครั้งแรก เหตุเจอเนื้องอก 6 ซม. ที่มดลูก รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qVThsQ1JhQk5iRWgzaTR0VXNRdzRGRklyQ3ZhTDFKNDRVMExkY1lCbjZwNUFUdGpzMEtWQVloWnhqNTBaMXc2MGpyUHFVbG9BSmdiS3djOXlGQQ?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qVThsQ1JhQk5iRWgzaTR0VXNRdzRGRklyQ3ZhTDFKNDRVMExkY1lCbjZwNUFUdGpzMEtWQVloWnhqNTBaMXc2MGpyUHFVbG9BSmdiS3djOXlGQQ?oc=5)
-
----
-
-### [วชิระภูเก็ตเปิดตัวระดมทุนศูนย์มะเร็งอันดามัน ระยะที่ 2 ตั้งเป้า 200.97 ล้านบาท หลังระยะที่ 1 ได้รับบริจาคกว่า 500 ล้านบาท มุ่งยกระดับสู่ Smart Hospital
-
-วันนี้ (20 ธันวาคม 2569) ณ ห้องประชุมราชพฤกษ์ อาคารบ้านคุณพุ่ม ชั้น 6 โรงพยาบาลวชิระภูเก็ต อำเภอเมืองภูเก็ต จังหวัดภูเก็ต โรงพยาบาลวชิระภูเก็ต ร่วมกับจังหวัดภูเก็ต คณะกรรมการพัฒนาโรงพยาบาลวชิระภูเก็ต และมูลนิธิน้อมเกล้า จัดงานแถลงข่าวเปิดตัวโครงการจัดหาทุนสร้างอาคารรังสีรักษาและจัดซื้อวัสดุครุภัณฑ์ทางการแพทย์ ระยะที่ 2 ประจำปี 2569–2570 ภายหลังคณะกรรมการควบคุมการเรี่ยไรของหน่วยงานของรัฐ สำนักนายกรัฐมนตรี มีมติอนุมัติเมื่อวันที่ 8 กันยายน 2569 โดยตั้งเป้าระดมทุนจำนวน 200.97 ล้านบาท สำหรับจัดซื้อครุภัณฑ์และเครื่องมือทางการแพทย์ ระบบเทคโนโลยีอัจฉริยะ รวมถึงงานตกแต่งภายใน เพื่อให้ศูนย์มะเร็งอันดามันสามารถเปิดให้บริการรักษาผู้ป่วยมะเร็งได้อย่างครบวงจรภายในต้นปี 2571
-
-นายรอมดอน หะยีอาแว รองผู้ว่าราชการจังหวัดภูเก็ต เปิดเผยว่า ในปีงบประมาณ 2568 โรงพยาบาลวชิระภูเก็ตได้รับการสนับสนุนงบประมาณแผ่นดินเพื่อจัดซื้อเครื่องฉายรังสีวงเงิน 120 ล้านบาท แ](https://news.google.com/rss/articles/CBMirwdBVV95cUxNUWVOUFZCMEpTem1RN2ZNUmFuQTEtTGx1TTR6cFVIR01YZHljWkFjYVR5ZDdiWkdxOWdJTTNnUWM5R2txNFlvZm5KejFMU3lUUm4xZkEtRmE4anpKM1lOVktLb09aOXpXeTFoSHFRZDRxR3AwdWZwMHc1OVM3a3Q5ZXAxRUhvTlpXcUhJWWU1TEJmZzNEZXhkNWMyTDIyLXZ5cEgwZHZVY2kxemc5MXVnVUFJaU9xYkFXa21RV0Q0VjFSMERXRWEtSlQzMnI1WExHdFJuY3dYTmVCSkJkSUJteGtXNjJ4VzNPSkpXN29xOWdtUjA4dWtvSWNQLUlZMlZsQ3BwQXFHY2NzU28yaHpLRk9wdFpmUFY1WlA0UXRDVUsxaFQzV3JBd0hxM2psamlrN0Y1RWVLb3hYckJ3LUsyUHpYSmZzZmxRRkVPcG1YVFQ5YlVoZ09IZVVyTUhYRnVaQkdxWjczdkdTMmNma2JLX29RcHJmeXRrWHU2Sk0wNUFTRzA3bnFKdWZpNUljTUdLMVhzZlNkR3hURVlCaXlkWTNEM1ZDY1M5d19rdWRwb2xZSEk2dVJldjZqNUJIUC1EVjFwTmJhNHhOSXV5REdiV0pSZmF0Nnl0SFdjWENYU014aXFpaURFcE03a0pEUE1KTFREYUh1eVRsNVBPNHVkZHM1WFdEX0pmRzBUbnlfNXJSelIyN0xFWTZzdlo5RDZnRWtnUXlNR0pnb0JCRDZ5M1M2SDN4R2o2U3ladXZLMXR5Um5nWE1tWUVVQjFac1cwZjZJeFlUWUl6WXVNRnA3MGZ0cmM5OUVsM1Jac0U0eU1pcDFSLUJfNVQzVl92UVozTGc2M2xKcjhqdUJiQnRpTDBJTWxRaU12NWx5X1hoalJlaTdoTEtDRzJOaEs1UTFKSHhwVmY1NVRQTTl1WDR2bENsa2lWOFJyN2ozR0FjMGhOM2NTWWdpa3drVHRhV0R6cE5qZDdBU0MwWm1fOUtISUZsQTBpcjNJaHBPOEhhTlh2UXQxVFhxOU4zUWU3V08yVGJVaVk4VTdJeERMWXVXTEEtbWthZVlKUkR0ZUxPR2I5djFUVFVOTXFuZEdnWGktaEtLUnl0emtsWWNOSE9faTl6b3d1YTB5MWRVYktGd3d5ZEl1YUVPbllGeGpFbmhDcUZ5NzkxTklQSDFHTFhHbGdoME1VbWRXRUdLaUUxMDlnUzVHWTU4YWhocFBqSWU2Y0VVWWEzcTBSUm5meHRz?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMirwdBVV95cUxNUWVOUFZCMEpTem1RN2ZNUmFuQTEtTGx1TTR6cFVIR01YZHljWkFjYVR5ZDdiWkdxOWdJTTNnUWM5R2txNFlvZm5KejFMU3lUUm4xZkEtRmE4anpKM1lOVktLb09aOXpXeTFoSHFRZDRxR3AwdWZwMHc1OVM3a3Q5ZXAxRUhvTlpXcUhJWWU1TEJmZzNEZXhkNWMyTDIyLXZ5cEgwZHZVY2kxemc5MXVnVUFJaU9xYkFXa21RV0Q0VjFSMERXRWEtSlQzMnI1WExHdFJuY3dYTmVCSkJkSUJteGtXNjJ4VzNPSkpXN29xOWdtUjA4dWtvSWNQLUlZMlZsQ3BwQXFHY2NzU28yaHpLRk9wdFpmUFY1WlA0UXRDVUsxaFQzV3JBd0hxM2psamlrN0Y1RWVLb3hYckJ3LUsyUHpYSmZzZmxRRkVPcG1YVFQ5YlVoZ09IZVVyTUhYRnVaQkdxWjczdkdTMmNma2JLX29RcHJmeXRrWHU2Sk0wNUFTRzA3bnFKdWZpNUljTUdLMVhzZlNkR3hURVlCaXlkWTNEM1ZDY1M5d19rdWRwb2xZSEk2dVJldjZqNUJIUC1EVjFwTmJhNHhOSXV5REdiV0pSZmF0Nnl0SFdjWENYU014aXFpaURFcE03a0pEUE1KTFREYUh1eVRsNVBPNHVkZHM1WFdEX0pmRzBUbnlfNXJSelIyN0xFWTZzdlo5RDZnRWtnUXlNR0pnb0JCRDZ5M1M2SDN4R2o2U3ladXZLMXR5Um5nWE1tWUVVQjFac1cwZjZJeFlUWUl6WXVNRnA3MGZ0cmM5OUVsM1Jac0U0eU1pcDFSLUJfNVQzVl92UVozTGc2M2xKcjhqdUJiQnRpTDBJTWxRaU12NWx5X1hoalJlaTdoTEtDRzJOaEs1UTFKSHhwVmY1NVRQTTl1WDR2bENsa2lWOFJyN2ozR0FjMGhOM2NTWWdpa3drVHRhV0R6cE5qZDdBU0MwWm1fOUtISUZsQTBpcjNJaHBPOEhhTlh2UXQxVFhxOU4zUWU3V08yVGJVaVk4VTdJeERMWXVXTEEtbWthZVlKUkR0ZUxPR2I5djFUVFVOTXFuZEdnWGktaEtLUnl0emtsWWNOSE9faTl6b3d1YTB5MWRVYktGd3d5ZEl1YUVPbllGeGpFbmhDcUZ5NzkxTklQSDFHTFhHbGdoME1VbWRXRUdLaUUxMDlnUzVHWTU4YWhocFBqSWU2Y0VVWWEzcTBSUm5meHRz?oc=5)
-
----
-
-### [โรงพยาบาลวชิระภูเก็ต ผนึกกำลังภาคีเครือข่าย เปิดตัวโครงการระดมทุนศูนย์มะเร็งอันดามัน ระยะที่ 2 ตั้งเป้า 200.97 ล้านบาท จัดซื้อครุภัณฑ์ทางการแพทย์และยกระดับสู่ Smart Hospital - NBT CONNEXT](https://news.google.com/rss/articles/CBMibEFVX3lxTE5hLWNWRzRfSW1GbGN2Nmd0Mlg4ZTN0U3RORWNwbE16azB5R1oyRWdyVjVrQnNMeHE2TnVaeXVMUFRCUEZVM3Y1eVluZUNTcHZ3SUlvRDhJVmtYZm9pcHRhakFPWmtwR1lTU2xHZQ?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [NBT CONNEXT](https://news.google.com/rss/articles/CBMibEFVX3lxTE5hLWNWRzRfSW1GbGN2Nmd0Mlg4ZTN0U3RORWNwbE16azB5R1oyRWdyVjVrQnNMeHE2TnVaeXVMUFRCUEZVM3Y1eVluZUNTcHZ3SUlvRDhJVmtYZm9pcHRhakFPWmtwR1lTU2xHZQ?oc=5) · [กรมประชาสัมพันธ์](https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSExkUTNYYzJvRk9JOGl4RVNlQXl4dEZ6SzNreXliVUJfM1pFU1VjWFhiRFBDRHVYMkZaMjR3V1RVekhuQmo4REliQzh5MlMwNm1qU1V1SkVra2dXNnNmV01ROWxpem5mdnhLNGdKZlZJeHNSX2c?oc=5)
-
----
-
-### [สุดเศร้า..โรคมะเร็งคร่าชีวิต จูน จิราภรณ์ รองอันดับ 1 มิสไทยแลนด์ยูนิเวิร์ส 2007 รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
-
-2026-12-20
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RSjNoNWFmNVRZVWhHNzVrblNLOFFzckFEVzJnQnJtSVk4TEpuVGl4cmJBdXJ3OV9iZUMwM1lXcTJjdlhhWFBFSVpMZkhzSl9sT2xoQVR5dHhhZw?oc=5)
 
 ---
 

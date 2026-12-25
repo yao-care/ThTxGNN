@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ชัก (epilepsy)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ชัก (epilepsy) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ชัก (epilepsy) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ ชัก (epilepsy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ชัก (epilepsy) บ้าง">
-ขณะนี้ <strong>ชัก (epilepsy)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>ชัก (epilepsy)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [เด็กชายวัย 11 ปีมีอาการชักติดต่อกันเป็นเวลาสามเดือน และแพทย์ตรวจพบเนื้องอกขนาดใหญ่ในสมองของเขา](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVE4VUNtUGtmaVhqYmN1OHZ6bzVKV013TndsOTVjQk51V0ZhVzBwbnNrbzVGM1hkbndlQ25wamR0WWJCT0xvXzNzRzhyUVVuQ3lGb2h3dTFwbFNzN2ZmYmFiVWdkLXA0azkwN0Q0NGZnWDJNZUxqNS1ZSjNnQjdIVFNfSjJDMUZYRkIyN25MNy1mTlVqbXFFaWx1ZjVEYnFFbkE?oc=5)
+
+---
 
 ### [หญิง 50 ไตวายเฉียบพลัน หมอสงสัยต้นเหตุคือ "ของใช้ในบ้าน" สกปรกยิ่งกว่าชักโครก](https://news.google.com/rss/articles/CBMiTEFVX3lxTE95MWFQbXhFT1VGZHdmRVFNRzBnREZRYmNMYVdXazI1RU00YVBKY053MTZvTDUxNUZNcVQ2VU51ODk2Z3FJQzJOZnppMnc?oc=5)
 

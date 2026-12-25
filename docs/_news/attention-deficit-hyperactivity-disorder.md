@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder)"
+title: "ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-25
 ---
 
-# ข่าวเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder)
+# ข่าวเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคสมาธิสั้น (attention deficit-hyperactivity disorder) บ้าง">
-ขณะนี้ <strong>โรคสมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สมาธิสั้น (attention deficit-hyperactivity disorder) บ้าง">
+ขณะนี้ <strong>สมาธิสั้น (attention deficit-hyperactivity disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคสมาธิสั้น” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “สมาธิสั้น” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
+
+---
 
 ### [สังเกตอย่างไร ว่าลูกเราเป็นโรคสมาธิสั้น](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CcEFGRjhOQk5PM0N0V2tlZ3B0RUdQa1RPc3hVVVpKZ2hYdndsT2FfWmcyY0ZtSXM2bkpEbEwtdWJhcnVkU3JTb3NwVmNUZU5EQkpHSXFlaWdoZw?oc=5)
 

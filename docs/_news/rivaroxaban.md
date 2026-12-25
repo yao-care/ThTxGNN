@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [Andre Iguodala เผยสเกาต์ Nuggets สั่ง"ทำให้ Curry กับ Thompson เจ็บ" ยอมรับ "ใกล้เคียงสกปรก"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
+
+---
 
 ### [5 ข้อผิดพลาดในสภาพอากาศหนาวเย็นที่กระตุ้นให้เกิดอาการเกาต์กำเริบเฉียบพลัน](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGNzZ2VmbVA5aXplbjJtVURKcHRKS21MTW9NcUZ0aEdFNWhnWlVUWkdTZWZwQ3JJZnM3bUdtendobEpUTnNIX0N3Ml9MVVowOHRiSUpQMjY4NlNIM3VFcEJybzdtWk5lWmQ2VjJlNUxoVHRLbnJ2cEJaTXFMcVliU0dlS3ZCQ3BuTXdF?oc=5)
 

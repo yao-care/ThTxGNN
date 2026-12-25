@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
+
+2026-12-25 <span class="news-indication-tag">สมาธิสั้น</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L5)</span>
+
+แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
+
+---
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
