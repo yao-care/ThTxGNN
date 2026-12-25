@@ -707,5 +707,7 @@ gate（`src/thtxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 5. 事實表內容＝依紀錄重算、紀錄的 local＝依快照重算、快照有事實卻沒有表；沒有快照／索引時只比頁面與紀錄
 （另有 `--check-online`：重查 CTG 確認索引仍成立，不在 gate 裡、手動或排程跑）
 
+每週許可證排程：`scripts/build_license_snapshot.py` 重建快照後會自動跑 `build_local_facts_table.py --refresh`，事實表跟著新快照重算，再由排程的 `apply_drug_reviews.py` 套回頁面；在地試驗表的索引不會自動重查，要定期（或資料有疑問時）手動跑 `build_local_trials.py`／`--check-online`。
+
 資料更新後：`python3 scripts/build_local_trials.py`（重查 CTG）、`python3 scripts/build_local_facts_table.py --refresh`（依新快照重算）、
 改字樣或欄位寫法後 `python3 scripts/build_local_trials.py --refresh`（不連網，依既有紀錄重算表格文字），最後都要跑 `scripts/apply_drug_reviews.py`。

@@ -115,3 +115,5 @@ if __name__ == "__main__":
         import subprocess
         subprocess.run([sys.executable, str(ROOT / "scripts" / "sync_license_tables.py"), "--from-snapshot"], check=True)
         subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")], check=True)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"], check=True)
