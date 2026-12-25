@@ -83,6 +83,31 @@ Morphine เป็นยาแก้ปวดกลุ่มโอปิออ�
 | [16967674](https://pubmed.ncbi.nlm.nih.gov/16967674/) | 2006 | Review | J Calif Dent Assoc | การใช้ยากิน ยาหยดและยาฉีดในการวินิจฉัยแยกโรคปวดใบหน้าและช่องปาก |
 | [21691691](https://pubmed.ncbi.nlm.nih.gov/21691691/) | 2011 | Case series | Rev Assoc Med Bras | แนวทางรักษาผู้ป่วย 56 รายที่มีกลุ่มอาการปวดหลังหลังผ่าตัดสันหลัง |
 
+<!-- review:begin th-lt-20261225-morphine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Morphine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00795223](https://clinicaltrials.gov/study/NCT00795223) | Comparative Pain Control Between 0.2 or 0.3 Spinal Morphine and 0.25 or 0.5 % Bupivacaine for FNB After TKA | Phase 4 | Completed | 160 | Siriraj Hospital | 2008-10 – 2009-05 |
+| [NCT06800846](https://clinicaltrials.gov/study/NCT06800846) | Comparative Analgesic Effect After Total Knee Arthroplasty Between Intraosseous and Peri-articular Injection | Phase 4 | Enrolling By Invitation | 90 | Thammasat University Hospital | 2024-09-01 – 2025-06-30 |
+| [NCT01219088](https://clinicaltrials.gov/study/NCT01219088) | Intrathecal Morphine,Femoral Nerve Block,Periarticular Bupivacaine Infiltration for Pain After Intramedullary Hip Screw | Phase 4 | Unknown | 80 | Faculty of Medicine Siriraj Hospital | 2010-09 – 2012-09 |
+| [NCT01079754](https://clinicaltrials.gov/study/NCT01079754) | 0.05 Versus 0.1 mg Spinal Morphine for Reducing Morphine Requirement After Vaginal Hysterectomy | Phase 4 | Unknown | 72 | Faculty of medicine, Siriraj Hospital | 2010-03 – 2011-12 |
+| [NCT01080911](https://clinicaltrials.gov/study/NCT01080911) | 0.05 mg Versus 0.1 mg Spinal Morphine for Reducing Morphine Requirement After Vaginal Hysterectomy | Phase 4 | Unknown | 72 | Faculty of Medicine, Siriraj Hospital, mahidol University | 2010-03 – 2012-12 |
+| [NCT07054775](https://clinicaltrials.gov/study/NCT07054775) | Comparison of Pruritus Incidence After Intrathecal Morphine 0.1 vs 0.2 mg in Cesarean Section | Phase 4 | Recruiting | 69 | Faculty of Medicine, Khon Kaen University · Thepakorn Sathitkarnmanee | 2025-06-01 – 2025-11-30 |
+| [NCT01236495](https://clinicaltrials.gov/study/NCT01236495) | Comparison for Pethidine Requirement in Patients Received Spinal Morphine 0.2 and 0.3 mg for Post Lobectomy Analgesia | Phase 4 | Completed | 40 | Faculty of Medicine, Siriraj Hospital | 2010-11 – 2012-03 |
+| [NCT01979354](https://clinicaltrials.gov/study/NCT01979354) | 0.15 mg Spinal Morphine vs. no Treatment for Morphine Requirement After VATs. | Phase 4 | Unknown | 40 | Mahidol University | 2014-02 – 2016-12 |
+| [NCT01816243](https://clinicaltrials.gov/study/NCT01816243) | An Efficacy and Safety Study of Transdermal Therapeutic System (TTS)-Fentanyl in Thai Participants With Chronic Non-Malignant Pain | Phase 4 | Completed | 39 | Department of Anesthesia, Faculty of Medicine, Siriraj Hospital, Mahidol University · Bangkok | 2004-04 – 2008-03 |
+| [NCT01917448](https://clinicaltrials.gov/study/NCT01917448) | Low-dose Spinal Morphine for Post-Thoracotomy Pain After Video-Assisted Thoracoscopic Surgery | Phase 4 | Completed | 36 | Faculty of Medicine, Siriraj Hospital, mahidol University | 2014-02 – 2016-01 |
+| [NCT02067338](https://clinicaltrials.gov/study/NCT02067338) | Epidural Low Dose Morphine in Postoperative Pain After Posterior Lumbar Spinal Surgery | Phase 4 | Completed | 19 | Siriraj hospital | 2012-08 – 2014-01 |
+| [NCT01219062](https://clinicaltrials.gov/study/NCT01219062) | Postoperative Pain Control After Hip Hemiarthroplasty: Intrathecal Morphine vs Periarticular Infiltration of Bupivacaine | Phase 4 | Terminated | 10 | Faculty of Medicine Siriraj Hospital · Thitima Chinachot | 2010-09 – 2011-04 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 18 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-morphine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -121,6 +146,7 @@ Morphine เป็นยาแก้ปวดกลุ่มโอปิออ�
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -666,3 +666,46 @@ gate（`src/thtxgnn/regulatory/licenses.py` 第 5 項）擋「公開頁快照有
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 115 則、對到 38 則；新聞頁 藥物 21、適應症 8；關鍵字 361 個（有預測藥物 346、有原適應症藥物 21；太寬的詞 18 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/fetchers/google_rss.py` 加 `parse_with_retry`（Google News 偶爾整次回空或錯誤頁，最多試 3 次、間隔 20 秒）。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地試驗表與程式產生的在地事實表（2026-12-25，30 站第一個試點站）
+
+用戶 2026-12-25 決定：沒有在地仿單全文庫的那批站（量測見母 repo `.claude/LOCAL_SOURCES_20261225.md`：In、Th、Ph、Hk、Za、AR、CO、Uk、Sg、Kr、Br、My、Au、Jp、Tw、SA、DE）
+差異化做兩樣——**在地試驗表**與**程式產生的在地事實表**；本站是試點站，跑通後再推其餘站。
+共用程式放母 repo（`.claude/local_trials_lib.py`、`.claude/local_facts_table_lib.py`，已進 `sync_site_tools.py` 同步清單，
+同步到 `tools/txgnn/.claude/`），**各站只放薄殼**（只有國別代碼、在地字樣、快照欄位、插入位置）。
+
+### A. 在地試驗表 `## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย`
+
+- 薄殼 `scripts/build_local_trials.py`。來源：ClinicalTrials.gov API v2，
+  `AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]"<monitor_inn>"`（每頁一次查詢，1 req/1.5 秒節流）。
+- **只收至少一個試驗機構在泰國的試驗**，而且本藥確實是介入（藥名出現在標題或 interventions）。
+  欄位：หมายเลขทะเบียน｜ชื่อการทดลอง｜ระยะ｜สถานะ｜จำนวนผู้เข้าร่วม｜**สถานที่วิจัยในประเทศไทย**｜ช่วงเวลา，
+  每頁最多 12 列（依期別、收案數排序）。**試驗標題與機構名照登錄原文，不翻譯**；「本國試驗機構」是這張表的關鍵欄（30 站不會相同）。
+  機構名之間用「 / 」分隔（不用「;」：CTG 的 facility 本身就含「;」，例「Department of Ophthalmology; Siriraj Hospital」）。
+- 跟既有「## หลักฐานจากการทดลองทางคลินิก」**兩張都留**，回答不同問題：既有那張是「本藥 × 本頁預測適應症」（不分國別），
+  這張是「本藥在本國有沒有登記試驗」；前言寫明差別。
+- 索引 `docs/_data/local_trials_index.json`（每頁：查詢用藥名、NCT 清單、查詢日；空清單＝本國沒有試驗）進 git，gate 不連網也能驗。
+  沒有試驗的頁不加區塊、也不列待查（「本國沒有試驗」是正常狀態）。
+- 2026-12-25 全量（公開頁 145）：**有在地試驗的頁 112（表格共 536 列）、本國沒有試驗的頁 33**（112＋33＝145）。
+
+### B. 程式產生的在地事實表 `## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย`
+
+- 薄殼 `scripts/build_local_facts_table.py`。**不需要任何新來源**：資料全部來自 `snapshots/th_licenses.json.gz` 的
+  `drugs[<頁>].local`，由 `scripts/build_license_snapshot.py` 產生快照時依證據包 `thaifda.records`（只收 Thai FDA pertento 的紀錄、
+  同一許可證號只算一次）數出來，所以建表與 gate 都不需要 data/，每週排程重建快照就跟著更新。
+- 放的欄位（只放快照真的有的，不推測）：`dosage_form` รูปแบบยา（前 8 名＋其餘）、`legal_category` ประเภทยาตามกฎหมาย
+  （ยาอันตราย／ยาควบคุมพิเศษ／ยาสามัญประจำบ้าน…，**泰國專有的法定藥品分類，別站沒有**）、`kind` ประเภทสูตร（ยาเดี่ยว／สูตรผสม）、
+  `license_holder` ผู้รับอนุญาต（泰國公司名原文，前 5 名＋其餘）。分布只數**現行有效**的許可證。
+  沒放：`manufacturer`、`approval_date`、`expiry_date`（pertento 紀錄幾乎全空，2026-12-25 量測）。
+- 2026-12-25 全量：**有在地事實表的頁 138、沒有可列的在地事實 7**（alprazolam、diazepam、ketamine、lorazepam、mefloquine、morphine、ranitidine，
+  現行有效許可證 0 張，概覽表狀態列已寫明），138＋7＝145。
+
+### gate（`scripts/check_seo_docs.py` 最後兩項，程式擋、不靠人讀）
+
+1. 試驗表每一列的 `country` 必須＝本站國別、而且要有本國試驗機構（**擋退化成跟別站一樣的全球試驗表**）
+2. 試驗表內容＝依紀錄重算；3. 索引說有試驗卻沒有表／表跟索引的 NCT 清單不一致／索引說沒有試驗卻有表；4. 同頁兩個同名標題
+5. 事實表內容＝依紀錄重算、紀錄的 local＝依快照重算、快照有事實卻沒有表；沒有快照／索引時只比頁面與紀錄
+（另有 `--check-online`：重查 CTG 確認索引仍成立，不在 gate 裡、手動或排程跑）
+
+資料更新後：`python3 scripts/build_local_trials.py`（重查 CTG）、`python3 scripts/build_local_facts_table.py --refresh`（依新快照重算）、
+改字樣或欄位寫法後 `python3 scripts/build_local_trials.py --refresh`（不連網，依既有紀錄重算表格文字），最後都要跑 `scripts/apply_drug_reviews.py`。

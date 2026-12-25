@@ -90,6 +90,25 @@ Progesterone เป็นฮอร์โมนเพศหญิงชนิด�
 
 ---
 
+<!-- review:begin th-lt-20261225-progesterone-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Progesterone เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT05997563](https://clinicaltrials.gov/study/NCT05997563) | Adjunctive Vaginal Progesterone in Management of Preterm Labor | Phase 4 | Unknown | 48 | Vorapong Phupong | 2023-08-16 – 2025-10-31 |
+| [NCT01143064](https://clinicaltrials.gov/study/NCT01143064) | Efficacy and Safety Study of Intravenous Progesterone in Patients With Severe Traumatic Brain Injury | Phase 3 | Completed | 1195 | Chiang Mai University · Faculty of Medicine, Prince of Songkla University · Khon Kaen Hospital | 2010-06 – 2014-03 |
+| [NCT02491437](https://clinicaltrials.gov/study/NCT02491437) | A Study Comparing the Efficacy, Safety and Tolerability of Oral Dydrogesterone 30 mg Daily Versus Crinone 8% Intravaginal Progesterone Gel 90 mg Daily… | Phase 3 | Completed | 1034 | Songklanagarind Hospital · Maharaj Nakorn Chiang Mai Hospital | 2015-07 – 2017-05 |
+| [NCT02989519](https://clinicaltrials.gov/study/NCT02989519) | Efficacy of Oral Progesterone and Vaginal Progesterone After Tocolytic Therapy in Threatened Preterm Labor | Phase 3 | Completed | 231 | Piyawadee Wuttikonsammakit | 2015-08 – 2017-03-01 |
+| [NCT02086032](https://clinicaltrials.gov/study/NCT02086032) | The Effect of Different Types of Progestin on Sleeping of Menopausal Women | N/A | Completed | 100 | Obstetrics and Gynecology department, Faculty of Medicine, Chiang Mai University | 2014-01 – 2015-07 |
+| [NCT03202836](https://clinicaltrials.gov/study/NCT03202836) | Vaginal Progesterone Supplementation in the Management of Preterm Labor | N/A | Completed | 90 | Faculty of Medicine, Chulalongkorn University | 2017-06-29 – 2018-07-31 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-progesterone-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -139,6 +158,33 @@ Progesterone เป็นฮอร์โมนเพศหญิงชนิด�
 
 ---
 
+<!-- review:begin th-lf-20261225-progesterone-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Progesterone มีทะเบียนตำรับยา 76 รายการ ยังมีผล 31 รายการ และยกเลิกแล้ว 45 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, SOFT | 23 |
+| รูปแบบยา | GEL | 3 |
+| รูปแบบยา | CAPSULE SOFT | 2 |
+| รูปแบบยา | STERILE SUSPENSION | 1 |
+| รูปแบบยา | VAGINAL TABLET | 1 |
+| รูปแบบยา | PESSARY | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 31 |
+| ประเภทสูตร | ยาเดี่ยว | 31 |
+| ผู้รับอนุญาต | บริษัท เบซินส์ เฮลธ์แคร์ (ไทยแลนด์) จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท เอ็กเซลทิส (ประเทศไทย) จำกัด | 6 |
+| ผู้รับอนุญาต | บริษัท โอลิค (ประเทศไทย) จำกัด | 4 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด ภิญโญฟาร์มาซี | 4 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด โรงงานเลิศสิงห์เภสัชกรรม | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 6 รายการ | 8 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 31 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-progesterone-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบรายการระดับปานกลางหลายรายการ ส่วนใหญ่เป็นยารักษาเบาหวาน เช่น acarbose, metformin, pioglitazone, glimepiride, repaglinide, ยากลุ่ม SGLT2 (canagliflozin, dapagliflozin, empagliflozin), ยากลุ่ม GLP-1 (liraglutide, semaglutide, dulaglutide), ยากลุ่ม DPP-4 (alogliptin, saxagliptin) และอินซูลินหลายชนิด นอกจากนี้ยังมี aprepitant และ clarithromycin ควรติดตามระดับน้ำตาลในเลือดเมื่อใช้ร่วมกัน
@@ -177,6 +223,8 @@ Progesterone เป็นฮอร์โมนเพศหญิงชนิด�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-12 | ลบออก: “ทะเบียนยาเลขที่ 1A 127/67 (ยกเลิกแล้ว)” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 31 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

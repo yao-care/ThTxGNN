@@ -76,6 +76,28 @@ evidence_level: N/A
 |------|
 | ไม่มี |
 
+<!-- review:begin th-lt-20261225-ondansetron-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Ondansetron เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT00431236](https://clinicaltrials.gov/study/NCT00431236) | A Study of the Drug Casopitant for the Prevention of Nausea Caused By Cisplatin-Based Highly Emetogenic Chemotherapy | Phase 3 | Completed | 810 | GSK Investigational Site | 2006-11-06 – 2007-10-09 |
+| [NCT00104403](https://clinicaltrials.gov/study/NCT00104403) | Study Of Prevention of Chemo-Induced Nausea and Vomiting Caused By Moderately Emetogenic Chemotherapy | Phase 2 | Completed | 722 | GSK Investigational Site | 2004-12 – 2006-01 |
+| [NCT01543945](https://clinicaltrials.gov/study/NCT01543945) | Prevention Post Operative Nausea Vomiting in Ambulatory Gynecologic Laparoscopy | Phase 2 | Completed | 340 | Anesthesiology Department, Faculty of Medicine, Prince of Songkla University | 2008-03 |
+| [NCT03141645](https://clinicaltrials.gov/study/NCT03141645) | Comparison of IV Fluid Loading and Ondansetron in Reduction of PONV After LC | N/A | Completed | 171 | Mingkwan Wongyingsinn | 2017-06-20 – 2019-04-01 |
+| [NCT02194192](https://clinicaltrials.gov/study/NCT02194192) | Prophylaxis Ephedrine or Ondansetron Prevents Hypotension After Spinal Anesthesia for Cesarean Section | N/A | Completed | 168 | Siriraj Hospital, Mahidol University | 2014-07 – 2015-03 |
+| [NCT00199329](https://clinicaltrials.gov/study/NCT00199329) | Antiemetic Effect of the Addition of Ondansetron to the Morphine Solution in Patient-Controlled Analgesia (PCA) | N/A | Completed | 160 | Khon Kaen university, Srinagarind Hospital | 2005-01 |
+| [NCT06153602](https://clinicaltrials.gov/study/NCT06153602) | Effectiveness of Nalbuphine as an Adjuvant to Subarachnoid Block on Postoperative Analgesia in TURP Surgery | N/A | Completed | 80 | Department of Anesthesiology, Faculty of Medicine, Chulalongkorn University | 2023-12-07 – 2024-11-28 |
+| [NCT03685032](https://clinicaltrials.gov/study/NCT03685032) | Effects of Intraoperative Dexamethasone and Ondansetron on Postoperative Nausea and Vomiting in Microvascular Decompression Surgery | N/A | Completed | 54 | Khon Kaen University | 2014-08-07 – 2016-02-16 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 9 รายการ แสดงในตาราง 9 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-ondansetron-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -121,6 +143,32 @@ evidence_level: N/A
 
 ไม่เกี่ยวข้อง เนื่องจากยานี้ไม่ใช่ยาต้านเนื้องอก (ส่วนนี้จึงไม่แสดงรายละเอียด)
 
+<!-- review:begin th-lf-20261225-ondansetron-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Ondansetron มีทะเบียนตำรับยา 57 รายการ ยังมีผล 18 รายการ และยกเลิกแล้ว 39 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | SOLUTION FOR INJECTION | 7 |
+| รูปแบบยา | SOLUTION FOR INJECTION/INFUSION | 3 |
+| รูปแบบยา | FILM - COATED TABLET | 3 |
+| รูปแบบยา | FILM-COATED TABLET | 3 |
+| รูปแบบยา | STERILE SOLUTION | 2 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 18 |
+| ประเภทสูตร | ยาเดี่ยว | 18 |
+| ผู้รับอนุญาต | บริษัท สยามเภสัช จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ไบโอแลป จำกัด | 2 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด จีไอเอส ฟาร์มา | 2 |
+| ผู้รับอนุญาต | บริษัท แคสป้า ฟาร์มาซูติคอล (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท ยีนแม็กซ์ เฮลธ์แคร์ (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 7 รายการ | 7 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 18 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-ondansetron-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ข้อห้ามใช้/ภาวะที่ควรระวัง (จากกราฟความรู้ของโมเดล ไม่ใช่ข้อความในเอกสารกำกับยา)**: ภาวะ long QT syndrome (รวมชนิดที่เป็นกรรมพันธุ์), torsades de pointes, ตับวาย, ลมชัก, โรคปมประสาทฐานสมอง, focal hand dystonia และ blepharospasm
@@ -140,6 +188,8 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 9 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 18 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,31 @@ SIV เป็นไวรัสกลุ่มเลนติไวรัสท�
 
 ---
 
+<!-- review:begin th-lt-20261225-tenofovir-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Tenofovir เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT07258251](https://clinicaltrials.gov/study/NCT07258251) | Strengthening Hepatitis B Screening, Linkage to Care and Long-Term Monitoring in Phichit Province, Thailand: A Birth Bohort Approach | Phase 4 | Not Yet Recruiting | 6000 | Phichit Provincial Hospital, Phichit / 12 District Hospitals in Phichit Province | 2026-01-01 – 2028-12-31 |
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Chiang Mai Univ. ACTG CRS | 2005-05 – 2010-05 |
+| [NCT01641367](https://clinicaltrials.gov/study/NCT01641367) | A5288/MULTI-OCTAVE: Management Using Latest Technologies to Optimize Combination Therapy After Viral Failure | Phase 4 | Completed | 545 | 31802 Thai Red Cross AIDS Research Centre (TRC-ARC) CRS · 31784 Chiang Mai University HIV Treatment CRS | 2013-02-22 – 2018-12-31 |
+| [NCT01014481](https://clinicaltrials.gov/study/NCT01014481) | Appropriate Timing of HAART in Co-infected HIV/TB Patients | Phase 4 | Terminated | 156 | Bamrasnaradura Infectious Diseases Institute, Ministry of Public Health | 2009-10 – 2011-05 |
+| [NCT00651209](https://clinicaltrials.gov/study/NCT00651209) | A Single-arm Study Evaluating the Efficacy and Safety of Telbivudine With or Without add-on Tenofovir in Adults With HBeAg-positive Chronic Hepatitis… | Phase 4 | Completed | 105 | Novartis | 2008-02 |
+| [NCT04391608](https://clinicaltrials.gov/study/NCT04391608) | TDF Dose Adjustment VS. Switching to TAF in TDF-experienced CHB Patients With Renal Impairment | Phase 4 | Unknown | 80 | Faculty of Medicine Siriraj Hospital, Mahidol University | 2019-11-09 – 2022-07-31 |
+| [NCT00192595](https://clinicaltrials.gov/study/NCT00192595) | Tenofovir in HIV/HBV Coinfection | Phase 4 | Completed | 36 | Thai Red Cross AIDS Research Centre | 2004-01 – 2007-01 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | CMU HIV Prevention CRS | 2005-02 – 2015-05 |
+| [NCT00119106](https://clinicaltrials.gov/study/NCT00119106) | Bangkok Tenofovir Study, an HIV Pre-exposure Prophylaxis Trial, Bangkok, Thailand | Phase 2/3 | Completed | 2413 | Thailand Ministry of Public Health - U.S. CDC Collaboration | 2005-06 – 2014-10 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT01745822](https://clinicaltrials.gov/study/NCT01745822) | Maternal Antiviral Prophylaxis to Prevent Perinatal Transmission of Hepatitis B Virus in Thailand | Phase 3 | Completed | 654 | Banglamung Hospital · Chiang Kham Hospital · Mae Chan Hospital และอีก 14 แห่ง | 2013-01 – 2018-10 |
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | Siriraj Hospital ,Mahidol University NICHD CRS · Chiangrai Prachanukroh Hospital NICHD CRS · Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS | 2018-01-19 – 2020-10-03 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 34 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-tenofovir-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -146,6 +171,31 @@ SIV เป็นไวรัสกลุ่มเลนติไวรัสท�
 <!-- review:end th-lic-20261106-tenofovir-2 -->
 
 ---
+
+<!-- review:begin th-lf-20261225-tenofovir-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Tenofovir มีทะเบียนตำรับยา 59 รายการ ยังมีผล 42 รายการ และยกเลิกแล้ว 17 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM-COATED TABLET | 30 |
+| รูปแบบยา | FILM - COATED TABLET | 12 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 39 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 3 |
+| ประเภทสูตร | สูตรผสม | 31 |
+| ประเภทสูตร | ยาเดี่ยว | 11 |
+| ผู้รับอนุญาต | บริษัท ดีซีเอช ออริกา (ประเทศไทย) จำกัด | 9 |
+| ผู้รับอนุญาต | บริษัท แอตแลนต้า เมดดิคแคร์ จำกัด | 8 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 6 |
+| ผู้รับอนุญาต | บริษัท แคมเบอร์ ฟาร์มาซูติคอล จำกัด | 6 |
+| ผู้รับอนุญาต | บริษัท อินฟินิตี้ ฟาร์มาซูติคอล จำกัด | 3 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 7 รายการ | 10 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 42 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-tenofovir-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -203,6 +253,8 @@ SIV เป็นไวรัสกลุ่มเลนติไวรัสท�
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยถูกยกเลิก และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “หากจะพิจารณาการวางจำหน่าย ควรตรวจสอบสถานะและเหตุผลการยกเลิกทะเบียน และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-12-01 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 42 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

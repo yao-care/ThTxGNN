@@ -90,6 +90,31 @@ Myiasis เกิดจากตัวอ่อนแมลงวันที่
 
 ---
 
+<!-- review:begin th-lt-20261225-primaquine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Primaquine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT04704999](https://clinicaltrials.gov/study/NCT04704999) | Southeast Asia Dose Optimization of Tafenoquine | Phase 4 | Recruiting | 820 | Mahidol Vivax Research Unit (MVRU) · Shoklo Malaria Research Unit (SMRU) | 2024-07-22 – 2028-02-07 |
+| [NCT03337152](https://clinicaltrials.gov/study/NCT03337152) | Assessing a Risk Model for G6PD Deficiency | Phase 4 | Terminated | 54 | Shoklo Malaria Research Unit (SMRU) | 2018-05-07 – 2018-10-21 |
+| [NCT06191458](https://clinicaltrials.gov/study/NCT06191458) | Postpartum Primaquine in Breast Milk | Phase 4 | Completed | 12 | Shoklo Malaria Research Unit (SMRU) | 2024-07-09 – 2025-02-23 |
+| [NCT04984759](https://clinicaltrials.gov/study/NCT04984759) | Tafenoquine and Primaquine in Colostrum and Breast Milk | Phase 4 | Withdrawn | 0 | Shoklo Malaria Research Unit (SMRU) | 2023-07-01 – 2025-06-30 |
+| [NCT01074905](https://clinicaltrials.gov/study/NCT01074905) | Study on the Treatment of Vivax Malaria | Phase 3 | Completed | 655 | Shoklo Malaria Research Unit | 2010-05 – 2012-10 |
+| [NCT02216123](https://clinicaltrials.gov/study/NCT02216123) | Study to Assess the Incidence of Hemolysis, Safety, and Efficacy of Tafenoquine (SB-252263, WR238605) Versus Primaquine in Subjects With Plasmodium Vi… | Phase 3 | Completed | 251 | GSK Investigational Site | 2015-04-30 – 2016-11-04 |
+| [NCT01376167](https://clinicaltrials.gov/study/NCT01376167) | Ph 2B/3 Tafenoquine (TFQ) Study in Prevention of Vivax Relapse | Phase 2 | Completed | 851 | GSK Investigational Site | 2014-04-24 – 2016-11-18 |
+| [NCT01290601](https://clinicaltrials.gov/study/NCT01290601) | Study to Evaluate the Efficacy and Safety of Tafenoquine for the Treatment of Plasmodium Vivax in Adults | Phase 2 | Terminated | 70 | Bangkok Hospital for Tropical Diseases/Mahidol University | 2003-09-15 – 2005-01-10 |
+| [NCT02696954](https://clinicaltrials.gov/study/NCT02696954) | Study of Artemether-lumefantrine, Amodiaquine and Primaquine in Healthy Subjects | Phase 1/2 | Terminated | 17 | Faculty of Tropical Medicine, Mahidol University | 2016-11-18 – 2019-03 |
+| [NCT01872702](https://clinicaltrials.gov/study/NCT01872702) | Targeted Chemo-elimination (TCE) of Malaria | N/A | Completed | 8000 | Shoklo Malaria Research Unit | 2013-04 – 2017-07 |
+| [NCT01076868](https://clinicaltrials.gov/study/NCT01076868) | Incidence of Vivax Along the Thai Burma Border | N/A | Completed | 403 | Shoklo Malaria Research Unit | 2010-02 – 2014-09-02 |
+| [NCT01205178](https://clinicaltrials.gov/study/NCT01205178) | G6PD (Glucose-6-phosphate Dehydrogenase) Study to Evaluate Hemolysis Potential of TFQ (Tafenoquine) | Phase 1 | Completed | 192 | GSK Investigational Site | 2009-07-02 – 2013-04-01 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 18 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-primaquine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -106,6 +131,23 @@ Myiasis เกิดจากตัวอ่อนแมลงวันที่
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-primaquine-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Primaquine มีทะเบียนตำรับยา 6 รายการ ยังมีผล 1 รายการ และยกเลิกแล้ว 5 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 1 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 1 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 1 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-primaquine-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -160,6 +202,8 @@ Myiasis เกิดจากตัวอ่อนแมลงวันที่
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เนื่องจากทะเบียนเดิมถูกยกเลิก” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 1 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

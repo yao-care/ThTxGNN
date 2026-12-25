@@ -85,6 +85,29 @@ Clopidogrel เดิมใช้ป้องกันลิ่มเลือ�
 | [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | รายงานผู้ป่วย | J Interv Cardiol | ไมเกรนรุนแรงหลังปิดรูรั่วห้องหัวใจบน อาการบรรเทาเกือบทันทีหลังให้ Clopidogrel 300 มก. |
 | [22992406](https://pubmed.ncbi.nlm.nih.gov/22992406/) | 2012 | รายงานผู้ป่วย | Cephalalgia | ไมเกรนเกิดใหม่หลังปิดรูรั่วห้องหัวใจบน รายงานว่า Ticlopidine (ยาในกลุ่มเดียวกัน) ได้ผล |
 
+<!-- review:begin th-lt-20261225-clopidogrel-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Clopidogrel เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00153062](https://clinicaltrials.gov/study/NCT00153062) | PRoFESS - Prevention Regimen For Effectively Avoiding Second Strokes | Phase 4 | Completed | 20332 | 9.159.2797 Boehringer Ingelheim Investigational Site · 9.159.2798 Boehringer Ingelheim Investigational Site · 9.159.2799 Boehringer Ingelheim Investigational Site และอีก 2 แห่ง | 2003-08 |
+| [NCT00130039](https://clinicaltrials.gov/study/NCT00130039) | Trial of Cilostazol in Symptomatic Intracranial Arterial Stenosis II | Phase 4 | Completed | 457 | Ramathibodi Hospital · Siriraj Hospital | 2005-08 – 2009-01 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT01732822](https://clinicaltrials.gov/study/NCT01732822) | A Study Comparing Cardiovascular Effects of Ticagrelor and Clopidogrel in Patients With Peripheral Artery Disease | Phase 3 | Completed | 13885 | Research Site | 2012-12-04 – 2016-09-26 |
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Siriraj Hospital · Ramathibodi Hospital · Maharaj Nakorn Chiang Mai Hospital และอีก 1 แห่ง | 2014-07-22 – 2017-06-05 |
+| [NCT00396877](https://clinicaltrials.gov/study/NCT00396877) | Efficacy And Safety Of Clopidogrel In Neonates /Infants With Systemic To Pulmonary Artery Shunt Palliation | Phase 3 | Completed | 906 | Sanofi-Aventis Administraive Office | 2006-11 – 2010-02 |
+| [NCT00830960](https://clinicaltrials.gov/study/NCT00830960) | A Comparison of Antiplatelet Therapies in Asian Subjects With Acute Coronary Syndrome | Phase 3 | Completed | 720 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-02 – 2010-06 |
+| [NCT06165068](https://clinicaltrials.gov/study/NCT06165068) | Effects of Antiplatelet and Antioxidant Agents on Drusen Progression: A Pilot, Prospective Cohort Study | Phase 3 | Unknown | 174 | Department of ophthalmology, Faculty of medicine, Vajira hospital, Navamindradhiraj University | 2023-12 – 2026-09 |
+| [NCT02010632](https://clinicaltrials.gov/study/NCT02010632) | Comparative Pharmacodynamics and Pharmacokinetics Study of Generic and Reference Clopidogrel Products | Phase 1 | Completed | 32 | Faculty of Medicine, Khon Kaen University | 2013-08 – 2014-12 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 10 รายการ แสดงในตาราง 10 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-clopidogrel-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -125,6 +148,31 @@ Clopidogrel เดิมใช้ป้องกันลิ่มเลือ�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 34 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-clopidogrel-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Clopidogrel มีทะเบียนตำรับยา 34 รายการ ยังมีผล 12 รายการ และยกเลิกแล้ว 22 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 9 |
+| รูปแบบยา | FILM-COATED TABLET | 3 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 9 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 3 |
+| ประเภทสูตร | ยาเดี่ยว | 10 |
+| ประเภทสูตร | สูตรผสม | 2 |
+| ผู้รับอนุญาต | บริษัท ซาโนฟี่-อเวนตีส (ประเทศไทย) จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท แคสป้า ฟาร์มาซูติคอล (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 1 |
+| ผู้รับอนุญาต | บริษัท อัลลายแอนซ์ ฟาร์มา จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัทแซนดอส (ประเทศไทย) จำกัด | 1 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 2 รายการ | 2 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 12 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-clopidogrel-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -171,6 +219,8 @@ Clopidogrel เดิมใช้ป้องกันลิ่มเลือ�
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยก็ถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เนื่องจากทะเบียนเดิมถูกยกเลิก” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 10 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 12 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

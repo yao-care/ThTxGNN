@@ -80,6 +80,22 @@ Omeprazole เป็นยากลุ่มยับยั้งการหล
 | [9306611](https://pubmed.ncbi.nlm.nih.gov/9306611/) | 1997 | Case series | Surg Today | โรค Crohn ที่ดูโอดีนัมทำให้ทางออกกระเพาะอุดตัน ต้องผ่าตัดรักษา |
 | [8165479](https://pubmed.ncbi.nlm.nih.gov/8165479/) | 1994 | Case series | Surg Endosc | แผลที่รอยต่อหลังผ่าตัดกระเพาะอาหาร ซึ่งอาจมีภาวะแทรกซ้อนรวมถึงการอุดตัน |
 
+<!-- review:begin th-lt-20261225-omeprazole-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Omeprazole เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT05646862](https://clinicaltrials.gov/study/NCT05646862) | A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, H… | Phase 3 | Recruiting | 420 | Chulalongkorn Hospital · Maharaj Nakorn Chiang Mai Hospital · Chulabhorn Hospital และอีก 1 แห่ง | 2023-06-07 – 2029-03-30 |
+| [NCT03205228](https://clinicaltrials.gov/study/NCT03205228) | Treatment in Patients With Globus: Psychoeducation, Anxiolytics or Proton Pump Inhibitors | Phase 3 | Completed | 40 | Division of gastroenterology, Department of Medicine, Siriraj hospital | 2017-07-07 – 2018-07-28 |
+| [NCT04394663](https://clinicaltrials.gov/study/NCT04394663) | High Dose Oral Omeprazole in High Risk UGIB | N/A | Recruiting | 128 | King Chulalongkorn Memorial Hospital · Surin Hospital | 2020-10-01 – 2025-12-31 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 3 รายการ แสดงในตาราง 3 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-omeprazole-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -121,6 +137,37 @@ Omeprazole เป็นยากลุ่มยับยั้งการหล
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-omeprazole-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Omeprazole มีทะเบียนตำรับยา 195 รายการ ยังมีผล 73 รายการ และยกเลิกแล้ว 122 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE HARD | 34 |
+| รูปแบบยา | CAPSULE, HARD | 11 |
+| รูปแบบยา | GASTRO-RESISTANT CAPSULE, HARD | 7 |
+| รูปแบบยา | HARD CAPSULE | 6 |
+| รูปแบบยา | STERILE POWDER | 5 |
+| รูปแบบยา | MODIFIED-RELEASE CAPSULE, HARD | 2 |
+| รูปแบบยา | LYOPHILISATE FOR SOLUTION FOR INJECTION | 2 |
+| รูปแบบยา | POWDER FOR SOLUTION FOR INJECTION | 1 |
+| รูปแบบยา | อื่น ๆ อีก 5 รายการ | 5 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 72 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 73 |
+| ผู้รับอนุญาต | บริษัท โปลิฟาร์ม จำกัด | 5 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด ภิญโญฟาร์มาซี | 5 |
+| ผู้รับอนุญาต | บริษัท เอช.เค.ฟาร์มาซูติคอล จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ห้างขายยาตราเจ็ดดาว จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ฟาร์มาแลนด์ (1982) จำกัด | 4 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 35 รายการ | 51 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 73 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-omeprazole-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบรายการปฏิกิริยาระหว่างยาทั้งหมด 100 รายการ ที่สำคัญคือระดับรุนแรง (Major) ได้แก่ acalabrutinib และ atazanavir ส่วนระดับปานกลางที่พบ เช่น hydrochlorothiazide, alprazolam, atorvastatin, fenofibrate, amphetamine และกลุ่ม amphotericin B
@@ -152,6 +199,8 @@ Omeprazole เป็นยากลุ่มยับยั้งการหล
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 3 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 73 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

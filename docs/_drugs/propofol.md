@@ -99,6 +99,29 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 
 ---
 
+<!-- review:begin th-lt-20261225-propofol-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Propofol เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01540084](https://clinicaltrials.gov/study/NCT01540084) | Cocktail Sedation Containing Propofol Versus Conventional Sedation for Endoscopic Retrograde Cholangiopancreatography (ERCP) | Phase 4 | Completed | 205 | Gastroenterology Unit, King Chulalongkorn Memorial Hospital | 2006-12 – 2009-12 |
+| [NCT01709422](https://clinicaltrials.gov/study/NCT01709422) | Efficacy and Safety Profiles of Combination Sedation Propofol With Midazolam and Meperidine. | Phase 4 | Completed | 140 | NKC Institues of Gastroenterology and Hepatology, Prince of Songkla University | 2010-06 – 2012-11 |
+| [NCT02733705](https://clinicaltrials.gov/study/NCT02733705) | Intravenous Propofol and Fentanyl vs Propofol for Sedation in TRUS Biopsy | Phase 4 | Completed | 124 | Sirilak Suksompong | 2017-01-01 – 2018-05-31 |
+| [NCT02065947](https://clinicaltrials.gov/study/NCT02065947) | Three-level Injection Paravertebral Block vs General Anesthesia in Mastectomy | Phase 1/2 | Completed | 60 | Faculty of Medicine Ramathibodi Hospital | 2013-10 |
+| [NCT03120442](https://clinicaltrials.gov/study/NCT03120442) | Postoperative Delirium After Total Knee Arthroplasty Under Regional Anesthesia | N/A | Unknown | 600 | Siriraj Hospital | 2017-06-14 – 2022-08 |
+| [NCT06203405](https://clinicaltrials.gov/study/NCT06203405) | The Efficacy of P0.1-guided Sedation Protocol in Critically Ill Patients Receiving Invasive Mechanical Ventilation: A Randomized Controlled Trial | N/A | Recruiting | 214 | Siriraj Hospital | 2023-12-22 – 2026-06-30 |
+| [NCT06218680](https://clinicaltrials.gov/study/NCT06218680) | Efficacy of Low Dose Propofol Given at the End of Sevoflurane Anesthesia for Prevention of Emergence Agitation in Pediatric Patient Undergoing MRI Sca… | N/A | Unknown | 134 | Khon kaen University | 2024-01-20 – 2025-04-30 |
+| [NCT04051099](https://clinicaltrials.gov/study/NCT04051099) | Bilateral Superficial Cervical Plexus Block in Thyroid/Parathyroid Surgery | N/A | Unknown | 52 | Faculty of Medicine Siriraj Hospital, Mahidol University | 2018-03-01 – 2021-12-15 |
+| [NCT04664595](https://clinicaltrials.gov/study/NCT04664595) | Requirements of Propofol With Target Controlled Infusions for Supraglottic Airway Devices | N/A | Completed | 40 | Price of Songkla University · Songklanagarind Hospital | 2012-06 – 2013-12 |
+| [NCT02174913](https://clinicaltrials.gov/study/NCT02174913) | Awakening in Spine Surgery: A Comparison Between Clinical Signs and Bispectral Index | N/A | Completed | 34 | Mahidol University, siriraj hospital | 2014-05 – 2016-02 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 10 รายการ แสดงในตาราง 10 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-propofol-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -141,6 +164,31 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-propofol-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Propofol มีทะเบียนตำรับยา 43 รายการ ยังมีผล 10 รายการ และยกเลิกแล้ว 33 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | EMULSION FOR INJECTION/INFUSION | 3 |
+| รูปแบบยา | STERILE EMULSION | 3 |
+| รูปแบบยา | EMULSION FOR INJECTION | 3 |
+| รูปแบบยา | LARGE VOLUME PARENTERAL | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 10 |
+| ประเภทสูตร | ยาเดี่ยว | 10 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด ภิญโญฟาร์มาซี | 2 |
+| ผู้รับอนุญาต | บริษัท เฟรเซนีอุส คาบี (ไทยแลนด์) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท เมอร์สเมดิก (ไทยแลนด์) จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท ส.เจริญเภสัชเทรดดิ้ง จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท บี.บราวน์ (ประเทศไทย) จำกัด | 1 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 3 รายการ | 3 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 10 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-propofol-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -192,6 +240,8 @@ Propofol เป็นยาสลบชนิดฉีดที่ขึ้น�
 | 2026-11-06 | ลบออก: “ทะเบียนในไทยถูกยกเลิก และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ขณะนี้ไม่มีทะเบียนที่ยังใช้ได้” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Diprivan (propofol) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3105799-a4b6-f3f4-e6e2-b2b29bbdb538) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 10 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 10 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

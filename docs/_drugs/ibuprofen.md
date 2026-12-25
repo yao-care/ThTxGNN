@@ -84,6 +84,23 @@ Ibuprofen เดิมใช้บรรเทาปวด ลดไข้ แ�
 
 ---
 
+<!-- review:begin th-lt-20261225-ibuprofen-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Ibuprofen เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00792818](https://clinicaltrials.gov/study/NCT00792818) | The Efficacy and Safety of Curcuma Domestica Extracts and Ibuprofen in Knee Osteoarthritis | Phase 3 | Completed | 367 | Faculty of Medicine Siriraj Hospital, Mahidol University · Faculty of Medicine, Chiang Mai University · KhonKaen University Hospital และอีก 3 แห่ง | 2008-12 – 2012-10 |
+| [NCT01131000](https://clinicaltrials.gov/study/NCT01131000) | Efficacy, Safety, and Pharmacokinetics of Intravenous Ibuprofen in Adult Febrile Patients | Phase 3 | Completed | 123 | Mahidol University Siriraj Hospital | 2002-06 – 2005-08 |
+| [NCT06231212](https://clinicaltrials.gov/study/NCT06231212) | Efficacy of a Standardized Centella Asiatica Extract in Patients With Temporomandibular Disorder | Phase 2/3 | Completed | 23 | Chulalongkorn University | 2020-08-05 – 2022-12-30 |
+| [NCT06188143](https://clinicaltrials.gov/study/NCT06188143) | Study of Pain Control in Diagnostic Hysteroscopy | N/A | Completed | 58 | Phramongkutklao College of Medicine and Hospital | 2022-12-22 – 2023-06-22 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 4 รายการ แสดงในตาราง 4 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-ibuprofen-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -126,6 +143,39 @@ Ibuprofen เดิมใช้บรรเทาปวด ลดไข้ แ�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-ibuprofen-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Ibuprofen มีทะเบียนตำรับยา 865 รายการ ยังมีผล 228 รายการ และยกเลิกแล้ว 637 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 95 |
+| รูปแบบยา | FILM-COATED TABLET | 49 |
+| รูปแบบยา | SUSPENSION | 25 |
+| รูปแบบยา | CAPSULE, SOFT | 17 |
+| รูปแบบยา | ORAL SUSPENSION | 16 |
+| รูปแบบยา | CAPSULE SOFT | 7 |
+| รูปแบบยา | COMPRESSED TABLET | 7 |
+| รูปแบบยา | TABLET | 3 |
+| รูปแบบยา | อื่น ๆ อีก 6 รายการ | 9 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 224 |
+| ประเภทยาตามกฎหมาย | ยาที่ไม่ใช่ยาอันตรายหรือยาควบคุมพิเศษ | 3 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 208 |
+| ประเภทสูตร | สูตรผสม | 20 |
+| ผู้รับอนุญาต | บริษัท ห้างขายยาตราเจ็ดดาว จำกัด | 20 |
+| ผู้รับอนุญาต | บริษัท เมดิซีน โปรดักส์ จำกัด | 9 |
+| ผู้รับอนุญาต | บริษัท ฟาร์มาสันต์ แล็บบอราตอรี่ส์ จำกัด | 9 |
+| ผู้รับอนุญาต | บริษัท เมก้า ไลฟ์ไซแอ็นซ์ จำกัด (มหาชน) | 9 |
+| ผู้รับอนุญาต | บริษัท ที. แมน ฟาร์มา จำกัด | 8 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 64 รายการ | 173 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 228 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-ibuprofen-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -182,6 +232,8 @@ Ibuprofen เดิมใช้บรรเทาปวด ลดไข้ แ�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ใบอนุญาตในไทยถูกยกเลิกทั้งหมด และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 4 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 228 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

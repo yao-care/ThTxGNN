@@ -74,6 +74,22 @@ Paliperidone เดิมใช้รักษา **โรคจิตเภท*
 
 <!-- review:end th-lic-20261031-paliperidone-1 -->
 
+<!-- review:begin th-lt-20261225-paliperidone-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Paliperidone เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01387542](https://clinicaltrials.gov/study/NCT01387542) | Safety and Efficacy Study of Paliperidone Extended Release (ER) Among Thai Schizophrenia Participants | Phase 4 | Completed | 40 | Chiang Mai · Songkhla | 2009-08 – 2010-09 |
+| [NCT01051531](https://clinicaltrials.gov/study/NCT01051531) | A Safety, Tolerability, and Treatment Response Study of Paliperidone Palmitate Administered to Patients With Schizophrenia | Phase 3 | Completed | 546 | Bangkok · Khon Kaen · Songkhla และอีก 1 แห่ง | 2010-04-22 – 2013-05-17 |
+| [NCT01150448](https://clinicaltrials.gov/study/NCT01150448) | A Safety and Pharmacokinetic Study of Paliperidone Palmitate in Patients With Schizophrenia | Phase 1 | Completed | 212 | Bangkok · Chiang Mai | 2007-09 – 2009-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 3 รายการ แสดงในตาราง 3 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-paliperidone-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -101,6 +117,26 @@ Paliperidone เดิมใช้รักษา **โรคจิตเภท*
 | 1C 63/53 (NC) | INVEGA (EXTENDED-RELEASE TABLETS, 9 MG) | EXTENDED RELEASE TABLET | ยกเลิก(3 มีนาคม 2554) |
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-paliperidone-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Paliperidone มีทะเบียนตำรับยา 19 รายการ ยังมีผล 8 รายการ และยกเลิกแล้ว 11 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | EXTENDED RELEASE TABLET | 3 |
+| รูปแบบยา | PROLONGED-RELEASE SUSPENSION FOR INJECTION | 2 |
+| รูปแบบยา | PROLONGED-RELEASE STERILE SUSPENSION | 2 |
+| รูปแบบยา | PROLONGED-RELEASE SUSPENSION FOR INJECTION IN PRE-FILLED SYRINGE | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 8 |
+| ประเภทสูตร | ยาเดี่ยว | 8 |
+| ผู้รับอนุญาต | บริษัท แจนเซ่น-ซีแลก จำกัด | 8 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 8 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-paliperidone-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -159,6 +195,8 @@ Paliperidone เดิมใช้รักษา **โรคจิตเภท*
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ตรวจสอบสถานะการขึ้นทะเบียนใหม่ในไทย เนื่องจากใบอนุญาตเดิมถูกยกเลิก” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 3 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 8 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

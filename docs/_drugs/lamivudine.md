@@ -87,6 +87,31 @@ SIV เป็นไวรัสเรโทรกลุ่มเดียวก�
 | [11689641](https://pubmed.ncbi.nlm.nih.gov/11689641/) | 2001 | สัตว์ทดลอง | Journal of Virology | ไขกระดูกในลิงที่ติด SHIV ยังบกพร่องแม้ไวรัสในเลือดลดลงด้วย HAART |
 | [9237655](https://pubmed.ncbi.nlm.nih.gov/9237655/) | 1997 | ในหลอดทดลอง | FEBS Letters | อนุพันธ์ prodrug ของ ddA และ d4A มีฤทธิ์ต้าน HIV, SIV และ HBV สูงกว่ายาต้นแบบ 100–1000 เท่า |
 
+<!-- review:begin th-lt-20261225-lamivudine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Lamivudine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Chiang Mai Univ. ACTG CRS | 2005-05 – 2010-05 |
+| [NCT01618305](https://clinicaltrials.gov/study/NCT01618305) | Evaluating the Response to Two Antiretroviral Medication Regimens in HIV-Infected Pregnant Women, Who Begin Antiretroviral Therapy Between 20 and 36 W… | Phase 4 | Completed | 408 | Siriraj Hospital ,Mahidol University NICHD CRS · Bhumibol Adulyadej Hospital · Chiangrai Prachanukroh Hospital NICHD CRS | 2013-09-05 – 2018-12-11 |
+| [NCT01014481](https://clinicaltrials.gov/study/NCT01014481) | Appropriate Timing of HAART in Co-infected HIV/TB Patients | Phase 4 | Terminated | 156 | Bamrasnaradura Infectious Diseases Institute, Ministry of Public Health | 2009-10 – 2011-05 |
+| [NCT03675815](https://clinicaltrials.gov/study/NCT03675815) | Body Composition Sub-study of the D2EFT Trial | Phase 4 | Completed | 155 | The HIV Netherlands Australia Thailand Research Collaboration (HIV-NAT), Thai Red Cross Research Centre | 2019-12-05 – 2024-01-15 |
+| [NCT00192595](https://clinicaltrials.gov/study/NCT00192595) | Tenofovir in HIV/HBV Coinfection | Phase 4 | Completed | 36 | Thai Red Cross AIDS Research Centre | 2004-01 – 2007-01 |
+| [NCT01338025](https://clinicaltrials.gov/study/NCT01338025) | Evaluation of 3TC or FTC Mono-therapy Compared to Continuing HAART as a Bridging Strategy | Phase 4 | Terminated | 33 | Siriraj Hospital Mahidol University CRS (8251) · Chiang Mai University Pediatrics-Obstetrics CRS (20101) | 2011-03 – 2013-05 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | CMU HIV Prevention CRS | 2005-02 – 2015-05 |
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Chulalongkorn Univ Hosp / HIV / NAT Rsch Collab · Bamrasnaradura Hosp | 2000-06 – 2002-04 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT06203132](https://clinicaltrials.gov/study/NCT06203132) | DORAvirine Versus DOlutegravir Based Antiretroviral Regimens in Treatment-naïve People Living With HIV-1 Infection | Phase 3 | Recruiting | 610 | Chiangrai Prachanukroh · Lampang Hospital Internal Medicine department · Phayao Hospital Internal Medicine department | 2025-01-27 – 2029-01 |
+| [NCT01352715](https://clinicaltrials.gov/study/NCT01352715) | Study of Options for Second-Line Effective Combination Therapy (SELECT) | Phase 3 | Completed | 515 | Chiang Mai University ACTG CRS (11501) | 2012-03-13 – 2014-10-29 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 34 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-lamivudine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -127,6 +152,32 @@ SIV เป็นไวรัสเรโทรกลุ่มเดียวก�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 74 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-lamivudine-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Lamivudine มีทะเบียนตำรับยา 74 รายการ ยังมีผล 26 รายการ และยกเลิกแล้ว 48 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM-COATED TABLET | 17 |
+| รูปแบบยา | FILM - COATED TABLET | 6 |
+| รูปแบบยา | ORAL SOLUTION | 1 |
+| รูปแบบยา | COATED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 26 |
+| ประเภทสูตร | สูตรผสม | 21 |
+| ประเภทสูตร | ยาเดี่ยว | 5 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 8 |
+| ผู้รับอนุญาต | บริษัท แอตแลนต้า เมดดิคแคร์ จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท แกล็กโซสมิทไคล์น (ประเทศไทย) จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท แคมเบอร์ ฟาร์มาซูติคอล จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท อินฟินิตี้ ฟาร์มาซูติคอล จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 5 รายการ | 5 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 26 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-lamivudine-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -178,6 +229,8 @@ SIV เป็นไวรัสเรโทรกลุ่มเดียวก�
 | 2026-11-06 | ลบออก: “ใบอนุญาตในไทยถูกยกเลิกทั้งหมด และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “สถานะทะเบียนที่ยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 26 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

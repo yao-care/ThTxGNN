@@ -88,6 +88,26 @@ Ketamine เป็นยาที่ออกฤทธิ์ต้านตั�
 
 วรรณกรรมที่เหลือเกี่ยวกับ ketamine และ esketamine ในโรคอื่น จึงไม่นำมาแสดงเป็นหลักฐานของข้อบ่งใช้ที่ทำนาย
 
+<!-- review:begin th-lt-20261225-ketamine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Ketamine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT03879564](https://clinicaltrials.gov/study/NCT03879564) | Ketamine-fentanyl VS Fentanyl for Analgosedation in SICU | Phase 4 | Completed | 118 | Faculty of medicine Siriraj hospital | 2019-04-05 – 2024-06-30 |
+| [NCT06267638](https://clinicaltrials.gov/study/NCT06267638) | Comparison of Postoperative Pain Score Between Perioperative Intravenous Ketamine and Placebo in Patients Undergoing Unilateral Total Knee Arthroplast… | Phase 4 | Unknown | 100 | Chomthong hospital | 2024-01-22 – 2025-12-31 |
+| [NCT04524130](https://clinicaltrials.gov/study/NCT04524130) | Intraoperative Lidocaine and Combined With Ketamine on Opioid After Bariatric Surgery | Phase 4 | Completed | 87 | Faculty of medicine Siriraj hospital | 2021-04-01 – 2025-01-31 |
+| [NCT02570230](https://clinicaltrials.gov/study/NCT02570230) | Ketamine Combination With Spinal Morphine for Post Thoracic Surgery Pain : A Randomized Control Study | Phase 4 | Completed | 32 | Department of Anesthesiology, Faculty of Medicine, Siriraj Hospital, Mahidol University | 2017-10-01 – 2018-12-31 |
+| [NCT03280017](https://clinicaltrials.gov/study/NCT03280017) | Ketamine With Multilevel Paravertebral Block for Post Video-assisted Thoracic Surgery Pain | Phase 4 | Completed | 32 | Siriraj Hospital | 2017-09-25 – 2018-12-31 |
+| [NCT05026203](https://clinicaltrials.gov/study/NCT05026203) | Effectiveness of Ketamine Treatment for Three Consecutive Days in Depression | Phase 4 | Completed | 24 | Keerati Pattanaseri | 2021-09-01 – 2023-11-30 |
+| [NCT02065947](https://clinicaltrials.gov/study/NCT02065947) | Three-level Injection Paravertebral Block vs General Anesthesia in Mastectomy | Phase 1/2 | Completed | 60 | Faculty of Medicine Ramathibodi Hospital | 2013-10 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 7 รายการ แสดงในตาราง 7 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-ketamine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -141,11 +161,12 @@ Ketamine เป็นยาที่ออกฤทธิ์ต้านตั�
 
 ## บันทึกการตรวจสอบ
 
-ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกจากเอกสารกำกับยาทางการหรือฐานข้อมูลที่อ้างถึง (พร้อมคำแปลอย่างไม่เป็นทางการ) ผลการทำนายของแบบจำลอง ระดับหลักฐาน และข้อสรุปไม่ได้ถูกเขียนใหม่
+ด้านล่างคือบันทึกการตรวจสอบของหน้านี้ ซึ่งตรวจสอบกับข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) การแก้ไขจำกัดเฉพาะข้อเท็จจริงพื้นฐาน ไม่ได้เขียนการคาดการณ์ของโมเดล ระดับหลักฐาน หรือข้อสรุปใหม่ ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกจากเอกสารกำกับยาทางการหรือฐานข้อมูลที่อ้างถึง (พร้อมคำแปลอย่างไม่เป็นทางการ)
 
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 7 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

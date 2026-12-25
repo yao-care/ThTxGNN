@@ -75,6 +75,26 @@ evidence_level: N/A
 |------|
 | ไม่มี |
 
+<!-- review:begin th-lt-20261225-enalapril-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Enalapril เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01305850](https://clinicaltrials.gov/study/NCT01305850) | The Effect of Aliskiren and Losartan on Peritoneal Membrane in Continuous Ambulatory Peritoneal Dialysis Patients | Phase 4 | Unknown | 100 | Chulalongkorn University | 2010-07 – 2011-10 |
+| [NCT01041963](https://clinicaltrials.gov/study/NCT01041963) | The Effect of Enalapril and Losartan on Peritoneal Membrane in Continuous Ambulatory Peritoneal Dialysis Patients | Phase 4 | Unknown | 90 | Chulalongkorn university | 2009-06 – 2010-09 |
+| [NCT01035255](https://clinicaltrials.gov/study/NCT01035255) | This Study Will Evaluate the Efficacy and Safety of LCZ696 Compared to Enalapril on Morbidity and Mortality of Patients With Chronic Heart Failure | Phase 3 | Terminated | 8442 | Novartis Investigative Site | 2009-12 – 2014-05 |
+| [NCT00853658](https://clinicaltrials.gov/study/NCT00853658) | Efficacy and Safety of Aliskiren and Aliskiren/Enalapril Combination on Morbidity-mortality in Patients With Chronic Heart Failure | Phase 3 | Completed | 7064 | Novartis Investigative Site | 2009-03 – 2015-10 |
+| [NCT03066804](https://clinicaltrials.gov/study/NCT03066804) | A Randomized, Double-blind Controlled Study Comparing LCZ696 to Medical Therapy for Comorbidities in HFpEF Patients | Phase 3 | Completed | 2572 | Novartis Investigative Site | 2017-08-22 – 2019-10-28 |
+| [NCT02678312](https://clinicaltrials.gov/study/NCT02678312) | Study to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of LCZ696 Followed by a 52-week, Double-blind Study of LCZ696 Compared W… | Phase 2/3 | Completed | 393 | Novartis Investigative Site | 2016-11-03 – 2022-01-03 |
+| [NCT01364675](https://clinicaltrials.gov/study/NCT01364675) | Primary Prevention of Cardiovascular Disease (CVD) in Pre-diabetic & Pre-hypertensive Subjects | N/A | Unknown | 8900 | Ubon ratchathani Public Health Office | 2012-01 – 2016-12 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 7 รายการ แสดงในตาราง 7 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-enalapril-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -116,6 +136,30 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-enalapril-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Enalapril มีทะเบียนตำรับยา 175 รายการ ยังมีผล 22 รายการ และยกเลิกแล้ว 153 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | TABLET | 13 |
+| รูปแบบยา | COMPRESSED TABLET | 8 |
+| รูปแบบยา | FILM-COATED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 22 |
+| ประเภทสูตร | ยาเดี่ยว | 22 |
+| ผู้รับอนุญาต | บริษัท เบอร์ลินฟาร์มาซูติคอลอินดัสตรี้ จำกัด | 4 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด จีไอเอส ฟาร์มา | 4 |
+| ผู้รับอนุญาต | บริษัท ฟาร์มาสันต์ แล็บบอราตอรี่ส์ จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ชุมชนเภสัชกรรม (มหาชน) | 2 |
+| ผู้รับอนุญาต | บริษัท ไบโอแลป จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 4 รายการ | 7 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 22 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-enalapril-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ข้อห้ามใช้ (จากฐานความรู้ TxGNN ไม่ใช่ข้อความในเอกสารกำกับยา)**: ภาวะ angioedema ทุกประเภท ได้แก่ angioedema ที่เกิดจากยากลุ่มที่ปิดกั้นระบบ renin-angiotensin-aldosterone, angioedema ชนิดไม่เกี่ยวกับฮิสตามีน, angioedema แบบเกิดภายหลัง และ angioedema ทางพันธุกรรม
@@ -141,6 +185,8 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 7 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 22 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

@@ -98,6 +98,25 @@ Tacrolimus เดิมใช้ป้องกันการปฏิเสธ
 
 ---
 
+<!-- review:begin th-lt-20261225-tacrolimus-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Tacrolimus เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01333410](https://clinicaltrials.gov/study/NCT01333410) | Comparison of Efficacy and Safety of 0.1% Tacrolimus and 0.1% Mometasone Furoate for Adult Vitiligo | Phase 4 | Unknown | 30 | Department of Dermatology, Faculty of Medicine Siriraj Hospital | 2009-06 – 2013-12 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT01068054](https://clinicaltrials.gov/study/NCT01068054) | Efficacy Study of FK-506 and Cyclosporine in Vernal Keratoconjunctivits (VKC) | Phase 2/3 | Completed | 24 | Faculty of Medicine Siriraj Hospital | 2003-06 – 2005-05 |
+| [NCT01580865](https://clinicaltrials.gov/study/NCT01580865) | Comparison Between Tacrolimus (TAC) and Mycophenolate Mofetil (MMF) for Induction of Remission in Lupus Nephritis | N/A | Completed | 84 | Ramathibodi Hospital | 2012-05 – 2017-03 |
+| [NCT02091973](https://clinicaltrials.gov/study/NCT02091973) | MicroRNA Expression in Everolimus-based Versus Tacrolimus-based Regimens in Kidney Transplantation | N/A | Unknown | 50 | Chulalongkorn University | 2010-06 – 2015-12 |
+| [NCT04542733](https://clinicaltrials.gov/study/NCT04542733) | The Efficacy of Everolimus With Reduced-dose Tacrolimus Versus Reduced-dose Tacrolimus and Leflunomide in Treatment of BK Virus Infection in Kidney Tr… | N/A | Active Not Recruiting | 50 | King Chulalongkorn Memorial Hospital | 2023-06-15 – 2028-07 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-tacrolimus-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -148,6 +167,34 @@ Tacrolimus เดิมใช้ป้องกันการปฏิเสธ
 <!-- review:end th-lic-20261106-tacrolimus-2 -->
 
 ---
+
+<!-- review:begin th-lf-20261225-tacrolimus-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Tacrolimus มีทะเบียนตำรับยา 48 รายการ ยังมีผล 29 รายการ และยกเลิกแล้ว 19 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, HARD | 12 |
+| รูปแบบยา | PROLONGED-RELEASE CAPSULE, HARD | 6 |
+| รูปแบบยา | SUSTAINED RELEASE CAPSULE | 5 |
+| รูปแบบยา | CAPSULE HARD | 2 |
+| รูปแบบยา | OINTMENT | 2 |
+| รูปแบบยา | STERILE SOLUTION | 1 |
+| รูปแบบยา | PROLONGED-RELEASE CAPSULE,HARD | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 29 |
+| ประเภทสูตร | ยาเดี่ยว | 29 |
+| ผู้รับอนุญาต | บริษัท แอสเทลลัส ฟาร์มา (ไทยแลนด์) จำกัด | 9 |
+| ผู้รับอนุญาต | บริษัท แซนดอส (ประเทศไทย) จำกัด | 6 |
+| ผู้รับอนุญาต | บริษัท โลตัส ฟาร์มาซูติคอล (ประเทศไทย) จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท สยามไบโอไซเอนซ์ จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท เบอร์ลินฟาร์มาซูติคอลอินดัสตรี้ จำกัด | 3 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 2 รายการ | 5 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 29 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-tacrolimus-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -212,6 +259,8 @@ Tacrolimus เดิมใช้ป้องกันการปฏิเสธ
 | 2026-11-06 | ลบออก: “ใบอนุญาตนี้อยู่ในสถานะ **ยกเลิกแล้ว** และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “และใบอนุญาตเดิมถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 29 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

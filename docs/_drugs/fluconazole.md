@@ -82,6 +82,25 @@ Fluconazole เป็นยาต้านเชื้อราในกลุ�
 
 ---
 
+<!-- review:begin th-lt-20261225-fluconazole-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Fluconazole เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT05421858](https://clinicaltrials.gov/study/NCT05421858) | A Phase 3 Efficacy and Safety Study of Fosmanogepix for the Treatment of Adult Participants With Candidemia and/or Invasive Candidiasis. | Phase 3 | Recruiting | 450 | Vajira Hospital · Siriraj Hospital · Maharaj Nakorn Chiang Mai Hospital และอีก 2 แห่ง | 2024-12-11 – 2028-01-30 |
+| [NCT03667690](https://clinicaltrials.gov/study/NCT03667690) | Study of Rezafungin Compared to Caspofungin in Subjects With Candidemia and/or Invasive Candidiasis | Phase 3 | Completed | 199 | King Chulalongkorn Memorial Hospital · Rajavithi Hospital · Ramathibodi Hospital และอีก 5 แห่ง | 2018-10-07 – 2021-10-07 |
+| [NCT00002399](https://clinicaltrials.gov/study/NCT00002399) | A Comparison of SCH 56592 and Fluconazole in the Treatment of Oropharyngeal Candidiasis (OPC) in HIV-Positive Patients | Phase 2 | Completed | 500 | Program on AIDS / Thai Red Cross Society | – |
+| [NCT00885703](https://clinicaltrials.gov/study/NCT00885703) | High-Dose Fluconazole for the Treatment of Cryptococcal Meningitis in HIV-Infected Individuals | Phase 1/2 | Completed | 168 | Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS | 2010-04-16 – 2017-01-12 |
+| [NCT00145249](https://clinicaltrials.gov/study/NCT00145249) | Amphotericin Alone or in Combination With Fluconazole for AIDS-Associated Meningitis | Phase 2 | Completed | 143 | Ramathibodi Hospital, Mahidol University · Mahidol University - Siriraj Hospital - Medicine · Chiang Mai University และอีก 2 แห่ง | 2005-05 – 2008-04 |
+| [NCT01392430](https://clinicaltrials.gov/study/NCT01392430) | Discontinuation of Primary and Secondary Prophylaxis for Opportunistic Infections in HIV-infected Patients | N/A | Completed | 74 | Maharaj Nakorn Chiang Mai Hospital, Department of Medicine, Chiang Mai University | 2009-06 – 2012-01 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-fluconazole-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -124,6 +143,31 @@ Fluconazole เป็นยาต้านเชื้อราในกลุ�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-fluconazole-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Fluconazole มีทะเบียนตำรับยา 87 รายการ ยังมีผล 14 รายการ และยกเลิกแล้ว 73 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE HARD | 9 |
+| รูปแบบยา | CAPSULE, HARD | 3 |
+| รูปแบบยา | STERILE SOLUTION | 1 |
+| รูปแบบยา | HARD CAPSULE | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 14 |
+| ประเภทสูตร | ยาเดี่ยว | 14 |
+| ผู้รับอนุญาต | บริษัท สยามเภสัช จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท ไบโอแลป จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท แอล.บี.เอส. แลบบอเรตอรี่ จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท ที.โอ.เคมีคอลส์ (1979) จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 1 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 4 รายการ | 4 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 14 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-fluconazole-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -173,6 +217,8 @@ Fluconazole เป็นยาต้านเชื้อราในกลุ�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “นอกจากนี้ใบอนุญาตเดียวในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Diflucan (fluconazole) prescribing information, Roerig](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f694c617-3383-416c-91b6-b94fda371204) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 14 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

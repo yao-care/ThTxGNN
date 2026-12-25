@@ -74,6 +74,31 @@ Dexamethasone เป็นยากลุ่มกลูโคคอร์ติ
 
 ปัจจุบันยังไม่มีวรรณกรรมที่เกี่ยวข้อง
 
+<!-- review:begin th-lt-20261225-dexamethasone-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Dexamethasone เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT02102815](https://clinicaltrials.gov/study/NCT02102815) | Efficacy of Preoperative Intravenous Dexamethasone in Primary Total Knee Arthroplasty | Phase 4 | Completed | 100 | Orthopaedic department, Faculty of medicine, Thammasat university | 2014-05 – 2016-06 |
+| [NCT02760459](https://clinicaltrials.gov/study/NCT02760459) | Effects of Perioperative Intravenous Dexamethasone on the Severity of Persistent Postsurgical Pain After Total Knee Arthroplasty : A Prospective, Rand… | Phase 4 | Unknown | 70 | Department of Orthopedics, Chiang Mai University | 2016-10 |
+| [NCT06367855](https://clinicaltrials.gov/study/NCT06367855) | Efficacy and Safety of Preemptive Intravenous Dexamethasone in MIS-TLIF | Phase 4 | Recruiting | 60 | Thammasat university hospital | 2024-05-01 – 2025-12-31 |
+| [NCT03542617](https://clinicaltrials.gov/study/NCT03542617) | Effect of Preoperative Intravenous Dexamethasone on Postoperative Pain After Primary Total Hip Arthroplasty | Phase 4 | Unknown | 57 | Department of Orthopedics, Chiang Mai University | 2016-10-05 – 2020-12-31 |
+| [NCT03486548](https://clinicaltrials.gov/study/NCT03486548) | Analgesic Efficacy of Adding SCB With Low Concentration Bupivacaine Combined With Dexamethasone on Pain After TKA | Phase 4 | Unknown | 50 | Siriraj Hospital, Mahidol University | 2018-04 – 2019-02 |
+| [NCT04244695](https://clinicaltrials.gov/study/NCT04244695) | Oral Steroid in Controlling Pain After TKA | Phase 4 | Unknown | 40 | department of orthopaedic surgery, Faculty of medicine, Thammasat university | 2019-09-01 – 2020-12 |
+| [NCT01094990](https://clinicaltrials.gov/study/NCT01094990) | Efficacy of Dexamethasone for Prevent Vomiting in Leukemic Children Who Receive Intrathecal Chemotherapy | Phase 4 | Completed | 32 | Phramongkutklao hospital | 2011-04 – 2011-12 |
+| [NCT01724892](https://clinicaltrials.gov/study/NCT01724892) | Comparison the Effects of Dexamethasone and Loteprednol on Epithelial Healing | Phase 4 | Completed | 32 | Onsiri Thanathanee · Srinagarind Hospital | 2012-11 – 2013-09 |
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Siriraj Hospital, Mahidol University · Prince of Songkla University in Southern Thailand | 2027-03-01 – 2031-07-31 |
+| [NCT00366834](https://clinicaltrials.gov/study/NCT00366834) | Intravenous And Oral Casopitant (GW679769) For The Prevention Of Chemotherapy Induced Nausea And Vomiting | Phase 3 | Completed | 1840 | GSK Investigational Site | 2006-07 – 2009-10 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Faculty of Medicine Siriraj Hospital ( Site 1356) · Chulalongkorn University ( Site 1355) · Faculty of Medicine - Khon Kaen University ( Site 1351) และอีก 2 แห่ง | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Chulalongkorn University ( Site 1530) · Faculty of Medicine Siriraj Hospital ( Site 1531) · Faculty of Medicine - Khon Kaen University ( Site 1526) และอีก 1 แห่ง | 2023-12-31 – 2030-03-29 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 40 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-dexamethasone-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -135,6 +160,38 @@ Dexamethasone เป็นยากลุ่มกลูโคคอร์ติ
 
 <!-- review:end th-lic-20261124-dexamethasone-1 -->
 
+<!-- review:begin th-lf-20261225-dexamethasone-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Dexamethasone มีทะเบียนตำรับยา 599 รายการ ยังมีผล 92 รายการ และยกเลิกแล้ว 507 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | COMPRESSED TABLET | 29 |
+| รูปแบบยา | TABLET | 20 |
+| รูปแบบยา | SOLUTION FOR INJECTION | 13 |
+| รูปแบบยา | STERILE SOLUTION | 5 |
+| รูปแบบยา | EAR/EYE DROPS, SOLUTION | 4 |
+| รูปแบบยา | LIQUID OPHTHALMIC | 4 |
+| รูปแบบยา | LIQUID OPHTHALMIC AND OTIC | 2 |
+| รูปแบบยา | EYE DROPS, SUSPENSION | 2 |
+| รูปแบบยา | อื่น ๆ อีก 11 รายการ | 13 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 70 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 22 |
+| ประเภทสูตร | ยาเดี่ยว | 73 |
+| ประเภทสูตร | สูตรผสม | 19 |
+| ผู้รับอนุญาต | บริษัท เอช.เค.ฟาร์มาซูติคอล จำกัด | 9 |
+| ผู้รับอนุญาต | บริษัท นิวไลฟ์ฟาร์ม่า จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท โรงงานเภสัชกรรม เคมีภัณฑ์ เมดิคอล จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท เวสโก ฟาร์มาซูติคอล จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท ที. แมน ฟาร์มา จำกัด | 4 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 34 รายการ | 62 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 92 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-dexamethasone-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบรายการปฏิกิริยาระหว่างยาทั้งหมด 100 รายการ ตัวอย่างรายการหลักได้แก่
@@ -170,6 +227,8 @@ Dexamethasone เป็นยากลุ่มกลูโคคอร์ติ
 | 2026-11-12 | จำนวนทะเบียนที่ยกเลิก: 507 → 504 รายการ (อีก 3 รายการมีสถานะ “รอตรวจสอบสถานะ”) | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | ลบออก: “ตารางแสดงเฉพาะใบอนุญาตที่มีรายละเอียดอยู่ในข้อมูลที่รวบรวมได้ ไม่ได้แสดงใบอนุญาตทั้งหมด” | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 92 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

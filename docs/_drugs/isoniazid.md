@@ -85,6 +85,31 @@ Isoniazid เป็นยาต้านวัณโรคชนิดรับ�
 | [12226788](https://pubmed.ncbi.nlm.nih.gov/12226788/) | 2002 | Case series | Dtsch Med Wochenschr | ข้ออักเสบเรื้อรังและเยื่อบุตาอักเสบหลังหยอด BCG เข้ากระเพาะปัสสาวะ |
 | [10084171](https://pubmed.ncbi.nlm.nih.gov/10084171/) | 1999 | Case series | Rev Rhum | ข้ออักเสบดื้อต่อการรักษาหลังได้ BCG ซึ่ง isoniazid มีประโยชน์ |
 
+<!-- review:begin th-lt-20261225-isoniazid-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Isoniazid เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01494038](https://clinicaltrials.gov/study/NCT01494038) | Evaluating the Safety of Immediate Versus Deferred Isoniazid Preventive Therapy Among HIV-Infected Pregnant Women | Phase 4 | Completed | 956 | Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS | 2014-08-19 – 2017-09-06 |
+| [NCT03568383](https://clinicaltrials.gov/study/NCT03568383) | Protecting Households On Exposure to Newly Diagnosed Index Multidrug-Resistant Tuberculosis Patients | Phase 3 | Completed | 5832 | Thai Red Cross AIDS Research Centre (TRC-ARC) CRS · Siriraj Hospital, Mahidol University NICHD CRS · Chiangrai Prachanukroh Hospital NICHD CRS | 2019-06-13 – 2026-11-17 |
+| [NCT01404312](https://clinicaltrials.gov/study/NCT01404312) | Brief Rifapentine-Isoniazid Evaluation for TB Prevention (BRIEF TB) | Phase 3 | Completed | 3000 | Thai Red Cross AIDS Research Centre (TRC-ARC) CRS · Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS · Chonburi Hosp. CRS | 2012-05-23 – 2017-11-14 |
+| [NCT03785106](https://clinicaltrials.gov/study/NCT03785106) | Tuberculosis Preventive Therapy Among Latent Tuberculosis Infection in HIV-infected Individuals | Phase 3 | Active Not Recruiting | 2500 | Pranangklao Hospital · Klang Hospital · Bhumibol Adulyadej Hospital และอีก 13 แห่ง | 2019-08-15 – 2038-03 |
+| [NCT00864383](https://clinicaltrials.gov/study/NCT00864383) | Controlled Comparison of Two Moxifloxacin Containing Treatment Shortening Regimens in Pulmonary Tuberculosis | Phase 3 | Completed | 1931 | Srinagarind Hospital, Division of Pulmonary Medicine, Khon Kaen University · Chest Disease Institute (CDI), Ministry of Public, · Rajavithi Hospital, Division Of Pulmonary Medicine | 2008-01 – 2014-02 |
+| [NCT03474198](https://clinicaltrials.gov/study/NCT03474198) | Two-month Regimens Using Novel Combinations to Augment Treatment Effectiveness for Drug-sensitive Tuberculosis | Phase 2/3 | Completed | 675 | King Chulalongkorn Memorial Hospital · Central Chest Institute of Thailand | 2018-03-21 – 2022-01-20 |
+| [NCT07595042](https://clinicaltrials.gov/study/NCT07595042) | A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB) | Phase 2 | Not Yet Recruiting | 900 | Thai Red Cross AIDS Research Centre (TRC-ARC) CRS (Site #: 31802) · Siriraj Hospital, Mahidol University NICHD CRS (Site # 5115) · Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS (Site #: 31784) และอีก 1 แห่ง | 2027-06-30 – 2030-10-23 |
+| [NCT06192160](https://clinicaltrials.gov/study/NCT06192160) | Trial of Novel Regimens for the Treatment of Pulmonary Tuberculosis | Phase 2 | Suspended | 341 | 5116 Chiangrai Prachanukroh Hospital NICHD CRS · 5115, Siriraj Hospital, Mahidol University NICHD CRS · 31784, Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS และอีก 1 แห่ง | 2025-03-11 – 2028-01-03 |
+| [NCT05383742](https://clinicaltrials.gov/study/NCT05383742) | Trial of a Six-Month Regimen of High-Dose Rifampicin, High-Dose Isoniazid, Linezolid, and Pyrazinamide Versus a Standard Nine-Month Regimen for the Tr… | Phase 2 | Recruiting | 330 | Siriraj Hospital, Mahidol University NICHD CRS (Site ID: 5115) · Thai Red Cross AIDS Research Centre (TRC-ARC) CRS (Site ID: 31802) · Chiangrai Prachanukroh Hospital NICHD CRS (Site ID: 5116) | 2023-12-07 – 2030-03-05 |
+| [NCT07124559](https://clinicaltrials.gov/study/NCT07124559) | A Study of Daily Rifapentine Combined With Isoniazid (1HP) for Tuberculosis Prevention in Children Less Than 13 Years of Age With and Without HIV | Phase 1/2 | Recruiting | 144 | Siriraj Hospital, Mahidol University NICHD CRS (Site ID: 5115) · Chiangrai Prachanukroh Hospital (Site ID: 5116) | 2026-09-28 – 2028-11-15 |
+| [NCT02651259](https://clinicaltrials.gov/study/NCT02651259) | Evaluating PK, Tolerability, and Safety of Rifapentine and Isoniazid in Pregnant and Postpartum Women | Phase 1/2 | Completed | 50 | Siriraj Hospital ,Mahidol University NICHD CRS | 2017-03-13 – 2019-04-10 |
+| [NCT04272242](https://clinicaltrials.gov/study/NCT04272242) | Drug-Drug Interactions Between Rifapentine and Dolutegravir in HIV/LTBI Co-Infected Individuals | Phase 2 | Terminated | 37 | Thai Red Cross AIDS Research Centre (TRC-ARC) CRS | 2021-02-27 – 2021-12-27 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 13 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-isoniazid-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -125,6 +150,33 @@ Isoniazid เป็นยาต้านวัณโรคชนิดรับ�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 109 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-isoniazid-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Isoniazid มีทะเบียนตำรับยา 109 รายการ ยังมีผล 9 รายการ และยกเลิกแล้ว 100 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM-COATED TABLET | 5 |
+| รูปแบบยา | TABLET | 2 |
+| รูปแบบยา | - | 1 |
+| รูปแบบยา | COMPRESSED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 8 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 1 |
+| ประเภทสูตร | สูตรผสม | 5 |
+| ประเภทสูตร | ยาเดี่ยว | 4 |
+| ผู้รับอนุญาต | บริษัท อินฟินิตี้ ฟาร์มาซูติคอล จำกัด | 4 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 1 |
+| ผู้รับอนุญาต | บริษัท โรงงานเภสัชกรรมแหลมทองการแพทย์ จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท ฟีฮาแล็บ จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท โรงงานเภสัชกรรมแอตแลนติค จำกัด | 1 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 1 รายการ | 1 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 9 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-isoniazid-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -167,6 +219,8 @@ Isoniazid เป็นยาต้านวัณโรคชนิดรับ�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ยาตัวนี้ไม่มีทะเบียนที่ยังใช้ได้ในประเทศไทย และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: isoniazid prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dab7b7b-a3a9-47ef-b423-134bc6970d8b) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 9 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

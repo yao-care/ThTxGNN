@@ -77,6 +77,30 @@ evidence_level: N/A
 |------|
 | ไม่มี |
 
+<!-- review:begin th-lt-20261225-oseltamivir-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Oseltamivir เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00980109](https://clinicaltrials.gov/study/NCT00980109) | Long Term Influenza Prophylaxis With Inhaled Zanamivir or Oral Oseltamivir | Phase 4 | Completed | 390 | Faculty of Medicine Siriraj Hospital · Hospital for Tropical Diseases | 2009-09 – 2010-09 |
+| [NCT01443806](https://clinicaltrials.gov/study/NCT01443806) | Characterisation of the Human Carboxylesterase 1 (CES1) Mutations in Thailand | Phase 4 | Completed | 1 | The Faculty of Tropical medicine,Mahidol University | 2011-07 – 2012-12 |
+| [NCT01231620](https://clinicaltrials.gov/study/NCT01231620) | A Study of Intravenous Zanamivir Versus Oral Oseltamivir in Adults and Adolescents Hospitalized With Influenza | Phase 3 | Completed | 626 | GSK Investigational Site | 2011-01-15 – 2015-03-18 |
+| [NCT01546935](https://clinicaltrials.gov/study/NCT01546935) | Oseltamivir for Influenza Lower Respiratory Tract Infection in Children Under One | Phase 2/3 | Withdrawn | 0 | Queen Sirikit National Institute of Child Health · Faculty of Medicine Siriraj Hospital | 2012-12 – 2014-12 |
+| [NCT05648448](https://clinicaltrials.gov/study/NCT05648448) | A Phase 2 Trial Comparing Antiviral Treatments in Early Symptomatic Influenza | Phase 2 | Recruiting | 3000 | Faculty of Tropical Medicine, Mahidol University | 2023-02-22 – 2027-01-01 |
+| [NCT01227967](https://clinicaltrials.gov/study/NCT01227967) | Comparing the Efficacy, Safety, and Tolerability of Combination Antivirals (Amantadine, Ribavirin, Oseltamivir) Versus Oseltamivir for the Treatment o… | Phase 2 | Completed | 881 | Siriraj Hospital, Mahidol University · HIV-NAT, The Thai Red Cross AIDS · Srinagarind Hospital, Khon Kaen University และอีก 1 แห่ง | 2010-09 – 2017-03-30 |
+| [NCT00298233](https://clinicaltrials.gov/study/NCT00298233) | High-Dose Versus Standard-Dose Oseltamivir to Treat Severe Influenza and Avian Influenza | Phase 2 | Completed | 326 | Queen Sirikit National Institute of Child Health · Siriraj Hospital Mahidol University · Bamrasnaradura Infectious Disease Institute และอีก 1 แห่ง | 2006-02 – 2010-01 |
+| [NCT01314911](https://clinicaltrials.gov/study/NCT01314911) | Evaluating the Use of Oseltamivir for the Treatment of Influenza in Adults | N/A | Completed | 716 | The Bamrasnaradura Infectious Diseases Institute · The HIV Netherlands Australia Thailand Research Collaboration (HIV-NAT) · Siriraj Hospital และอีก 1 แห่ง | 2011-04 – 2017-11-18 |
+| [NCT01049763](https://clinicaltrials.gov/study/NCT01049763) | Open-Label Pharmacokinetic of Oseltamivir in Healthy Obese Thai Adult Subjects | Phase 1 | Completed | 24 | Mahidol-Oxford Tropical Medicine Research Unit Faculty of Tropical Medicine, Mahidol University Bangkok | 2010-01 – 2010-10 |
+| [NCT00439530](https://clinicaltrials.gov/study/NCT00439530) | Pharmacologic Study of Oseltamivir in Healthy Volunteers | Phase 1 | Completed | 21 | Bangkok Hospital for Tropical Diseases Research Unit, Faculty of Tropical Medicine, Mahidol University | 2006-11 – 2007-04 |
+| [NCT00921726](https://clinicaltrials.gov/study/NCT00921726) | Pharmacokinetic Study of Oseltamivir and Intravenous Zanamivir in Healthy Adults | Phase 1 | Completed | 17 | Mathidol University | 2009-07 – 2009-10 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 11 รายการ แสดงในตาราง 11 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-oseltamivir-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -108,6 +132,28 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-oseltamivir-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Oseltamivir มีทะเบียนตำรับยา 22 รายการ ยังมีผล 11 รายการ และยกเลิกแล้ว 11 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE HARD | 6 |
+| รูปแบบยา | CAPSULE, HARD | 3 |
+| รูปแบบยา | POWDER FOR ORAL SUSPENSION | 1 |
+| รูปแบบยา | HARD CAPSULE | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 11 |
+| ประเภทสูตร | ยาเดี่ยว | 11 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 4 |
+| ผู้รับอนุญาต | บริษัท โรช ไทยแลนด์ จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ฐิติรัตน์สานนท์ จำกัด | 3 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 11 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-oseltamivir-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **โรคที่ฐานความรู้ระบุว่าเป็นข้อห้ามใช้**: เพ้อสับสนเฉียบพลัน (delirium) ข้อมูลนี้มาจากความสัมพันธ์ในฐานความรู้ ไม่ได้มาจากเอกสารกำกับยา
@@ -124,6 +170,8 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 11 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 11 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

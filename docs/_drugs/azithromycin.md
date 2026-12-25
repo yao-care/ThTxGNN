@@ -81,6 +81,28 @@ Azithromycin เป็นยาปฏิชีวนะกลุ่มมาโ�
 
 <!-- review:end th-lic-20261031-azithromycin-1 -->
 
+<!-- review:begin th-lt-20261225-azithromycin-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Azithromycin เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT03083197](https://clinicaltrials.gov/study/NCT03083197) | Scrub Typhus Antibiotic Resistance Trial | Phase 4 | Active Not Recruiting | 177 | Shoklo-Malaria Research Unit (SMRU) · Chiangrai Prachanukroh Hospital · Mae Chan District Hospital และอีก 2 แห่ง | 2017-10-15 – 2028-10 |
+| [NCT03959527](https://clinicaltrials.gov/study/NCT03959527) | Zoliflodacin in Uncomplicated Gonorrhoea | Phase 3 | Completed | 1011 | Bangrak STI Center · Institute of HIV Research and Innovation · Silom Community Clinic | 2019-11-06 – 2023-09-18 |
+| [NCT00254566](https://clinicaltrials.gov/study/NCT00254566) | A Trial To Evaluate Two Antibiotics For The Treatment Of Acute Exacerbation Of Chronic Bronchitis (AECB) | Phase 3 | Completed | 398 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+| [NCT00299208](https://clinicaltrials.gov/study/NCT00299208) | Azithromycin Combination Therapy for Malaria | Phase 2 | Completed | 120 | Mahidol University Hospital for Tropical Diseases | 2005-07 |
+| [NCT01464125](https://clinicaltrials.gov/study/NCT01464125) | Fosmidomycin and Azithromycin for Acute Uncomplicated Plasmodium Falciparum Malaria (P. Malaria) in Adults | Phase 2 | Unknown | 43 | Mahidol University | 2008-11 – 2011-12 |
+| [NCT01618591](https://clinicaltrials.gov/study/NCT01618591) | Trial Evaluating Ambulatory Treatment of Travelers' Diarrhea | N/A | Terminated | 384 | Armed Forces Research Institute of Medical Sciences | 2012-09 – 2016-03 |
+| [NCT05647993](https://clinicaltrials.gov/study/NCT05647993) | Comparing of Cefazolin Plus Azithromycin Versus Cefazolin in Prevention of Febrile Morbidity After Emergency Cesarean Delivery | N/A | Completed | 172 | Rajavithi Hospital | 2022-12-14 – 2023-12-30 |
+| [NCT01392430](https://clinicaltrials.gov/study/NCT01392430) | Discontinuation of Primary and Secondary Prophylaxis for Opportunistic Infections in HIV-infected Patients | N/A | Completed | 74 | Maharaj Nakorn Chiang Mai Hospital, Department of Medicine, Chiang Mai University | 2009-06 – 2012-01 |
+| [NCT00944515](https://clinicaltrials.gov/study/NCT00944515) | Efficacy of Azithromycin Prophylaxis in Preventing Recurrent Acute Sinusitis in Children | N/A | Completed | 40 | Division of Allergy and Immunology, Department of Pediatrics, Faculty of Medicine Siriraj Hospital, Mahidol University | 2009-08 – 2015-12 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 9 รายการ แสดงในตาราง 9 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-azithromycin-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -121,6 +143,37 @@ Azithromycin เป็นยาปฏิชีวนะกลุ่มมาโ�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 74 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-azithromycin-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Azithromycin มีทะเบียนตำรับยา 74 รายการ ยังมีผล 38 รายการ และยกเลิกแล้ว 36 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, HARD | 7 |
+| รูปแบบยา | CAPSULE HARD | 6 |
+| รูปแบบยา | POWDER FOR SOLUTION FOR INFUSION | 5 |
+| รูปแบบยา | POWDER FOR ORAL SUSPENSION | 4 |
+| รูปแบบยา | FILM-COATED TABLET | 3 |
+| รูปแบบยา | DRY SUSPENSION | 3 |
+| รูปแบบยา | HARD CAPSULE | 1 |
+| รูปแบบยา | ORAL POWDER | 1 |
+| รูปแบบยา | อื่น ๆ อีก 8 รายการ | 8 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 31 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 7 |
+| ประเภทสูตร | ยาเดี่ยว | 38 |
+| ผู้รับอนุญาต | บริษัท เอ็ม แอนด์ เอ็ช แมนูแฟคเจอริ่ง จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท มิลลิเมด บีเอฟเอส จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท พอนด์ เคมีคอล จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ไฟเซอร์ (ประเทศไทย) จำกัด | 3 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 15 รายการ | 17 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 38 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-azithromycin-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -176,6 +229,8 @@ Azithromycin เป็นยาปฏิชีวนะกลุ่มมาโ�
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยถูกยกเลิกทั้งหมด และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เนื่องจากเลขทะเบียนที่พบถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Zithromax (azithromycin dihydrate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d24bacb-feff-4c6a-b8df-625e1435387a) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 9 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 38 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

@@ -72,6 +72,27 @@ Hypotrichosis simplex เป็นโรคผมบางที่เกิด�
 
 <!-- review:end th-lic-20261031-diclofenac-1 -->
 
+<!-- review:begin th-lt-20261225-diclofenac-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Diclofenac เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00650598](https://clinicaltrials.gov/study/NCT00650598) | A Multicentre, Double-Blind, Double-Dummy, Randomised Study of the Analgesic Efficacy and Safety of Valdecoxib Compared to Diclofenac Sodium in Patien… | Phase 4 | Completed | 328 | Pfizer Investigational Site | 2004-03 – 2004-08 |
+| [NCT03039426](https://clinicaltrials.gov/study/NCT03039426) | Postoperative Cesarean Delivery Pain Relief; Diclofenac Versus Bupivacaine | Phase 4 | Completed | 120 | Natthida Mekwongtrakarn · Rajavithi Hospital | 2017-01-01 – 2017-12-30 |
+| [NCT06231043](https://clinicaltrials.gov/study/NCT06231043) | Diclofenac IM Versus Tramadol IV in Acute Renal Colic, RCT | Phase 4 | Completed | 68 | Lampang hospital | 2022-04-27 – 2023-04-15 |
+| [NCT06184685](https://clinicaltrials.gov/study/NCT06184685) | Safety and Efficacy of Sahasthara ME vs Diclofenac ME for Treating Primary Knee Osteoarthritis | Phase 2 | Completed | 87 | Thammasat University | 2021-10-20 – 2021-12-08 |
+| [NCT02286453](https://clinicaltrials.gov/study/NCT02286453) | Clinical Efficacy and Safety of Benjakul Recipe in Treating Primary Osteoarthritis of Knee Compared With Diclofenac | Phase 2 | Completed | 84 | Thammasat University (Ruangsit campus) | 2014-09 – 2015-09 |
+| [NCT04591795](https://clinicaltrials.gov/study/NCT04591795) | Sahastara Remedy Extract Capsule in Primary Osteoarthritis of Clinical Trial Phase II | Phase 2 | Unknown | 80 | Mr. NARIN KAKATUM | 2018-01-01 – 2020-10-13 |
+| [NCT03796403](https://clinicaltrials.gov/study/NCT03796403) | Bupivacaine Plus Diclofenac Versus Bupivacaine Alone for Postoperative Pain Relief in Gynecologic Cancer Patients | N/A | Terminated | 140 | Rajavithi hospital | 2019-02-15 – 2019-12-30 |
+| [NCT01762306](https://clinicaltrials.gov/study/NCT01762306) | Efficacy of Diclofenac on Pain During Endometrial Sampling | N/A | Unknown | 90 | Faculty of Medicine Siriraj Hospital Mahidol University | 2012-11 – 2013-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 8 รายการ แสดงในตาราง 8 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-diclofenac-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -112,6 +133,39 @@ Hypotrichosis simplex เป็นโรคผมบางที่เกิด�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 603 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-diclofenac-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Diclofenac มีทะเบียนตำรับยา 603 รายการ ยังมีผล 171 รายการ และยกเลิกแล้ว 432 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | GEL | 56 |
+| รูปแบบยา | ENTERIC FILM COATED TABLET | 40 |
+| รูปแบบยา | GASTRO-RESISTANT TABLET | 28 |
+| รูปแบบยา | STERILE SOLUTION | 8 |
+| รูปแบบยา | FILM - COATED TABLET | 7 |
+| รูปแบบยา | FILM-COATED TABLET | 4 |
+| รูปแบบยา | SOLUTION FOR INJECTION/INFUSION | 3 |
+| รูปแบบยา | SOLUTION FOR INJECTION | 3 |
+| รูปแบบยา | อื่น ๆ อีก 15 รายการ | 22 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 115 |
+| ประเภทยาตามกฎหมาย | ยาที่ไม่ใช่ยาอันตรายหรือยาควบคุมพิเศษ | 55 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 170 |
+| ประเภทสูตร | สูตรผสม | 1 |
+| ผู้รับอนุญาต | บริษัท ห้างขายยาตราเจ็ดดาว จำกัด | 15 |
+| ผู้รับอนุญาต | บริษัท เวสโก ฟาร์มาซูติคอล จำกัด | 10 |
+| ผู้รับอนุญาต | บริษัท เมดิซีน โปรดักส์ จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท โนวาร์ตีส (ประเทศไทย) จำกัด | 6 |
+| ผู้รับอนุญาต | บริษัท ยูโทเปี้ยน จำกัด | 5 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 61 รายการ | 128 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 171 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-diclofenac-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -166,6 +220,8 @@ Hypotrichosis simplex เป็นโรคผมบางที่เกิด�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “นอกจากนี้ใบอนุญาตในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Diclofenac Sodium Delayed Release (diclofenac sodium) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc99e6af-7050-4653-a681-5b252305a970) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 8 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 171 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

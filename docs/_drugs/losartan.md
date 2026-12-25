@@ -76,6 +76,23 @@ Losartan เป็นยากลุ่มที่ยับยั้งตั�
 |------|-----|------|------|---------|
 | [30809002](https://pubmed.ncbi.nlm.nih.gov/30809002/) | 2019 | การศึกษาในสัตว์ทดลอง | Hypertension Research | ศึกษาบทบาทของแอนจิโอเทนซิน II และระบบ NF-κB ในแบบจำลองหนูที่เกิดไตเสื่อมจากความดันโลหิตสูงรุนแรง |
 
+<!-- review:begin th-lt-20261225-losartan-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Losartan เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00168857](https://clinicaltrials.gov/study/NCT00168857) | A Prospective, Randomised, Double-blind, Double-dummy, Forced-titration, Multicentre, Parallel Group, One Year Treatment Trial to Compare Telmisartan… | Phase 4 | Completed | 860 | Bumrungrad Hospital · Pramongkutklao Hospital · Siriraj Hospital, Division of Hypertension และอีก 3 แห่ง | 2003-07-09 |
+| [NCT01305850](https://clinicaltrials.gov/study/NCT01305850) | The Effect of Aliskiren and Losartan on Peritoneal Membrane in Continuous Ambulatory Peritoneal Dialysis Patients | Phase 4 | Unknown | 100 | Chulalongkorn University | 2010-07 – 2011-10 |
+| [NCT01041963](https://clinicaltrials.gov/study/NCT01041963) | The Effect of Enalapril and Losartan on Peritoneal Membrane in Continuous Ambulatory Peritoneal Dialysis Patients | Phase 4 | Unknown | 90 | Chulalongkorn university | 2009-06 – 2010-09 |
+| [NCT03953950](https://clinicaltrials.gov/study/NCT03953950) | Effect of Add-on Spironolactone to Losartan Versus Losartan Alone on Peritoneal Membrane Among Peritoneal Dialysis Patients | Phase 4 | Unknown | 84 | Pharmacoepidemiology and Statistics Research Center, Faculty of Pharmacy, Chiang Mai University | 2019-10 – 2020-12 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 4 รายการ แสดงในตาราง 4 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-losartan-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -117,6 +134,30 @@ Losartan เป็นยากลุ่มที่ยับยั้งตั�
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-losartan-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Losartan มีทะเบียนตำรับยา 48 รายการ ยังมีผล 22 รายการ และยกเลิกแล้ว 26 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 15 |
+| รูปแบบยา | FILM-COATED TABLET | 7 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 22 |
+| ประเภทสูตร | ยาเดี่ยว | 16 |
+| ประเภทสูตร | สูตรผสม | 6 |
+| ผู้รับอนุญาต | บริษัท อินเตอร์ ฟาร์มา จำกัด (มหาชน) | 4 |
+| ผู้รับอนุญาต | บริษัท ออร์กานอน (ประเทศไทย) จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ดีทแฮล์ม เคลเลอร์ โลจิสติกส์ จำกัด | 4 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 2 |
+| ผู้รับอนุญาต | บริษัท เบอร์ลินฟาร์มาซูติคอลอินดัสตรี้ จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 4 รายการ | 6 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 22 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-losartan-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบข้อมูลปฏิกิริยาระหว่างยา 100 รายการ
@@ -151,6 +192,8 @@ Losartan เป็นยากลุ่มที่ยับยั้งตั�
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Losartan Potassium 50 Mg (losartan potassium) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=498f26a1-5030-4f9b-9599-07d50e912d41) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 4 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 22 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

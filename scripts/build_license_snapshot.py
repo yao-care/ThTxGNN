@@ -7,7 +7,8 @@ dump_license_facts 依證據包算）產生的。gate（scripts/check_seo_docs.p
 狀態列與張數列跟事實一致，所以把驗證要用的部分存成快照放進 git。
 
 內容（鍵＝藥物頁檔名去 .md）：bundle（證據包鍵）、facts（事實層那一筆）、own（本藥所有許可證號：證據包裡每個含 records 的區塊的
-license_id，跟事實層同一套來源）；rows／total（2026-11-24 起：程式許可證表的前 30 列與總張數，scripts/sync_license_tables.py rows_of；
+license_id，跟事實層同一套來源）；local（2026-12-25 起：在地事實表的分布，
+.claude/local_facts_table_lib.py 的 local_block）；rows／total（2026-11-24 起：程式許可證表的前 30 列與總張數，scripts/sync_license_tables.py rows_of；
 gate 依它重算程式區塊、apply_drug_reviews 依它重排表，不需要 data/）；meta：產生日、Release tag。
 寫完快照後（2026-11-24）：依新快照重排程式許可證表（sync_license_tables.py --from-snapshot），再跑 rewrite_license_counts.py
 改寫正文張數（--no-rewrite 不跑）；沒給 --ws 時不重建快照，只依現有快照跑這兩步。內容相同時檔案位元組相同（gzip mtime=0）。
@@ -31,6 +32,11 @@ OUT = ROOT / "snapshots" / f"{C.CODE}_licenses.json.gz"
 _s = importlib.util.spec_from_file_location("th_slt", ROOT / "scripts" / "sync_license_tables.py")
 SLT = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(SLT)
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。設定（要數哪些欄、只數哪個來源）在那支薄殼。
+_lfs = importlib.util.spec_from_file_location("th_blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
 
 
 def bundle_for(stem):
@@ -67,7 +73,10 @@ def build(ws, tag=""):
             continue
         fc = fs.get(key) or fs.get(page.stem) or fs.get(page.stem.replace("-", "_")) or fs.get(page.stem.replace("_", "-"))
         rows, total = SLT.rows_of(b.get("thaifda") or {})
-        drugs[page.stem] = {"bundle": key, "facts": fc, "own": own_ids(b), "rows": rows, "total": total}
+        local = BLFT.L.local_block((b.get("thaifda") or {}).get("records") or [], BLFT.FIELDS,
+                                   source=BLFT.SOURCE_RECORDS)
+        drugs[page.stem] = {"bundle": key, "facts": fc, "own": own_ids(b), "rows": rows, "total": total,
+                            "local": local}
     meta = {"built": dt.date.today().isoformat(), "release_tag": tag, "pages": len(drugs),
             "rule": "own：證據包含 records 的區塊的 license_id；facts：tools/txgnn/.claude/dump_license_facts_20261021.py"}
     OUT.parent.mkdir(exist_ok=True)

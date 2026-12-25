@@ -76,6 +76,25 @@ Pioglitazone เป็นยากลุ่ม PPAR-gamma agonist ที่เ�
 
 ---
 
+<!-- review:begin th-lt-20261225-pioglitazone-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Pioglitazone เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00879970](https://clinicaltrials.gov/study/NCT00879970) | Thiazolidinedione Intervention With Vitamin D Evaluation | Phase 4 | Terminated | 1332 | GSK Investigational Site | 2009-05 – 2010-11 |
+| [NCT00736099](https://clinicaltrials.gov/study/NCT00736099) | Safety and Efficacy of Linagliptin (BI 1356) as Monotherapy or in Combination in Type 2 DM | Phase 3 | Completed | 2122 | 1218.40.66001 Boehringer Ingelheim Investigational Site · 1218.40.66002 Boehringer Ingelheim Investigational Site | 2008-08 |
+| [NCT00106808](https://clinicaltrials.gov/study/NCT00106808) | Study of Muraglitazar Versus Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1440 | Local Institution | 2005-08 – 2006-08 |
+| [NCT00909597](https://clinicaltrials.gov/study/NCT00909597) | A Study of Taspoglutide Versus Pioglitazone in Patients With Type 2 Diabetes | Phase 3 | Completed | 756 | Chiang Mai · Pathum Thani · Songkhla | 2009-05 – 2010-11 |
+| [NCT00680745](https://clinicaltrials.gov/study/NCT00680745) | Efficacy and Safety of Dapagliflozin in Combination With Glimepiride (a Sulphonylurea) in Type 2 Diabetes Patients | Phase 3 | Completed | 597 | Research Site | 2008-04 – 2010-05 |
+| [NCT01106690](https://clinicaltrials.gov/study/NCT01106690) | The CANTATA-MP Trial (CANagliflozin Treatment and Trial Analysis - Metformin and Pioglitazone) | Phase 3 | Completed | 344 | Bangkok · Khon Kaen | 2010-06 – 2012-07 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-pioglitazone-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -118,6 +137,34 @@ Pioglitazone เป็นยากลุ่ม PPAR-gamma agonist ที่เ�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-pioglitazone-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Pioglitazone มีทะเบียนตำรับยา 67 รายการ ยังมีผล 24 รายการ และยกเลิกแล้ว 43 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | COMPRESSED TABLET | 9 |
+| รูปแบบยา | FILM - COATED TABLET | 8 |
+| รูปแบบยา | TABLET | 4 |
+| รูปแบบยา | compressed tablet | 2 |
+| รูปแบบยา | FILM-COATED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 18 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 6 |
+| ประเภทสูตร | ยาเดี่ยว | 15 |
+| ประเภทสูตร | สูตรผสม | 9 |
+| ผู้รับอนุญาต | บริษัท มิลลิเมด บีเอฟเอส จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท ดีเคเอสเอช (ประเทศไทย) จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท อินเตอร์ไทย ฟาร์มาซูติเคิ้ล แมนูแฟคเจอริ่ง จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท สยามเภสัช จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท เบอร์ลินฟาร์มาซูติคอลอินดัสตรี้ จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 6 รายการ | 8 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 24 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-pioglitazone-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -168,6 +215,8 @@ Pioglitazone เป็นยากลุ่ม PPAR-gamma agonist ที่เ�
 | 2026-11-06 | ลบออก: “นอกจากนี้ทะเบียนยาในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เนื่องจากปัจจุบันไม่มีทะเบียนที่ยังใช้ได้” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 24 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

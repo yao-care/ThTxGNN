@@ -78,6 +78,26 @@ Cyclosporine เดิมใช้ป้องกันการปฏิเส�
 |------|-----|------|------|---------|
 | [22078471](https://pubmed.ncbi.nlm.nih.gov/22078471/) | 2012 | Cohort | J Allergy Clin Immunol | การปลูกถ่ายเซลล์ต้นกำเนิดจากพี่น้องหรือผู้บริจาคที่ไม่เกี่ยวข้องในผู้ป่วย CGD ให้อัตราการรอดชีวิตดีเยี่ยม (ไม่ได้ประเมินผลของ Cyclosporine โดยตรง) |
 
+<!-- review:begin th-lt-20261225-cyclosporine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Cyclosporine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00705510](https://clinicaltrials.gov/study/NCT00705510) | Efficacy of 0.05 % Cyclosporine Ophthalmic Emulsion Compare With Tear in Meibomian Gland Dysfunction | Phase 4 | Completed | 70 | Department of Ophthalmology; Siriraj Hospital | 2008-05 – 2010-10 |
+| [NCT00704275](https://clinicaltrials.gov/study/NCT00704275) | Comparison of Efficacy, Safety and Anti-Inflammatory Effect Between Topical 0.05%Cyclosporine A Emulsion and REFRESH® in Patients With Moderate to Sev… | Phase 4 | Unknown | 60 | OPD Chulalongkorn University Hospital | 2007-06 – 2008-10 |
+| [NCT01758107](https://clinicaltrials.gov/study/NCT01758107) | Study of Cyclosporine Withdrawal Regimen in Thai Renal Transplant Recipients | Phase 4 | Unknown | 30 | Chulalongkorn University | 2010-08 – 2015-10 |
+| [NCT01114529](https://clinicaltrials.gov/study/NCT01114529) | Efficacy, Safety and Evolution of Cardiovascular Parameters in Renal Transplant Recipients | Phase 3 | Completed | 828 | Novartis Investigative Site | 2010-08-09 – 2014-10-30 |
+| [NCT01068054](https://clinicaltrials.gov/study/NCT01068054) | Efficacy Study of FK-506 and Cyclosporine in Vernal Keratoconjunctivits (VKC) | Phase 2/3 | Completed | 24 | Faculty of Medicine Siriraj Hospital | 2003-06 – 2005-05 |
+| [NCT01288131](https://clinicaltrials.gov/study/NCT01288131) | Study of Anti-r-HuEpo Associated Pure Red Cell Aplasia (PRCA) Treatment | Phase 3 | Terminated | 8 | Kearkiat Praditpornsilpa | 2009-01 – 2012-01 |
+| [NCT02998645](https://clinicaltrials.gov/study/NCT02998645) | Eltrombopag Combined With Cyclosporine as First Line Therapy in Patients With Severe Acquired Aplastic Anemia | Phase 2 | Completed | 54 | Novartis Investigative Site | 2017-05-11 – 2022-05-30 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 7 รายการ แสดงในตาราง 7 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-cyclosporine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -118,6 +138,32 @@ Cyclosporine เดิมใช้ป้องกันการปฏิเส�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 81 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-cyclosporine-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Cyclosporine มีทะเบียนตำรับยา 81 รายการ ยังมีผล 12 รายการ และยกเลิกแล้ว 69 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, SOFT | 4 |
+| รูปแบบยา | LIQUID OPHTHALMIC | 3 |
+| รูปแบบยา | CAPSULE SOFT | 3 |
+| รูปแบบยา | capsule soft | 1 |
+| รูปแบบยา | OIL SOLUTION | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 12 |
+| ประเภทสูตร | ยาเดี่ยว | 12 |
+| ผู้รับอนุญาต | บริษัท โนวาร์ตีส (ประเทศไทย) จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ศรีประสิทธิ์โอสถ จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท ไบโอจีนีเทค จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท โลตัส ฟาร์มาซูติคอล (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท ซันเท็น (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 1 รายการ | 1 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 12 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-cyclosporine-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -182,6 +228,8 @@ Cyclosporine เดิมใช้ป้องกันการปฏิเส�
 | 2026-11-06 | ลบออก: “ใบอนุญาตในประเทศไทยถูกยกเลิกแล้ว และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เนื่องจากใบอนุญาตเดียวที่มีถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 7 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 12 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

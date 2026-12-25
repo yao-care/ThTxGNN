@@ -74,6 +74,24 @@ Celecoxib เดิมใช้บรรเทาปวดและรักษ�
 
 <!-- review:end th-lic-20261031-celecoxib-1 -->
 
+<!-- review:begin th-lt-20261225-celecoxib-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Celecoxib เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Maharaj Nakorn ChiangMai Hospital · Sappasithiprasong Hospital · Division of Neurology , | 2013-10 – 2015-06 |
+| [NCT01344213](https://clinicaltrials.gov/study/NCT01344213) | Pregabalin, Celecoxib, Total Knee Arthroplasty and Intrathecal Morphine | Phase 4 | Completed | 100 | Supranee Niruthisard | 2008-07 – 2010-10 |
+| [NCT00520338](https://clinicaltrials.gov/study/NCT00520338) | Celecoxib for Reducing Morphine Requirement After Thyroid Surgery: A Randomized Controlled Trial | Phase 4 | Completed | 80 | Department of Anesthesiology, Faculty of Medicine, Siriraj Hospital, Mahidol University | 2007-08 – 2009-12 |
+| [NCT00549549](https://clinicaltrials.gov/study/NCT00549549) | Celebrex In Acute Gouty Arthritis Study | Phase 3 | Completed | 402 | Pfizer Investigational Site | 2008-02 – 2009-12 |
+| [NCT01017380](https://clinicaltrials.gov/study/NCT01017380) | Preemptive Analgesia in Cruciate Reconstruction | Phase 3 | Completed | 30 | Prince of Songkla University | 2008-01 – 2009-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 5 รายการ แสดงในตาราง 5 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-celecoxib-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -114,6 +132,30 @@ Celecoxib เดิมใช้บรรเทาปวดและรักษ�
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 49 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-celecoxib-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Celecoxib มีทะเบียนตำรับยา 49 รายการ ยังมีผล 27 รายการ และยกเลิกแล้ว 22 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, HARD | 20 |
+| รูปแบบยา | CAPSULE HARD | 6 |
+| รูปแบบยา | HARD CAPSULE | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 27 |
+| ประเภทสูตร | ยาเดี่ยว | 27 |
+| ผู้รับอนุญาต | บริษัท มิลลิเมด บีเอฟเอส จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท แอดวานซ์ ฟาร์มาซูติคอล แมนูเฟคเจอริ่ง จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท สหการโอสถ (1996) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท พอนด์ เคมีคอล จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 10 รายการ | 13 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 27 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-celecoxib-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -162,6 +204,8 @@ Celecoxib เดิมใช้บรรเทาปวดและรักษ�
 | 2026-11-06 | ลบออก: “ใบอนุญาตในไทยถูกยกเลิกแล้ว และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “เพราะปัจจุบันยาไม่มีทะเบียนที่ยังใช้ได้ในประเทศไทย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Vyscoxa (celecoxib) prescribing information, Carwin Pharmaceutical Associates, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5094d47e-f791-4190-9397-b7500143a74d) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 5 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 27 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

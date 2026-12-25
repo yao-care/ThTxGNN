@@ -75,6 +75,31 @@ evidence_level: N/A
 |------|
 | ไม่มี |
 
+<!-- review:begin th-lt-20261225-vitamin_d-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Vitamin D เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00879970](https://clinicaltrials.gov/study/NCT00879970) | Thiazolidinedione Intervention With Vitamin D Evaluation | Phase 4 | Terminated | 1332 | GSK Investigational Site | 2009-05 – 2010-11 |
+| [NCT07670611](https://clinicaltrials.gov/study/NCT07670611) | Vitamin D2 vs Vitamin D2 Plus Calcitriol in Cholestatic Children With Vitamin D Deficiency | Phase 4 | Recruiting | 54 | King Chulalongkorn Memorial Hospital | 2026-04-28 – 2027-04-20 |
+| [NCT02426840](https://clinicaltrials.gov/study/NCT02426840) | Calcium and High-dose Vitamin D Supplementation on Bone Mineral Density Among HIV-infected Children and Adolescents | Phase 3 | Completed | 200 | HIV-NAT, Thai Red Cross - AIDS Research Centre · Queen Sirikit National Institute of Child Health · Faculty of Medicine and Research Institute for Health Sciences (RIHES), Chiang Mai University และอีก 2 แห่ง | 2015-04 – 2019-02 |
+| [NCT04591847](https://clinicaltrials.gov/study/NCT04591847) | Pregnancy Outcome and Vitamin D Level Among Vitamin D Supplementation During Pregnancy | Phase 3 | Completed | 60 | Rajavithi hospital | 2020-10-19 – 2021-08-31 |
+| [NCT03133195](https://clinicaltrials.gov/study/NCT03133195) | The Effect of Teriparatide on Bone Union in Unstable Intertrochanteric Fracture Patients Treated With PFNA | Phase 3 | Completed | 50 | Faculty of Medicine Chulalongkorn University | 2017-05-17 – 2023-07-01 |
+| [NCT02594579](https://clinicaltrials.gov/study/NCT02594579) | Effect of Vitamin D3 Supplementation on Muscle Mass in ICU Patient | Phase 3 | Unknown | 40 | Department of Medicine, Faculty of medicine, Ramathibodi Hospital | 2015-10 – 2016-12 |
+| [NCT05260255](https://clinicaltrials.gov/study/NCT05260255) | Effect of Vitamin D Supplement on Disease Activity in SLE | N/A | Completed | 100 | Rajavithi Hospital | 2021-06-15 – 2022-12-01 |
+| [NCT02297568](https://clinicaltrials.gov/study/NCT02297568) | Vitamin D Supplementation During Lactation | N/A | Completed | 80 | Rajavithi Hospital | 2014-03 – 2015-06 |
+| [NCT03743922](https://clinicaltrials.gov/study/NCT03743922) | The Effects of Vitamin D2 Supplement During Pregnancy | N/A | Completed | 60 | Rajavithi hospital | 2018-11-01 – 2020-05-30 |
+| [NCT04909931](https://clinicaltrials.gov/study/NCT04909931) | Vitamin D Supplementation on Outcome and Disease Activity. | N/A | Completed | 60 | Rajavithi hospital | 2021-05-01 – 2022-12-01 |
+| [NCT02827643](https://clinicaltrials.gov/study/NCT02827643) | Vitamin D and Calcium Supplement Attenuate Bone Loss Among HIV- Infected Patients Receiving Tenofovir Disoproxil Fumarate, Lamivudine or Emtricitabine… | N/A | Unknown | 48 | Patawee Boontanondha | 2016-06 – 2017-06 |
+| [NCT01339741](https://clinicaltrials.gov/study/NCT01339741) | Efficacy of Vitamin D3 for the Treatment of Psoriatic Patients With Vitamin D Deficiency and Insufficiency | N/A | Unknown | 30 | Chotinij Lertphanichkul, M.D. | 2011-03 – 2012-02 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 13 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-vitamin_d-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -116,6 +141,40 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-vitamin_d-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Vitamin D มีทะเบียนตำรับยา 900 รายการ ยังมีผล 128 รายการ และยกเลิกแล้ว 772 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 19 |
+| รูปแบบยา | SUGAR COATED TABLET | 18 |
+| รูปแบบยา | CAPSULE, SOFT | 16 |
+| รูปแบบยา | COATED TABLET | 15 |
+| รูปแบบยา | SYRUP | 13 |
+| รูปแบบยา | FILM-COATED TABLET | 11 |
+| รูปแบบยา | EFFERVESCENT TABLET | 9 |
+| รูปแบบยา | CAPSULE SOFT | 5 |
+| รูปแบบยา | อื่น ๆ อีก 11 รายการ | 22 |
+| ประเภทยาตามกฎหมาย | ยาที่ไม่ใช่ยาอันตรายหรือยาควบคุมพิเศษ | 101 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 24 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 2 |
+| ประเภทยาตามกฎหมาย | ยาที่ไม่ใช่ยาควบคุมพิเศษ/ยาอันตราย/ยาสามัญประจำบ้าน | 1 |
+| ประเภทสูตร | สูตรผสม | 115 |
+| ประเภทสูตร | ยาเดี่ยว | 13 |
+| ผู้รับอนุญาต | บริษัท เมก้า ไลฟ์ไซแอ็นซ์ จำกัด (มหาชน) | 19 |
+| ผู้รับอนุญาต | บริษัท โรงงานเภสัชกรรมแหลมทองการแพทย์ จำกัด | 7 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด โรงงานเลิศสิงห์เภสัชกรรม | 6 |
+| ผู้รับอนุญาต | บริษัท อังกฤษตรางู (แอล.พี.) จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท บี.เอ็ล.ฮั้ว จำกัด | 5 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 48 รายการ | 86 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 128 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-vitamin_d-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 **ปฏิกิริยาระหว่างยา:** พบข้อมูลปฏิกิริยาระหว่างยารวม 79 รายการ แต่ยังไม่ได้จัดระดับความรุนแรง ตัวอย่างยาที่พบ ได้แก่ Calcitriol, Vitamin A, Doxycycline, Acetylsalicylic acid, Dexamethasone, Prednisone, Omeprazole, Pantoprazole, Metformin และ Morphine
@@ -133,6 +192,8 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 128 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

@@ -86,6 +86,25 @@ Stiff Person Syndrome เป็นโรคภูมิต้านตนเอ�
 
 ---
 
+<!-- review:begin th-lt-20261225-glimepiride-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Glimepiride เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00949442](https://clinicaltrials.gov/study/NCT00949442) | Lantus Versus NPH: Comparison in Insulin Naive People Not Adequately Controlled With at Least One Oral Anti Diabetics (OAD) Treatment | Phase 4 | Completed | 708 | Investigational Site Number 764004 · Investigational Site Number 764001 · Investigational Site Number 764002 และอีก 3 แห่ง | 2009-07 – 2012-07 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.66006 Boehringer Ingelheim Investigational Site · 1245.28.66007 Boehringer Ingelheim Investigational Site · 1245.28.66004 Boehringer Ingelheim Investigational Site และอีก 1 แห่ง | 2010-08 – 2015-08 |
+| [NCT00318422](https://clinicaltrials.gov/study/NCT00318422) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 1041 | Novo Nordisk Investigational Site | 2006-05 – 2007-05 |
+| [NCT00680745](https://clinicaltrials.gov/study/NCT00680745) | Efficacy and Safety of Dapagliflozin in Combination With Glimepiride (a Sulphonylurea) in Type 2 Diabetes Patients | Phase 3 | Completed | 597 | Research Site | 2008-04 – 2010-05 |
+| [NCT01494987](https://clinicaltrials.gov/study/NCT01494987) | Ranolazine When Added to Glimepiride in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 431 | Chulalongkorn University · Phramongkutklao Hospital · Rajavithi Hospital และอีก 1 แห่ง | 2012-01 – 2013-08 |
+| [NCT01495013](https://clinicaltrials.gov/study/NCT01495013) | A Comparison of Atorvastatin and Glimepiride Fixed Dose Combination and Atorvastatin and Glimepiride Loose Combination in the Treatment of Patients Wi… | Phase 3 | Completed | 427 | GSK Investigational Site | 2011-12 – 2013-09 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-glimepiride-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -128,6 +147,33 @@ Stiff Person Syndrome เป็นโรคภูมิต้านตนเอ�
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin th-lf-20261225-glimepiride-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Glimepiride มีทะเบียนตำรับยา 60 รายการ ยังมีผล 18 รายการ และยกเลิกแล้ว 42 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | COMPRESSED TABLET | 11 |
+| รูปแบบยา | TABLET | 3 |
+| รูปแบบยา | compressed tablet | 2 |
+| รูปแบบยา | SUSTAINED RELEASE TABLET | 1 |
+| รูปแบบยา | FILM - COATED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 17 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 16 |
+| ประเภทสูตร | สูตรผสม | 2 |
+| ผู้รับอนุญาต | บริษัท ซาโนฟี่-อเวนตีส (ประเทศไทย) จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท โปลิฟาร์ม จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท สยามเภสัช จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 3 |
+| ผู้รับอนุญาต | บริษัทแซนดอส (ประเทศไทย) จำกัด | 1 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 18 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-glimepiride-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -180,6 +226,8 @@ Stiff Person Syndrome เป็นโรคภูมิต้านตนเอ�
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ทะเบียนยาในไทยถูกยกเลิกทั้งหมด และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 18 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

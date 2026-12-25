@@ -66,6 +66,24 @@ Aripiprazole เป็นยาต้านโรคจิตที่มีใ�
 
 ปัจจุบันยังไม่มีวรรณกรรมที่เกี่ยวข้อง
 
+<!-- review:begin th-lt-20261225-aripiprazole-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Aripiprazole เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00484471](https://clinicaltrials.gov/study/NCT00484471) | ABLE: Abilify in Bipolar Disorder for Long-term Effectiveness | Phase 4 | Completed | 127 | Siriraj Hospital · Somdej Chaophraya Hospital | 2007-10 – 2012-11 |
+| [NCT02069977](https://clinicaltrials.gov/study/NCT02069977) | Study to Evaluate the Efficacy and Safety of Aripiprazole | Phase 4 | Unknown | 79 | Siriraj Hospital Mahidol University | 2014-02 – 2016-02 |
+| [NCT00731549](https://clinicaltrials.gov/study/NCT00731549) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 1081 | Muang · Bangkok | 2008-12 – 2013-11 |
+| [NCT00706654](https://clinicaltrials.gov/study/NCT00706654) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 937 | Muang · Bangkok | 2008-09-01 – 2012-08-01 |
+| [NCT01129882](https://clinicaltrials.gov/study/NCT01129882) | An Open-Label, Multicenter, Rollover, Long-term Study of Aripiprazole Intramuscular Depot in Participants With Schizophrenia | Phase 3 | Completed | 709 | Chiang Mai | 2010-06-24 – 2018-12-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 5 รายการ แสดงในตาราง 5 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-aripiprazole-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -121,6 +139,35 @@ Aripiprazole เป็นยาต้านโรคจิตที่มีใ�
 
 <!-- review:end th-lic-20261124-aripiprazole-1 -->
 
+<!-- review:begin th-lf-20261225-aripiprazole-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Aripiprazole มีทะเบียนตำรับยา 41 รายการ ยังมีผล 24 รายการ และยกเลิกแล้ว 17 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | ORODISPERSIBLE TABLET | 6 |
+| รูปแบบยา | ORALLY DISINTEGRATING TABLET | 4 |
+| รูปแบบยา | POWDER AND SOLVENT FOR SUSPENSION FOR INJECTION | 4 |
+| รูปแบบยา | FILM - COATED TABLET | 3 |
+| รูปแบบยา | TABLET | 3 |
+| รูปแบบยา | AQUEOUS SOLUTION | 2 |
+| รูปแบบยา | ORAL SOLUTION | 1 |
+| รูปแบบยา | COMPRESSED TABLET | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 24 |
+| ประเภทสูตร | ยาเดี่ยว | 24 |
+| ผู้รับอนุญาต | บริษัท ไทยโอซูก้า จำกัด | 13 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 3 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 2 |
+| ผู้รับอนุญาต | บริษัท โลตัส ฟาร์มาซูติคอล (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท ฟาร์มาแลนด์ (1982) จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 1 รายการ | 2 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 24 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-aripiprazole-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบข้อมูลปฏิกิริยาระหว่างยารวม 100 รายการ ที่ควรระวังเป็นพิเศษคือ **Bupropion (ระดับรุนแรง)** ส่วนรายการระดับปานกลาง เช่น Metformin, Pioglitazone, Acarbose, Alogliptin, Canagliflozin (ยาเบาหวาน), Clarithromycin, Cimetidine, Famotidine, Epinephrine, Atropine และ Cisapride
@@ -151,6 +198,8 @@ Aripiprazole เป็นยาต้านโรคจิตที่มีใ�
 | 2026-11-12 | ลบออก: “1A 146/67” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-11-24 | ลบออก: “รายการที่แสดงด้านล่างเป็นเพียงบางส่วนของใบอนุญาตทั้งหมด” | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 5 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 24 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

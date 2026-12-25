@@ -77,6 +77,23 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 | [14168822](https://pubmed.ncbi.nlm.nih.gov/14168822/) | 1964 | รายงานทางคลินิกเก่า | The Practitioner | การให้แมกนีเซียมซัลเฟตทางหลอดเลือดในโรคหลอดเลือดแดง (ไม่มีบทคัดย่อ) |
 | [3724238](https://pubmed.ncbi.nlm.nih.gov/3724238/) | 1986 | การศึกษาทางคลินิก | Magnesium | ในผู้ป่วย Prinzmetal's angina 15 ราย แมกนีเซียมช่วยยุติและป้องกันอาการเจ็บหน้าอกที่เกิดจากความเย็น ซึ่งสะท้อนฤทธิ์ต่อการหดเกร็งของหลอดเลือด |
 
+<!-- review:begin th-lt-20261225-magnesium_sulfate-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Magnesium Sulfate เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01261702](https://clinicaltrials.gov/study/NCT01261702) | Magnesium Infusion for Pain Relief After Thoracotomy. A Randomized Controlled Trial. | Phase 4 | Terminated | 32 | Charroonpong Choorat | 2011-02 – 2012-12 |
+| [NCT01049464](https://clinicaltrials.gov/study/NCT01049464) | Magnesium Sulphate for Treatment of New Onset Atrial Fibrillation in Medical Intensive Care Unit Patient | N/A | Unknown | 128 | Faculty of Medicine, Siriraj Hospital, Mahidol University | 2010-01 – 2018-01 |
+| [NCT03661775](https://clinicaltrials.gov/study/NCT03661775) | Serum Magnesium Level Administration in Severe Pre-eclampsia Obese Pregnancy | N/A | Completed | 60 | Rajavithi Hospital | 2018-09-30 – 2019-05-31 |
+| [NCT02112305](https://clinicaltrials.gov/study/NCT02112305) | Compare Efficacy Nebulized and Intravenous Magnesium Sulphate in Thai Children | N/A | Unknown | 40 | Queen Sirikit National Institute of Child Health | 2014-01 – 2015-05 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 4 รายการ แสดงในตาราง 4 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-magnesium_sulfate-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -138,6 +155,39 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 
 <!-- review:end th-lic-20261201s-magnesium_sulfate-1 -->
 
+<!-- review:begin th-lf-20261225-magnesium_sulfate-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Magnesium Sulfate มีทะเบียนตำรับยา 126 รายการ ยังมีผล 25 รายการ และยกเลิกแล้ว 101 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | CAPSULE, SOFT | 6 |
+| รูปแบบยา | STERILE SOLUTION | 5 |
+| รูปแบบยา | CAPSULE SOFT | 3 |
+| รูปแบบยา | SOLUTION FOR INJECTION/INFUSION | 2 |
+| รูปแบบยา | SOLUTION FOR INJECTION | 2 |
+| รูปแบบยา | STERILE EMULSION | 2 |
+| รูปแบบยา | SOLUTION FOR INFUSION | 1 |
+| รูปแบบยา | FILM - COATED TABLET | 1 |
+| รูปแบบยา | อื่น ๆ อีก 3 รายการ | 3 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 11 |
+| ประเภทยาตามกฎหมาย | ยาที่ไม่ใช่ยาอันตรายหรือยาควบคุมพิเศษ | 11 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 3 |
+| ประเภทสูตร | สูตรผสม | 21 |
+| ประเภทสูตร | ยาเดี่ยว | 4 |
+| ผู้รับอนุญาต | บริษัท เมก้า ไลฟ์ไซแอ็นซ์ จำกัด (มหาชน) | 7 |
+| ผู้รับอนุญาต | บริษัท เฟรเซนีอุส คาบี (ไทยแลนด์) จำกัด | 7 |
+| ผู้รับอนุญาต | บริษัท โรงงานเภสัชกรรมแอตแลนติค จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท เอเบิ้ล เมดิคอล จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท พาตาร์แลบ (2517) จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 4 รายการ | 5 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 25 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-magnesium_sulfate-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 - **ปฏิกิริยาระหว่างยา**: พบรายงานปฏิกิริยาระหว่างยา 92 รายการ
@@ -172,6 +222,8 @@ Magnesium sulfate เป็นยาฉีดแมกนีเซียมท�
 | 2026-12-01 | จำนวนทะเบียนที่ยกเลิก: 101 → 99 รายการ (อีก 2 รายการมีสถานะ “รอตรวจสอบสถานะ”) | แก้ไข (แก้ไขเมื่อ 2026-12-01 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-12-01 | “ยานี้มีใบอนุญาตทั้งหมด … ยังใช้งานได้ …” → ชี้ไปที่ตาราง | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-12-01 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 4 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 25 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

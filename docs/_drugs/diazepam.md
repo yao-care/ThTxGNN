@@ -81,6 +81,21 @@ Diazepam เป็นยากลุ่มเบนโซไดอะซีพ�
 | [37984023](https://pubmed.ncbi.nlm.nih.gov/37984023/) | 2024 | แบบจำลองคาดการณ์ | Value Health Reg Issues | การใช้เบนโซไดอะซีพีนระยะยาวสัมพันธ์กับความจำเสื่อม การเสพติด การหกล้ม และอุบัติเหตุจราจร |
 | [35196378](https://pubmed.ncbi.nlm.nih.gov/35196378/) | 2022 | การแทรกแซงแบบไม่สุ่ม | Fam Pract | ศึกษาการหยุดเบนโซไดอะซีพีนที่ใช้ระยะยาวในเวชปฏิบัติปฐมภูมิ |
 
+<!-- review:begin th-lt-20261225-diazepam-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Diazepam เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01939093](https://clinicaltrials.gov/study/NCT01939093) | Therapeutic Effect of Quetiapine on Methamphetamine-Induced Psychosis | Phase 4 | Completed | 80 | Thanyarak Institute on Drug Abuse | 2010-03 – 2011-09 |
+| [NCT04364321](https://clinicaltrials.gov/study/NCT04364321) | Single Dose of Clonazepam Versus Intermiittent Diazepam for Febrile Seizures Prevention | N/A | Unknown | 74 | Queen Sirikit National Institute of Child Health | 2020-05-13 – 2023-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 2 รายการ แสดงในตาราง 2 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-diazepam-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -187,6 +202,7 @@ Diazepam เป็นยากลุ่มเบนโซไดอะซีพ�
 | 2026-11-24 | ลบออก: “ตารางด้านล่างแสดงรายการที่มีข้อมูลละเอียด” | แก้ไข (แก้ไขเมื่อ 2026-12-01 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-12-01 | “ใบอนุญาตทั้งหมด … ถูกยกเลิกแล้ว ไม่มีใบอนุญาตที่ยังมีผล” → ชี้ไปที่ตาราง | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 | 2026-12-01 | “ใบอนุญาตในไทยก็ถูกยกเลิกทั้งหมด” → ลบ (เหตุผลด้านการเสพติดและปฏิกิริยาระหว่างยายังอยู่) | แก้ไข | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 2 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

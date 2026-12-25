@@ -87,6 +87,30 @@ Budesonide เป็นยากลุ่มคอร์ติโคสเตี
 | [37927648](https://pubmed.ncbi.nlm.nih.gov/37927648/) | 2023 | Case report | Cureus | ผู้ป่วยเกิดอาการแพ้ชนิดที่ 1 (ผื่นลมพิษ ใบหน้าบวม) จากคอร์ติโคสเตียรอยด์ |
 | [9543750](https://pubmed.ncbi.nlm.nih.gov/9543750/) | 1997 | ไม่ระบุ | Ned Tijdschr Geneeskd | การแพ้สัมผัสคอร์ติโคสเตียรอยด์พบได้ไม่น้อย โดยเฉพาะในผู้ป่วยผิวหนังอักเสบภูมิแพ้เรื้อรัง |
 
+<!-- review:begin th-lt-20261225-budesonide-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Budesonide เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00939341](https://clinicaltrials.gov/study/NCT00939341) | Study to Investigate Real Life Effectiveness of Symbicort Maintenance and Reliever Therapy in Asthma Patients Across Asia | Phase 4 | Completed | 862 | Research Site | 2009-07 – 2010-08 |
+| [NCT01397890](https://clinicaltrials.gov/study/NCT01397890) | Efficacy and Tolerability of Symbicort as an add-on Treatment to Spiriva Compare With Spiriva Alone in Patients With Severe Chronic Obstructive Pulmon… | Phase 4 | Completed | 793 | Research Site | 2011-07 – 2013-06 |
+| [NCT06785662](https://clinicaltrials.gov/study/NCT06785662) | Budesonide Irrigation in Allergic Rhinitis | Phase 4 | Not Yet Recruiting | 78 | Siriraj Hospital, Mahidol University | 2025-02-12 – 2026-06-01 |
+| [NCT06905483](https://clinicaltrials.gov/study/NCT06905483) | Comparative Effects of Triple Inhaled Therapy With Budesonide/Glycopyrronium/Formoterol Versus Fluticasone Furoate/Umeclidinium/Vilanterol on Small Ai… | Phase 4 | Completed | 22 | Narongkorn Saiphoklang | 2025-04-01 – 2026-01-28 |
+| [NCT01444430](https://clinicaltrials.gov/study/NCT01444430) | A 6 Month Safety Study Comparing Symbicort With Inhaled Corticosteroid Only in Asthmatic Adults and Adolescents | Phase 3 | Completed | 12460 | Research Site | 2011-12 – 2015-10 |
+| [NCT02224157](https://clinicaltrials.gov/study/NCT02224157) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma | Phase 3 | Completed | 4215 | Research Site | 2014-11-28 – 2017-08-16 |
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT02725242](https://clinicaltrials.gov/study/NCT02725242) | Efficacy of Once-daily Budesonide/Formoterol Turbuhaler 4.5/160 µg in Step Down Asthma | Phase 3 | Completed | 77 | Narongwit Nakwan | 2016-03 – 2016-12 |
+| [NCT04215848](https://clinicaltrials.gov/study/NCT04215848) | As-needed Budesonide/Formoterol Turbuhaler in Stepping Down Period | Phase 3 | Completed | 31 | Hatyai Hospital | 2020-04-01 – 2022-05-30 |
+| [NCT00826163](https://clinicaltrials.gov/study/NCT00826163) | Innate Immune Responses in Chronic Obstructive Pulmonary Disease (COPD) Patients | Phase 3 | Completed | 20 | Kittipong Maneechotesuwan | 2009-01 – 2009-12 |
+| [NCT02862509](https://clinicaltrials.gov/study/NCT02862509) | Effectiveness of Budesonide Nasal Instillation in a Vertex-to-floor Position | Phase 2 | Unknown | 60 | King Chulalongkorn Memorial Hospital · Srinagarind Hospital | 2015-11 – 2017-08 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 11 รายการ แสดงในตาราง 11 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-budesonide-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -127,6 +151,38 @@ Budesonide เป็นยากลุ่มคอร์ติโคสเตี
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 117 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-budesonide-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Budesonide มีทะเบียนตำรับยา 117 รายการ ยังมีผล 38 รายการ และยกเลิกแล้ว 79 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | INHALER | 8 |
+| รูปแบบยา | NASAL SPRAY, SUSPENSION | 7 |
+| รูปแบบยา | NASAL SPRAY | 5 |
+| รูปแบบยา | NEBULISER SUSPENSION | 4 |
+| รูปแบบยา | INHALATION POWDER | 4 |
+| รูปแบบยา | PRESSURISED INHALATION, SUSPENSION | 3 |
+| รูปแบบยา | AEROSOL | 2 |
+| รูปแบบยา | CAPSULE HARD | 2 |
+| รูปแบบยา | อื่น ๆ อีก 2 รายการ | 3 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 26 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 12 |
+| ประเภทสูตร | ยาเดี่ยว | 28 |
+| ประเภทสูตร | สูตรผสม | 10 |
+| ผู้รับอนุญาต | บริษัท แอสตร้าเซนเนก้า (ประเทศไทย) จำกัด | 10 |
+| ผู้รับอนุญาต | บริษัท ฮีลลอล ฟาร์มาซูติคอล จำกัด | 6 |
+| ผู้รับอนุญาต | บริษัทวี.เอส.ฟาร์ม่า (1971) | 2 |
+| ผู้รับอนุญาต | บริษัท ห้างขายยาตราเจ็ดดาว จำกัด | 2 |
+| ผู้รับอนุญาต | ห้างหุ้นส่วนจำกัด โรงงานเลิศสิงห์เภสัชกรรม | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 12 รายการ | 16 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 38 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-budesonide-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -176,6 +232,8 @@ Budesonide เป็นยากลุ่มคอร์ติโคสเตี
 | 2026-11-06 | ลบออก: “อีกทั้งใบอนุญาตเดียวในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “และประเมินสถานะการขึ้นทะเบียนใหม่” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 11 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 38 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

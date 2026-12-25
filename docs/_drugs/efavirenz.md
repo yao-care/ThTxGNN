@@ -76,6 +76,31 @@ Efavirenz เป็นยาต้านไวรัสกลุ่ม NNRTI ท
 |------|-----|------|------|---------|
 | [38031646](https://pubmed.ncbi.nlm.nih.gov/38031646/) | 2023 | การศึกษาในหลอดทดลอง | Journal of Veterinary Science | เปรียบเทียบยา NNRTI (nevirapine, efavirenz, rilpivirine) ต่อเอนไซม์ RT ของไวรัสในแมว (FIV) และเอชไอวี ทางชีวเคมีและโครงสร้าง เพื่อประเมินศักยภาพในการรักษา FIV |
 
+<!-- review:begin th-lt-20261225-efavirenz-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Efavirenz เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00084136](https://clinicaltrials.gov/study/NCT00084136) | Prospective Evaluation of Anti-retroviral Combinations for Treatment Naive, HIV Infected Persons in Resource-limited Settings | Phase 4 | Completed | 1571 | Chiang Mai Univ. ACTG CRS | 2005-05 – 2010-05 |
+| [NCT01618305](https://clinicaltrials.gov/study/NCT01618305) | Evaluating the Response to Two Antiretroviral Medication Regimens in HIV-Infected Pregnant Women, Who Begin Antiretroviral Therapy Between 20 and 36 W… | Phase 4 | Completed | 408 | Siriraj Hospital ,Mahidol University NICHD CRS · Bhumibol Adulyadej Hospital · Chiangrai Prachanukroh Hospital NICHD CRS | 2013-09-05 – 2018-12-11 |
+| [NCT01014481](https://clinicaltrials.gov/study/NCT01014481) | Appropriate Timing of HAART in Co-infected HIV/TB Patients | Phase 4 | Terminated | 156 | Bamrasnaradura Infectious Diseases Institute, Ministry of Public Health | 2009-10 – 2011-05 |
+| [NCT00192595](https://clinicaltrials.gov/study/NCT00192595) | Tenofovir in HIV/HBV Coinfection | Phase 4 | Completed | 36 | Thai Red Cross AIDS Research Centre | 2004-01 – 2007-01 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | CMU HIV Prevention CRS | 2005-02 – 2015-05 |
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Chulalongkorn Univ Hosp / HIV / NAT Rsch Collab · Bamrasnaradura Hosp | 2000-06 – 2002-04 |
+| [NCT00540449](https://clinicaltrials.gov/study/NCT00540449) | TMC278-TiDP6-C209: A Clinical Trial in Treatment Naive HIV-1 Patients Comparing TMC278 to Efavirenz in Combination With Tenofovir + Emtricitabine. | Phase 3 | Completed | 694 | Bangkok · Chiang Mai · Khon Kaen | 2008-05 – 2011-12 |
+| [NCT00543725](https://clinicaltrials.gov/study/NCT00543725) | TMC278-TiDP6-C215: A Clinical Trial in Treatment Naive HIV-subjects Patients Comparing TMC278 to Efavirenz in Combination With 2 Nucleoside/Nucleotide… | Phase 3 | Completed | 680 | Bangkok | 2008-06 – 2012-02 |
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | Siriraj Hospital ,Mahidol University NICHD CRS · Chiangrai Prachanukroh Hospital NICHD CRS · Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS | 2018-01-19 – 2020-10-03 |
+| [NCT01709084](https://clinicaltrials.gov/study/NCT01709084) | A Clinical Trial Comparing the Efficacy of Tenofovir Disoproxil Fumarate/Emtricitabine/Rilpivirine (TDF/FTC/RPV) Versus TDF/FTC/Efavirenz (TDF/FTC/EFV… | Phase 3 | Completed | 426 | Amphur Mueang Nonthaburi · Bangkok · Chiang Mai | 2013-10-02 – 2020-07-02 |
+| [NCT00234091](https://clinicaltrials.gov/study/NCT00234091) | When to Start Anti-HIV Drugs in Children Infected With HIV (The PREDICT Study) | Phase 3 | Completed | 300 | Hiv-Nat Cipra Crs · Chiang Rai Regional Hosp. CIPRA CRS · Prapokklao Hosp. CIPRA CRS และอีก 4 แห่ง | 2006-04 – 2011-09 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 25 รายการ แสดงในตาราง 12 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-efavirenz-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -116,6 +141,29 @@ Efavirenz เป็นยาต้านไวรัสกลุ่ม NNRTI ท
 ตารางนี้แสดงไม่เกิน 30 รายการ (ทะเบียนที่ยังมีผลก่อน) รายการทั้งหมดดูได้ที่ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) ข้อมูลที่ใช้ในรายงานนี้มีทะเบียนตำรับยาทั้งหมด 59 รายการ
 
 <!-- licenses:end -->
+
+<!-- review:begin th-lf-20261225-efavirenz-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Efavirenz มีทะเบียนตำรับยา 59 รายการ ยังมีผล 9 รายการ และยกเลิกแล้ว 50 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 5 |
+| รูปแบบยา | FILM-COATED TABLET | 4 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 9 |
+| ประเภทสูตร | สูตรผสม | 5 |
+| ประเภทสูตร | ยาเดี่ยว | 4 |
+| ผู้รับอนุญาต | บริษัท แอตแลนต้า เมดดิคแคร์ จำกัด | 4 |
+| ผู้รับอนุญาต | องค์การเภสัชกรรม | 2 |
+| ผู้รับอนุญาต | บริษัท ฐิติรัตน์สานนท์ จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท ดีซีเอช ออริกา (ประเทศไทย) จำกัด | 1 |
+| ผู้รับอนุญาต | บริษัท แคมเบอร์ ฟาร์มาซูติคอล จำกัด | 1 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 9 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-efavirenz-1 -->
 
 ## ข้อพิจารณาด้านความปลอดภัย
 
@@ -158,6 +206,8 @@ Efavirenz เป็นยาต้านไวรัสกลุ่ม NNRTI ท
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 12 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 9 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

@@ -75,6 +75,25 @@ evidence_level: N/A
 |------|
 | มาลาเรียชนิดไวแวกซ์ (plasmodium vivax malaria) |
 
+<!-- review:begin th-lt-20261225-mefloquine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Mefloquine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT02052323](https://clinicaltrials.gov/study/NCT02052323) | Harmonized AS/MQ Efficacy Study - Thailand | Phase 4 | Completed | 48 | Kwai River Christian Hospital in Sangklaburi | 2013-10 – 2015-10 |
+| [NCT02324738](https://clinicaltrials.gov/study/NCT02324738) | Pharmacokinetic and Pharmacodynamic Study of Mefloquine and Dihydroartemisinin-Piperaquine in Healthy Subjects | Phase 4 | Completed | 16 | Faculty of Tropical Medicine | 2015-01 – 2015-05 |
+| [NCT00403260](https://clinicaltrials.gov/study/NCT00403260) | Pyronaridine - Artesunate (3:1) Versus Mefloquine Plus Artesunate in Plasmodium Falciparum Malaria Patients | Phase 3 | Completed | 1271 | MaeLamad District Hospital · MaeSod General Hospital | 2007-01 – 2008-12 |
+| [NCT01054248](https://clinicaltrials.gov/study/NCT01054248) | Randomised Trial of 3 Artemisinin Combination Therapy for Malaria in Pregnancy | Phase 3 | Completed | 511 | Shoklo Malaria Research Unit | 2010-02-16 – 2016-09 |
+| [NCT01640587](https://clinicaltrials.gov/study/NCT01640587) | Compare the Effectiveness Between Existing Treatment and New Treatment | N/A | Terminated | 76 | Shoklo Malaria Research Unit | 2013-11 – 2017-03-30 |
+| [NCT01659281](https://clinicaltrials.gov/study/NCT01659281) | Efficacy of Artesunate-Mefloquine Combination Therapy in Trat Province, Thailand | N/A | Completed | 13 | Vector Borne Diseases Control Units (VBDC, malaria clinics) | 2007-09 – 2012-05 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-mefloquine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -118,6 +137,7 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,23 @@ Erythropoietin เดิมใช้รักษา **ภาวะโลหิ�
 
 ---
 
+<!-- review:begin th-lt-20261225-erythropoietin-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Erythropoietin เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT00773513](https://clinicaltrials.gov/study/NCT00773513) | A Study to Assess All-Cause Mortality and Cardiovascular Morbidity in Participants With Chronic Kidney Disease (CKD) on Dialysis and Those Not on Rena… | Phase 4 | Completed | 2825 | King Chulalongkorn Memorial Hospital; Renal Unit, Department of Medicine · Maharaj Nakorn Chiang Mai Hospital; Dept. of Medicine, Renal Division · Buddhachinaraj Hospital Renal Division; Dept of Medicine | 2008-12-12 – 2017-07-27 |
+| [NCT02522975](https://clinicaltrials.gov/study/NCT02522975) | Biosimilar Erythropoietin in Anaemia Treatment (Correction Phase Study) | Phase 4 | Terminated | 16 | Bamrasnaradura Infectious Disease Institute · Bhumibol Adulyadej hospital · BMA hospital และอีก 5 แห่ง | 2015-08 – 2019-08 |
+| [NCT02947438](https://clinicaltrials.gov/study/NCT02947438) | Biosimilar Erythropoietin in Anaemia Treatment (Maintenance Phase Study) | Phase 3 | Completed | 207 | Bamrasnaradura Infectious Disease Institute · Bhumibol Adulyadej hospital · BMA hospital และอีก 5 แห่ง | 2015-12 – 2021-10-09 |
+| [NCT01066351](https://clinicaltrials.gov/study/NCT01066351) | Efficacy of Erythropoietin to Prevent Acute Kidney Injury in Chronic Kidney Disease Patients Undergoing Cardiac Surgery | Phase 3 | Unknown | 200 | Adis Tasanarong | 2010-01 – 2011-06 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 4 รายการ แสดงในตาราง 4 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-erythropoietin-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -133,6 +150,37 @@ Erythropoietin เดิมใช้รักษา **ภาวะโลหิ�
 
 ---
 
+<!-- review:begin th-lf-20261225-erythropoietin-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Erythropoietin มีทะเบียนตำรับยา 227 รายการ ยังมีผล 47 รายการ และยกเลิกแล้ว 180 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | SOLUTION FOR INJECTION | 16 |
+| รูปแบบยา | STERILE SOLUTION | 16 |
+| รูปแบบยา | POWDER FOR SOLUTION FOR INJECTION | 9 |
+| รูปแบบยา | SOLUTION FOR INJECTION/INFUSION | 2 |
+| รูปแบบยา | STERILE SOLUTION FOR INJECTION | 1 |
+| รูปแบบยา | SOLUTION FOR INJECTION IN PRE-FILLED SYRINGE | 1 |
+| รูปแบบยา | STERILE POWDER | 1 |
+| รูปแบบยา | - | 1 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 43 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 3 |
+| ประเภทยาตามกฎหมาย | ยาใช้ภายใน | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 47 |
+| ผู้รับอนุญาต | บริษัท สยามไบโอไซเอนซ์ จำกัด | 13 |
+| ผู้รับอนุญาต | บริษัท คอสม่า เมดิคอล จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท บีเจซี เฮลท์แคร์ จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท โรช ไทยแลนด์ จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท แจนเซ่น-ซีแลก จำกัด | 3 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 9 รายการ | 16 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 47 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-erythropoietin-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 **ปฏิกิริยาระหว่างยา** พบทั้งหมด 17 รายการจากฐานข้อมูลปฏิกิริยาระหว่างยา:
@@ -180,6 +228,8 @@ Erythropoietin เดิมใช้รักษา **ภาวะโลหิ�
 | 2026-11-06 | ลบออก: “ทะเบียนนี้ **ถูกยกเลิกแล้ว** ปัจจุบันจึงไม่มีทะเบียนที่ยังใช้งานในประเทศไทย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “และทะเบียนยาในไทยถูกยกเลิกแล้ว” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Procrit (erythropoietin) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c721ba4-ae19-417f-aae1-221ed1a0866a) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 4 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 47 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

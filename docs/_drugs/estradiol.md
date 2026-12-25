@@ -75,6 +75,30 @@ evidence_level: N/A
 |------|
 | สิว (acne (disease)) |
 
+<!-- review:begin th-lt-20261225-estradiol-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Estradiol เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT01466673](https://clinicaltrials.gov/study/NCT01466673) | An Efficacy and Safety Study Comparing Oral Contraceptive Containing Norgestimate or Desogestrel for Acne Treatment | Phase 4 | Completed | 201 | Department of Obstetrics and Gynecology, Faculty of Medicine, Chulalongkorn University · Department of Obstetrics and Gynecology, Faculty of Medicine, Siriraj Hospital, Mahidol University · Department of Obstetrics and Gynecology, Faculty of Medicine, Chiang Mai University | 2008-12 – 2010-03 |
+| [NCT01056042](https://clinicaltrials.gov/study/NCT01056042) | Efficacy of Injectable Contraceptive and Oral Contraceptive Administered After Surgical Treatment of Endometriosis With Pain | Phase 4 | Completed | 112 | Faculty of Medicine, Prince of Songkla University | 2007-06 – 2011-10 |
+| [NCT06508944](https://clinicaltrials.gov/study/NCT06508944) | Efficacy of Vaginal 17β-Estradiol on the Urinary Storage Symptoms in Postmenopausal Women | Phase 4 | Completed | 86 | Faculty of Medicine Ramathibodi Hospital, Mahidol University | 2024-04-08 – 2024-10-31 |
+| [NCT06780163](https://clinicaltrials.gov/study/NCT06780163) | Effect of Vaginal Estrogen on Alterations in the Urine Microbiome of Menopausal Women With Overactive Bladder | Phase 4 | Completed | 30 | Faculty of Medicine Ramathibodi Hospital, Mahidol University | 2025-06-27 – 2025-11-11 |
+| [NCT06005610](https://clinicaltrials.gov/study/NCT06005610) | Estradiol Therapy In Transgender Women to Research Interactions With HIV Therapy | Phase 2 | Terminated | 93 | Thai Red Cross AIDS Research Centre (TRC-ARC) CRS (31802) · Chiang Mai University HIV Treatment (CMU HIV Treatment) CRS (31784) | 2024-01-04 – 2025-08-21 |
+| [NCT07083635](https://clinicaltrials.gov/study/NCT07083635) | Transdermal Ethinyl Estradiol and Norelgestromin for Irregular Bleeding in Contraceptive Implant Users | Phase 2 | Recruiting | 40 | Family Planning Clinic, King Chulalongkorn Memorial Hospital | 2025-07-29 – 2026-12 |
+| [NCT02086032](https://clinicaltrials.gov/study/NCT02086032) | The Effect of Different Types of Progestin on Sleeping of Menopausal Women | N/A | Completed | 100 | Obstetrics and Gynecology department, Faculty of Medicine, Chiang Mai University | 2014-01 – 2015-07 |
+| [NCT06116201](https://clinicaltrials.gov/study/NCT06116201) | Influences of Long Term Hormone Therapy on Physical Fitness and Vascular Function in Transgender Women | N/A | Completed | 60 | Faculty of Sports Science, Chulalongkorn University | 2020-08-15 – 2021-07-31 |
+| [NCT06396208](https://clinicaltrials.gov/study/NCT06396208) | "Quick-starting" of a Quadriphasic Contraceptive Pills, 1 - 3 mg Estradiol Valerate/ 2 - 3 mg Dienogest VS 20 mcg Ethinylestradiol/75 mcg Gestodene Fo… | N/A | Completed | 40 | King Chulalongkorn Memorial Hospital | 2024-05-09 – 2024-10-20 |
+| [NCT06233071](https://clinicaltrials.gov/study/NCT06233071) | Drospirenone (3 mg) + Ethinyl Estradiol (0.02 mg) Tablets Relative to Yaz® | Phase 1 | Unknown | 32 | Bio-innova | 2024-02-13 – 2024-05-02 |
+| [NCT04590417](https://clinicaltrials.gov/study/NCT04590417) | Assessment of Drug-drug Interactions Between Feminizing Hormone Therapy and Emtricitabine/Tenofovir Alafenamide Concomitantly for Pre-exposure Prophyl… | N/A | Unknown | 20 | Institute of HIV Research and Innovation (IHRI) | 2022-01-24 – 2025-10-01 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 11 รายการ แสดงในตาราง 11 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-estradiol-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -116,6 +140,38 @@ evidence_level: N/A
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-estradiol-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Estradiol มีทะเบียนตำรับยา 146 รายการ ยังมีผล 26 รายการ และยกเลิกแล้ว 120 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | FILM - COATED TABLET | 7 |
+| รูปแบบยา | GEL | 5 |
+| รูปแบบยา | FILM-COATED TABLET | 4 |
+| รูปแบบยา | COATED TABLET | 3 |
+| รูปแบบยา | SUGAR COATED TABLET | 2 |
+| รูปแบบยา | STERILE SUSPENSION | 2 |
+| รูปแบบยา | TRANSDERMAL SPRAY, SOLUTION | 1 |
+| รูปแบบยา | VAGINAL TABLET | 1 |
+| รูปแบบยา | อื่น ๆ อีก 1 รายการ | 1 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 24 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 2 |
+| ประเภทสูตร | ยาเดี่ยว | 15 |
+| ประเภทสูตร | สูตรผสม | 11 |
+| ผู้รับอนุญาต | บริษัท เอ็กเซลทิส (ประเทศไทย) จำกัด | 5 |
+| ผู้รับอนุญาต | บริษัท เบซินส์ เฮลธ์แคร์ (ไทยแลนด์) จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท ดีเคเอสเอช (ประเทศไทย) จำกัด | 4 |
+| ผู้รับอนุญาต | บริษัท โนโว นอร์ดิสค์ ฟาร์มา (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท ไบเออร์ไทย จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 8 รายการ | 9 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 26 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-estradiol-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 ยังไม่มีข้อมูลคำเตือนและข้อห้ามใช้จากเอกสารกำกับยา กรุณาดูข้อมูลความปลอดภัยในเอกสารกำกับยา
@@ -136,6 +192,8 @@ evidence_level: N/A
 | วันที่ตรวจสอบ | รายการ | การดำเนินการ | แหล่งที่มา |
 |------|------|------|------|
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 11 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 26 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 

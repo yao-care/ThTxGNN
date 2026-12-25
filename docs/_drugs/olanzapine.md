@@ -82,6 +82,25 @@ Olanzapine เดิมใช้รักษาโรคจิตเภทแล
 
 <!-- review:end th-lic-20261031-olanzapine-1 -->
 
+<!-- review:begin th-lt-20261225-olanzapine-1 -->
+
+## การทดลองทางคลินิกที่ขึ้นทะเบียนในประเทศไทย
+
+ตารางนี้แสดงการทดลองทางคลินิกแบบมีการแทรกแซง (interventional) ที่ขึ้นทะเบียนใน ClinicalTrials.gov ซึ่งระบุ Olanzapine เป็นสิ่งที่ศึกษา และมีสถานที่วิจัยอย่างน้อยหนึ่งแห่งในประเทศไทย ตารางนี้ต่างจากหัวข้อ “หลักฐานจากการทดลองทางคลินิก” ในหน้านี้ ซึ่งกล่าวถึงการทดลองของข้อบ่งใช้ที่โมเดลคาดการณ์ โดยไม่จำกัดประเทศ ส่วนตารางนี้ตอบคำถามว่ายานี้มีการทดลองที่ขึ้นทะเบียนในประเทศไทยหรือไม่ ชื่อการทดลองและชื่อสถานที่วิจัยคัดลอกจากข้อมูลที่ขึ้นทะเบียนไว้ ไม่ได้แปล การขึ้นทะเบียนการทดลองไม่ใช่หลักฐานว่ายาได้ผลกับข้อบ่งใช้นั้น และไม่เปลี่ยนระดับหลักฐานหรือข้อเสนอแนะในหน้านี้
+
+| หมายเลขทะเบียน | ชื่อการทดลอง | ระยะ | สถานะ | จำนวนผู้เข้าร่วม | สถานที่วิจัยในประเทศไทย | ช่วงเวลา |
+|------|------|------|------|------|------|------|
+| [NCT03876938](https://clinicaltrials.gov/study/NCT03876938) | Olanzapine Versus Aprepitant Based Antiemetic Regimen for High Emetic Chemotherapy | Phase 3 | Unknown | 147 | Division of medical oncology, department of medicine Siriraj Hospital · Siriraj Hospital | 2019-03-01 – 2020-12 |
+| [NCT06850454](https://clinicaltrials.gov/study/NCT06850454) | Olanzapine Versus Placebo for Moderately Emetogenic Chemotherapy | Phase 3 | Unknown | 140 | Faculty of Medicine Siriraj Hospital, Mahidol University | 2025-01-10 – 2026-01-31 |
+| [NCT06517199](https://clinicaltrials.gov/study/NCT06517199) | Olanzapine for Cancer Related Anorexia-cachexia Syndrome | Phase 3 | Unknown | 138 | Faculty of Medicine Siriraj Hospital · Division of medical oncology, department of medicine Siriraj Hospital | 2024-01-22 – 2026-01-21 |
+| [NCT04232423](https://clinicaltrials.gov/study/NCT04232423) | Olanzapine for Chemotherapy-induced Nausea and Vomiting Prophylaxis | Phase 3 | Completed | 90 | Rajavithi hospital | 2020-03-01 – 2021-09-30 |
+| [NCT00770744](https://clinicaltrials.gov/study/NCT00770744) | Efficacy of Lu 31-130 in Patients With Schizophrenia | Phase 2 | Completed | 93 | TH001 · TH002 | 2008-09 – 2009-11 |
+| [NCT03679182](https://clinicaltrials.gov/study/NCT03679182) | Efficacy and Safety of Olanzapine for the Treatment of Nausea and Vomiting in Palliative Cancer Care | Phase 2 | Unknown | 15 | Jarin Chindaprasirt | 2018-09-01 – 2021-09 |
+
+แหล่งที่มา: ClinicalTrials.gov (ตัวกรอง AREA[LocationCountry]Thailand AND AREA[StudyType]INTERVENTIONAL) พบ 6 รายการ แสดงในตาราง 6 รายการ เรียงตามระยะการทดลองและจำนวนผู้เข้าร่วม ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lt-20261225-olanzapine-1 -->
+
 ## ข้อมูลการวางจำหน่ายในประเทศไทย
 
 <!-- licenses:begin -->
@@ -123,6 +142,31 @@ Olanzapine เดิมใช้รักษาโรคจิตเภทแล
 
 <!-- licenses:end -->
 
+<!-- review:begin th-lf-20261225-olanzapine-1 -->
+
+## สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย
+
+ตารางนี้สร้างโดยโปรแกรมจากข้อมูลทะเบียนตำรับยาของสำนักงานคณะกรรมการอาหารและยา (อย.) ที่ใช้ในรายงานนี้ ข้อมูลของ Olanzapine มีทะเบียนตำรับยา 31 รายการ ยังมีผล 15 รายการ และยกเลิกแล้ว 16 รายการ ตัวเลขในตารางนับเฉพาะทะเบียนที่ยังมีผล ข้อความในคอลัมน์รายการคัดลอกจากต้นฉบับของ อย. ไม่ได้แปล
+
+| หมวด | รายการ (ตามต้นฉบับของ อย.) | จำนวนทะเบียนที่ยังมีผล |
+|------|------|------|
+| รูปแบบยา | ORODISPERSIBLE TABLET | 10 |
+| รูปแบบยา | FILM - COATED TABLET | 3 |
+| รูปแบบยา | FILM-COATED TABLET | 2 |
+| ประเภทยาตามกฎหมาย | ยาควบคุมพิเศษ | 14 |
+| ประเภทยาตามกฎหมาย | ยาอันตราย | 1 |
+| ประเภทสูตร | ยาเดี่ยว | 15 |
+| ผู้รับอนุญาต | บริษัท ยูนีซัน จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท สยามเภสัช จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท อีไล ลิลลี่ เอเซีย อิงค์ (สาขาประเทศไทย) | 2 |
+| ผู้รับอนุญาต | บริษัท ทอร์เรนท์ ฟาร์มา (ประเทศไทย) จำกัด | 2 |
+| ผู้รับอนุญาต | บริษัท เกร๊ต อิสเทอร์น ดรั๊ก จำกัด | 2 |
+| ผู้รับอนุญาต | อื่น ๆ อีก 3 รายการ | 5 |
+
+แหล่งที่มา: ระบบค้นหาข้อมูลผลิตภัณฑ์ยาของ อย. (pertento) ตามข้อมูลที่ใช้ในรายงานนี้ นับจากทะเบียนที่ยังมีผล 15 รายการ โปรแกรมคำนวณใหม่ทุกครั้งที่ข้อมูลทะเบียนเปลี่ยน ตรวจสอบเมื่อ 2026-12-25
+
+<!-- review:end th-lf-20261225-olanzapine-1 -->
+
 ## ข้อพิจารณาด้านความปลอดภัย
 
 ข้อมูลคำเตือนและข้อห้ามใช้จากเอกสารกำกับยายังไม่พร้อมใช้ กรุณาดูข้อมูลในเอกสารกำกับยา ข้อมูลที่มีจากฐานความรู้ของโมเดลมีดังนี้
@@ -161,6 +205,8 @@ Olanzapine เดิมใช้รักษาโรคจิตเภทแล
 | 2026-10-31 | ลบออก: “ข้อมูลชุดนี้มาจากบัญชียาหลักแห่งชาติ ไม่มีเลขทะเบียนตำรับยาจาก อย” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-06 | ลบออก: “ในประเทศไทยทะเบียนยาถูกยกเลิกแล้ว และ” | แก้ไข (แก้ไขเมื่อ 2026-11-24 ฉบับก่อนหน้าเก็บไว้ในบันทึก) | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx); [สำนักงานคณะกรรมการอาหารและยา (อย.)](https://www.fda.moph.go.th/) |
 | 2026-11-19 | ข้อความ “ไม่มีข้อมูลกลไกการออกฤทธิ์” ถูกแทนที่ด้วยข้อความจากเอกสารกำกับยาของสหรัฐฯ | ข้อความว่าไม่มีข้อมูลกลไกการออกฤทธิ์ถูกแทนที่ด้วยข้อความคัดลอกพร้อมแหล่งที่มา | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | การทดลองที่ขึ้นทะเบียนในประเทศไทย 6 รายการ (คัดจาก ClinicalTrials.gov ตามประเทศของสถานที่วิจัย) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2026-12-25 | สรุปข้อเท็จจริงของทะเบียนตำรับยาในประเทศไทย (นับจากทะเบียนที่ยังมีผล 15 รายการ) | เพิ่มหัวข้อพร้อมแหล่งอ้างอิง | [ระบบค้นหาข้อมูลผลิตภัณฑ์ยา อย. (pertento)](https://pertento.fda.moph.go.th/FDA_SEARCH_DRUG/SEARCH_DRUG/FRM_SEARCH_DRUG.aspx) |
 
 <!-- review:end log -->
 
