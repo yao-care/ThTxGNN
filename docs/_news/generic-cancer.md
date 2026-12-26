@@ -32,6 +32,22 @@ last_modified_at: 2026-12-26
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ความหวังคือการค้นหาวิธีการรักษาโรคมะเร็งที่มีประสิทธิภาพโดยใช้เซลล์มะเร็งของผู้ป่วยเอง](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlR2TEdZblh0QkNIVWFDMDVJRGw3YllLeUN5V2ctMXRNMHJLeTNzN0g5WDVRQ29qRHU2SG53WmNqdWpNcU9DQjVHemQzU2dHODBWbE5NMXY5czNxNHVVZFJwY0s2QWJLeUs5aUM3ZFRHT09LVzFpTHFFeGx2bkhmV19vcnNLajVkQUw1NllZNkdTSmdpelRpZF9RS1JOWklyN0NzRXo0QTNrSGpoLWc?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlR2TEdZblh0QkNIVWFDMDVJRGw3YllLeUN5V2ctMXRNMHJLeTNzN0g5WDVRQ29qRHU2SG53WmNqdWpNcU9DQjVHemQzU2dHODBWbE5NMXY5czNxNHVVZFJwY0s2QWJLeUs5aUM3ZFRHT09LVzFpTHFFeGx2bkhmV19vcnNLajVkQUw1NllZNkdTSmdpelRpZF9RS1JOWklyN0NzRXo0QTNrSGpoLWc?oc=5)
+
+---
+
+### [ห้องปฏิบัติการของจีนจุดประกายความหวังในการทดลองยาต้านมะเร็ง](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUJEYXZGVVNEMk9YSFFtRkZSS21GaVFjSk00RmViMmhmUEJsbzVCYndCZ3RLM3dKNXBpRmg3WlhUdGtpbUdlLVZfbHhsaHJXelA5NmJ5OUg3LWJ4dzUzNF9lU3E1akt0bFdUYVRUSUxDMUVVNFlZNWoyYk9WOFl2ZG8waUtnLTZEeFo4U1dHMURHa3BiWFlnR3M5cTdMUkJfVmc?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUJEYXZGVVNEMk9YSFFtRkZSS21GaVFjSk00RmViMmhmUEJsbzVCYndCZ3RLM3dKNXBpRmg3WlhUdGtpbUdlLVZfbHhsaHJXelA5NmJ5OUg3LWJ4dzUzNF9lU3E1akt0bFdUYVRUSUxDMUVVNFlZNWoyYk9WOFl2ZG8waUtnLTZEeFo4U1dHMURHa3BiWFlnR3M5cTdMUkJfVmc?oc=5)
+
+---
+
 ### [ได้รับการวินิจฉัยว่าเป็นมะเร็งลำไส้ใหญ่และทวารหนักเมื่ออายุ 17 ปี](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iTkoteVVUQWVFdExRci1yTG1KOWhsb2lRbnZUczNzazlYZ2o1bkw2R0liWWtZMFR2Y2dQeWt5Wkt1blRIdGNraFVhcWczLWhnWldPdVNMTm03dUF4aEJXRlhZVjJreXNTc3c?oc=5)
 
 2026-12-26
@@ -425,22 +441,6 @@ last_modified_at: 2026-12-26
 2026-12-22
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
-
----
-
-### [คิม ญา เป็นเนื้องอกในสมอง](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVzBLUjBLa0RuZXkzLURndGRJczg0RkhxN25oaXVjUm9IYS03NXRDVWxxSG5ReWxPZ1dveHl6c1R2SndiM0thNGZxLTFENWphbExsTlFn?oc=5)
-
-2026-12-22
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjVzBLUjBLa0RuZXkzLURndGRJczg0RkhxN25oaXVjUm9IYS03NXRDVWxxSG5ReWxPZ1dveHl6c1R2SndiM0thNGZxLTFENWphbExsTlFn?oc=5)
-
----
-
-### [นักแสดงหญิง คิม ญา กล่าวว่าเธอเป็นเนื้องอกในสมอง](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOSm5fSHdQUVRfLWZKalFNdjMzUy16b3kxTVpCQVZER2RjLWRLQTA5RHJnNHJiYXBJaW5Cc0t0Z0xpTlNTOUN3ajhkX1pBTzM1RF9sVExkc3RkYV9YT3pwUUhRYnh4YmM?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOSm5fSHdQUVRfLWZKalFNdjMzUy16b3kxTVpCQVZER2RjLWRLQTA5RHJnNHJiYXBJaW5Cc0t0Z0xpTlNTOUN3ajhkX1pBTzM1RF9sVExkc3RkYV9YT3pwUUhRYnh4YmM?oc=5)
 
 ---
 

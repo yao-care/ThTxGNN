@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (28 ข่าว)
+## ข่าวที่เกี่ยวข้อง (29 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -123,6 +123,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQXZ0T0RHOWhyOHdKamdTeFluMUlGQzJMZHdfamNKRkFCeHdDN1JBZWRhUzZMUV9heFA3aXJ4Mkx4cHhyeUtvSnhtN1dTNlNUQ2trRVF4VTU?oc=5)
+
+---
+
+### [วาน้อย อ้างเป็นไบโพลาร์ ยอมรับกระทบกระทั่งเบียร์จริง-เหยื่อดาหน้าแฉเพิ่ม ! รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXVkV0VWxnZmFjcXI2WHZneTVrRGhVR2ZLc0d2akZGZDJoTHhYZERsX2pwclB5R0RGQnBPS2h0RDA2bjVrSzZFdWhwX0o0MkU4YUt4Q0xSRTJVdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXVkV0VWxnZmFjcXI2WHZneTVrRGhVR2ZLc0d2akZGZDJoTHhYZERsX2pwclB5R0RGQnBPS2h0RDA2bjVrSzZFdWhwX0o0MkU4YUt4Q0xSRTJVdw?oc=5)
 
 ---
 

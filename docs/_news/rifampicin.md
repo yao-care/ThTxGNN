@@ -44,6 +44,21 @@ last_modified_at: 2026-12-26
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 😷 วัณโรค ไอเกิน 2 สัปดาห์ ตรวจเร็วรักษาครบ หยุดวัณโรค
+
+ไอเกิน 2 สัปดาห์ อย่าปล่อยให้เดาไปเอง ว่าเป็นแค่ภูมิแพ้หรือไข้หวัด เพราะคุณอาจจะเป็นวัณโรค แต่การรู้ทันและรีบตรวจเร็ว ไม่เพียงช่วยให้รักษาหายขาด แต่ยังช่วยตัดวงจรการแพร่เชื้อในอากาศได้อีกด้วย
+
+สามารถรับชมย้อนหลังได้ที่🔽
+https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95cUxPTENTc1FfOVpWTjJiTVFCZ0RjNEdJT3VtLUdkMVB3YXVQd0d4Z3NHTS1iVzNXSW95TWQ3UjVUS3ZhdkNtU21hRW1sLTZxZXFlLXF1WWt0V0JOVVB4NVN1WHplaDRtREZ2ZUFZYVNuM0dzdTJEYV9mYmw1Si13bTJIZi1zTEZjVEpuRFFsMUVHUnVCYWpMbFA5UUtDblNKZDRkOWtEc1k5aHA1dGFsZXFZbVNabEg4RlYtOWZZNTdCTVplU0xyanotaDgxQW15eHpkb0RQS3F2c3VzNEtvaTctM3FiMzBMSllMMDlqTW9YV25HWTNENGtkdFd1Ym5jNzdSYjdUVnhhZTVHcW9ya3M2OGR4TzNhNzItNmNzSmpGM1ZvU2FhV0NTdVFkc2RIOVFWeXB2ekR2R28wZ0tPMDJmZXRCRHVRRFdqazZBaEppUy0wRi10OUtwMHNBSm1GSVNCR1FnQ1BMMVQwMnRramxfb2hEa1Btc3FzMjdzN3dDdDRSREdnekIzczEzTzRwelpWVnVqUlpKT1g3UXk3MmNDM2wzbnRBSWQ0ZnZYeGQxWEgxOE56RTVRdE9FS2tUenFvcE8zUzBTbGhYeEVnNDBLOWFpdVR2RnFmUWl0ejlVQXMwTEFGZ1VBc3VQOTJiZGxqU3Zja1YzSHI3RGU2X29CR0VBWmctRlF6c18zZXBWdDRqdjdNNXB6czhsM0RzN3pnQ1ZzRFU5Tk5YVENtQXNfQ2ktWFRXRlJadjlpdWdEWkl0czlrSGU5bGtUTHpEV3FneEZ2Q1IxM0VBOEl1czJ4WXRUYWFQdkRSVXgxN2stU28zcnNQbWM0cVNmRFJIUGc2bnRLUERhZFZnazV5dW1TWGE5SGRteXhMTTNjcXBwQlVLeDJrMEQwSDAzNUV0Rkc3UWRyTFdIZ3Z5TWVLNC1LODVNbUhPWmNJT0VuX1o0dGRTT3hBNkpMMnI1Z2xYRnlYNVE0TXdWbm9QMEJCN2dacXA5c0VBRXBFMWFyVTVyeHAxQUVlUXA0OUs1U2p1RGt3S0JDeEpDRGpoTXBPSGFLS1Z2RmpMUXBwY24ydmFkQ1NHRjJqeURaU0E2N2lVRVpUdUd0eFVGTzdFc3VRTzFSc0xhSEJVaWhnMUt2bXgtc09ueFJmQkh1TnM1QzNheWx2Q29wRFpRWUY2T0hIUEhTZmRLQzl3QnIyTFJjRnRjWG9lMThLZURMOE5aT1ZFNFM0bXhpeEE4dW5qU3pnM29LeXFtUVdsY05sRmZLNFZyWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">วัณโรค</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “วัณโรค” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMivwdBVV95cUxPTENTc1FfOVpWTjJiTVFCZ0RjNEdJT3VtLUdkMVB3YXVQd0d4Z3NHTS1iVzNXSW95TWQ3UjVUS3ZhdkNtU21hRW1sLTZxZXFlLXF1WWt0V0JOVVB4NVN1WHplaDRtREZ2ZUFZYVNuM0dzdTJEYV9mYmw1Si13bTJIZi1zTEZjVEpuRFFsMUVHUnVCYWpMbFA5UUtDblNKZDRkOWtEc1k5aHA1dGFsZXFZbVNabEg4RlYtOWZZNTdCTVplU0xyanotaDgxQW15eHpkb0RQS3F2c3VzNEtvaTctM3FiMzBMSllMMDlqTW9YV25HWTNENGtkdFd1Ym5jNzdSYjdUVnhhZTVHcW9ya3M2OGR4TzNhNzItNmNzSmpGM1ZvU2FhV0NTdVFkc2RIOVFWeXB2ekR2R28wZ0tPMDJmZXRCRHVRRFdqazZBaEppUy0wRi10OUtwMHNBSm1GSVNCR1FnQ1BMMVQwMnRramxfb2hEa1Btc3FzMjdzN3dDdDRSREdnekIzczEzTzRwelpWVnVqUlpKT1g3UXk3MmNDM2wzbnRBSWQ0ZnZYeGQxWEgxOE56RTVRdE9FS2tUenFvcE8zUzBTbGhYeEVnNDBLOWFpdVR2RnFmUWl0ejlVQXMwTEFGZ1VBc3VQOTJiZGxqU3Zja1YzSHI3RGU2X29CR0VBWmctRlF6c18zZXBWdDRqdjdNNXB6czhsM0RzN3pnQ1ZzRFU5Tk5YVENtQXNfQ2ktWFRXRlJadjlpdWdEWkl0czlrSGU5bGtUTHpEV3FneEZ2Q1IxM0VBOEl1czJ4WXRUYWFQdkRSVXgxN2stU28zcnNQbWM0cVNmRFJIUGc2bnRLUERhZFZnazV5dW1TWGE5SGRteXhMTTNjcXBwQlVLeDJrMEQwSDAzNUV0Rkc3UWRyTFdIZ3Z5TWVLNC1LODVNbUhPWmNJT0VuX1o0dGRTT3hBNkpMMnI1Z2xYRnlYNVE0TXdWbm9QMEJCN2dacXA5c0VBRXBFMWFyVTVyeHAxQUVlUXA0OUs1U2p1RGt3S0JDeEpDRGpoTXBPSGFLS1Z2RmpMUXBwY24ydmFkQ1NHRjJqeURaU0E2N2lVRVpUdUd0eFVGTzdFc3VRTzFSc0xhSEJVaWhnMUt2bXgtc09ueFJmQkh1TnM1QzNheWx2Q29wRFpRWUY2T0hIUEhTZmRLQzl3QnIyTFJjRnRjWG9lMThLZURMOE5aT1ZFNFM0bXhpeEE4dW5qU3pnM29LeXFtUVdsY05sRmZLNFZyWQ?oc=5)
+
+---
+
 ### [ให้การสนับสนุนผู้ป่วยติดเชื้อเอชไอวีอย่างเงียบๆ](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
 
 2026-12-25 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
@@ -537,16 +552,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
-
----
-
-### [10 ครีมซองแต้มสิวตัวท็อป เคลียร์สิวทันใจ ในราคาเบา ๆ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
 
 ---
 
