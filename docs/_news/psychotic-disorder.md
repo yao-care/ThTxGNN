@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคจิต (psychotic disorder) บ้าง">
-ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
 
 ### [หมิว สิริลภัส เจอโรคจิตโทร. ป่วนตั้งแต่ยังไม่ตื่น เลยเอาคืนแบบเฟียร์ซ ๆ มาสิมา !! รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
 
 2026-12-21
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
+
+---
+
+### [ใบเฟิร์น พิมพ์ชนก เปิดใจเจอโรคจิตป่วนหนัก ! กระหน่ำส่งรูปของลับมาเพียบ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
 
 ---
 

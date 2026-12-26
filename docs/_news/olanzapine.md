@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (27 ข่าว)
+## ข่าวที่เกี่ยวข้อง (28 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -73,6 +73,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZEwzSXpxblpGcGJDd0drSmJwQ29ONnpIWS0xLVZiMURncDYzWmZ1Y2U2cXdBb2dEU0Z4am5maWtuTzVQT1FmNzExNXFtNVB6UlhWUmhwWXpQUQ?oc=5)
+
+---
+
+### [ใบเฟิร์น พิมพ์ชนก เปิดใจเจอโรคจิตป่วนหนัก ! กระหน่ำส่งรูปของลับมาเพียบ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Propranolol ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/propranolol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Propranolol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Propranolol บ้าง">
-ขณะนี้ <strong>Propranolol</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Propranolol</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/propranolol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [โรงพยาบาลเวียดเทียปนำการรักษาด้วยออกซิเจนความดันสูงมาใช้](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ความดันสูง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
+
+---
 
 ### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
 

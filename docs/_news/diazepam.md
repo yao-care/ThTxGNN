@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+
+### [คุณหมอคะ ฉันนอนไม่หลับเรื้อรัง ฉันจะปรับปรุงอาการนี้ที่บ้านได้อย่างไรคะ?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
+
+---
 
 ### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
 

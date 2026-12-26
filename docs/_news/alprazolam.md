@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [คุณหมอคะ ฉันนอนไม่หลับเรื้อรัง ฉันจะปรับปรุงอาการนี้ที่บ้านได้อย่างไรคะ?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
+
+---
 
 ### [ซี ศิวัฒน์ เล่ารักต้องห้าม ! ทนทุกข์ 3 ปี กินไม่ได้ นอนไม่หลับ ต้องรอเขา โทร. หา รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjTUxaZTcwczRJNXo4Z3AtQkYtRVVmaTZsU1YxUUJPVExTMVdHTmVXVER1QmJ2Wk9HWnVzdlN5UU1GMnpELXh5SnE0dUpISU1laUFNU2RKT28xdw?oc=5)
 

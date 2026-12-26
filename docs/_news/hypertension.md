@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)"
+title: "ข่าวเกี่ยวกับ ความดันสูง (hypertension)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ความดันโลหิตสูง (hypertension) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ความดันสูง (hypertension) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 6 รายการ"
 permalink: /news/hypertension/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
-# ข่าวเกี่ยวกับ ความดันโลหิตสูง (hypertension)
+# ข่าวเกี่ยวกับ ความดันสูง (hypertension)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ความดันโลหิตสูง (hypertension) บ้าง">
-ขณะนี้ <strong>ความดันโลหิตสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ความดันสูง (hypertension) บ้าง">
+ขณะนี้ <strong>ความดันสูง (hypertension)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 6 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ความดันโลหิตสูง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ความดันสูง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -35,7 +35,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [โรงพยาบาลเวียดเทียปนำการรักษาด้วยออกซิเจนความดันสูงมาใช้](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
+
+---
 
 ### [เขตสุขภาพที่ 9 นครชัยบุรินทร์ ใช้นวัตกรรมสถานีรักษ์สุขภาพ คัดกรองโรคเบาหวานและความดันโลหิตสูง ซึ่งเห็นสาเหตุการเสียชีวิต พิการ และป่วยติดเตียง จากเส้นเลือดในสมองแตก ตีบ ตัน](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbFlNNmVOSXNvcWY0NjYyNUJHc2hiWjNEbjVwLVUwcTNHYUpZME96WnVBUkdlX0lEOUl2ZEpaX3ljMVJpdWZpOG5pLWNhamRmNzNScmRvTUtNUjJWTDVBdTJrazRTWnZkMUhFQkJVYW1HeXlwdWc?oc=5)
 
