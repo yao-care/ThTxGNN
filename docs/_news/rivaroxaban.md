@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
 
 ### [Andre Iguodala เผยสเกาต์ Nuggets สั่ง"ทำให้ Curry กับ Thompson เจ็บ" ยอมรับ "ใกล้เคียงสกปรก"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
 
 แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
+
+---
+
+### [จังหวัดอันเจียงดำเนินการเชิงรุกเพื่อป้องกันความเสี่ยงจากการติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
 
 ---
 

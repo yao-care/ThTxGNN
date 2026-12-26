@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lactulose ข้อบ่งใช้ที่คาดการณ์ 8 รายการ"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lactulose บ้าง">
-ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
+ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [หญิงตั้งครรภ์วัย 36 ปี ละเลยการรักษาอาการนิ่วในถุงน้ำดี จนต้องเข้ารับการรักษาฉุกเฉินเนื่องจากท่อน้ำดีอุดตัน](https://news.google.com/rss/articles/CBMiowFBVV95cUxNak9aZE9kazJOZTNhaFl1WFRGQ2VnYmtId19wajZBNkxya0JyT3BUYUJvbXFHcFF3WkJaTjNWS3JUbTA3VXh5bDVrUkhCODFoN21sd1hFTjE5VW9QWkFvNXhsZEdZdWdCMXBIQ21LSjNPeTNmVVZwUnNWNEcxQ1BVUUh4OUhaaWhMbHJxWkp2bjQ4cDhjQnVoU3k1OTNnbmJwTXYw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ท่อน้ำดีอุดตัน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ท่อน้ำดีอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “ท่อน้ำดีอุดตันที่ทำให้ตัวเหลือง (obstructive jaundice)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNak9aZE9kazJOZTNhaFl1WFRGQ2VnYmtId19wajZBNkxya0JyT3BUYUJvbXFHcFF3WkJaTjNWS3JUbTA3VXh5bDVrUkhCODFoN21sd1hFTjE5VW9QWkFvNXhsZEdZdWdCMXBIQ21LSjNPeTNmVVZwUnNWNEcxQ1BVUUh4OUhaaWhMbHJxWkp2bjQ4cDhjQnVoU3k1OTNnbmJwTXYw?oc=5)
+
+---
 
 ### [อาหารที่คุณรับประทานอาจเป็นสาเหตุของการเกิดนิ่วในไตได้](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZTzdLWmFlQ3RicWhYRHo4cEdDTUlLZUNMY2ZxNGdGZEZZclVaNUdjWXJVWVh5X1ZvSWJTZnVkTjB2akQzdjJjM2lNX0ZwUWYxVThMRlpwNWx3UWdIdHVVcHpiZ2Nvdmx2SFlRY1VzdGRlTzJqRW1IU3ZjazJBZG8?oc=5)
 

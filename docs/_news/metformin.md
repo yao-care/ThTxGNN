@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Metformin บ้าง">
-ขณะนี้ <strong>Metformin</strong> มีข่าวที่เกี่ยวข้อง <strong>17 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Metformin</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (17 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
 
 ### [อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจัยรองรับ มีคนกินแล้วเสียชีวิต | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV1huVi05aUptTUxmTkVUMW54RXZ1VEUzMUgwWWtBWmFtTkI2a2NKWXJxUUF2ZEJlWEdlS2ZzY3pQbHZFU2VIcmNyTlNpUVI2M20xdFdR?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSnFRMlVOTTRuVm9yT3JVLWJOUXhHdTFFMHg0T2lqYzVsYXZtNmFfdmdvbVlyWUJONTZUVkV4U0tPMXkzS0VrdWh4UFdwaHJYT08yYmdIRXZEZmNIVi1kRGhMcGtXaF9HTU82cWtHdFY2ckFwUXgydU1weURtNDJhR3R1eHhuYV9kcUMwM01sM1djWmo5UEJtR1lnTGhGbmk3RHNRNnVmQkE?oc=5)
+
+---
+
+### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWm5qeEc1QlRrX2o4NHhaSWJaQWpjTG12eXQwWkp3ZTQ4Ulk1UFFnQkN6T2d3dVlPZkY4djZKRUdQSTIzcUpYOGRaLUw3ZmQ3eWVyXzlNckhFZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">เบาหวาน</span> <span class="news-indication-tag">ติ่งเนื้อ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWm5qeEc1QlRrX2o4NHhaSWJaQWpjTG12eXQwWkp3ZTQ4Ulk1UFFnQkN6T2d3dVlPZkY4djZKRUdQSTIzcUpYOGRaLUw3ZmQ3eWVyXzlNckhFZw?oc=5)
 
 ---
 

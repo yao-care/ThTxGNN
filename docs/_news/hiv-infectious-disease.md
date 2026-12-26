@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,31 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [ให้การสนับสนุนผู้ป่วยติดเชื้อเอชไอวีอย่างเงียบๆ](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
+
+---
+
+### [เพิ่มประสิทธิภาพของการรักษาด้วยยาต้านไวรัส (ARV) สำหรับผู้ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdy04cVpEd01tejdHSUxva0tSY2RnQzhHWndtVFVBdEtoTnpqZmJIN3R3aktXSTZmZnVNanpZYzU4cWFaWXBFaDZSdXpQU0N4OExBTENEY1JfbnJfYWlzelVKazNSN3BUR1NIdFd5enpkNW9sQ2ZBUlBHd2t1a1UxUTFn?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdy04cVpEd01tejdHSUxva0tSY2RnQzhHWndtVFVBdEtoTnpqZmJIN3R3aktXSTZmZnVNanpZYzU4cWFaWXBFaDZSdXpQU0N4OExBTENEY1JfbnJfYWlzelVKazNSN3BUR1NIdFd5enpkNW9sQ2ZBUlBHd2t1a1UxUTFn?oc=5)
+
+---
+
+### [จังหวัดอันเจียงดำเนินการเชิงรุกเพื่อป้องกันความเสี่ยงจากการติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
+
+---
 
 ### [การแบ่งปันกับผู้หญิงที่ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMickFVX3lxTE9Od3VqdlhMbzBVbGo4Wm1FNHVEYm1QQzlLQVRlV3d5cVNoZi1aVkxzSXZuWEdwVGVRS01rTlExajRRVHJ3TG9TcjhnQWpYcU1MX3MwWmN5TzY2TFZ2WXFhcThqTC1DR0VlWUVFMG1YeHZGQQ?oc=5)
 

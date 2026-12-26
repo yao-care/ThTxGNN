@@ -32,11 +32,27 @@ last_modified_at: 2026-12-26
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ได้รับการวินิจฉัยว่าเป็นมะเร็งลำไส้ใหญ่และทวารหนักเมื่ออายุ 17 ปี](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iTkoteVVUQWVFdExRci1yTG1KOWhsb2lRbnZUczNzazlYZ2o1bkw2R0liWWtZMFR2Y2dQeWt5Wkt1blRIdGNraFVhcWczLWhnWldPdVNMTm03dUF4aEJXRlhZVjJreXNTc3c?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE9iTkoteVVUQWVFdExRci1yTG1KOWhsb2lRbnZUczNzazlYZ2o1bkw2R0liWWtZMFR2Y2dQeWt5Wkt1blRIdGNraFVhcWczLWhnWldPdVNMTm03dUF4aEJXRlhZVjJreXNTc3c?oc=5)
+
+---
+
 ### [อานเกียงเสริมสร้างการตรวจคัดกรองและการตรวจพบมะเร็งในระยะเริ่มต้น](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDdUcmVndGdFc3R1VGFWdTI3M0JfdG1tSE1fb1NJRkZRQjlxTml4ZnA4QnBtUGRPbDl5eFUxVGJFVXA1cnlRY2Rpa2tXZ3l0M0xQbEQxMDdSQVlKdWlQVXNHcHp4Z2Q2eE5PU2lkamdtdEhkNFdxblVFUGloTk5fdXhn?oc=5)
 
 2026-12-25
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWDdUcmVndGdFc3R1VGFWdTI3M0JfdG1tSE1fb1NJRkZRQjlxTml4ZnA4QnBtUGRPbDl5eFUxVGJFVXA1cnlRY2Rpa2tXZ3l0M0xQbEQxMDdSQVlKdWlQVXNHcHp4Z2Q2eE5PU2lkamdtdEhkNFdxblVFUGloTk5fdXhn?oc=5)
+
+---
+
+### [แพทย์เตือนว่าอย่ารอจนถึงวัยกลางคนแล้วค่อยกังวลเกี่ยวกับมะเร็งลำไส้ใหญ่และทวารหนัก โดยอ้างอิงจากกรณีของผู้ป่วยอายุ 17 ปี](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzc1NWZHeFRFVUM1NTdNdVZvZ3Y5YzBQTWZLUU9mYkhJUG5mM3ppLUlRZmE4c29ueW8yTk1pQjlnWnczSlpMR0x1U2NNcXpHdVdOWVYzN2lFRHhfdWpUS2sxMXBUWG55TnRhQnVmM3F4Z2JDaE92MlNrZEFicENaaGlBYjZtLUJROHQyc3dVU25QaWQ4VUZhTGlVOEZEQXRKdXo3YWlaR25tYklrZmRF?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzc1NWZHeFRFVUM1NTdNdVZvZ3Y5YzBQTWZLUU9mYkhJUG5mM3ppLUlRZmE4c29ueW8yTk1pQjlnWnczSlpMR0x1U2NNcXpHdVdOWVYzN2lFRHhfdWpUS2sxMXBUWG55TnRhQnVmM3F4Z2JDaE92MlNrZEFicENaaGlBYjZtLUJROHQyc3dVU25QaWQ4VUZhTGlVOEZEQXRKdXo3YWlaR25tYklrZmRF?oc=5)
 
 ---
 
@@ -425,22 +441,6 @@ last_modified_at: 2026-12-26
 2026-12-21
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOSm5fSHdQUVRfLWZKalFNdjMzUy16b3kxTVpCQVZER2RjLWRLQTA5RHJnNHJiYXBJaW5Cc0t0Z0xpTlNTOUN3ajhkX1pBTzM1RF9sVExkc3RkYV9YT3pwUUhRYnh4YmM?oc=5)
-
----
-
-### [ภาพสุดท้าย อุ้ม พรรษวุฒิ ลูกชายสมบัติ เมทะนี ก่อนจากไปอย่างสงบด้วยโรคมะเร็ง รูปที่ 13](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CdjhEcTZrWDZabXVULV9zQ3laek5lSmNrWWlVUGhHRm1wZnEzU29tX1ZOUVc0SGlwLWxzMGJEZm4zblhBNFVfaUhvWjBWa2JmQWxNQVhiVkdDcFU?oc=5)
-
----
-
-### [ตั๊ก บงกช เผยภาพ MRI สมอง เหตุปวดหัวหนัก ลุ้นสุดตัว กลัวเป็นเนื้องอก ! รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZS0FDTUx1c2l1M2ZsejIyX0FTMjFtMkVXQlBudFFyeXVLTE5TeHlqSEZIelFlUGhiQmpub2NUazhsSlkyclNQV0cxZmhOVVhzTE95d2FjZ0Zqdw?oc=5)
-
-2026-12-21
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZS0FDTUx1c2l1M2ZsejIyX0FTMjFtMkVXQlBudFFyeXVLTE5TeHlqSEZIelFlUGhiQmpub2NUazhsSlkyclNQV0cxZmhOVVhzTE95d2FjZ0Zqdw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เอชไอวี (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 33 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เอชไอวี (HIV infection) ข่าว 34 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ เอชไอวี (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เอชไอวี (HIV infection) บ้าง">
-ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เอชไอวี (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (34 ข่าว)
 
 ### [การป้องกันเอชไอวีเชิงรุกในกลุ่มชายรักชายวัยหนุ่ม](https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbFBUZlVzTUJBb1I0MXN6V2Vncko4aWZqTjdLSk5peFhJbHJNclp6akl1b2tqSmxpY3REVUQxbnZkTmtBZXpudTByYTdVQjFnQ0RRNzVuT05XSTZEbzl3TXNJYlowR085T01kUGVOSjZtN1Fn?oc=5)
 
@@ -47,6 +47,14 @@ last_modified_at: 2026-12-23
 2026-12-21
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNFZZS1BWbmdkYUJjZ3J6S0VMNU5DbmFQOHEyZkFxcktCWnl3em9OZG9JRm9wb1kyX1AtbWFfNDBqN3dnX0ZDc3BVdUZ4NmJNck5sRTNTcnRaNFNPbFM4czB2TVZ5eURITDYzamFfYjFHNUZ4VEE?oc=5)
+
+---
+
+### [ศูนย์กักกันหมายเลข 3 ดำเนินการรณรงค์สร้างความตระหนักรู้เกี่ยวกับการป้องกันและควบคุมโรคเอดส์](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG5ubGRHYkMtOExZWjJDUXZNTDR4RWVxVDlDb015cGFQX002SUlhZlRSckJvbjBlaXc1aktKUkJheDhpZWR1ZlQ4Ylo2NHpmYUFUamtqRzNTaUJLTzYwS2xTNG5Ob0RNdHMzR19jYTFuZEVvUU1vdjl1NVhpS0owNDVoTVFNOVA2RHd4RjhiLV8?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG5ubGRHYkMtOExZWjJDUXZNTDR4RWVxVDlDb015cGFQX002SUlhZlRSckJvbjBlaXc1aktKUkJheDhpZWR1ZlQ4Ylo2NHpmYUFUamtqRzNTaUJLTzYwS2xTNG5Ob0RNdHMzR19jYTFuZEVvUU1vdjl1NVhpS0owNDVoTVFNOVA2RHd4RjhiLV8?oc=5)
 
 ---
 

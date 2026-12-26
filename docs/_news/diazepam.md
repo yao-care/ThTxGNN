@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+## ข่าวที่เกี่ยวข้อง (26 ข่าว)
+
+### [เอเรดิวิซี่: สเวน ไมน์นันส์ ยอมรับปรับตัวกับพีเอสวี ไอนด์โฮเฟนยากกว่าที่คิด นอนไม่หลับช่วงแรก](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
+
+---
 
 ### [คุณหมอคะ ฉันนอนไม่หลับเรื้อรัง ฉันจะปรับปรุงอาการนี้ที่บ้านได้อย่างไรคะ?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
 

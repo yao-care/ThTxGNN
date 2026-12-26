@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 21 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+
+### [เอเรดิวิซี่: สเวน ไมน์นันส์ ยอมรับปรับตัวกับพีเอสวี ไอนด์โฮเฟนยากกว่าที่คิด นอนไม่หลับช่วงแรก](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
+
+---
 
 ### [คุณหมอคะ ฉันนอนไม่หลับเรื้อรัง ฉันจะปรับปรุงอาการนี้ที่บ้านได้อย่างไรคะ?](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNMTVRjZzJ4a3l6SEdoSnBITTc4SVc3RmtqRE5za3hiU1RDRWE2S1o0elNyS0RIellEaXZnOThrdzQyRVkyaGZZQk03VmhxM3N3ZmNYRWVRRHdLN01DNGdRcnBDVmZNNEs4SjdfWjN5X29jNXQ5N0VEZWM0ODdZMW1mVFFMZjg3MXM5YTJFaW8yQURxaGVzMQ?oc=5)
 

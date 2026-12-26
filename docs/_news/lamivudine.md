@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lamivudine ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (34 ข่าว)
 
 ### [การป้องกันเอชไอวีเชิงรุกในกลุ่มชายรักชายวัยหนุ่ม](https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbFBUZlVzTUJBb1I0MXN6V2Vncko4aWZqTjdLSk5peFhJbHJNclp6akl1b2tqSmxpY3REVUQxbnZkTmtBZXpudTByYTdVQjFnQ0RRNzVuT05XSTZEbzl3TXNJYlowR085T01kUGVOSjZtN1Fn?oc=5)
 
@@ -56,6 +56,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE1lNFZZS1BWbmdkYUJjZ3J6S0VMNU5DbmFQOHEyZkFxcktCWnl3em9OZG9JRm9wb1kyX1AtbWFfNDBqN3dnX0ZDc3BVdUZ4NmJNck5sRTNTcnRaNFNPbFM4czB2TVZ5eURITDYzamFfYjFHNUZ4VEE?oc=5)
+
+---
+
+### [ศูนย์กักกันหมายเลข 3 ดำเนินการรณรงค์สร้างความตระหนักรู้เกี่ยวกับการป้องกันและควบคุมโรคเอดส์](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG5ubGRHYkMtOExZWjJDUXZNTDR4RWVxVDlDb015cGFQX002SUlhZlRSckJvbjBlaXc1aktKUkJheDhpZWR1ZlQ4Ylo2NHpmYUFUamtqRzNTaUJLTzYwS2xTNG5Ob0RNdHMzR19jYTFuZEVvUU1vdjl1NVhpS0owNDVoTVFNOVA2RHd4RjhiLV8?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG5ubGRHYkMtOExZWjJDUXZNTDR4RWVxVDlDb015cGFQX002SUlhZlRSckJvbjBlaXc1aktKUkJheDhpZWR1ZlQ4Ylo2NHpmYUFUamtqRzNTaUJLTzYwS2xTNG5Ob0RNdHMzR19jYTFuZEVvUU1vdjl1NVhpS0owNDVoTVFNOVA2RHd4RjhiLV8?oc=5)
 
 ---
 

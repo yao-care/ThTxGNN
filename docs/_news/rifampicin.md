@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -43,6 +43,36 @@ last_modified_at: 2026-12-25
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ให้การสนับสนุนผู้ป่วยติดเชื้อเอชไอวีอย่างเงียบๆ](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
+
+---
+
+### [เพิ่มประสิทธิภาพของการรักษาด้วยยาต้านไวรัส (ARV) สำหรับผู้ติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdy04cVpEd01tejdHSUxva0tSY2RnQzhHWndtVFVBdEtoTnpqZmJIN3R3aktXSTZmZnVNanpZYzU4cWFaWXBFaDZSdXpQU0N4OExBTENEY1JfbnJfYWlzelVKazNSN3BUR1NIdFd5enpkNW9sQ2ZBUlBHd2t1a1UxUTFn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdy04cVpEd01tejdHSUxva0tSY2RnQzhHWndtVFVBdEtoTnpqZmJIN3R3aktXSTZmZnVNanpZYzU4cWFaWXBFaDZSdXpQU0N4OExBTENEY1JfbnJfYWlzelVKazNSN3BUR1NIdFd5enpkNW9sQ2ZBUlBHd2t1a1UxUTFn?oc=5)
+
+---
+
+### [จังหวัดอันเจียงดำเนินการเชิงรุกเพื่อป้องกันความเสี่ยงจากการติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">การติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjNmWTdVSTNnMl85MzRwam1oZXZoc1NjbzRkUzVtUGZBMGpJT3VFU1NBdTB4dGc2cWY5bmtzOUdrQWRiQ05zRmlkRXFydnU4Sl9ycXFybXBvRG5nVlhhaDhndjY4VWRUTnhLY3ZaaWlSRDNnTUVIbklKdGNEdUlubw?oc=5)
+
+---
 
 ### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
 
@@ -517,36 +547,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FcU5XQWVlcHgxUGRHMmhPUGdRVVVGelVsOFpBeEFWSXhWSkhhcHAzTnZFUnBMdV9RUnNHX1hSRGtNQl9ObXhycjdrTTY4Qjh6OFNMWERNMHh4QQ?oc=5)
-
----
-
-### [คัดมาแล้ว 9 เซรั่มหน้าใส ลดรอยสิว กู้หน้าโทรม ปี 2025 รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
-
----
-
-### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUW12ODNncFpfdUlxNllRcWZ0Y0dEc1MzUE1STUhybllISTIxSzZpZVA1MzYzZ0JyaGJxUkN4S1dTc0hrdy14cC1GZUI2Q1dWSU0xY3o1dkM2dw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ตาแดง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BUW12ODNncFpfdUlxNllRcWZ0Y0dEc1MzUE1STUhybllISTIxSzZpZVA1MzYzZ0JyaGJxUkN4S1dTc0hrdy14cC1GZUI2Q1dWSU0xY3o1dkM2dw?oc=5)
-
----
-
-### [ข้ออักเสบรูมาตอยด์](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ข้ออักเสบรูมาตอยด์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ข้ออักเสบรูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L3)</span>
-
-แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ2VXSGRWcEktMEh2RkZfZWxfZXgxOEF4MWZjTFpwbkJnUklUbnV2QjUwY0NlMlJ3ZGF1YjlWeWsxTDRmZWJvQ0tIeU9halJyYThodEVkclhMSS1DckNKdExxYThMZEp4UUJpNThMMzIzVFU2WUE1OFkzRnN3YmFxZkJTSWgzenVLS2EzMm93R2Mwa2dncldBbmdHejJRNHVaejBQaW9LLXhMZkxfTm1qQ3U4ZHMzRmIxalFGYXRseWMzcUNxdXg2dEpwU1dMYnpqUDJsT3ZlRzZlQThhNmZnUVNiblJXYkZuUjhqUS1HYnR4OG9QRzUtdlJYaXp3MG1iUzdQa1VjZF9uUzZqcFVCVFdxZG1Tdw?oc=5)
 
 ---
 
