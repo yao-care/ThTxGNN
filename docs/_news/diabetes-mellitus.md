@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เบาหวาน (diabetes mellitus) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ เบาหวาน (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>เบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [จากกินยาทุกวันสู่หยุดยาเบาหวาน 2 พี่น้อง ปรับพฤติกรรมเปลี่ยนสุขภาพ อยากแข็งแรงอยู่เลี้ยงหลาน](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DbVR0ajVNcllWbmFnVUFSREZ6S3lsNjdnQk5tR3RxTFo0LXVFOUdycFg3RS02WkdYSFM1SWt4TkpEMjg0RDAxTW52WnJUS2I1VnB6d0lBQQ?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DbVR0ajVNcllWbmFnVUFSREZ6S3lsNjdnQk5tR3RxTFo0LXVFOUdycFg3RS02WkdYSFM1SWt4TkpEMjg0RDAxTW52WnJUS2I1VnB6d0lBQQ?oc=5)
+
+---
 
 ### [อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจัยรองรับ มีคนกินแล้วเสียชีวิต | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV1huVi05aUptTUxmTkVUMW54RXZ1VEUzMUgwWWtBWmFtTkI2a2NKWXJxUUF2ZEJlWEdlS2ZzY3pQbHZFU2VIcmNyTlNpUVI2M20xdFdR?oc=5)
 
@@ -55,6 +63,14 @@ last_modified_at: 2026-12-26
 2026-12-23
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSnFRMlVOTTRuVm9yT3JVLWJOUXhHdTFFMHg0T2lqYzVsYXZtNmFfdmdvbVlyWUJONTZUVkV4U0tPMXkzS0VrdWh4UFdwaHJYT08yYmdIRXZEZmNIVi1kRGhMcGtXaF9HTU82cWtHdFY2ckFwUXgydU1weURtNDJhR3R1eHhuYV9kcUMwM01sM1djWmo5UEJtR1lnTGhGbmk3RHNRNnVmQkE?oc=5)
+
+---
+
+### [เหตุใดผู้สูงอายุและผู้ที่เป็นโรคเบาหวานจึงต้องระมัดระวังเป็นพิเศษในการป้องกันนิ่วในไตในช่วงอากาศหนาวเย็น?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1NaUERZNE1IeXluYVZtMEEwRzMtUS03THNUSmtkSWxuNDF2bzl1Wk5LdU92V1VyODRMN2Q1eTlWVUszQmU4WEg3VGtzLUUxX0t1Y1BtMzhqZkRmV01Tc0hnY2lZRGJRV0UwMWhZZFRLZld0SWx4VTU4WWkzM0J1TkRMZGZtVGtBVzdJMTdCQzU5aE1MVEVCNHdCY2FleTE3MV9NRFd4RDM?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1NaUERZNE1IeXluYVZtMEEwRzMtUS03THNUSmtkSWxuNDF2bzl1Wk5LdU92V1VyODRMN2Q1eTlWVUszQmU4WEg3VGtzLUUxX0t1Y1BtMzhqZkRmV01Tc0hnY2lZRGJRV0UwMWhZZFRLZld0SWx4VTU4WWkzM0J1TkRMZGZtVGtBVzdJMTdCQzU5aE1MVEVCNHdCY2FleTE3MV9NRFd4RDM?oc=5)
 
 ---
 

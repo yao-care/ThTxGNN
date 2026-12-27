@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นิ่วในไต (nephrolithiasis) บ้าง">
-ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+
+### [เหตุใดผู้สูงอายุและผู้ที่เป็นโรคเบาหวานจึงต้องระมัดระวังเป็นพิเศษในการป้องกันนิ่วในไตในช่วงอากาศหนาวเย็น?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1NaUERZNE1IeXluYVZtMEEwRzMtUS03THNUSmtkSWxuNDF2bzl1Wk5LdU92V1VyODRMN2Q1eTlWVUszQmU4WEg3VGtzLUUxX0t1Y1BtMzhqZkRmV01Tc0hnY2lZRGJRV0UwMWhZZFRLZld0SWx4VTU4WWkzM0J1TkRMZGZtVGtBVzdJMTdCQzU5aE1MVEVCNHdCY2FleTE3MV9NRFd4RDM?oc=5)
+
+2026-12-22
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1NaUERZNE1IeXluYVZtMEEwRzMtUS03THNUSmtkSWxuNDF2bzl1Wk5LdU92V1VyODRMN2Q1eTlWVUszQmU4WEg3VGtzLUUxX0t1Y1BtMzhqZkRmV01Tc0hnY2lZRGJRV0UwMWhZZFRLZld0SWx4VTU4WWkzM0J1TkRMZGZtVGtBVzdJMTdCQzU5aE1MVEVCNHdCY2FleTE3MV9NRFd4RDM?oc=5)
+
+---
 
 ### [อาหารที่คุณรับประทานอาจเป็นสาเหตุของการเกิดนิ่วในไตได้](https://news.google.com/rss/articles/CBMif0FVX3lxTFBZTzdLWmFlQ3RicWhYRHo4cEdDTUlLZUNMY2ZxNGdGZEZZclVaNUdjWXJVWVh5X1ZvSWJTZnVkTjB2akQzdjJjM2lNX0ZwUWYxVThMRlpwNWx3UWdIdHVVcHpiZ2Nvdmx2SFlRY1VzdGRlTzJqRW1IU3ZjazJBZG8?oc=5)
 

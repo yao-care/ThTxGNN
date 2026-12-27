@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ampicillin บ้าง">
-ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
 
 ### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+---
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
 
 ---
 

@@ -54,6 +54,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [เมืองเกิ่นโถ: มีผู้ติดเชื้อเอชไอวีมากกว่า 9,600 คนที่กำลังรับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
+
+---
+
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 😷 วัณโรค ไอเกิน 2 สัปดาห์ ตรวจเร็วรักษาครบ หยุดวัณโรค
 
 ไอเกิน 2 สัปดาห์ อย่าปล่อยให้เดาไปเอง ว่าเป็นแค่ภูมิแพ้หรือไข้หวัด เพราะคุณอาจจะเป็นวัณโรค แต่การรู้ทันและรีบตรวจเร็ว ไม่เพียงช่วยให้รักษาหายขาด แต่ยังช่วยตัดวงจรการแพร่เชื้อในอากาศได้อีกด้วย
@@ -176,6 +186,16 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGF4SktRRkRyVkkyMzBRc0hGQXAyT1JVaXBObUw1MUxRd3JtRXpQb2NJX29nZWFuY0tFclNvenVtOF9BVEdwcVBYWExXX20tOXdHZThvQ0lhdw?oc=5)
+
+---
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
 
 ---
 
@@ -532,26 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R0RTUzZ6eFI4SGd4VXhTQUUyMEdyTjdELU9acngxcFNZMVFuQ3Exa2VSNVQwU0NPNGh0bkJ4N3VaMFdLdzMtTXN5M1gwaE5tSVRCMmoteUNndw?oc=5)
-
----
-
-### [เคล็ดลับง่าย ๆ ช่วยป้องกันสิว ดูแลผิวหน้าให้สิวขึ้นน้อยลง รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCeFZ5bWlnbjlMTDBxQy1CSW1ndXlEbHRLczkzU2lQcGxGaGUwNGxnN3ZpVUg0MVVoSGxETkEtWXh5eVNtN1RvUDBna1IxMVVkSWlkazRUbDdMeXM?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCeFZ5bWlnbjlMTDBxQy1CSW1ndXlEbHRLczkzU2lQcGxGaGUwNGxnN3ZpVUg0MVVoSGxETkEtWXh5eVNtN1RvUDBna1IxMVVkSWlkazRUbDdMeXM?oc=5)
-
----
-
-### [สิวไม่ใช่แค่เรื่องสิวๆ - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
 
 ---
 

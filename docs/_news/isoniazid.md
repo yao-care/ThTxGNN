@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Isoniazid บ้าง">
-ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
+ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+## ข่าวที่เกี่ยวข้อง (12 ข่าว)
 
 ### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
 
@@ -57,6 +57,16 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “วัณโรค” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMivwdBVV95cUxPTENTc1FfOVpWTjJiTVFCZ0RjNEdJT3VtLUdkMVB3YXVQd0d4Z3NHTS1iVzNXSW95TWQ3UjVUS3ZhdkNtU21hRW1sLTZxZXFlLXF1WWt0V0JOVVB4NVN1WHplaDRtREZ2ZUFZYVNuM0dzdTJEYV9mYmw1Si13bTJIZi1zTEZjVEpuRFFsMUVHUnVCYWpMbFA5UUtDblNKZDRkOWtEc1k5aHA1dGFsZXFZbVNabEg4RlYtOWZZNTdCTVplU0xyanotaDgxQW15eHpkb0RQS3F2c3VzNEtvaTctM3FiMzBMSllMMDlqTW9YV25HWTNENGtkdFd1Ym5jNzdSYjdUVnhhZTVHcW9ya3M2OGR4TzNhNzItNmNzSmpGM1ZvU2FhV0NTdVFkc2RIOVFWeXB2ekR2R28wZ0tPMDJmZXRCRHVRRFdqazZBaEppUy0wRi10OUtwMHNBSm1GSVNCR1FnQ1BMMVQwMnRramxfb2hEa1Btc3FzMjdzN3dDdDRSREdnekIzczEzTzRwelpWVnVqUlpKT1g3UXk3MmNDM2wzbnRBSWQ0ZnZYeGQxWEgxOE56RTVRdE9FS2tUenFvcE8zUzBTbGhYeEVnNDBLOWFpdVR2RnFmUWl0ejlVQXMwTEFGZ1VBc3VQOTJiZGxqU3Zja1YzSHI3RGU2X29CR0VBWmctRlF6c18zZXBWdDRqdjdNNXB6czhsM0RzN3pnQ1ZzRFU5Tk5YVENtQXNfQ2ktWFRXRlJadjlpdWdEWkl0czlrSGU5bGtUTHpEV3FneEZ2Q1IxM0VBOEl1czJ4WXRUYWFQdkRSVXgxN2stU28zcnNQbWM0cVNmRFJIUGc2bnRLUERhZFZnazV5dW1TWGE5SGRteXhMTTNjcXBwQlVLeDJrMEQwSDAzNUV0Rkc3UWRyTFdIZ3Z5TWVLNC1LODVNbUhPWmNJT0VuX1o0dGRTT3hBNkpMMnI1Z2xYRnlYNVE0TXdWbm9QMEJCN2dacXA5c0VBRXBFMWFyVTVyeHAxQUVlUXA0OUs1U2p1RGt3S0JDeEpDRGpoTXBPSGFLS1Z2RmpMUXBwY24ydmFkQ1NHRjJqeURaU0E2N2lVRVpUdUd0eFVGTzdFc3VRTzFSc0xhSEJVaWhnMUt2bXgtc09ueFJmQkh1TnM1QzNheWx2Q29wRFpRWUY2T0hIUEhTZmRLQzl3QnIyTFJjRnRjWG9lMThLZURMOE5aT1ZFNFM0bXhpeEE4dW5qU3pnM29LeXFtUVdsY05sRmZLNFZyWQ?oc=5)
+
+---
+
+### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 10](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tVDBWclNpZnJHWllYRmhqaFRYUXlFV09QNXhNQWdoeDkybkpBcldka1ZMUy04SF9GRWFxX05MVnY3ZXhIV0hxZXptOGFFenByemhrV2pUV3Bmdw?oc=5)
 
 ---
 

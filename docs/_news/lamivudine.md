@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lamivudine ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (34 ข่าว)
+## ข่าวที่เกี่ยวข้อง (36 ข่าว)
+
+### [พิธีเปิดตัวโครงการ เนื่องในวันป้องกันและควบคุมโรคติดต่อโลก (27 ธันวาคม) และเดือนปฏิบัติการแห่งชาติเพื่อการป้องกันและควบคุมเอชไอวี/เอดส์ ในปี 2026](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTElUQXRFWHlzaC1NQlhJeWJEd1MxTlFkOGZUUnZnRmRYb0FKbGVVTW5RS2VFYW9vMUMyelFZU0hGN2Z2U2hXWXZvSjlKT3laNTF1QjRLdkk2OEduTWRfMWkwRHdTTG92ZXB1aUhfY1JRaTRMNlVLUGttUmU2R204ZVdIZGV2bC13ZmM1ekYxSndqR294SlNqdy1EQ3ZzRlVtWkVIWV9pZWhkb2NLV2pVTUtfby1wMURYZ3hiVDdPT3NGLUdYTHRsZjF4bXN2UVgxUTg3dnJJSWl2dUlEOGItMG5B?oc=5)
+
+2026-12-24 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTElUQXRFWHlzaC1NQlhJeWJEd1MxTlFkOGZUUnZnRmRYb0FKbGVVTW5RS2VFYW9vMUMyelFZU0hGN2Z2U2hXWXZvSjlKT3laNTF1QjRLdkk2OEduTWRfMWkwRHdTTG92ZXB1aUhfY1JRaTRMNlVLUGttUmU2R204ZVdIZGV2bC13ZmM1ekYxSndqR294SlNqdy1EQ3ZzRlVtWkVIWV9pZWhkb2NLV2pVTUtfby1wMURYZ3hiVDdPT3NGLUdYTHRsZjF4bXN2UVgxUTg3dnJJSWl2dUlEOGItMG5B?oc=5)
+
+---
 
 ### [การป้องกันเอชไอวีเชิงรุกในกลุ่มชายรักชายวัยหนุ่ม](https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbFBUZlVzTUJBb1I0MXN6V2Vncko4aWZqTjdLSk5peFhJbHJNclp6akl1b2tqSmxpY3REVUQxbnZkTmtBZXpudTByYTdVQjFnQ0RRNzVuT05XSTZEbzl3TXNJYlowR085T01kUGVOSjZtN1Fn?oc=5)
 
@@ -46,6 +56,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbFBUZlVzTUJBb1I0MXN6V2Vncko4aWZqTjdLSk5peFhJbHJNclp6akl1b2tqSmxpY3REVUQxbnZkTmtBZXpudTByYTdVQjFnQ0RRNzVuT05XSTZEbzl3TXNJYlowR085T01kUGVOSjZtN1Fn?oc=5)
+
+---
+
+### [สถานการณ์เอชไอวีในภาคใต้: รูปแบบการแพร่เชื้อหลักได้เปลี่ยนแปลงไปแล้ว](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUhxNmtFaTlhZjc3X3ZpdHNabE9SVGVoTVY5UWxCR3h5VzVQV0hrczVteHQyel95Z0V2Z2g3QWwtX1dNRE9Ua1ZBek1xZDR2aC1EV3FkZWFtXzY3LUV3d2dmTGxNYi1HWVY5bmZ5YjRIbjJjMTVZTEdvMGFGY1NsNHVEQ25QSkJCZTQtSGJodFo2MTQweGc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUhxNmtFaTlhZjc3X3ZpdHNabE9SVGVoTVY5UWxCR3h5VzVQV0hrczVteHQyel95Z0V2Z2g3QWwtX1dNRE9Ua1ZBek1xZDR2aC1EV3FkZWFtXzY3LUV3d2dmTGxNYi1HWVY5bmZ5YjRIbjJjMTVZTEdvMGFGY1NsNHVEQ25QSkJCZTQtSGJodFo2MTQweGc?oc=5)
 
 ---
 
@@ -195,16 +215,6 @@ last_modified_at: 2026-12-26
 
 ---
 
-### [สธ.ประชุมระดับชาติ มุ่งยุติเอดส์ปี 2573 เปิดตัวยาป้องกันเอชไอวีชนิดฉีดทุก 6 เดือน ลดภาระทานยา](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
-
----
-
 ### [วันเอดส์โลก (1 ธันวาคม): การป้องกันการแพร่ระบาดของเชื้อเอชไอวี/เอดส์ในกลุ่มเยาวชน](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlA5Wld3TzNpYzIzUHBtanFsbzR3OTdlNU1YcDBxNzE4WU1SUVR4R1dxaXRsT3pMZzZ6NEE0dUpsQ2VCSXhIVDZHbkZtSEE4Z1FiNEp0a1p2WHFmQ0VhSjNFbjQ1TEZJclczVnZOanozZTBtTTFBYmREMUZsY0ZISWliZWVlM2xSUjk1aEs0VndFcVI2eDdLS1hHS2l0cDIxWTJzTTgyd25pQQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
@@ -222,6 +232,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [มติชนออนไลน์](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZE5UZmEteUpGMmZrT011OGxpTVRPZVUya2lEblFRSXJYQ3ZFY1dwOThEYkpaLW9HaTVKOGwyOFJ6WjBFbFZrNWpvTERyeWtybkxCZmwxZnQ4Nk1GcnlfTTQxS1NGV0ZNSHc?oc=5)
+
+---
+
+### [สธ.ประชุมระดับชาติ มุ่งยุติเอดส์ปี 2573 เปิดตัวยาป้องกันเอชไอวีชนิดฉีดทุก 6 เดือน ลดภาระทานยา](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">เอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cDMzamhwSXlxUzQ1YlFBR1dmVGpnZzExNjhYTDYzS3BwN3BhODZ2RjFiTkYyNWR2ZTZsand6RlV6NHRjNkhWR2ZPbkVGcW44WGRzOHlvWQ?oc=5)
 
 ---
 

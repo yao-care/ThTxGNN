@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [เมืองเกิ่นโถ: มีผู้ติดเชื้อเอชไอวีมากกว่า 9,600 คนที่กำลังรับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
+
+---
 
 ### [ให้การสนับสนุนผู้ป่วยติดเชื้อเอชไอวีอย่างเงียบๆ](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UMDl4VDVuM25ScWo4ZUFrSEt6YWpSVG8zV0NaTnRZMVNGZUlXYnRGXzZqQk9MakxVOVZtcXdkNzFQMGNuUHA5RmZ3VERuOW5OWWViM2w5ejlTdkxpRW5yV3ZTLTFjU3V5TXY0Wi11RXFYUXYyaXJB?oc=5)
 
