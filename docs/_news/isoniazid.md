@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Isoniazid ข้อบ่งใช้ที่คาดการณ์ 1 รายการ"
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Isoniazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Isoniazid บ้าง">
-ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
+ขณะนี้ <strong>Isoniazid</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+---
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 😷 วัณโรค ไอเกิน 2 สัปดาห์ ตรวจเร็วรักษาครบ หยุดวัณโรค
 

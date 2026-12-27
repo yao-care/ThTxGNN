@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>31 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (29 ข่าว)
+## ข่าวที่เกี่ยวข้อง (31 ข่าว)
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [ใบเฟิร์น พิมพ์ชนก ผวา โรคจิตไดเรกต์ IG ภาพโป๊-อินบท ใบไม้ที่ปลิดปลิว หนักมาก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qalg0NmFuVFpnYXBOR0xCd0xUZGc3dHpma2RPY0xPRS1lajE3b1huekdSTFRCWC1VVEJwd1dOWkd0S3FRdFM0bzJMRjV2ZDJEUHJwY0R4NmNodw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qalg0NmFuVFpnYXBOR0xCd0xUZGc3dHpma2RPY0xPRS1lajE3b1huekdSTFRCWC1VVEJwd1dOWkd0S3FRdFM0bzJMRjV2ZDJEUHJwY0R4NmNodw?oc=5)
+
+---
+
 ### [UrboyTJ ขอโทษแล้ว หลังโวยค่ารักษาป่วย โรคซึมเศร้า 6 แสน ผลข้างเคียงภาวะไบโพลาร์ รูปที่ 6](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZEwzSXpxblpGcGJDd0drSmJwQ29ONnpIWS0xLVZiMURncDYzWmZ1Y2U2cXdBb2dEU0Z4am5maWtuTzVQT1FmNzExNXFtNVB6UlhWUmhwWXpQUQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">โรคซึมเศร้า</span> <span class="news-indication-tag">ไบโพลาร์</span>
@@ -83,6 +93,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
+
+---
+
+### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 17](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOVVqVlloSVFKYzZWVUlMTkJGaUF4aV9FTEJpaFhoSWtwTFNnbUNjVFE3cXZTLWd2WjVpbW9uV3JBc0QzZ05aQ0JZVjhkY0ZRV3c3NnN6SnZMdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">โรคจิต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOVVqVlloSVFKYzZWVUlMTkJGaUF4aV9FTEJpaFhoSWtwTFNnbUNjVFE3cXZTLWd2WjVpbW9uV3JBc0QzZ05aQ0JZVjhkY0ZRV3c3NnN6SnZMdw?oc=5)
 
 ---
 

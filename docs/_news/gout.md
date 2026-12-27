@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เกาต์ (gout) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ เกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เกาต์ (gout) บ้าง">
-ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [การดื่มสุราครั้งนั้นทำให้ชายวัย 40 ปีเกิดอาการเกาต์กำเริบเฉียบพลันและไตทำงานผิดปกติ](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkxpSEp6SkJIeENmRWdXSndHcEVMQXgwRXUzbW84REp6YXZVVFNtSl9KX3RNTnJsTE1qbng3NEpqWWdLNDZsTEExTFlHQmxMLWxzTldfNkI1YURwaElWcXl1YkhaLTBZRy1pS0oxelgxdkhrMFJpeTVkSDNJczFLcHNMOXU3RnRwWUN6NndTcnNMcDBtbkZkX0VlemFSazg?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkxpSEp6SkJIeENmRWdXSndHcEVMQXgwRXUzbW84REp6YXZVVFNtSl9KX3RNTnJsTE1qbng3NEpqWWdLNDZsTEExTFlHQmxMLWxzTldfNkI1YURwaElWcXl1YkhaLTBZRy1pS0oxelgxdkhrMFJpeTVkSDNJczFLcHNMOXU3RnRwWUN6NndTcnNMcDBtbkZkX0VlemFSazg?oc=5)
+
+---
 
 ### [Andre Iguodala เผยสเกาต์ Nuggets สั่ง"ทำให้ Curry กับ Thompson เจ็บ" ยอมรับ "ใกล้เคียงสกปรก"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
 

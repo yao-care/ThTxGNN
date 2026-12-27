@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
+title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 25 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
-# ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
+# ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เส้นเลือดในสมองแตก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เลือดออกในสมอง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,47 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+
+### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
+
+---
+
+### [ราชกิจจาฯ ประกาศ “เปรมชัย กรรณสูต” เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน ภรรยา-ลูกชายนั่งผู้อนุบาลร่วม - Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpMXB3am0xM2dHOEkwQVNEc1FnaGtURWZRZEdRUW1kSmd2ektjMTgtenltMDJtancwand2UWlCUGs1emVNcFdDVFMwTW40YkpNYmVuTWp5MA?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpMXB3am0xM2dHOEkwQVNEc1FnaGtURWZRZEdRUW1kSmd2ektjMTgtenltMDJtancwand2UWlCUGs1emVNcFdDVFMwTW40YkpNYmVuTWp5MA?oc=5)
+
+---
+
+### [เจ้าหน้าที่ตำรวจเคลื่อนที่บริจาคเกล็ดเลือดเพื่อช่วยชีวิตผู้ป่วยอาการหนักจากภาวะเลือดออกในสมอง](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkV3czcyMjI0dlpIc2JZZUlXVU1jWXNMQ3NpdlFTUERueVBweEhJWkl6STlXWmVBckJkM3hNUV84TnFkeEdjME9nRGJKN3M0ZU93YU1qNVdWNjU3VW1sYV95TWNqRGpzSU9QalhGeklqTE5zc0dUX3kyekMzWTU2RFlGVHFtMm90akVBbG1SNUJRa0xUN2QyVFVBTTdNd0p4aTZTUGFQMzctOC1J?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkV3czcyMjI0dlpIc2JZZUlXVU1jWXNMQ3NpdlFTUERueVBweEhJWkl6STlXWmVBckJkM3hNUV84TnFkeEdjME9nRGJKN3M0ZU93YU1qNVdWNjU3VW1sYV95TWNqRGpzSU9QalhGeklqTE5zc0dUX3kyekMzWTU2RFlGVHFtMm90akVBbG1SNUJRa0xUN2QyVFVBTTdNd0p4aTZTUGFQMzctOC1J?oc=5)
+
+---
+
+### [เปิดอาการ หนุ่มใหญ่นอนหมดสติ 5 วัน พบเส้นเลือดในสมองแตก ส.อบต.-นักข่าวเผยนาทีบุกช่วยหลังนึกว่าตายแล้ว](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BU2tVV2JVNGJxSlhHX2tqYVJ3Zk4tMkY3SGVqd3ZOSFlsOWtrenFILWVBblJZdElyZnoxNVYzRXFoMmFqN21QMzNxckRvTGc0dWVwZ0dHSEE?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [banmuang.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BU2tVV2JVNGJxSlhHX2tqYVJ3Zk4tMkY3SGVqd3ZOSFlsOWtrenFILWVBblJZdElyZnoxNVYzRXFoMmFqN21QMzNxckRvTGc0dWVwZ0dHSEE?oc=5)
+
+---
+
+### [เส้นเลือดในสมองแตก ล้มในห้องน้ำ อดอาหาร 5 วัน แต่รอดตาย - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KcjF0RnJrLVZSSzNnX1lmVEJQd0FYajFnTHpxUkdSeFl4S3ZjTXAyOHZMTF9LOS00OF8ybmlaSE9fZkRDeWNNdzE0bw?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KcjF0RnJrLVZSSzNnX1lmVEJQd0FYajFnTHpxUkdSeFl4S3ZjTXAyOHZMTF9LOS00OF8ybmlaSE9fZkRDeWNNdzE0bw?oc=5)
+
+---
 
 ### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiR0FVX3lxTE56Rl9kLUg1LWpzaEtHT0tIVUJvQVY2am1HZmxjWWtxS3F3NW9DTXlMV0RjN2c2T2FIM3QxenZHTjcwYi0yemFF?oc=5)
 

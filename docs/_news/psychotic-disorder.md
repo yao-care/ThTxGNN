@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคจิต (psychotic disorder) ข่าว 21 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/psychotic-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ โรคจิต (psychotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคจิต (psychotic disorder) บ้าง">
-ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>โรคจิต (psychotic disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
 
 ### [หมิว สิริลภัส เจอโรคจิตโทร. ป่วนตั้งแต่ยังไม่ตื่น เลยเอาคืนแบบเฟียร์ซ ๆ มาสิมา !! รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVjk5cmlGc1JieGROOXowUWcyaDBHc1NlS0JWYnF3eHNKSlZ2Y1pDcVhIM0dYX0U3RjdKcjlIQzNYSWJIZHRrWVhEd2xVeUtuQWVZNkxjME8tQQ?oc=5)
 
@@ -40,11 +40,27 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [ใบเฟิร์น พิมพ์ชนก ผวา โรคจิตไดเรกต์ IG ภาพโป๊-อินบท ใบไม้ที่ปลิดปลิว หนักมาก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qalg0NmFuVFpnYXBOR0xCd0xUZGc3dHpma2RPY0xPRS1lajE3b1huekdSTFRCWC1VVEJwd1dOWkd0S3FRdFM0bzJMRjV2ZDJEUHJwY0R4NmNodw?oc=5)
+
+2026-12-21
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qalg0NmFuVFpnYXBOR0xCd0xUZGc3dHpma2RPY0xPRS1lajE3b1huekdSTFRCWC1VVEJwd1dOWkd0S3FRdFM0bzJMRjV2ZDJEUHJwY0R4NmNodw?oc=5)
+
+---
+
 ### [ใบเฟิร์น พิมพ์ชนก เปิดใจเจอโรคจิตป่วนหนัก ! กระหน่ำส่งรูปของลับมาเพียบ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
 
 2026-12-20
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Zm9reVNmeXlqM0dXZjJ4ekVkOXBHWlA5RlZJc3lTVFNxNlhvTTJKN0Zac25PMzV4OVp1OEpKSkxvd1JmcVJxS3NPU0NRQTB0UF9rRVJwR1lGZw?oc=5)
+
+---
+
+### [มาช่า วัฒนพานิช สุดทน !! โดนโรคจิตตามระราน ขู่ถึงบ้าน ชี้ทนมา 2 ปี เจอด่าทุกวัน รูปที่ 17](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOVVqVlloSVFKYzZWVUlMTkJGaUF4aV9FTEJpaFhoSWtwTFNnbUNjVFE3cXZTLWd2WjVpbW9uV3JBc0QzZ05aQ0JZVjhkY0ZRV3c3NnN6SnZMdw?oc=5)
+
+2026-12-20
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wOVVqVlloSVFKYzZWVUlMTkJGaUF4aV9FTEJpaFhoSWtwTFNnbUNjVFE3cXZTLWd2WjVpbW9uV3JBc0QzZ05aQ0JZVjhkY0ZRV3c3NnN6SnZMdw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+
+### [การดื่มสุราครั้งนั้นทำให้ชายวัย 40 ปีเกิดอาการเกาต์กำเริบเฉียบพลันและไตทำงานผิดปกติ](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkxpSEp6SkJIeENmRWdXSndHcEVMQXgwRXUzbW84REp6YXZVVFNtSl9KX3RNTnJsTE1qbng3NEpqWWdLNDZsTEExTFlHQmxMLWxzTldfNkI1YURwaElWcXl1YkhaLTBZRy1pS0oxelgxdkhrMFJpeTVkSDNJczFLcHNMOXU3RnRwWUN6NndTcnNMcDBtbkZkX0VlemFSazg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkxpSEp6SkJIeENmRWdXSndHcEVMQXgwRXUzbW84REp6YXZVVFNtSl9KX3RNTnJsTE1qbng3NEpqWWdLNDZsTEExTFlHQmxMLWxzTldfNkI1YURwaElWcXl1YkhaLTBZRy1pS0oxelgxdkhrMFJpeTVkSDNJczFLcHNMOXU3RnRwWUN6NndTcnNMcDBtbkZkX0VlemFSazg?oc=5)
+
+---
 
 ### [Andre Iguodala เผยสเกาต์ Nuggets สั่ง"ทำให้ Curry กับ Thompson เจ็บ" ยอมรับ "ใกล้เคียงสกปรก"](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wdlVZVjFaZDBwTEZNNkxQd1dEMGpvRTE1aVlMc0h4YWowTHpmVjlncjU5dHEzdkdubG5yUDZCV1dja0xZZnF1cjl0OUNjbk0?oc=5)
 

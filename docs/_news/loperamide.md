@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Loperamide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/loperamide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Loperamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Loperamide บ้าง">
-ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Loperamide</strong> มีข่าวที่เกี่ยวข้อง <strong>11 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/loperamide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+## ข่าวที่เกี่ยวข้อง (11 ข่าว)
+
+### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+---
 
 ### [สงกรานต์ เปิดอีกภาพ ตาแดง-แก้มบวม เพิ่งกินข้าวเองได้ หลังรับอาหารผ่านจมูก 7 วัน รูปที่ 12](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZ3BWY3B4aV84MzhxOFlKZlJocGRhS3hGY0hqN0NEenZWbWpoTk9SRmYxd1ZidTRxLXFlTndPODBBamkwc3Azbl9FcW5CM1ZITm5ZaUlmMHBFZw?oc=5)
 

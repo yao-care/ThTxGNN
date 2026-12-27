@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ มะเร็ง"
+title: "ข่าวเกี่ยวกับ เนื้องอก"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ มะเร็ง ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เนื้องอก ข่าว 50 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/generic-cancer/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
-# ข่าวเกี่ยวกับ มะเร็ง
+# ข่าวเกี่ยวกับ เนื้องอก
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ มะเร็ง บ้าง">
-ขณะนี้ <strong>มะเร็ง</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เนื้องอก บ้าง">
+ขณะนี้ <strong>เนื้องอก</strong> มีข่าวที่เกี่ยวข้อง <strong>50 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “มะเร็ง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เนื้องอก” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ส่งกำลังใจด่วน ศิลปินหนุ่ม เผยข่าวร้ายคุณแม่กำลังรักษาโรคมะเร็ง แต่พบเนื้องอกก้อนใหม่ (ตปท) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aX1Q1QnI0VTIxZHUyVXFQTHY3emxOalNwdzF5UjdlU2xCSVFzendZWlZvV3FaNVozTjgxT0R3Y3NLN2htSFNnVTlIeWI3WHNMOHJLZWRB?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aX1Q1QnI0VTIxZHUyVXFQTHY3emxOalNwdzF5UjdlU2xCSVFzendZWlZvV3FaNVozTjgxT0R3Y3NLN2htSFNnVTlIeWI3WHNMOHJLZWRB?oc=5)
+
+---
 
 ### [ความหวังคือการค้นหาวิธีการรักษาโรคมะเร็งที่มีประสิทธิภาพโดยใช้เซลล์มะเร็งของผู้ป่วยเอง](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlR2TEdZblh0QkNIVWFDMDVJRGw3YllLeUN5V2ctMXRNMHJLeTNzN0g5WDVRQ29qRHU2SG53WmNqdWpNcU9DQjVHemQzU2dHODBWbE5NMXY5czNxNHVVZFJwY0s2QWJLeUs5aUM3ZFRHT09LVzFpTHFFeGx2bkhmV19vcnNLajVkQUw1NllZNkdTSmdpelRpZF9RS1JOWklyN0NzRXo0QTNrSGpoLWc?oc=5)
 
@@ -433,14 +441,6 @@ last_modified_at: 2026-12-26
 2026-12-22
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
-
----
-
-### [แนวโน้มการเกิดมะเร็งลำไส้ใหญ่และทวารหนักในกลุ่มผู้ที่มีอายุน้อยลง](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
-
-2026-12-22
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMm1NSDNmVUY0Vm5oVkVNc1BId0Y0QXRoMWFXV2Z1Qmd2SjhneGtMWjJTUDhQYTRaTklvX0NOSmI2U2lKV2R3dGpBMGlKVXpjQnIxaEV0dFV3RVJZZ0FCMU1oeTdrWlFZWC1uSHpYOHNNX0U?oc=5)
 
 ---
 

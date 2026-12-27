@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (27 ข่าว)
+## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+
+### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
+
+2026-12-26 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
+
+---
+
+### [ราชกิจจาฯ ประกาศ “เปรมชัย กรรณสูต” เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน ภรรยา-ลูกชายนั่งผู้อนุบาลร่วม - Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpMXB3am0xM2dHOEkwQVNEc1FnaGtURWZRZEdRUW1kSmd2ektjMTgtenltMDJtancwand2UWlCUGs1emVNcFdDVFMwTW40YkpNYmVuTWp5MA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpMXB3am0xM2dHOEkwQVNEc1FnaGtURWZRZEdRUW1kSmd2ektjMTgtenltMDJtancwand2UWlCUGs1emVNcFdDVFMwTW40YkpNYmVuTWp5MA?oc=5)
+
+---
+
+### [เจ้าหน้าที่ตำรวจเคลื่อนที่บริจาคเกล็ดเลือดเพื่อช่วยชีวิตผู้ป่วยอาการหนักจากภาวะเลือดออกในสมอง](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkV3czcyMjI0dlpIc2JZZUlXVU1jWXNMQ3NpdlFTUERueVBweEhJWkl6STlXWmVBckJkM3hNUV84TnFkeEdjME9nRGJKN3M0ZU93YU1qNVdWNjU3VW1sYV95TWNqRGpzSU9QalhGeklqTE5zc0dUX3kyekMzWTU2RFlGVHFtMm90akVBbG1SNUJRa0xUN2QyVFVBTTdNd0p4aTZTUGFQMzctOC1J?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkV3czcyMjI0dlpIc2JZZUlXVU1jWXNMQ3NpdlFTUERueVBweEhJWkl6STlXWmVBckJkM3hNUV84TnFkeEdjME9nRGJKN3M0ZU93YU1qNVdWNjU3VW1sYV95TWNqRGpzSU9QalhGeklqTE5zc0dUX3kyekMzWTU2RFlGVHFtMm90akVBbG1SNUJRa0xUN2QyVFVBTTdNd0p4aTZTUGFQMzctOC1J?oc=5)
+
+---
+
+### [เปิดอาการ หนุ่มใหญ่นอนหมดสติ 5 วัน พบเส้นเลือดในสมองแตก ส.อบต.-นักข่าวเผยนาทีบุกช่วยหลังนึกว่าตายแล้ว](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BU2tVV2JVNGJxSlhHX2tqYVJ3Zk4tMkY3SGVqd3ZOSFlsOWtrenFILWVBblJZdElyZnoxNVYzRXFoMmFqN21QMzNxckRvTGc0dWVwZ0dHSEE?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [banmuang.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BU2tVV2JVNGJxSlhHX2tqYVJ3Zk4tMkY3SGVqd3ZOSFlsOWtrenFILWVBblJZdElyZnoxNVYzRXFoMmFqN21QMzNxckRvTGc0dWVwZ0dHSEE?oc=5)
+
+---
+
+### [เส้นเลือดในสมองแตก ล้มในห้องน้ำ อดอาหาร 5 วัน แต่รอดตาย - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KcjF0RnJrLVZSSzNnX1lmVEJQd0FYajFnTHpxUkdSeFl4S3ZjTXAyOHZMTF9LOS00OF8ybmlaSE9fZkRDeWNNdzE0bw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KcjF0RnJrLVZSSzNnX1lmVEJQd0FYajFnTHpxUkdSeFl4S3ZjTXAyOHZMTF9LOS00OF8ybmlaSE9fZkRDeWNNdzE0bw?oc=5)
+
+---
 
 ### [โรงพยาบาลเวียดเทียปนำการรักษาด้วยออกซิเจนความดันสูงมาใช้](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
 

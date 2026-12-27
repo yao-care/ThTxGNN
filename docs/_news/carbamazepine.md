@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Carbamazepine ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Carbamazepine
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ส่งกำลังใจด่วน ศิลปินหนุ่ม เผยข่าวร้ายคุณแม่กำลังรักษาโรคมะเร็ง แต่พบเนื้องอกก้อนใหม่ (ตปท) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aX1Q1QnI0VTIxZHUyVXFQTHY3emxOalNwdzF5UjdlU2xCSVFzendZWlZvV3FaNVozTjgxT0R3Y3NLN2htSFNnVTlIeWI3WHNMOHJLZWRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เนื้องอก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เนื้องอก” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aX1Q1QnI0VTIxZHUyVXFQTHY3emxOalNwdzF5UjdlU2xCSVFzendZWlZvV3FaNVozTjgxT0R3Y3NLN2htSFNnVTlIeWI3WHNMOHJLZWRB?oc=5)
+
+---
 
 ### [ความหวังคือการค้นหาวิธีการรักษาโรคมะเร็งที่มีประสิทธิภาพโดยใช้เซลล์มะเร็งของผู้ป่วยเอง](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYlR2TEdZblh0QkNIVWFDMDVJRGw3YllLeUN5V2ctMXRNMHJLeTNzN0g5WDVRQ29qRHU2SG53WmNqdWpNcU9DQjVHemQzU2dHODBWbE5NMXY5czNxNHVVZFJwY0s2QWJLeUs5aUM3ZFRHT09LVzFpTHFFeGx2bkhmV19vcnNLajVkQUw1NllZNkdTSmdpelRpZF9RS1JOWklyN0NzRXo0QTNrSGpoLWc?oc=5)
 
@@ -536,16 +546,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWlnU1NldFBJZlhJTFNsRzJ1MGRIbXJKajB1eW8zSnE1Y0hmNmxMZUI1VGJoT1ZEWHp6Q0E5di1DNndpT2tGd1lGc3JqRmVTVzVvM1l1d2tsemI0R3Vqd05wcTM2N19aUXRyR192NGpEWDlnVVlMT1FfbTVHdExrLWEzZmJFSlpSOUtCVVRuTi0zX2FzMXRaSC12UDBZVHc?oc=5)
-
----
-
-### [เด็กหญิงอายุ 15 ปีเสียชีวิตด้วยโรคมะเร็ง โดยมีอาการ "แปลก ๆ" เหล่านี้เป็นเวลาหนึ่งปีโดยที่พ่อแม่ของเธอไม่ทันสังเกตเห็น](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">โรคมะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZVVvRFoydHctaDBTNnB0RDZ2OWZSV1lxNXBUc3psYWdhNm1BMUJIWVNxaWdhUDFQRW5PaXZDZVJpTzU5WVBzbUREN0t4WlloYXptUjJXcVpBY0lJX044bk9uUDgwdmdnX1Qzdy1laGFwMEh0WDlZNVFzalJVRFlNbG15Qm9vczlqNkZXa2hCNmFoaHdMYWtwUk9aUWVPSkVRNWFaQnhpa1l2TUM1ZGc?oc=5)
 
 ---
 

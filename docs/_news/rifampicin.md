@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เยื่อบุตาอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เยื่อบุตาอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
+
+---
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 😷 วัณโรค ไอเกิน 2 สัปดาห์ ตรวจเร็วรักษาครบ หยุดวัณโรค
 
@@ -542,16 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [โรงพยาบาลรามคำแหง](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FbzI4UnFSc1duZFE1QjZKQ0lyZjJmcGtTdDFoQ3hfbDhKbXpqbGwtWWZyOUY4VVA0WVJXaVZmZjlqVzJUZlhQSF9RWXlScnpyUVlpeUxlQ1JRQQ?oc=5)
-
----
-
-### [หน้าติดสารสเตียรอยด์ น่ากลัวกว่าที่คิด ! สิวเห่อ คันเรื้อรัง ไม่หายสักที | มีเรื่องต้องคุย](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckNTeWMtUUVXVldrV2tpZC1iTzZ6SkxWczhKWVl0a0ZVTm1UUWlOc1FDSUZQVjB4ZURZaDd3TDFqMjlTZ1BXQnVlSWd4dmI1V0pvX3lDcVEyeC02YnRSUnpGd1pXSGVmZUFBU3NFbkh0Ymo5eUwyUmRGbWM4aHEzeVZmYjlLRlEx?oc=5)
 
 ---
 
