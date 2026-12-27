@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ จิตเภท (schizophrenia) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # ข่าวเกี่ยวกับ จิตเภท (schizophrenia)
@@ -43,9 +43,9 @@ last_modified_at: 2026-12-22
 
 ### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
 
-2026-12-20
+2026-12-21
 
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
 
 ---
 

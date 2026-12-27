@@ -139,6 +139,16 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 
 ---
 
+### [พั้นช์ วรกาญจน์ 37 แล้ว แต่หน้าเด็กเว่อร์ ! โชว์เพลงคู่ พลพล ยังใสเหมือนสมัย ตาแดง ๆ รูปที่ 11](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlVkM4aTc1bWlhWGFTMUNmMTNqUXlMTHhCTmVJdUtMTEFnOFlmYWg5ekdsaXhwVVFibDBHbkNHcjk1MDVlOUZJZkJJMUNXRHNEWkQxbmZsM1ppQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlVkM4aTc1bWlhWGFTMUNmMTNqUXlMTHhCTmVJdUtMTEFnOFlmYWg5ekdsaXhwVVFibDBHbkNHcjk1MDVlOUZJZkJJMUNXRHNEWkQxbmZsM1ppQQ?oc=5)
+
+---
+
 ### [ชี้เป้า 7 โทนเนอร์สำหรับผิวมัน ลดสิว กู้ผิวใสสุขภาพดี รูปที่ 7](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVE11SHVYMWlFT0ZFbW5naWd4SWx5SjdtRDJPZW5EMXBOZmpqWEJ0eHdoVHZ2dVVaV3hVMkNPdTJNZ01lYmRwMzdvUDczTEIySlNGNDRaU0RQS1E?oc=5)
 
 2026-12-21 <span class="news-indication-tag">สิว</span>
@@ -542,16 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WLTdSdmVrVUt5SjRUekNWN0JzSk8wZHZldk84YmE2c19RNFFzNVlFZzIwNEY5VTJJaFVmV29QS19SbkRPZGlBTXZqRlZlYzFYT0YteVJhWjJzdw?oc=5)
-
----
-
-### [10 เซรั่มลดรอยสิว ช่วยผิวเนียน ดูกระจ่างใส ไร้จุดด่างดำ รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R0RTUzZ6eFI4SGd4VXhTQUUyMEdyTjdELU9acngxcFNZMVFuQ3Exa2VSNVQwU0NPNGh0bkJ4N3VaMFdLdzMtTXN5M1gwaE5tSVRCMmoteUNndw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43R0RTUzZ6eFI4SGd4VXhTQUUyMEdyTjdELU9acngxcFNZMVFuQ3Exa2VSNVQwU0NPNGh0bkJ4N3VaMFdLdzMtTXN5M1gwaE5tSVRCMmoteUNndw?oc=5)
 
 ---
 

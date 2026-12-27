@@ -66,6 +66,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">จิตเภท</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “จิตเภท” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
+
+---
+
 ### [ใบเฟิร์น พิมพ์ชนก ผวา โรคจิตไดเรกต์ IG ภาพโป๊-อินบท ใบไม้ที่ปลิดปลิว หนักมาก รูปที่ 8](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Qalg0NmFuVFpnYXBOR0xCd0xUZGc3dHpma2RPY0xPRS1lajE3b1huekdSTFRCWC1VVEJwd1dOWkd0S3FRdFM0bzJMRjV2ZDJEUHJwY0R4NmNodw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">โรคจิต</span>
@@ -123,16 +133,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">ความเกี่ยวข้อง: “โรคจิต” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxeWJJZEhCN0VDbUJlVnd1UzZkek9JLWt6NERRQm95OVVNYVJqb1lLTzQ4T2xURTFLQUx1b1FBVnpsNHI1ZUl2Ymd2c0NaUV9GU19lV1paQjNESk0?oc=5)
-
----
-
-### [แวร์ โซว วอนของานละคร ดูแลแม่ป่วยจิตเภท 30 ปี หนี้ 3 ล้าน !! ตกงานมาปีกว่าแล้ว](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">จิตเภท</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “จิตเภท” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HeHRxRlhVbGk1OTJqWEprTGtHRFhRcG9WeHV6d1NoWlJXT25HNDZHVlpKU2lEc3o4Q3NDeU1ZUnZYNHc4X2NpT1J2bTE?oc=5) · [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T1Y2Ymt0akhMWFhYQlpFNTJLQ2J0ZXJYMkdoUU1hUm9iZFBiR3I2S2IyeGxSRFRmclljQURhNDgxaktMaHpEaWw2MnZQZFk4U01RV1k5UVZkZw?oc=5)
 
 ---
 
