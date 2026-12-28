@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 25 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) ข่าว 26 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ข่าวเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เลือดออกในสมอง (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เลือดออกในสมอง (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+## ข่าวที่เกี่ยวข้อง (26 ข่าว)
 
 ### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
 
@@ -69,6 +69,14 @@ last_modified_at: 2026-12-27
 2026-12-25
 
 แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KcjF0RnJrLVZSSzNnX1lmVEJQd0FYajFnTHpxUkdSeFl4S3ZjTXAyOHZMTF9LOS00OF8ybmlaSE9fZkRDeWNNdzE0bw?oc=5)
+
+---
+
+### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBibUFwMlUxUE5LQUcyMGh6YnNjTDRaMWNBS3l2SkhSNV8zM2ltYVVwS3NnOUxoYTBLSzFKSmJsVlJteFprNUNZTTNEOA?oc=5)
+
+2026-12-24
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBibUFwMlUxUE5LQUcyMGh6YnNjTDRaMWNBS3l2SkhSNV8zM2ltYVVwS3NnOUxoYTBLSzFKSmJsVlJteFprNUNZTTNEOA?oc=5)
 
 ---
 

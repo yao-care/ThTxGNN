@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+## ข่าวที่เกี่ยวข้อง (33 ข่าว)
 
 ### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
 
@@ -110,6 +110,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">ความเกี่ยวข้อง: “หลอดเลือดหัวใจตีบ” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1hIVlRHNWR5bnJfQ0FjY1M1SkZzUGdKS0VYa1A1b0lSM0lrc2lNQk5YdEVpQkoxaFV3cWtVQjRSRGt0SGdmdGROMXpYZ0w0VTE2a1NZbzdlYW5PSXd0R2llcEZvVklPb1NxQnppWHExQVhEaU9jaE9NTWhscEFzcFZYNUhFZHJybnhzaVVqNG1kbjBFd2RwUmNRVDM?oc=5)
+
+---
+
+### [วอนช่วยหนุ่มเส้นเลือดในสมองแตก ตร.คิดว่าเมา - ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBibUFwMlUxUE5LQUcyMGh6YnNjTDRaMWNBS3l2SkhSNV8zM2ltYVVwS3NnOUxoYTBLSzFKSmJsVlJteFprNUNZTTNEOA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [ช่อง 7](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBibUFwMlUxUE5LQUcyMGh6YnNjTDRaMWNBS3l2SkhSNV8zM2ltYVVwS3NnOUxoYTBLSzFKSmJsVlJteFprNUNZTTNEOA?oc=5)
 
 ---
 

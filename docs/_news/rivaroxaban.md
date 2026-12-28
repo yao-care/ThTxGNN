@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>22 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (22 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+
+### [ชายคนนั้นคิดว่าโรคเกาต์ของเขากำเริบ แต่กลับตกใจเมื่อพบว่าตัวเองเป็นมะเร็งเม็ดเลือดขาว](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
+
+2026-12-27 <span class="news-indication-tag">มะเร็ง</span> <span class="news-indication-tag">โรคเกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
+
+---
 
 ### [การดื่มสุราครั้งนั้นทำให้ชายวัย 40 ปีเกิดอาการเกาต์กำเริบเฉียบพลันและไตทำงานผิดปกติ](https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkxpSEp6SkJIeENmRWdXSndHcEVMQXgwRXUzbW84REp6YXZVVFNtSl9KX3RNTnJsTE1qbng3NEpqWWdLNDZsTEExTFlHQmxMLWxzTldfNkI1YURwaElWcXl1YkhaLTBZRy1pS0oxelgxdkhrMFJpeTVkSDNJczFLcHNMOXU3RnRwWUN6NndTcnNMcDBtbkZkX0VlemFSazg?oc=5)
 
