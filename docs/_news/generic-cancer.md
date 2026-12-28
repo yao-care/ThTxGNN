@@ -32,11 +32,59 @@ last_modified_at: 2026-12-28
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [ข่าวดีรับปีใหม่! “จา พนม” เปิดใจสุขภาพดีขึ้นมาก หลังรักษามะเร็งท่อน้ำดี น้ำหนักเพิ่ม มีแรงโชว์ร้องเพลงเกือบ 10 เพลง | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4SnlKTXowR1ZFcEg5a1RiOHZxNnNVUnROUmM5eGZCTUdvQWdOVWYxQXQtQzU5RWxlQ2hCWWR2VEJpZVhucDdpbXhHSkRPYlliYTJsOVJB?oc=5)
+
+2026-12-28
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4SnlKTXowR1ZFcEg5a1RiOHZxNnNVUnROUmM5eGZCTUdvQWdOVWYxQXQtQzU5RWxlQ2hCWWR2VEJpZVhucDdpbXhHSkRPYlliYTJsOVJB?oc=5)
+
+---
+
+### [หมอเจด เผย 7 อาหาร เพิ่มการอักเสบ ยิ่งกินบ่อย เสี่ยงมะเร็งไม่รู้ตัว | Khaosod - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLTloSTV6SkZNaUtQWUU5LUlPZTR0U3ZNQlpIaXgzTHNMNnlqVnlCSWZ5R0d1bEhGN1FZNktOVU8tMXQtNTkySFRnbVMtYmR1cllsZmVB?oc=5)
+
+2026-12-28
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLTloSTV6SkZNaUtQWUU5LUlPZTR0U3ZNQlpIaXgzTHNMNnlqVnlCSWZ5R0d1bEhGN1FZNktOVU8tMXQtNTkySFRnbVMtYmR1cllsZmVB?oc=5)
+
+---
+
+### [นักแสดงรุ่นใหญ่ ฉลองวันเกิดกับลูกชาย ขอยิ้มสู้มะเร็งรอบ 2 - Tnews](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wa0JqTmFXek1QUkZyOWZac2ZXU0F2UFp4ZGRlODBVOGtfNmRDY3dTNVA4NnhLX28zNy1wNlJHX3NZQnloREhGVWpyMW90MjlvdVl5SlpvdXpwRkc4RXhUTHlSRTdwN2JFemNObXEzZEI?oc=5)
+
+2026-12-28
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wa0JqTmFXek1QUkZyOWZac2ZXU0F2UFp4ZGRlODBVOGtfNmRDY3dTNVA4NnhLX28zNy1wNlJHX3NZQnloREhGVWpyMW90MjlvdVl5SlpvdXpwRkc4RXhUTHlSRTdwN2JFemNObXEzZEI?oc=5)
+
+---
+
+### [คนสู้โรค - แซ่บได้ ไร้เสี่ยง "พยาธิใบไม้ตับ-มะเร็งท่อน้ำดี" - Thai PBS](https://news.google.com/rss/articles/CBMia0FVX3lxTE9wQ09fS29YOXlfTUp3akJVMkhkWG1WNmZ1U2VjVnpHUzFPOUFFSk50SmJLXzRzMUhtdW5NMUVZWnJXTzlzOC1tdzNyWERHa1M4VkNNcm1WV0ZnZm5BNExzX1pLYWV1TE1vNHh3?oc=5)
+
+2026-12-28
+
+แหล่งที่มา: [Thai PBS](https://news.google.com/rss/articles/CBMia0FVX3lxTE9wQ09fS29YOXlfTUp3akJVMkhkWG1WNmZ1U2VjVnpHUzFPOUFFSk50SmJLXzRzMUhtdW5NMUVZWnJXTzlzOC1tdzNyWERHa1M4VkNNcm1WV0ZnZm5BNExzX1pLYWV1TE1vNHh3?oc=5)
+
+---
+
+### [ส่งกำลังใจ ‘เพชร ปากปลาร้า’ หน้าอกบวม เส้นเลือดคั่งรุนแรง เสี่ยงติดเชื้อในกระแสเลือด-มะเร็ง](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzRHNaQ3JpU2pFZk0wZkNCVjl5a1V5TjhlZTlXOHpJM3NCUzhsTTExNXhGVHY0WjZfZHl6SUdVOXcwMElseVVzb0lwS2FVbmNr?oc=5)
+
+2026-12-28
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzRHNaQ3JpU2pFZk0wZkNCVjl5a1V5TjhlZTlXOHpJM3NCUzhsTTExNXhGVHY0WjZfZHl6SUdVOXcwMElseVVzb0lwS2FVbmNr?oc=5)
+
+---
+
 ### [สามีสารภาพว่าป่วยเป็นมะเร็ง ลูกชายวัย 11 ขวบร้องไห้โฮ ภรรยาบอกว่าพร้อมจะขายบ้านและที่ดินแล้ว](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXB3X0ZUc0xhdE9nbnVIaE5JRE9POWw3N05uU0NFT25pYVZPVGNhQUJKRDdzc1F4TVJZemtzOHcyNmd0U0JjVE9YNXdWRVZ0RmloMFA3c1AwSVA1dW02NmlkMi1DdEp0RVNha2hPNlZST0t1aWp5M01sZ0hrVkppaTNlUHZFcWptRUFjcWl1dmNaRkZGN3lwNktWazdiUlI5ck9DZEpMV2twU1U?oc=5)
 
 2026-12-27
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXB3X0ZUc0xhdE9nbnVIaE5JRE9POWw3N05uU0NFT25pYVZPVGNhQUJKRDdzc1F4TVJZemtzOHcyNmd0U0JjVE9YNXdWRVZ0RmloMFA3c1AwSVA1dW02NmlkMi1DdEp0RVNha2hPNlZST0t1aWp5M01sZ0hrVkppaTNlUHZFcWptRUFjcWl1dmNaRkZGN3lwNktWazdiUlI5ck9DZEpMV2twU1U?oc=5)
+
+---
+
+### [ปั้นคนด่านหน้า ถอดรหัสพันธุกรรมสู้มะเร็งเต้านม](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMazJ0dXNJM2hhVS1IWFhPNmdvMDBMZ1ZyQ0x3UGxZVXR5VlZsdmJIM0FHcURyTE1nSEpqc29QRTNjNnhSMjJzcWc4Mzg2Z1pUeDlsRmRHZjA?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMazJ0dXNJM2hhVS1IWFhPNmdvMDBMZ1ZyQ0x3UGxZVXR5VlZsdmJIM0FHcURyTE1nSEpqc29QRTNjNnhSMjJzcWc4Mzg2Z1pUeDlsRmRHZjA?oc=5)
 
 ---
 
@@ -393,54 +441,6 @@ last_modified_at: 2026-12-28
 2026-12-24
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGg5cmRGNk1lZVNoYzR5VmI0bm5aUlNHczQ5R2o4SUFXTTVrZnBFMDNCbERqMlFvUDRuTkEyeGE1REpEemZraWlnZlNJdV9xaWNpVUJ1UzROMW5UTWtDQjNHMk5LY2Z2Mmw3SFZnWmlpTFJDSTkzd2Zwb2Y4aERBS21rcUIyVS1XbmZVUjVkaTFZbms3ajlxNHZ3?oc=5)
-
----
-
-### [ไทยประกันชีวิต แจงดราม่า! ยันยังไม่ปฏิเสธเคลมยามะเร็ง คุ้มครองตามเงื่อนไข](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [bangkokbiznews](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUmw4My00dDFwWDFqbjNSRjA0OWJPVnJoQnM1NmluZ0dTOHV5dGFIOC04d0VXWWVsNEtXR2c1TGVMVVNRdWgtbVo4TGZETGVIRlZxclFxeTU4ZWprb0FVdVgyM1AxUQ?oc=5)
-
----
-
-### [“มะเร็งเต้านมรู้เร็ว รักษาไว” กรมอนามัยเสริมทักษะบุคลากรในการคัดกรองมะเร็งเต้านม มุ่งค้นพบเร็ว รักษาไว ลดการสูญเสีย เพิ่มการเข้าถึงบริการเฝ้าระวังมะเร็งเต้านมอย่างทั่วถึง - สำนัก สารนิเทศ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50NlB0ZmpONmczdVNIZGhxYlJPU2ZDS2JiRzdGdTRlMnhqWE8tcUNnN01WYWtTa3Z2aHZVeHdPOUNiZTJSZFF0Tk01cVNka21kT09ZaFJWWnBJUQ?oc=5)
-
-2026-12-23
-
-แหล่งที่มา: [สำนัก สารนิเทศ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE50NlB0ZmpONmczdVNIZGhxYlJPU2ZDS2JiRzdGdTRlMnhqWE8tcUNnN01WYWtTa3Z2aHZVeHdPOUNiZTJSZFF0Tk01cVNka21kT09ZaFJWWnBJUQ?oc=5)
-
----
-
-### [เปิดทางสู่การรักษาโรคมะเร็งโดยใช้เภสัชภัณฑ์รังสีที่โรงพยาบาล 19-8](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
-
-2026-12-23
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNcG85bVEtQlVvdnRmdkpYR0h1alRuMTJ3enc2ZGxEQ0RLVFhlX1lPdE5UbDBPX1JXUFdHU3F4NGkzYUd4NS1aNjdHQ3Qya2VRRVNFal90UGF5UExWcjk4NXBrMTB1RUxGcDlPQW1zOHBSeDNxeURnMENzWmt5Ni1FSHphZ1JGT3NhMV82QkZGMWkzeHZ5VDRSVEhR?oc=5)
-
----
-
-### [ความหวังใหม่ผู้ป่วย เนื้องอกสมอง งานวิจัย ม.อ. ชี้เป้า ยีนกลายพันธุ์ ตัวการชัก ต่อยอดสู่ ยาต้านชักตรงจุด ในอนาคต - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5)
-
-2026-12-23
-
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5) · [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13XzdiblZzZ0t5YlVzWTlpcEpzdVQ5Q3RoUUJYQTZHcURaT0JKRXNIWGt4U01icndxazJZMHRObjAydnhQTUdHRGNzVFlUeTE3c3RubjFR?oc=5)
-
----
-
-### [5 กลุ่มผู้หญิงที่ควรระวังโรคมะเร็ง](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EaURmYTNNYjhaN2xTOFFSWGZOSGlvLXZqaExpYThBdkl0dmRnOTJFbzBmVWExd3BSekdEaU9CWG5BamdEakFmMVdmQlF0dEZleVlhbHJoY3A1Z0otcXpDZDRlUzB0QTA5bkJDM3Z1MHlEams?oc=5)
-
-2026-12-23
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EaURmYTNNYjhaN2xTOFFSWGZOSGlvLXZqaExpYThBdkl0dmRnOTJFbzBmVWExd3BSekdEaU9CWG5BamdEakFmMVdmQlF0dEZleVlhbHJoY3A1Z0otcXpDZDRlUzB0QTA5bkJDM3Z1MHlEams?oc=5)
-
----
-
-### [โรคมะเร็งเป็นสาเหตุการเสียชีวิตอันดับหนึ่งในกลุ่มหญิงสาวในเมืองโฮจิมินห์](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGlZX3ljaWM5Z3BvQUIxcWhhZE1ubE11a0VnZXJJd0hIWkt2T1lWZzF5bDlIT2lqY242dzBRb0FUcW5oelRUUGxQNHFYZ3Z4XzYyT3ZmRThLbkJJa2NldDl6ZFcwOFZjeGY0NkxHUEdiY0tyc3JCTjVWUjRJUVcxaW1XejVtdE5fb29SeTY5X2MxWXRx?oc=5)
-
-2026-12-22
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGlZX3ljaWM5Z3BvQUIxcWhhZE1ubE11a0VnZXJJd0hIWkt2T1lWZzF5bDlIT2lqY242dzBRb0FUcW5oelRUUGxQNHFYZ3Z4XzYyT3ZmRThLbkJJa2NldDl6ZFcwOFZjeGY0NkxHUEdiY0tyc3JCTjVWUjRJUVcxaW1XejVtdE5fb29SeTY5X2MxWXRx?oc=5)
 
 ---
 
