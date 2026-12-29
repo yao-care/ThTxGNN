@@ -32,6 +32,30 @@ last_modified_at: 2026-12-29
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [XtalPi รายงานพบสัญญาณฤทธิ์เบื้องต้นต่อมะเร็งรังไข่จาก SIGX1094 ที่ออกแบบด้วย AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGVLNjZRZUNBSVg2RW1fUkVxRkZWNFpUS1RVXzBsTTlIWTV0RmNabFoxUDd4SUtYZWZwU0N2TkxSbVNWWjh2MmVtOVlpR2RzUXNTeTdEajVFY1o5eTJtZTR1c3pnTWMxN1FxcjJhWUUzalkxMnJVZGRSNXgwNVEtYnNrLTNia1BnNzI0T09RMUJObDhhQzdz?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGVLNjZRZUNBSVg2RW1fUkVxRkZWNFpUS1RVXzBsTTlIWTV0RmNabFoxUDd4SUtYZWZwU0N2TkxSbVNWWjh2MmVtOVlpR2RzUXNTeTdEajVFY1o5eTJtZTR1c3pnTWMxN1FxcjJhWUUzalkxMnJVZGRSNXgwNVEtYnNrLTNia1BnNzI0T09RMUJObDhhQzdz?oc=5)
+
+---
+
+### [จากก้อนเล็กๆ ที่ไม่เจ็บปวด ชายคนนั้นพบว่าตัวเองเป็นมะเร็งองคชาต](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHVkTC1NNEdtYmZrZkVCSjE5a0h6WGd1djN4LWp2cVFNNHF0S2ZjYzVSQ19FZnpBbjNRRGxVOHY0Mk5vLUh0OU5Cd3NzZTlzM2R2ZC1DcWlUM01QR0xSX3g2MmdGVk5uZHA4cndCM3pnRUVtYmdXdjNxYUhNbHl5aEk4c2JXTkZnTGhWbFJwZ1d5d1JUY1dr?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHVkTC1NNEdtYmZrZkVCSjE5a0h6WGd1djN4LWp2cVFNNHF0S2ZjYzVSQ19FZnpBbjNRRGxVOHY0Mk5vLUh0OU5Cd3NzZTlzM2R2ZC1DcWlUM01QR0xSX3g2MmdGVk5uZHA4cndCM3pnRUVtYmdXdjNxYUhNbHl5aEk4c2JXTkZnTGhWbFJwZ1d5d1JUY1dr?oc=5)
+
+---
+
+### [มะเร็งลำไส้ใหญ่กำลังส่งผลกระทบต่อผู้คนอายุน้อยลง แพทย์เตือนถึงสัญญาณที่มองข้ามได้ง่าย](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnFqeUN4emkwMUFQQ2JaMVdpTG9zWlJyMjRSZm1MYUZCM1ltSkdrWGpTTUlHQ2kyZmItOHVkYmFQSy1oR2l2UDYyN3RocU9qOExNb0xDd04yUXQ2NFpLZlA2eTl6VHZyWW81MVRYbzZ1aDUwSVUzZXEwZTdUU2lOTkxyWEpWWG1ERFZCNGhnMFQ?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnFqeUN4emkwMUFQQ2JaMVdpTG9zWlJyMjRSZm1MYUZCM1ltSkdrWGpTTUlHQ2kyZmItOHVkYmFQSy1oR2l2UDYyN3RocU9qOExNb0xDd04yUXQ2NFpLZlA2eTl6VHZyWW81MVRYbzZ1aDUwSVUzZXEwZTdUU2lOTkxyWEpWWG1ERFZCNGhnMFQ?oc=5)
+
+---
+
 ### [ข่าวดีรับปีใหม่! “จา พนม” เปิดใจสุขภาพดีขึ้นมาก หลังรักษามะเร็งท่อน้ำดี น้ำหนักเพิ่ม มีแรงโชว์ร้องเพลงเกือบ 10 เพลง | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4SnlKTXowR1ZFcEg5a1RiOHZxNnNVUnROUmM5eGZCTUdvQWdOVWYxQXQtQzU5RWxlQ2hCWWR2VEJpZVhucDdpbXhHSkRPYlliYTJsOVJB?oc=5)
 
 2026-12-28
@@ -280,6 +304,14 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [หมอเจด เผยถ้าไม่อยากเป็นมะเร็งลำไส้ อย่ามองข้ามการขับถ่าย 6 สัญญาณเตือน ที่หลายคนชะล่าใจ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04WFZsa0gtbFdSdHhtVG9xWnZ0U1d6Ry1LQndKRjl5amJtWEVKSHQya1ZJVFdDRjhUZUhKcldDOWRKTTZ2bjVJUGJKLUtfVVh2aDN5ZFdR?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04WFZsa0gtbFdSdHhtVG9xWnZ0U1d6Ry1LQndKRjl5amJtWEVKSHQya1ZJVFdDRjhUZUhKcldDOWRKTTZ2bjVJUGJKLUtfVVh2aDN5ZFdR?oc=5)
+
+---
+
 ### [อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจัยรองรับ มีคนกินแล้วเสียชีวิต](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeTJSOEdRc3hMT3dvY3NRVnQtRUQ5VE94aVlTYkhYRVUwM3gyMnNyZzU3aVJFOURzb3BrYl9DcVg5VU5FcDhmblp3OUEzT1VObV94c3Vqbzc4TkxGUC12NGdsYjhhdw?oc=5)
 
 2026-12-25
@@ -397,50 +429,6 @@ last_modified_at: 2026-12-29
 2026-12-24
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xcTFaNTY5eFVLUXFNQ3hLT0ZpYXJDYm9nSXZVbnMzN211aXRXVmNVMUY2RWRnZkl1MFJyM19Iek1nRWRYYkpwNFB0RWxHNXowZEg2cGpkRE8wS3Y5cklPVmhBWnRJV3J3YzgwM3J3?oc=5)
-
----
-
-### [อย่ามองข้าม ชายวัย 55 ป่วยมะเร็งเต้านม ระยะ 4 เผยสัญญาณเตือน ผิดปกติ ก่อนลุกลาม](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JeFhhc0JsTF9ZLXY4UVBCZlZtZTg0V2JtR0RzT2ZOUmY0UHRhRmRpanB1NUt1YWg0WHB1QndEcU00UlJ0VlVhWUx4c09tNWFmQU5wRXdmYUhPMU5wbUQ4VQ?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [ข่าวสด](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JeFhhc0JsTF9ZLXY4UVBCZlZtZTg0V2JtR0RzT2ZOUmY0UHRhRmRpanB1NUt1YWg0WHB1QndEcU00UlJ0VlVhWUx4c09tNWFmQU5wRXdmYUhPMU5wbUQ4VQ?oc=5)
-
----
-
-### [ประกันสังคมอัปเกรดสิทธิปี 70 เพิ่มบริการรักษา ใช้สิทธิได้ทุกที่ทั่วประเทศ
-
-.
-นายจุลพันธ์ อมรวิวัฒน์ รัฐมนตรีว่าการกระทรวงแรงงาน เปิดเผยว่า ปี 2570 จะยกระดับสิทธิด้านการแพทย์ 5 เรื่องสำคัญ เริ่มจากขยายบริการผ่าตัดแบบวันเดียวกลับ หรือ ODS จาก 24 เป็น 62 กลุ่มโรค ครอบคลุมสถานพยาบาล 223 แห่งทั่วประเทศ พร้อมสนับสนุนวัคซีน HPV จำนวน 120,000 โดส ให้กลุ่มเป้าหมาย 60,000 คน และปรับเงื่อนไขการใช้ยา APCC เพื่อช่วยควบคุมภาวะเลือดออก
-
-.
-นอกจากนี้ ยังเพิ่มประสิทธิภาพการรักษาโรคสำคัญ ทั้งโรคหลอดเลือดสมอง โดยเพิ่มโอกาสรักษาด้วยการลากลิ่มเลือดภายใน 6 ชั่วโมง และโรคหัวใจและหลอดเลือด ที่ขยายการรักษาด้วยการเปิดหลอดเลือดหัวใจภายใน 60 นาที รวมถึงปรับปรุงแนวทางการรักษาโรคมะเร็งให้เหมาะสมยิ่งขึ้น
-
-.
-ด้านการบริการ เตรียมใช้ระบบร้องเรียนแบบ “ร้องเรียนครั้งเดียวจบ” โดยจะส่งเรื่องไปยังหน่วยงานที่เกี่ยวข้องภายใน 1 วันทำการ และกำหนดกรอบเวลาแก้ไขให้แล้วเสร็จภายใน 25 วันทำการ พร้อมแจ้งความคืบหน้าให้ผู้ร้องเรียนทราบ
-.
-
-อีกเรื่องคือโครงการ “SSO Anywhere ประกันสังคมใช้สิทธิได้ทุกที่” เพื่อให้ผู้ประกันตนเข้าถึงบริการทางก](https://news.google.com/rss/articles/CBMi8AdBVV95cUxNcXZ6VGp1bk5Ga2FEdzVtSm1wSmdpWDI1d1NfY2x2dEl0YzIxRmRLUkxzSGtMUm13U2tpeU9qQng1a2M3YkpMdHVTc3V3OEpRUGFjOHFEUDBydE52aXdFN21rSlZMdy11bEFZU1E5bGVRdU9NQ0NrWlExRzdCOEl2RWFqalNwMFREcExrT3ZrRE91bzc5UTNvREg1N0pqbmdtSUpLTjc5SVBzT0NRenBmSkZvYWJ4Qm15bndmMjc4ZzhnZzVUaGxtdVZLRGxTM2hsUGllR0hvMFNXWnhWRnB1NmJGN2Vrc2l4Q0JTTzA0Y1ljbDByUUtObUxwVEtBeU1UT3g0Ym9SR3lCUVllaXhINlUzMVZXRUdqa3pNdC1aazRNeV9iQnpFeHpHbU1Nc2RNLTIybjBXdGhlakswTUdvLWJrelVDR0VFc0dPejE0N0RDZ0Y1a3VackpqenhWUkd3bmVsNS1oY01paWM2ZkhWYXRLR21kdjV5ZHgtQkRDMzRweXNQV050T2NySFE0UkFfZXFxOExGMjFibTBJSnZIQ2hZRGwxTjZWY3hqN0hHa2llTS10cmtpOWd4dVF5eW1NdmNSdm1HRXk5R0Z6UlZLX1UyeDRZazA3bTlRbnRvSkhvT0RNNk9JMTJaUndqeGprQ2w1V042SnFySnc4ZXhqOThTY012WG1lVnFFQjdkX195TjdqNjdRemR0Rm5xN3d0RlExb3FYM0RkdFEtUHJ3aUtwZUZmOUNOdnEwWEFtNnBNQVQ1TDJrU0d1ZWFxYThaUi1FcFFleHJzeGZqUzdWRjUtX09qYnA2UnBSa0dRLTg5eWpZWUk5Xy1vUHRLTS1paXM5N1Z4RGtMWjlham9wWk1BS1lFenp5b0pPVnpUc2VXdlpBcnhxdXZKSnlrZEZNejVORHphOVNVenpWR3NYMVRhb0JtUGUyanhvYUdmb0ZkNnQ3VWd4QXp1dWJKc0lYWXF3cjdSMVFhNGdYNFpUbUx6TFZFMHVIcWcwMGFOOWlJcFpzUV93Q2x5ZG9kdVhjbV9lZE8tdEN2MnNObDJmOEVsTkl4UHNDakJXZjlQM3BYMHE2a3NldkU5cTRSSjFsN0lObXhWZldDNXQ5OTg5alRlRDR3aWgyMmx2WlcwVGZiWDZQUWtEXzNqYThIanp2R2o2WU9uQVhoVUpvcEthdC1xdFNWaW1lZFN5a3JubUpnRlNxRGYzbFc2RzFGbVM2c0NQY2hRYmlMZUhjSGJBLUxvaTZPZjdDRi1iUC1IX1BpMTFCV2thdFRKdklxLVRuSVNTOG9PWFItQlZiUDVMeUdreXVrbHBtaXhaQWo0Q2E?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [Facebook](https://news.google.com/rss/articles/CBMi8AdBVV95cUxNcXZ6VGp1bk5Ga2FEdzVtSm1wSmdpWDI1d1NfY2x2dEl0YzIxRmRLUkxzSGtMUm13U2tpeU9qQng1a2M3YkpMdHVTc3V3OEpRUGFjOHFEUDBydE52aXdFN21rSlZMdy11bEFZU1E5bGVRdU9NQ0NrWlExRzdCOEl2RWFqalNwMFREcExrT3ZrRE91bzc5UTNvREg1N0pqbmdtSUpLTjc5SVBzT0NRenBmSkZvYWJ4Qm15bndmMjc4ZzhnZzVUaGxtdVZLRGxTM2hsUGllR0hvMFNXWnhWRnB1NmJGN2Vrc2l4Q0JTTzA0Y1ljbDByUUtObUxwVEtBeU1UT3g0Ym9SR3lCUVllaXhINlUzMVZXRUdqa3pNdC1aazRNeV9iQnpFeHpHbU1Nc2RNLTIybjBXdGhlakswTUdvLWJrelVDR0VFc0dPejE0N0RDZ0Y1a3VackpqenhWUkd3bmVsNS1oY01paWM2ZkhWYXRLR21kdjV5ZHgtQkRDMzRweXNQV050T2NySFE0UkFfZXFxOExGMjFibTBJSnZIQ2hZRGwxTjZWY3hqN0hHa2llTS10cmtpOWd4dVF5eW1NdmNSdm1HRXk5R0Z6UlZLX1UyeDRZazA3bTlRbnRvSkhvT0RNNk9JMTJaUndqeGprQ2w1V042SnFySnc4ZXhqOThTY012WG1lVnFFQjdkX195TjdqNjdRemR0Rm5xN3d0RlExb3FYM0RkdFEtUHJ3aUtwZUZmOUNOdnEwWEFtNnBNQVQ1TDJrU0d1ZWFxYThaUi1FcFFleHJzeGZqUzdWRjUtX09qYnA2UnBSa0dRLTg5eWpZWUk5Xy1vUHRLTS1paXM5N1Z4RGtMWjlham9wWk1BS1lFenp5b0pPVnpUc2VXdlpBcnhxdXZKSnlrZEZNejVORHphOVNVenpWR3NYMVRhb0JtUGUyanhvYUdmb0ZkNnQ3VWd4QXp1dWJKc0lYWXF3cjdSMVFhNGdYNFpUbUx6TFZFMHVIcWcwMGFOOWlJcFpzUV93Q2x5ZG9kdVhjbV9lZE8tdEN2MnNObDJmOEVsTkl4UHNDakJXZjlQM3BYMHE2a3NldkU5cTRSSjFsN0lObXhWZldDNXQ5OTg5alRlRDR3aWgyMmx2WlcwVGZiWDZQUWtEXzNqYThIanp2R2o2WU9uQVhoVUpvcEthdC1xdFNWaW1lZFN5a3JubUpnRlNxRGYzbFc2RzFGbVM2c0NQY2hRYmlMZUhjSGJBLUxvaTZPZjdDRi1iUC1IX1BpMTFCV2thdFRKdklxLVRuSVNTOG9PWFItQlZiUDVMeUdreXVrbHBtaXhaQWo0Q2E?oc=5)
-
----
-
-### [โรงพยาบาลธรรมศาสตร์เฉลิมพระเกียรติ ขยายศักยภาพบริการทางการแพทย์ เปิด “อาคาร 88 ปี” รองรับผู้ป่วยในและผู้ป่วยนอก พร้อมเดินหน้าพัฒนา “อาคาร 90 ปี” สู่ศูนย์นวัตกรรมรักษามะเร็งและโรคซับซ้อน](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmNVZreTExdTZtbnBYcy1UZDlwNDNycGpGV0hBdmxRYWpwM3NuOHJuYjYyYTVjeFd3S0djR2wtaVZlemRVT1B0QjMxcU1TaEFKLVUzZjZNcHU2X21rQ3ZQZThxQnEwZw?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [thaipost.net](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmNVZreTExdTZtbnBYcy1UZDlwNDNycGpGV0hBdmxRYWpwM3NuOHJuYjYyYTVjeFd3S0djR2wtaVZlemRVT1B0QjMxcU1TaEFKLVUzZjZNcHU2X21rQ3ZQZThxQnEwZw?oc=5) · [ThaiPR.NET](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yNVJJUExrbGVYLUl2XzFTQzI0Rk1tM2R2bllIQ1Fab1ZZaDd4TXJqOHZWWm1LSS1MUjhRNXR0WUhLZXNYZEVqX2dWdXRBQQ?oc=5)
-
----
-
-### [หมอลิลลี่ ตัดพ้อ ต้องตื่นแต่เช้ามืดไป รพ.รัฐ เพื่อรักษามะเร็ง ลั่นจะทำประกันทำไม](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZkQzeU9lNkdnN2x0SEFvdVdsODIyckcwZ2d6dFlDSzY3ZUpOdzJxZ2g5elVkVEkwbGxWV25FelV6U1NtVTJPZkwxM1FxUnpv?oc=5)
-
-2026-12-24
-
-แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZkQzeU9lNkdnN2x0SEFvdVdsODIyckcwZ2d6dFlDSzY3ZUpOdzJxZ2g5elVkVEkwbGxWV25FelV6U1NtVTJPZkwxM1FxUnpv?oc=5)
 
 ---
 

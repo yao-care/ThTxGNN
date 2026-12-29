@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tamsulosin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Tamsulosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tamsulosin บ้าง">
-ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>26 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Tamsulosin</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (26 ข่าว)
+## ข่าวที่เกี่ยวข้อง (27 ข่าว)
+
+### [ปัจจุบันมีเยาวชนจำนวนมากขึ้นที่เข้ารับการรักษาทางการแพทย์เนื่องจากปัญหาผมร่วงและศีรษะล้าน](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEQ3akhyVGl6QldvSkVyX1FpeEwxZ3Z0bng2WXlXV3dmUktSMVRfNFluMU1meVNfbWxzcU9TeU9VckpBazA3QnlRZXlhRGtQYjAtMjFYZjNoSm0xSnpsbGpmZlV3MGU0Q29NdTNWMFJsZ29rQkFOT0dZNWV0T3QzVExrUVM1QQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ผมร่วง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ผมร่วง” → ข้อบ่งใช้ที่คาดการณ์ “ผมร่วง (alopecia)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEQ3akhyVGl6QldvSkVyX1FpeEwxZ3Z0bng2WXlXV3dmUktSMVRfNFluMU1meVNfbWxzcU9TeU9VckpBazA3QnlRZXlhRGtQYjAtMjFYZjNoSm0xSnpsbGpmZlV3MGU0Q29NdTNWMFJsZ29rQkFOT0dZNWV0T3QzVExrUVM1QQ?oc=5)
+
+---
 
 ### [Nektar เริ่มการศึกษาระยะที่ 3 ของ rezpegaldesleukin ในโรคผมร่วง](https://news.google.com/rss/articles/CBMib0FVX3lxTE1BNjhUZmVFeFJsRkpBcm9JM3RISDV5d29Wd042WUpjV1Vva3FqTVAyd1E4YmJ0Rk9oRkhfOHlJS2x0Q01Jb0s2Mi1CWDhJY0k3eFhvSl80UER6b19XME93V0xtZHpRWk9PV2Mzakp0NA?oc=5)
 

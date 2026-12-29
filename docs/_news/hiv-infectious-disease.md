@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+
+### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
+
+---
 
 ### [เมืองเกิ่นโถ: มีผู้ติดเชื้อเอชไอวีมากกว่า 9,600 คนที่กำลังรับการรักษาด้วยยาต้านไวรัส (ARV)](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
 

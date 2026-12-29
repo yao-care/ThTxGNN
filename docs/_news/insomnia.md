@@ -3,7 +3,7 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 18 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
 last_modified_at: 2026-12-29
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+
+### [คัดสรร 10 เรื่องผี เดอะโกสต์ ยอดวิวสูงสุดปี 2026 หลอนจนนอนไม่หลับ](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
+
+---
 
 ### [เอเรดิวิซี่: สเวน ไมน์นันส์ ยอมรับปรับตัวกับพีเอสวี ไอนด์โฮเฟนยากกว่าที่คิด นอนไม่หลับช่วงแรก](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
 

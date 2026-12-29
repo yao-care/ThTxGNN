@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+
+### [คัดสรร 10 เรื่องผี เดอะโกสต์ ยอดวิวสูงสุดปี 2026 หลอนจนนอนไม่หลับ](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [Thaiger](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
+
+---
 
 ### [เอเรดิวิซี่: สเวน ไมน์นันส์ ยอมรับปรับตัวกับพีเอสวี ไอนด์โฮเฟนยากกว่าที่คิด นอนไม่หลับช่วงแรก](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
 

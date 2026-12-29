@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lamivudine ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>37 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (36 ข่าว)
+## ข่าวที่เกี่ยวข้อง (37 ข่าว)
+
+### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">โรคเอดส์</span> <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
+
+---
 
 ### [พิธีเปิดตัวโครงการ เนื่องในวันป้องกันและควบคุมโรคติดต่อโลก (27 ธันวาคม) และเดือนปฏิบัติการแห่งชาติเพื่อการป้องกันและควบคุมเอชไอวี/เอดส์ ในปี 2026](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTElUQXRFWHlzaC1NQlhJeWJEd1MxTlFkOGZUUnZnRmRYb0FKbGVVTW5RS2VFYW9vMUMyelFZU0hGN2Z2U2hXWXZvSjlKT3laNTF1QjRLdkk2OEduTWRfMWkwRHdTTG92ZXB1aUhfY1JRaTRMNlVLUGttUmU2R204ZVdIZGV2bC13ZmM1ekYxSndqR294SlNqdy1EQ3ZzRlVtWkVIWV9pZWhkb2NLV2pVTUtfby1wMURYZ3hiVDdPT3NGLUdYTHRsZjF4bXN2UVgxUTg3dnJJSWl2dUlEOGItMG5B?oc=5)
 

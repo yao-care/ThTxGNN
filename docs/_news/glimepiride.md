@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Glimepiride ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Glimepiride บ้าง">
-ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Glimepiride</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+
+### [ควรเริ่มตรวจคัดกรองโรคเบาหวานตั้งแต่อายุ 35 ปี และไม่ควรรอจนกว่าระดับน้ำตาลในเลือดจะสูงจึงค่อยเริ่มรักษา](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tJQ2FwZEFYdUNQTHR4T2QxWnpvZUlWU2Z0cDQ0eWp4ZXRtbVZTREpiUUFVb1E0OUNOS0d4aVZLTUZnYTdwTVRpcEsxcndFWndtbHdjeTVWYmRKX1VOZjFnQnNLdzZZbVluVldhMHZZb2RwSUoxZjJWM2hFQWtGa0ZFeVZfZGZVNl9uVE9GNVA0ZjJTM1hrTlhzRnlaMVR0Vnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">โรคเบาหวาน</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคเบาหวาน” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tJQ2FwZEFYdUNQTHR4T2QxWnpvZUlWU2Z0cDQ0eWp4ZXRtbVZTREpiUUFVb1E0OUNOS0d4aVZLTUZnYTdwTVRpcEsxcndFWndtbHdjeTVWYmRKX1VOZjFnQnNLdzZZbVluVldhMHZZb2RwSUoxZjJWM2hFQWtGa0ZFeVZfZGZVNl9uVE9GNVA0ZjJTM1hrTlhzRnlaMVR0Vnc?oc=5)
+
+---
 
 ### [จากกินยาทุกวันสู่หยุดยาเบาหวาน 2 พี่น้อง ปรับพฤติกรรมเปลี่ยนสุขภาพ อยากแข็งแรงอยู่เลี้ยงหลาน](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DbVR0ajVNcllWbmFnVUFSREZ6S3lsNjdnQk5tR3RxTFo0LXVFOUdycFg3RS02WkdYSFM1SWt4TkpEMjg0RDAxTW52WnJUS2I1VnB6d0lBQQ?oc=5)
 
