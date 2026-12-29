@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 7 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) ข่าว 8 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/myofascial-pain-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ออฟฟิศซินโดรม (myofascial pain syndrome) บ้าง">
-ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>ออฟฟิศซินโดรม (myofascial pain syndrome)</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+
+### [รวม 6 ไอเท็มเด็ด ตัวช่วยบอกลาอาการออฟฟิศซินโดรม - Vogue Thailand](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBieEJRRGdFOFdZZk9NRzU1TmMwUUdXSmRONTJuWjllcU12eU1qX2lKdmNucHk0QWMtRk1ZMkRJbWRKV3M1ZHVSa1ZINFR4SU1jU1NtZVRfMVI3eFBzM1lxSGRUREtLZE0?oc=5)
+
+2026-12-25
+
+แหล่งที่มา: [Vogue Thailand](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBieEJRRGdFOFdZZk9NRzU1TmMwUUdXSmRONTJuWjllcU12eU1qX2lKdmNucHk0QWMtRk1ZMkRJbWRKV3M1ZHVSa1ZINFR4SU1jU1NtZVRfMVI3eFBzM1lxSGRUREtLZE0?oc=5)
+
+---
 
 ### [สำนักงานพัฒนาฝีมือแรงงานตรัง จัดฝึกอบรมหลักสูตร เทคนิคการนวดออฟฟิศซินโดรม (Office Syndrome Massage Technique) รุ่นที่ 1/2570](https://news.google.com/rss/articles/CBMidkFVX3lxTE9GcFJFSlh0b1lDSlFVd0NuTXRlNU5nNno1Z3RxeVpNNDM0REk5aUZqNDVkUUJCblNJM0pXYWI3YUlmLTdTVGhrVnU1cUpyakRiRlZZajBKVDh5V2VUQjVHM25NMjRvdzE1ZzhnTnowR1NSTkpVbHc?oc=5)
 

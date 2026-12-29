@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Phenytoin ข้อบ่งใช้ที่คาดการณ์ 3 รายการ"
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Phenytoin
@@ -63,7 +63,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">ความเกี่ยวข้อง: “ชัก” → ข้อบ่งใช้เดิม</span>
 
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5) · [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13XzdiblZzZ0t5YlVzWTlpcEpzdVQ5Q3RoUUJYQTZHcURaT0JKRXNIWGt4U01icndxazJZMHRObjAydnhQTUdHRGNzVFlUeTE3c3RubjFR?oc=5)
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5)
 
 ---
 

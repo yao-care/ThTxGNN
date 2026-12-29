@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (23 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
 
 ### [ชายคนนั้นคิดว่าโรคเกาต์ของเขากำเริบ แต่กลับตกใจเมื่อพบว่าตัวเองเป็นมะเร็งเม็ดเลือดขาว](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
 
@@ -45,6 +45,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">ความเกี่ยวข้อง: “โรคเกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
+
+---
+
+### [Dani Cancela อดีตเซ็นเตอร์ Kitchee 232 นัด รับตำแหน่งหัวหน้าฝ่ายสเกาต์ของสมาคมฟุตบอลฮอนดูรัส](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pM0ZNT1E4dk5Fa3Uzc2FjaFRiLXk4LWdPakxSQkJNOEVld1BteTJldFRNXzVRRzd3b05QVGNKXzhNZWpnLW82clpfdGpLaUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เกาต์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เกาต์” → ข้อบ่งใช้ที่คาดการณ์ “gout” (L5)</span>
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pM0ZNT1E4dk5Fa3Uzc2FjaFRiLXk4LWdPakxSQkJNOEVld1BteTJldFRNXzVRRzd3b05QVGNKXzhNZWpnLW82clpfdGpLaUE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Alprazolam ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/alprazolam/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Alprazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Alprazolam บ้าง">
-ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Alprazolam</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/alprazolam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (18 ข่าว)
 
 ### [เอเรดิวิซี่: สเวน ไมน์นันส์ ยอมรับปรับตัวกับพีเอสวี ไอนด์โฮเฟนยากกว่าที่คิด นอนไม่หลับช่วงแรก](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hdWgxMUJWOTVNZy1tQnNuYlB5T3VNWHlGdllCZkhWNk9TaDBEUmEyUUhsUWR4YWhjblppeUtnWVhFczNGV0hBV016V21wSkFYLWxPNFlBNA?oc=5)
 
@@ -213,16 +213,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
 
 แหล่งที่มา: [จส. 100](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5emc4Z1hvaXY2a0RwR3g2SnB3MjdoSzl3dy1kNkVXd0c4R3lsNGNXdWFRQkxVUVNHVEJaMHlmUjNxaTBkbGhmWFFzZWNickJIbTVyS0xGbXdQQQ?oc=5)
-
----
-
-### [ผู้ป่วยหลายรายเชื่อว่าแมกนีเซียมเป็น 'ยาแก้สารพัดโรค' สำหรับอาการนอนไม่หลับ แพทย์จึงออกคำเตือนอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
-
-2026-11-28 <span class="news-indication-tag">นอนไม่หลับ</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L3)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHdMQTVXTDdabXV5V2YzZy1ESFFIZmJkTlBSRDVFQmhfcUVQbHhpWHlMY2JFRlp2dVpxN3E0UEVaNVVEZWEtcUlCSzUzQVVDZXloTDR6eC11OEdQRi1wMHo1cXoyMVJOYTJVTDF3MGNxMUZKVWd0UjM5VzI1d05JNG1sRDdPd2UwNDEyMk03VTc4eHZtcmRV?oc=5)
 
 ---
 

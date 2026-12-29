@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Budesonide ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/budesonide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Budesonide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Budesonide บ้าง">
-ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Budesonide</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [“บอย พีซเมคเกอร์” ขอโทษผู้จัดงาน หลังป่วยเส้นเสียง-หลอดลมอักเสบ - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQkg0RXA5WE8wX3MxV2tNSmlIZFNtUVZrVmJ6ODF3dF9sR1phV2hYY2QxdDZtTWUwbW9QVGNWWHI4ZktkaWlpay10dEhKcGxZMnBvLVN6eGwtQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L5)</span>
+
+แหล่งที่มา: [อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQkg0RXA5WE8wX3MxV2tNSmlIZFNtUVZrVmJ6ODF3dF9sR1phV2hYY2QxdDZtTWUwbW9QVGNWWHI4ZktkaWlpay10dEhKcGxZMnBvLVN6eGwtQQ?oc=5)
+
+---
+
+### [สปิริตแรง! บอย พีชเมกเกอร์ โพสต์ขอโทษเจ้าภาพและคนดู หลังป่วยเส้นเสียง-หลอดลมอักเสบ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zbEpsczBZZGtzUXAxWFV1WGNGT0J1TGs5cVhldnJlVEUyV3JjZkU0b0Z5TmlCeVhrUnR5Y0JrT1NHZTJpUlMxSFJpcXpGMjVHaDZqREVMSUpMZ1Z2eXc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L5)</span>
+
+แหล่งที่มา: [Thairath.co.th](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zbEpsczBZZGtzUXAxWFV1WGNGT0J1TGs5cVhldnJlVEUyV3JjZkU0b0Z5TmlCeVhrUnR5Y0JrT1NHZTJpUlMxSFJpcXpGMjVHaDZqREVMSUpMZ1Z2eXc?oc=5)
+
+---
+
+### [“บอย พีซเมกเกอร์” โพสต์ขอโทษแฟนเพลงและผู้จัดงาน! เผยเส้นเสียง-หลอดลมอักเสบพร้อมกัน ทำร้องเพลงได้ไม่เต็มร้อย ลั่นสัญญาทุกวินาทีบนเวทีจะทำหน้าที่ให้ดีที่สุด | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XU09wRzJ4anZfM3pkYm5NN2xSUFREVkRmQUJxQkdQMEU3cEhSdzFBczN6c3N0enltUDhmRzBMUFdMaTQzZUVKQzhFZGp5MXQxaklsWUd3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L5)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XU09wRzJ4anZfM3pkYm5NN2xSUFREVkRmQUJxQkdQMEU3cEhSdzFBczN6c3N0enltUDhmRzBMUFdMaTQzZUVKQzhFZGp5MXQxaklsWUd3?oc=5)
+
+---
+
+### [บอย พีซเมกเกอร์ โพสต์ขอโทษใช้เสียงร้องไม่เต็มร้อย เผยเส้นเสียง-หลอดลมอักเสบพร้อมกัน ลั่นทุกวินาทีบนเวทีจะทำให้สุด | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L5)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
+
+---
 
 ### [ลูกสาวเผยสาเหตุ โฉมฉาย ฉัตรวิไล เสียชีวิต เล่าอาการป่วย พบติ่งเนื้อในสมอง-เบาหวาน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWm5qeEc1QlRrX2o4NHhaSWJaQWpjTG12eXQwWkp3ZTQ4Ulk1UFFnQkN6T2d3dVlPZkY4djZKRUdQSTIzcUpYOGRaLUw3ZmQ3eWVyXzlNckhFZw?oc=5)
 

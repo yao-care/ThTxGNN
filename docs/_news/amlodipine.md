@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>39 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (39 ข่าว)
+
+### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
+
+---
+
+### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตก และพนักงานเก็บค่าโดยสารจึงรีบขับรถพาเขาไปโรงพยาบาลทันที](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUQtY0N5czh5OUNHNnU0eEdyWWJUTnh3UUVCc3BudG5GVGxKNnlOUWx6dGxGckM0ZmN5clN4WVVoZHFiMmlTQ2dWVktuYzRlaGIyc09XTUtKcVVJbWRhU282T3FvUE5kamZSc2wwYUNIdzh2bXdoTlJyUVJzTVZxZThwLUN6Y2lUMDRpWDM0aVc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUQtY0N5czh5OUNHNnU0eEdyWWJUTnh3UUVCc3BudG5GVGxKNnlOUWx6dGxGckM0ZmN5clN4WVVoZHFiMmlTQ2dWVktuYzRlaGIyc09XTUtKcVVJbWRhU282T3FvUE5kamZSc2wwYUNIdzh2bXdoTlJyUVJzTVZxZThwLUN6Y2lUMDRpWDM0aVc?oc=5)
+
+---
+
+### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกกะทันหัน ผู้ช่วยคนขับจึงรีบพาเขาไปโรงพยาบาลทันที ซึ่งเขาถูกนำตัวส่งโรงพยาบาลเพื่อรับการรักษาฉุกเฉินในทันที](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUtnSTg2eXIxSm92cHlvaVM0aTExQUNuY2MwSXlkNUktNWNwSnMxQzluUEdoNUppTEJNQzZ0WXBHcVJfcUZXbGVLV3dndkZ5U253ekhweUlqUUJoT0NMTGtYcHBxWkQ1MDZrNDF1dEZPREtuV2ljaEJld1VyWkRhNFgtbF9KbHNVZkgtaUVuUUNsa0phRFJubmtldEFEcjQyWFFOYl9pRHpMN1Y4WDAxR1ZIX1E0Smc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYUtnSTg2eXIxSm92cHlvaVM0aTExQUNuY2MwSXlkNUktNWNwSnMxQzluUEdoNUppTEJNQzZ0WXBHcVJfcUZXbGVLV3dndkZ5U253ekhweUlqUUJoT0NMTGtYcHBxWkQ1MDZrNDF1dEZPREtuV2ljaEJld1VyWkRhNFgtbF9KbHNVZkgtaUVuUUNsa0phRFJubmtldEFEcjQyWFFOYl9pRHpMN1Y4WDAxR1ZIX1E0Smc?oc=5)
+
+---
+
+### [ผู้ช่วยคนขับที่มีไหวพริบดีสามารถรับมือกับสถานการณ์ได้เมื่อคนขับรถบัสเกิดอาการเส้นเลือดในสมองแตกกะทันหัน](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHlpUzVjMEI4S2J0MWJkLVc0NlEtSjYyZHhpaElGZmxUMkNDeXZiR1RIQzZseXhob1Bjb1JGbFpKOGdjRWpkOXN3THBfMU93NUZQTUNfNFhLblJHR1RndU9ibTZvX0lKOFkxZDN2NElFdVhWQ1JTMmRuTV9KWU8wUU90MDBuTEhURzJWbDFHSHY4WG5rRFQyTVFoZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWHlpUzVjMEI4S2J0MWJkLVc0NlEtSjYyZHhpaElGZmxUMkNDeXZiR1RIQzZseXhob1Bjb1JGbFpKOGdjRWpkOXN3THBfMU93NUZQTUNfNFhLblJHR1RndU9ibTZvX0lKOFkxZDN2NElFdVhWQ1JTMmRuTV9KWU8wUU90MDBuTEhURzJWbDFHSHY4WG5rRFQyTVFoZw?oc=5)
+
+---
+
+### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกและได้รับการดูแลฉุกเฉินเป็นเวลา 50 นาทีในช่วง "ชั่วโมงทอง"](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXEtWUlSNm8tUjRlWkQ3QVprWHU3ZU9lZ1Fhd0JyRmVTaUNwZ2JxUFlWWHhqaG90RDllTVZJRHNJWGN3X0hTNkFtWjVKaklNS0FpcnVHd3h6Sm9hWVdqVGpsbVNQeTNIc2dDVTJRbjMzbFZ0NkEybTJtZHhzYzh2a2UzU1FUWnBudkRUQlRncw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">เส้นเลือดในสมองแตก</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เส้นเลือดในสมองแตก” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRXEtWUlSNm8tUjRlWkQ3QVprWHU3ZU9lZ1Fhd0JyRmVTaUNwZ2JxUFlWWHhqaG90RDllTVZJRHNJWGN3X0hTNkFtWjVKaklNS0FpcnVHd3h6Sm9hWVdqVGpsbVNQeTNIc2dDVTJRbjMzbFZ0NkEybTJtZHhzYzh2a2UzU1FUWnBudkRUQlRncw?oc=5)
+
+---
+
+### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน ภรรยา-ลูกชายเป็น](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzR1pPNTIweTR5M0JBN3F4MEI0c0JIb2x3d2xmRFJPOG9jeXJUUXZHRERlUjF2aWtJZ3lvMEpELV9mdmtxLUVINWtZZkJJenJwVG4ybm9B?oc=5)
+
+2026-12-27 <span class="news-indication-tag">เลือดออกในสมอง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
+
+แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzR1pPNTIweTR5M0JBN3F4MEI0c0JIb2x3d2xmRFJPOG9jeXJUUXZHRERlUjF2aWtJZ3lvMEpELV9mdmtxLUVINWtZZkJJenJwVG4ybm9B?oc=5)
+
+---
 
 ### [ศาลสั่ง "เปรมชัย" เป็นคนไร้ความสามารถ ป่วยเลือดออกในสมองเฉียบพลัน](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTVpHRmE5VElFRUcwT0tnaTVoeTQ3TmlPRTJiYW9GcHpZN003Wi1sbFVka25qQW5EbVRWUFN5T2k3LUJ3QVdhZHJuOVo5RDJycnJsck1B?oc=5)
 

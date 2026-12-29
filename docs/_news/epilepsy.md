@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพเกี่ยวกับ ชัก (epilepsy) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ ชัก (epilepsy)
@@ -53,7 +53,7 @@ last_modified_at: 2026-12-25
 
 2026-12-23
 
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5) · [TrueID](https://news.google.com/rss/articles/CBMiVkFVX3lxTE13XzdiblZzZ0t5YlVzWTlpcEpzdVQ5Q3RoUUJYQTZHcURaT0JKRXNIWGt4U01icndxazJZMHRObjAydnhQTUdHRGNzVFlUeTE3c3RubjFR?oc=5)
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdGs0bEhNS0VKSjI3OVJxWlFzQnMzTDF0b0FTaEFUbTRfQ2ZSaUVHbGZLUzE5RHlsQmI0VGRXWHRvS0QyMDc3YmtlUnlPUFM0akE2cA?oc=5)
 
 ---
 

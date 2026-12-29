@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเกาต์ (gout)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเกาต์ (gout) ข่าว 16 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/gout/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ โรคเกาต์ (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเกาต์ (gout) บ้าง">
-ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคเกาต์ (gout)</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
 
 ### [ชายคนนั้นคิดว่าโรคเกาต์ของเขากำเริบ แต่กลับตกใจเมื่อพบว่าตัวเองเป็นมะเร็งเม็ดเลือดขาว](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
 
 2026-12-27
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
+
+---
+
+### [Dani Cancela อดีตเซ็นเตอร์ Kitchee 232 นัด รับตำแหน่งหัวหน้าฝ่ายสเกาต์ของสมาคมฟุตบอลฮอนดูรัส](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pM0ZNT1E4dk5Fa3Uzc2FjaFRiLXk4LWdPakxSQkJNOEVld1BteTJldFRNXzVRRzd3b05QVGNKXzhNZWpnLW82clpfdGpLaUE?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pM0ZNT1E4dk5Fa3Uzc2FjaFRiLXk4LWdPakxSQkJNOEVld1BteTJldFRNXzVRRzd3b05QVGNKXzhNZWpnLW82clpfdGpLaUE?oc=5)
 
 ---
 
