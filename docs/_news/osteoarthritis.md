@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)"
+title: "ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-29
 ---
 
-# ข่าวเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis)
+# ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ข้อเข่าเสื่อม (osteoarthritis) บ้าง">
-ขณะนี้ <strong>ข้อเข่าเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) บ้าง">
+ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ข้อเข่าเสื่อม” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคข้อเสื่อม” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [RYT9](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+---
 
 ### [ข้อเข่าเสื่อมไม่ใช่เรื่องของคนสูงวัย ชวนคนทุกวัยตระหนักเรื่องสุขภาพข้อ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uM2RJb2lOel9mVnJuMDNfQnJidi04YXFfakFWTlRabHQyWUlXQTFNX01BYnFKMURxeWZQM2U2THRSTTBDQlVHNTQ1MFlULUVGamVaNVo1MXdEZEJuanVkVHNya2xjUQ?oc=5)
 

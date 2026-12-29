@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clopidogrel ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clopidogrel บ้าง">
-ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+
+### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">โรคข้อเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
+
+แหล่งที่มา: [RYT9](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+---
 
 ### [โรคข้ออักเสบเรื้อรัง: ระวังอาหารที่หลายคนรับประทานทุกวัน](https://news.google.com/rss/articles/CBMimgFBVV95cUxPU29FTmlKcERWeHcwM29KWWhxcFVkLTIxRXlzc3FMbVlaMHRfcGFxdjc4Tmk1QWpqWWI5WVhjY2RmbWREcG9oMTBtck1yTDRpTEN1NHFmQXc4c0pqTXJfRnZVYm1YejZwRkxkeXprREtUZ3FJMjBWeWJsVzNCZlV4QnhTS0JoTWk1N0VLN1oxM0w2NTFIeVNiUVpB?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Olanzapine ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/olanzapine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Olanzapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Olanzapine บ้าง">
-ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Olanzapine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/olanzapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+
+### [สามี ‘ปาริฉัตร’ เปิดใจ! ห่วงเมียท้อง 7 เดือน–ป่วยไบโพลาร์ เผยเมียเคยทัก ‘กัน จอมพลัง’ ไม่ใช่คนดี 100% - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+---
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 

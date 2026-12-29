@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Azathioprine ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Azathioprine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Azathioprine บ้าง">
-ขณะนี้ <strong>Azathioprine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Azathioprine</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">โรคข้อเสื่อม</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
+
+แหล่งที่มา: [RYT9](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
+
+---
 
 ### [ข้อเข่าเสื่อมไม่ใช่เรื่องของคนสูงวัย ชวนคนทุกวัยตระหนักเรื่องสุขภาพข้อ](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uM2RJb2lOel9mVnJuMDNfQnJidi04YXFfakFWTlRabHQyWUlXQTFNX01BYnFKMURxeWZQM2U2THRSTTBDQlVHNTQ1MFlULUVGamVaNVo1MXdEZEJuanVkVHNya2xjUQ?oc=5)
 

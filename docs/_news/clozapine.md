@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clozapine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/clozapine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clozapine บ้าง">
-ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Clozapine</strong> มีข่าวที่เกี่ยวข้อง <strong>16 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (16 ข่าว)
+
+### [สามี ‘ปาริฉัตร’ เปิดใจ! ห่วงเมียท้อง 7 เดือน–ป่วยไบโพลาร์ เผยเมียเคยทัก ‘กัน จอมพลัง’ ไม่ใช่คนดี 100% - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ไบโพลาร์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ไบโพลาร์” → ข้อบ่งใช้ที่คาดการณ์ “bipolar disorder” (L5)</span>
+
+แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+---
 
 ### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
 

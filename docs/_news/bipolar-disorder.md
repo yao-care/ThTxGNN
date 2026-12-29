@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ไบโพลาร์ (bipolar disorder)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ไบโพลาร์ (bipolar disorder) ข่าว 9 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ไบโพลาร์ (bipolar disorder) ข่าว 10 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # ข่าวเกี่ยวกับ ไบโพลาร์ (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ไบโพลาร์ (bipolar disorder) บ้าง">
-ขณะนี้ <strong>ไบโพลาร์ (bipolar disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>9 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>ไบโพลาร์ (bipolar disorder)</strong> มีข่าวที่เกี่ยวข้อง <strong>10 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (9 ข่าว)
+## ข่าวที่เกี่ยวข้อง (10 ข่าว)
+
+### [สามี ‘ปาริฉัตร’ เปิดใจ! ห่วงเมียท้อง 7 เดือน–ป่วยไบโพลาร์ เผยเมียเคยทัก ‘กัน จอมพลัง’ ไม่ใช่คนดี 100% - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbG9ENVBuMnJ4SE1ybWJUOEtYUkxaV3EtRlVjWndibzQzMnJUU0drNVZGc3RiVU1ZMlR3VmZxeFc4MDVSQXhIeEdVTHRqelNuWWkzYnpSZjFsV0VnTXJOd3pn?oc=5)
+
+---
 
 ### ["ซึมเศร้า" หรือ "ไบโพลาร์" ทำไมหมอถึงต้องเช็ก "4 วันที่คึกผิดปกติ" ก่อนจ่ายยา - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMV9EQl9fSkQtNkxsWWxiRXpjNnI4Z0tkd3gtMVRtY3JGb1Ryb0g1R1picm8xR0pBQ2l6UEI4clBUUHBydmlQNmYwNDdfWmtpZmJYeA?oc=5)
 

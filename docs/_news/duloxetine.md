@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Duloxetine บ้าง">
-ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>18 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Duloxetine</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (18 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
 
 ### [รู้จัก ภาวะซึมเศร้ารุนแรง ที่มักถูกเข้าใจผิดว่าแค่ คิดมาก เช็ก 9 อาการ และสัญญาณเตือนที่ต้องรีบพบแพทย์ - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfY3lBMk40eWRUWlJHWkhxYWNLQkd1V3R4NnlYcWVWMm8zZkpvOUNTOXBCTUNuczRtZjVTREVhaXl6bmh4VHpXX1IwS3hPX2hBRWI4?oc=5)
 
@@ -51,6 +51,26 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfY3lBMk40eWRUWlJHWkhxYWNLQkd1V3R4NnlYcWVWMm8zZkpvOUNTOXBCTUNuczRtZjVTREVhaXl6bmh4VHpXX1IwS3hPX2hBRWI4?oc=5)
+
+---
+
+### ["ซึมเศร้าตามฤดูกาล" เมื่อลมหนาวพัดมา ทำไมถึงเหงากว่าปกติ - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ic050OExQUWRYMkhfNUNmQXBNRFpEVzNESFFXOG1XTGNzc1Bkbmk0S0FXRlQxdmVIOFBwZ0k3UkhjSDZIRGJ1VWFabVkzYkFfbVp6MQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ic050OExQUWRYMkhfNUNmQXBNRFpEVzNESFFXOG1XTGNzc1Bkbmk0S0FXRlQxdmVIOFBwZ0k3UkhjSDZIRGJ1VWFabVkzYkFfbVp6MQ?oc=5)
+
+---
+
+### ["ยิ่งใกล้ปีใหม่ ยิ่งรู้สึกดิ่ง" ชวนรู้จัก "New Year's Blues" ภาวะ "ซึมเศร้าช่วงปีใหม่" เมื่อใจไม่พร้อมจะสนุกเหมือนคนอื่น - TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xNDdhb1BRQUVHWkxqZWRZYzAtc2FJSW1lenRpU2l0RHBOMmZ1STBzd0J6NnNaMDZSYnBMWmxyYmJOYWlSN0x1Z1FWZEprNDJTbUd1Rw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xNDdhb1BRQUVHWkxqZWRZYzAtc2FJSW1lenRpU2l0RHBOMmZ1STBzd0J6NnNaMDZSYnBMWmxyYmJOYWlSN0x1Z1FWZEprNDJTbUd1Rw?oc=5)
 
 ---
 
