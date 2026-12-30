@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ สิว (acne)"
+title: "ข่าวเกี่ยวกับ สิวอักเสบ (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิว (acne) ข่าว 33 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิวอักเสบ (acne) ข่าว 34 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
-# ข่าวเกี่ยวกับ สิว (acne)
+# ข่าวเกี่ยวกับ สิวอักเสบ (acne)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิว (acne) บ้าง">
-ขณะนี้ <strong>สิว (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิวอักเสบ (acne) บ้าง">
+ขณะนี้ <strong>สิวอักเสบ (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “สิว” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “สิวอักเสบ” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -40,21 +40,29 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (34 ข่าว)
+
+### [สิวอักเสบและสิวอักเสบเรื้อรังที่ไม่หาย: อย่าพลาดโอกาสทองในการรักษาอย่างถูกวิธี!](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+---
+
+### [ผู้หญิงหลายคนล้างหน้าไม่ถูกวิธีในช่วงฤดูหนาว ทำให้ผิวแห้ง ระคายเคือง และเกิดสิวได้ง่าย](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDBUOXloNzNGWEtsTHEzT3k2bEw3TEp2MEc5QWFBTTVSYjhOMVB5WEdmZE9QTlVIc0E1anJOQkdudUQ5bDNlUDNfelJxTVBkOUh5WTdkN013Z3k2VkNZWE9Fb2FmMXBoSWpkdEoyelZUa292WS1PcjY4ZEgwb0NaV0Z6VzYtM1lTVjVaRlhqbHk0R3dBTUYwZm1Pb2hIQ1VKUEpNMFBEbHgtTy1ROHc?oc=5)
+
+2026-12-26
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDBUOXloNzNGWEtsTHEzT3k2bEw3TEp2MEc5QWFBTTVSYjhOMVB5WEdmZE9QTlVIc0E1anJOQkdudUQ5bDNlUDNfelJxTVBkOUh5WTdkN013Z3k2VkNZWE9Fb2FmMXBoSWpkdEoyelZUa292WS1PcjY4ZEgwb0NaV0Z6VzYtM1lTVjVaRlhqbHk0R3dBTUYwZm1Pb2hIQ1VKUEpNMFBEbHgtTy1ROHc?oc=5)
+
+---
 
 ### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
 
 2026-12-23
 
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
-
----
-
-### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
-
-2026-12-23
-
-แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5) · [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
 
 ---
 

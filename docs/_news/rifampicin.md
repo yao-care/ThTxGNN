@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -44,6 +44,16 @@ last_modified_at: 2026-12-29
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [สิวอักเสบและสิวอักเสบเรื้อรังที่ไม่หาย: อย่าพลาดโอกาสทองในการรักษาอย่างถูกวิธี!](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">สิวอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิวอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+---
+
 ### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">โรคเอดส์</span> <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
@@ -71,6 +81,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDNwOGtnTUVyNi1semNXaVNVR3RBa3I3TDd4RVd3SEl0MlhWOVVZRDd4VXNwZGhTY1BKQlA1TWItaGtNSDVwUWQwcnRiS2R5aE5KanA2VzE1X3FRZTRad3dSQjFrVjZwT25rS3VyX1NfRVNyaGljbGw0Zkcwb283OVZ3UFZPTHdFZ0E?oc=5)
+
+---
+
+### [ผู้หญิงหลายคนล้างหน้าไม่ถูกวิธีในช่วงฤดูหนาว ทำให้ผิวแห้ง ระคายเคือง และเกิดสิวได้ง่าย](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDBUOXloNzNGWEtsTHEzT3k2bEw3TEp2MEc5QWFBTTVSYjhOMVB5WEdmZE9QTlVIc0E1anJOQkdudUQ5bDNlUDNfelJxTVBkOUh5WTdkN013Z3k2VkNZWE9Fb2FmMXBoSWpkdEoyelZUa292WS1PcjY4ZEgwb0NaV0Z6VzYtM1lTVjVaRlhqbHk0R3dBTUYwZm1Pb2hIQ1VKUEpNMFBEbHgtTy1ROHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">สิว</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDBUOXloNzNGWEtsTHEzT3k2bEw3TEp2MEc5QWFBTTVSYjhOMVB5WEdmZE9QTlVIc0E1anJOQkdudUQ5bDNlUDNfelJxTVBkOUh5WTdkN013Z3k2VkNZWE9Fb2FmMXBoSWpkdEoyelZUa292WS1PcjY4ZEgwb0NaV0Z6VzYtM1lTVjVaRlhqbHk0R3dBTUYwZm1Pb2hIQ1VKUEpNMFBEbHgtTy1ROHc?oc=5)
 
 ---
 
@@ -125,17 +145,7 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5)
-
----
-
-### [ซุปตาร์หนุ่มดัง เปิดใจครั้งแรก เผยปัญหาสิวขึ้นหนักในวัย 20 ถึงขั้นรักษาพร้อมกัน 6 คลินิก (ตปท.)](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
-
-2026-12-23 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sMUFTbTU3b0NjREp2cEF3MVROaHFhaUp0Zzd6VUNqcVRCRlFFQ3M1NWdkUGVLRVNDTmxaVEVkcFE1N3VqWTFLeF9qWWRwNjRjVXdtM2FR?oc=5) · [News.in.th](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZMC14QzdBSEZOVHcxQzlJZ1pGNHBpRkg1bnd3NUdwZzlOSEkzMWlwNnAtbFRYQTJQNnl0THBqSTZkNEFZaVlzOU9wamhfLUxn?oc=5)
 
 ---
 
@@ -542,16 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
-
----
-
-### [Laliza Clinic คลินิกรักษาสิว กู้หน้าพัง ให้เนียนสวย โดยคุณหมอผิวหนังตจวิทยา รูปที่ 1](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVkM1QUlaRnNZcnZWMW1JM1Z6U21XZmFCWHVWRk1YT0ZtOTJHVXVLdDJaTVBMLVhGY244Sm16ekRheVYzRTI4ODgwSVhsVkJxZllTcDFzVDhub3c?oc=5)
 
 ---
 

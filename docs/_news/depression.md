@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ซึมเศร้า (depression)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ซึมเศร้า (depression) ข่าว 21 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/depression/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ ซึมเศร้า (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ซึมเศร้า (depression) บ้าง">
-ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ซึมเศร้า (depression)</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+## ข่าวที่เกี่ยวข้อง (21 ข่าว)
 
 ### [รู้จัก ภาวะซึมเศร้ารุนแรง ที่มักถูกเข้าใจผิดว่าแค่ คิดมาก เช็ก 9 อาการ และสัญญาณเตือนที่ต้องรีบพบแพทย์ - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfY3lBMk40eWRUWlJHWkhxYWNLQkd1V3R4NnlYcWVWMm8zZkpvOUNTOXBCTUNuczRtZjVTREVhaXl6bmh4VHpXX1IwS3hPX2hBRWI4?oc=5)
 
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-29
 2026-12-28
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ic050OExQUWRYMkhfNUNmQXBNRFpEVzNESFFXOG1XTGNzc1Bkbmk0S0FXRlQxdmVIOFBwZ0k3UkhjSDZIRGJ1VWFabVkzYkFfbVp6MQ?oc=5)
+
+---
+
+### [ผบก.นราธิวาสสั่งให้ออกจากราชการไว้ก่อน ตำรวจสิบตรีถูกกล่าวหาจี้ชิงมือถือ-บังคับอนาจารหนุ่มวัย 20 ปี แม่เผยลูกเครียดหนัก ซึมเศร้าระยะแรก](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5laEZ2cldSWmZFQkFkejdxM0pubmkwNlBiUE91MEM1aFBiXzl4RFY2a1VOWDd0MzNQb2xpdjBDYWM4ZDM2YndCcGdQZGQwWk0?oc=5)
+
+2026-12-27
+
+แหล่งที่มา: [topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5laEZ2cldSWmZFQkFkejdxM0pubmkwNlBiUE91MEM1aFBiXzl4RFY2a1VOWDd0MzNQb2xpdjBDYWM4ZDM2YndCcGdQZGQwWk0?oc=5)
 
 ---
 

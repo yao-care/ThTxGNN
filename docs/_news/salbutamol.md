@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Salbutamol ข้อบ่งใช้ที่คาดการณ์ 8 รายการ"
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Salbutamol บ้าง">
-ขณะนี้ <strong>Salbutamol</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
+ขณะนี้ <strong>Salbutamol</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 🤧 ไข้หวัดใหญ่...ก็แค่หวัดจริงเหรอ?
 
@@ -86,16 +86,6 @@ https://riskcomdev.github.io/ddc-portal/
 <span class="news-basis">ความเกี่ยวข้อง: “โรคหวัด” → ข้อบ่งใช้ที่คาดการณ์ “ไข้หวัด (common cold)” (L5)</span>
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xWUZKZDBXeTdTYWFoOWR4dE93QVF4S0pSblVSVkhSbFEtTlBfNkpNQ1BEV0gzb3R3V0tmeGFRd2ZRYkU2Ymt1SWlrUEh2dlVVSTdCRmJrZFNPQQ?oc=5)
-
----
-
-### [ไข้หวัดใหญ่ ไม่ใช่แค่ไข้หวัดธรรมดา รู้ทัน ป้องกันเร็ว ลดการแพร่เชื้อและภาวะแทรกซ้อนรุนแรง - เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZFdRNUhJeFBkVXAyeWhhYS1oN1lFY0xlSFkxd2dLQWFCb2MtVEZaV0hEWWw3cDNMUGxPMXJRWmFZUWkxem5rTmN5NThxY3Fjd3JXbjY0Z2ZTbVFuZ211ejJMdzdVU0tHUVprSnNxM1kzdnl5?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ไข้หวัดธรรมดา</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ไข้หวัดธรรมดา” → ข้อบ่งใช้ที่คาดการณ์ “ไข้หวัด (common cold)” (L5)</span>
-
-แหล่งที่มา: [เนชั่นทีวี สถานีข่าว 24 ชั่วโมง](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZFdRNUhJeFBkVXAyeWhhYS1oN1lFY0xlSFkxd2dLQWFCb2MtVEZaV0hEWWw3cDNMUGxPMXJRWmFZUWkxem5rTmN5NThxY3Fjd3JXbjY0Z2ZTbVFuZ211ejJMdzdVU0tHUVprSnNxM1kzdnl5?oc=5)
 
 ---
 

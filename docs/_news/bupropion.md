@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
 
 ### [รู้จัก ภาวะซึมเศร้ารุนแรง ที่มักถูกเข้าใจผิดว่าแค่ คิดมาก เช็ก 9 อาการ และสัญญาณเตือนที่ต้องรีบพบแพทย์ - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfY3lBMk40eWRUWlJHWkhxYWNLQkd1V3R4NnlYcWVWMm8zZkpvOUNTOXBCTUNuczRtZjVTREVhaXl6bmh4VHpXX1IwS3hPX2hBRWI4?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ic050OExQUWRYMkhfNUNmQXBNRFpEVzNESFFXOG1XTGNzc1Bkbmk0S0FXRlQxdmVIOFBwZ0k3UkhjSDZIRGJ1VWFabVkzYkFfbVp6MQ?oc=5)
+
+---
+
+### [ผบก.นราธิวาสสั่งให้ออกจากราชการไว้ก่อน ตำรวจสิบตรีถูกกล่าวหาจี้ชิงมือถือ-บังคับอนาจารหนุ่มวัย 20 ปี แม่เผยลูกเครียดหนัก ซึมเศร้าระยะแรก](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5laEZ2cldSWmZFQkFkejdxM0pubmkwNlBiUE91MEM1aFBiXzl4RFY2a1VOWDd0MzNQb2xpdjBDYWM4ZDM2YndCcGdQZGQwWk0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ซึมเศร้า</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5laEZ2cldSWmZFQkFkejdxM0pubmkwNlBiUE91MEM1aFBiXzl4RFY2a1VOWDd0MzNQb2xpdjBDYWM4ZDM2YndCcGdQZGQwWk0?oc=5)
 
 ---
 

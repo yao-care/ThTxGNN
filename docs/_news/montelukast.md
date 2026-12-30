@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Montelukast ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/montelukast/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Montelukast
@@ -36,6 +36,16 @@ last_modified_at: 2026-12-29
 
 ## ข่าวที่เกี่ยวข้อง (4 ข่าว)
 
+### [บอย พีซเมกเกอร์ โพสต์ขอโทษใช้เสียงร้องไม่เต็มร้อย เผยเส้นเสียง-หลอดลมอักเสบพร้อมกัน ลั่นทุกวินาทีบนเวทีจะทำให้สุด | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">หลอดลมอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L3)</span>
+
+แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
+
+---
+
 ### [“บอย พีซเมคเกอร์” ขอโทษผู้จัดงาน หลังป่วยเส้นเสียง-หลอดลมอักเสบ - อมรินทร์ทีวี ช่อง 34](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQkg0RXA5WE8wX3MxV2tNSmlIZFNtUVZrVmJ6ODF3dF9sR1phV2hYY2QxdDZtTWUwbW9QVGNWWHI4ZktkaWlpay10dEhKcGxZMnBvLVN6eGwtQQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
@@ -63,16 +73,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L3)</span>
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XU09wRzJ4anZfM3pkYm5NN2xSUFREVkRmQUJxQkdQMEU3cEhSdzFBczN6c3N0enltUDhmRzBMUFdMaTQzZUVKQzhFZGp5MXQxaklsWUd3?oc=5)
-
----
-
-### [บอย พีซเมกเกอร์ โพสต์ขอโทษใช้เสียงร้องไม่เต็มร้อย เผยเส้นเสียง-หลอดลมอักเสบพร้อมกัน ลั่นทุกวินาทีบนเวทีจะทำให้สุด | มาดามเม้าท์ - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
-
-2026-12-28 <span class="news-indication-tag">หลอดลมอักเสบ</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “หลอดลมอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “หลอดลมอักเสบ (bronchitis)” (L3)</span>
-
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTFByMW92SDdaU3NPT19FYm1hNlVZdGhpcFJueFdpSXNkaUMweEpTMnF1WmNweGYzMHptb05TRkZNbHc3SDJwR2hTd290ZENHZEVOVnYtMTRn?oc=5)
 
 ---
 

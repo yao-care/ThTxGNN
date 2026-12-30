@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clotrimazole ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/clotrimazole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Clotrimazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clotrimazole บ้าง">
-ขณะนี้ <strong>Clotrimazole</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Clotrimazole</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/clotrimazole/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [สิวอักเสบและสิวอักเสบเรื้อรังที่ไม่หาย: อย่าพลาดโอกาสทองในการรักษาอย่างถูกวิธี!](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">สิวอักเสบ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “สิวอักเสบ” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
+
+---
 
 ### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 9](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtNVhhZFVEWTNRTXcyMHpJTXFvb25vTHFrbHZvRDZtSnZadzZlRERMODlwcUR3dWR0QlJJV215ZlpUZ0VFTEFMOEZRejV5cF9UU05LSXNJRElNdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>39 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>37 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (39 ข่าว)
+## ข่าวที่เกี่ยวข้อง (37 ข่าว)
 
 ### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
 
@@ -420,26 +420,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
-
----
-
-### [กระบะชน จยย.เด็ก 13 เลือดออกในสมองซิ่งหนี l ตลาดข่าว - ข่าวเช้าเวิร์คพอยท์ l 30 พ.ย.69 - Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">เลือดออกในสมอง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
-
-แหล่งที่มา: [Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
-
----
-
-### [สิ่งที่ดูเหมือนจะเป็นเพียงการหกล้มเล็กน้อย กลับทำให้เด็กอายุ 2 ขวบเกิดภาวะเลือดออกในสมอง จนต้องเข้ารับการผ่าตัดฉุกเฉิน](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">เลือดออกในสมอง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
 
 ---
 

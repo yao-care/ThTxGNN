@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 32 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 30 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>30 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (32 ข่าว)
+## ข่าวที่เกี่ยวข้อง (30 ข่าว)
 
 ### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
 
@@ -279,22 +279,6 @@ last_modified_at: 2026-12-29
 2026-12-02
 
 แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
-
----
-
-### [กระบะชน จยย.เด็ก 13 เลือดออกในสมองซิ่งหนี l ตลาดข่าว - ข่าวเช้าเวิร์คพอยท์ l 30 พ.ย.69 - Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
-
-2026-11-30
-
-แหล่งที่มา: [Workpoint TV](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tOTZGLWtZQzZFVW9PSlhVUHlDNjFRYVVXVnAxbTBjZW8zTy1FZWFkdjhmY2I1ZG9PUUZWSWZ0RDJIU2VrQkdQdEVDOWx5NGw4amN0T0VBMA?oc=5)
-
----
-
-### [สิ่งที่ดูเหมือนจะเป็นเพียงการหกล้มเล็กน้อย กลับทำให้เด็กอายุ 2 ขวบเกิดภาวะเลือดออกในสมอง จนต้องเข้ารับการผ่าตัดฉุกเฉิน](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
-
-2026-11-30
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2ZpcVpPcDVNQ2lhcG1HX2lQOFdKbjhqYWhwM1h6RzV2d1g4QWpmSmowaWhXVk9mSWRHZGRGSFNpTFI5aFFuMnhMaEdGWGxGRE5ScmMtblFsNFA1QjlmUDVVRkRMeHJsT1k4RkZranBoTkRvOVdiTklqbTd6bVhwbzkyNy11WlZ3M2hGS09LN2taSENmM1E?oc=5)
 
 ---
 
