@@ -277,6 +277,16 @@ last_modified_at: 2026-12-30
 
 ---
 
+### [ความก้าวหน้าอย่างมากในการรักษาโรคมะเร็งในเกาหลีใต้](https://news.google.com/rss/articles/CBMihAFBVV95cUxQazVKT2JyVENMOTJNb3F3WFo1cFVOVEVYRk9SVTFDYzlQVUtjNUhhb0hIT2V5bWtaSmF4UDlGWHhuS0R0WmRtWWhveEpla3NTVkhsVjVLRjJKdlltcnBTNy1OR3Y2ZDBFTVJvX0d5aUZXQ2tWTjF4alIyanV6SGdXVXZxU3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">โรคมะเร็ง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคมะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQazVKT2JyVENMOTJNb3F3WFo1cFVOVEVYRk9SVTFDYzlQVUtjNUhhb0hIT2V5bWtaSmF4UDlGWHhuS0R0WmRtWWhveEpla3NTVkhsVjVLRjJKdlltcnBTNy1OR3Y2ZDBFTVJvX0d5aUZXQ2tWTjF4alIyanV6SGdXVXZxU3M?oc=5)
+
+---
+
 ### [ส่งกำลังใจด่วน ศิลปินหนุ่ม เผยข่าวร้ายคุณแม่กำลังรักษาโรคมะเร็ง แต่พบเนื้องอกก้อนใหม่ (ตปท) - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aX1Q1QnI0VTIxZHUyVXFQTHY3emxOalNwdzF5UjdlU2xCSVFzendZWlZvV3FaNVozTjgxT0R3Y3NLN2htSFNnVTlIeWI3WHNMOHJLZWRB?oc=5)
 
 2026-12-27 <span class="news-indication-tag">เนื้องอก</span>
@@ -524,16 +534,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Xdmg3bWJIUjlwRkNKZnBFLTZQTlFEaDBTOWFSZnB4REhQamhNVFl6SlQzaHVfdllIOXNpc3R2WmxlLTVqaE9Tc2t3bGpPbVRXMDEtTnhB?oc=5)
-
----
-
-### ["กรุงไทย" ควัก 4.28 ล้านบาท หนุนสถาบันมะเร็งแห่งชาติ](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xdHFDa2h1RmxhR2x5ZHVocWZVdVJ4MnRVVTRpOVZja1c0X1RPRzB4ajdSeXZZRHRPU0MydVA5VktNbHRzUmZtemxsdw?oc=5)
-
-2026-12-25 <span class="news-indication-tag">มะเร็ง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “มะเร็ง” → ข้อบ่งใช้ที่คาดการณ์ “เนื้องอกเส้นประสาทไทรเจมินัล (trigeminal nerve neoplasm)” (L4)</span>
-
-แหล่งที่มา: [ข่าวหุ้นธุรกิจออนไลน์](https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xdHFDa2h1RmxhR2x5ZHVocWZVdVJ4MnRVVTRpOVZja1c0X1RPRzB4ajdSeXZZRHRPU0MydVA5VktNbHRzUmZtemxsdw?oc=5)
 
 ---
 

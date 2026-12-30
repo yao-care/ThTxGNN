@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Salbutamol บ้าง">
-ขณะนี้ <strong>Salbutamol</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
+ขณะนี้ <strong>Salbutamol</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [แพทย์ให้คำแนะนำเกี่ยวกับวิธีการใช้ใบชิโซะอย่างถูกต้องในการรักษาโรคหวัด รวมถึงข้อควรระวังที่สำคัญ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1liMVMxOW8ybjlGZ3JyRmlGVHg1aU9jRDJNZ0c2bEtMVGpFZzJ3TDFXOXpicWgwb2NDaW9Ga3lTQlp5d3RsZ1ByWndjMnZaRGRZa3Z1dS1HRnBqOUxmVEJBTWZ4bmY0MmFyNTV1OWE2UVNwZU84YnNseGxuTDNWcTAwb2RBLUZxWWhEX0U3LW44X2NLTzFHQ294cS0wUU9aN1VnMTdFcw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">โรคหวัด</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “โรคหวัด” → ข้อบ่งใช้ที่คาดการณ์ “ไข้หวัด (common cold)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1liMVMxOW8ybjlGZ3JyRmlGVHg1aU9jRDJNZ0c2bEtMVGpFZzJ3TDFXOXpicWgwb2NDaW9Ga3lTQlp5d3RsZ1ByWndjMnZaRGRZa3Z1dS1HRnBqOUxmVEJBTWZ4bmY0MmFyNTV1OWE2UVNwZU84YnNseGxuTDNWcTAwb2RBLUZxWWhEX0U3LW44X2NLTzFHQ294cS0wUU9aN1VnMTdFcw?oc=5)
+
+---
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 🤧 ไข้หวัดใหญ่...ก็แค่หวัดจริงเหรอ?
 

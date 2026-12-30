@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ ไข้หวัดธรรมดา (common cold)"
+title: "ข่าวเกี่ยวกับ โรคหวัด (common cold)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ไข้หวัดธรรมดา (common cold) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคหวัด (common cold) ข่าว 4 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/common-cold/
 last_modified_at: 2026-12-30
 ---
 
-# ข่าวเกี่ยวกับ ไข้หวัดธรรมดา (common cold)
+# ข่าวเกี่ยวกับ โรคหวัด (common cold)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ไข้หวัดธรรมดา (common cold) บ้าง">
-ขณะนี้ <strong>ไข้หวัดธรรมดา (common cold)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคหวัด (common cold) บ้าง">
+ขณะนี้ <strong>โรคหวัด (common cold)</strong> มีข่าวที่เกี่ยวข้อง <strong>4 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ไข้หวัดธรรมดา” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “โรคหวัด” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (4 ข่าว)
+
+### [แพทย์ให้คำแนะนำเกี่ยวกับวิธีการใช้ใบชิโซะอย่างถูกต้องในการรักษาโรคหวัด รวมถึงข้อควรระวังที่สำคัญ](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1liMVMxOW8ybjlGZ3JyRmlGVHg1aU9jRDJNZ0c2bEtMVGpFZzJ3TDFXOXpicWgwb2NDaW9Ga3lTQlp5d3RsZ1ByWndjMnZaRGRZa3Z1dS1HRnBqOUxmVEJBTWZ4bmY0MmFyNTV1OWE2UVNwZU84YnNseGxuTDNWcTAwb2RBLUZxWWhEX0U3LW44X2NLTzFHQ294cS0wUU9aN1VnMTdFcw?oc=5)
+
+2026-12-30
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1liMVMxOW8ybjlGZ3JyRmlGVHg1aU9jRDJNZ0c2bEtMVGpFZzJ3TDFXOXpicWgwb2NDaW9Ga3lTQlp5d3RsZ1ByWndjMnZaRGRZa3Z1dS1HRnBqOUxmVEJBTWZ4bmY0MmFyNTV1OWE2UVNwZU84YnNseGxuTDNWcTAwb2RBLUZxWWhEX0U3LW44X2NLTzFHQ294cS0wUU9aN1VnMTdFcw?oc=5)
+
+---
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 🤧 ไข้หวัดใหญ่...ก็แค่หวัดจริงเหรอ?
 
