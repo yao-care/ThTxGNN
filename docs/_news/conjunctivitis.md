@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "ข่าวเกี่ยวกับ เยื่อบุตาอักเสบ (conjunctivitis)"
+title: "ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เยื่อบุตาอักเสบ (conjunctivitis) ข่าว 12 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ตาแดง (conjunctivitis) ข่าว 13 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
-# ข่าวเกี่ยวกับ เยื่อบุตาอักเสบ (conjunctivitis)
+# ข่าวเกี่ยวกับ ตาแดง (conjunctivitis)
 
 [← กลับไปที่ภาพรวมข่าว]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เยื่อบุตาอักเสบ (conjunctivitis) บ้าง">
-ขณะนี้ <strong>เยื่อบุตาอักเสบ (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>12 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+<p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ตาแดง (conjunctivitis) บ้าง">
+ขณะนี้ <strong>ตาแดง (conjunctivitis)</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
-หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “เยื่อบุตาอักเสบ” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
+หน้านี้รวบรวมข่าวสุขภาพล่าสุดเกี่ยวกับ “ตาแดง” และแยกแสดงยาในฐานข้อมูล ThTxGNN ที่มีโรคนี้อยู่ในข้อบ่งใช้ที่คาดการณ์ กับยาที่ข้อบ่งใช้เดิมกล่าวถึงโรคนี้
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (12 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+
+### [เอาหล่ะสิ รู้แล้ว ต้นเหตุทำ ทนายโรส ร่ำไห้จนตาแดงก่ำต่อหน้าสื่อ - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+2026-12-30
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+---
 
 ### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
 

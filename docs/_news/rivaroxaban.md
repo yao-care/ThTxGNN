@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rivaroxaban ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Rivaroxaban บ้าง">
-ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Rivaroxaban</strong> มีข่าวที่เกี่ยวข้อง <strong>23 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (23 ข่าว)
 
 ### [ชายคนนั้นคิดว่าโรคเกาต์ของเขากำเริบ แต่กลับตกใจเมื่อพบว่าตัวเองเป็นมะเร็งเม็ดเลือดขาว](https://news.google.com/rss/articles/CBMinwFBVV95cUxOclNydzN4c3FWLUZFcjFxZWx5OTFZeW9vNEJTdTd6VGhoLWI5N0xja3NVamdPcXN0TkQxenBUWW1GQ3dtME9pN1loUnluWHpWMEM1QnV3ZWlKdEpvbWFuTlA0LVNjMW9wQXR3Wm9JU29jY09YTmZDTnB4YkliV291QWtmc09DQW55TnkxRi1tQ3pzSURwbDJybUdPWUlnS1k?oc=5)
 
@@ -265,16 +265,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “การติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
-
----
-
-### [ชมรมผู้ป่วยโรครูมาตอยด์ เปิดลงทะเบียนฟรีร่วมงาน 'เมื่อฉันต้องอยู่กับรูมาตอยด์ ซีซั่น6' 13 ธ.ค.นี้](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">โรครูมาตอยด์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรครูมาตอยด์” → ข้อบ่งใช้ที่คาดการณ์ “โรคข้ออักเสบรูมาตอยด์ (rheumatoid arthritis)” (L5)</span>
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE11aVVJYklEaklreWVEUmhfNmtBTVRiSS1TeEpvbktFM2FuRHJhQVAwVnRrbnNJeE9nMm9WdmhPWTBmclRDS2ZzMUczNVZvaW9SSld2Rk5aaVVPWHZlT2VFVG9nZTlDTDlkMzZlTEh3?oc=5)
 
 ---
 

@@ -44,6 +44,16 @@ last_modified_at: 2026-12-30
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
 
+### [เอาหล่ะสิ รู้แล้ว ต้นเหตุทำ ทนายโรส ร่ำไห้จนตาแดงก่ำต่อหน้าสื่อ - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L4)</span>
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+---
+
 ### [สิวอักเสบและสิวอักเสบเรื้อรังที่ไม่หาย: อย่าพลาดโอกาสทองในการรักษาอย่างถูกวิธี!](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">สิวอักเสบ</span>
@@ -542,16 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFhvcHlZaktLcHRPaUZCSjNuckFLeGFMZVpCbnJtTmFELUhXZ3hJazQ0U0tfdmw2M29NamxrR2oyMHpyOXhPYVdvRnpHaVVSeXRaQ0xrcl9tQQ?oc=5)
-
----
-
-### [แพทย์หญิงเล่าเรื่องราวการช่วยชีวิตผู้ติดเชื้อเอชไอวีจนฟื้นคืนชีพ](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L3)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
 
 ---
 

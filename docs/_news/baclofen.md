@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Baclofen ข้อบ่งใช้ที่คาดการณ์ 2 รายการ"
 permalink: /news/baclofen/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Baclofen บ้าง">
-ขณะนี้ <strong>Baclofen</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
+ขณะนี้ <strong>Baclofen</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ last_modified_at: 2026-12-25
 <li><strong>ระดับหลักฐาน</strong>: L5</li>
 <li><strong>ข้อบ่งใช้ที่คาดการณ์ (2 รายการ)</strong>:<ul>
 <li>โรคสมาธิสั้น (attention deficit-hyperactivity disorder)</li>
-<li>nicotine dependence</li>
+<li class="indication-matched">nicotine dependence<span class="indication-tag">📰 ติดบุหรี่</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [เปิดตัวเว็บไซต์อย่างเป็นทางการเพื่อสนับสนุนการเลิกบุหรี่และการเสพติดบุหรี่ไฟฟ้า](https://news.google.com/rss/articles/CBMinwFBVV95cUxObm1PTzA3YVNvRWNXVFVOb2d1MkxoM1Etb1BnakJBUEhTV1lXTERYeGd0WUlVaGx6cGhmX3d3UmU0NmpBSHNXYVpQcDNiZEtnMGNELVd3Z3N1YlVkNmQ5MjJKUWl1QWRmLS1NUFFzQUNiSV91ZTdfR2x2VXBURE5zLTRSdjlibzdFZWtia1ZDcDVVTUU1bWtVVHdsc1o3ZUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ติดบุหรี่</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ติดบุหรี่” → ข้อบ่งใช้ที่คาดการณ์ “nicotine dependence” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxObm1PTzA3YVNvRWNXVFVOb2d1MkxoM1Etb1BnakJBUEhTV1lXTERYeGd0WUlVaGx6cGhmX3d3UmU0NmpBSHNXYVpQcDNiZEtnMGNELVd3Z3N1YlVkNmQ5MjJKUWl1QWRmLS1NUFFzQUNiSV91ZTdfR2x2VXBURE5zLTRSdjlibzdFZWtia1ZDcDVVTUU1bWtVVHdsc1o3ZUE?oc=5)
+
+---
 
 ### [ซีอีโอสายเทคฯ เผย คนออทิสติก-สมาธิสั้น อาจได้เปรียบในโลกงานยุค AI](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VUGlnYlRsX2Y1ZEpndEhyR0FKTnZDakd3dWdyRHpuaVVYd0NRUVNSbm9YSGJlZF9SOXFHYTZyQ3NNeTNtQTJQeS1pMzQ4OVRFVGtld2pqRVJOSEZx?oc=5)
 

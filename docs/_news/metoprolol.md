@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Metoprolol ข้อบ่งใช้ที่คาดการณ์ 6 รายการ"
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Metoprolol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Metoprolol บ้าง">
-ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
+ขณะนี้ <strong>Metoprolol</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 6 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
 
 ### [โรงพยาบาลเวียดเทียปนำการรักษาด้วยออกซิเจนความดันสูงมาใช้](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVB4bmVYczRFODJWemgxZnZpbmt5bE5JYnZuNEJzVzJaTW9aekhuN0ZTY0dJUU9IOUdpMG5hc2xRaV9RbTJNenNrVkNTb2VqbnFxQzJFbWFSQzFnbG1zdTdyQUdnWVFfUWRiVU8tTDhOdGJ6V3NhNU83d2VLQU1HcWlHcGlDT2Rz?oc=5)
 
@@ -87,16 +87,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
-
----
-
-### [ไม่อ้วนก็ความดันสูงได้ หมอวี เปิดกลไก 'ก๊อกน้ำในร่างกาย' เมื่อไตและสมอง ทำงานหนักเกินไป](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ความดันสูง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HazkwN3lESTg3QnI3TGlmLVNCaWZ0QkRGQjFCbVZxMzJma0xUREhpQy11MWYySFZIM3BTUk1JYjY0dmg0Mlh2bE9ZUzF1bzc0V0VHUS1n?oc=5)
 
 ---
 

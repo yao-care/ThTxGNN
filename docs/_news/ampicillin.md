@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Ampicillin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # ข่าวเกี่ยวกับ Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Ampicillin บ้าง">
-ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Ampicillin</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (13 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+
+### [เอาหล่ะสิ รู้แล้ว ต้นเหตุทำ ทนายโรส ร่ำไห้จนตาแดงก่ำต่อหน้าสื่อ - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ตาแดง</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “ตาแดง” → ข้อบ่งใช้ที่คาดการณ์ “เยื่อบุตาอักเสบ (conjunctivitis)” (L5)</span>
+
+แหล่งที่มา: [Tnews - ทีนิวส์](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
+
+---
 
 ### [เนื่องจากเข้าใจผิดคิดว่าเป็นเพียงเยื่อบุตาอักเสบธรรมดา แพทย์จึงเตือนถึงความเสี่ยงที่จะเกิดแผลที่กระจกตา](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFFQNjg5cDY1Ni13WXY4VFRCcWFuTk92TjR3LVc4bWV4bXBYV0ZjNXJyOFRRTzdVSTI4a2w4cTlNQ3JQS3hnSUViN2RkR2I2eVFhUUZBOWFQcHdxMkRpYVF1OXY1QTJlNlQ5VGhaODlDRFBLLVR0ZUhSTHlIdmRTSU13TzFsTGw2UGlURjR1SUpXcDFTS1NNdA?oc=5)
 
