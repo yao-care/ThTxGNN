@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ผมร่วง (alopecia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 27 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ผมร่วง (alopecia) ข่าว 28 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/alopecia/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ข่าวเกี่ยวกับ ผมร่วง (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ผมร่วง (alopecia) บ้าง">
-ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>27 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>ผมร่วง (alopecia)</strong> มีข่าวที่เกี่ยวข้อง <strong>28 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (27 ข่าว)
+## ข่าวที่เกี่ยวข้อง (28 ข่าว)
 
 ### [ปัจจุบันมีเยาวชนจำนวนมากขึ้นที่เข้ารับการรักษาทางการแพทย์เนื่องจากปัญหาผมร่วงและศีรษะล้าน](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEQ3akhyVGl6QldvSkVyX1FpeEwxZ3Z0bng2WXlXV3dmUktSMVRfNFluMU1meVNfbWxzcU9TeU9VckpBazA3QnlRZXlhRGtQYjAtMjFYZjNoSm0xSnpsbGpmZlV3MGU0Q29NdTNWMFJsZ29rQkFOT0dZNWV0T3QzVExrUVM1QQ?oc=5)
 
 2026-12-29
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQVEQ3akhyVGl6QldvSkVyX1FpeEwxZ3Z0bng2WXlXV3dmUktSMVRfNFluMU1meVNfbWxzcU9TeU9VckpBazA3QnlRZXlhRGtQYjAtMjFYZjNoSm0xSnpsbGpmZlV3MGU0Q29NdTNWMFJsZ29rQkFOT0dZNWV0T3QzVExrUVM1QQ?oc=5)
+
+---
+
+### [ผมร่วงเกิดจากอะไร ? เคล็ดลับการดูแลและฟื้นฟูเส้นผมให้แข็งแรง รูปที่ 1](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcE9DSGF2RTNVRnQxQ3N4dXdJbllTOTRJc29xUWZPcUxYQWxIeHVyYjVSR21wVkQyRi1wZjVYS0RRNkdMU2dIWEJvTGpwRlNFTGd1QnpYbE94NkE?oc=5)
+
+2026-12-29
+
+แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KcE9DSGF2RTNVRnQxQ3N4dXdJbllTOTRJc29xUWZPcUxYQWxIeHVyYjVSR21wVkQyRi1wZjVYS0RRNkdMU2dIWEJvTGpwRlNFTGd1QnpYbE94NkE?oc=5)
 
 ---
 

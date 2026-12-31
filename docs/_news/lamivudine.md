@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lamivudine ข้อบ่งใช้ที่คาดการณ์ 5 รายการ"
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ข่าวเกี่ยวกับ Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>37 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (37 ข่าว)
+## ข่าวที่เกี่ยวข้อง (33 ข่าว)
 
 ### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
 
@@ -372,46 +372,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHFGN2JzMFdMbU14aXFyNDVjdDF2RlBEellWTm52QWotWW9VTW5ra01ScFpFMVhaaVJJS2NZaFhfNmQ2VXRpV3ljZXBoWm8?oc=5)
-
----
-
-### [สคร.9 โคราช รณรงค์วันเอดส์โลก 2569 ย้ำสิทธิตรวจเอชไอวีฟรีปีละ 2 ครั้ง](https://news.google.com/rss/articles/CBMiWEFVX3lxTE52STZ5NzBsbnhlNFo3U0NBM1VkR3hiVGFwSHYwTVZZdzJkYW03SkpxYm1rUkE5ZUQwejFIMFRLaE9iQ3hUU0lXS2NScV9QdmVYdzJZWWllYTY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">เอชไอวี</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [banmuang.co.th](https://news.google.com/rss/articles/CBMiWEFVX3lxTE52STZ5NzBsbnhlNFo3U0NBM1VkR3hiVGFwSHYwTVZZdzJkYW03SkpxYm1rUkE5ZUQwejFIMFRLaE9iQ3hUU0lXS2NScV9QdmVYdzJZWWllYTY?oc=5)
-
----
-
-### [วันเอดส์โลก สปสช.ตั้งเป้าปี 70 หาผู้ติดเชื้อ เริ่มยาต้านไวรัสใน 7 วัน](https://news.google.com/rss/articles/CBMiV0FVX3lxTE80UGEyX3cxWjB6OEhCVHVFSTFjaXdxRHV5S1RGMzdXS0VzcVNrc2dMYUZiZUV2S2J4aGRSWUI2QS0xUXk1OE8wcm5taDNRd2JxZWRqb2pKRQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">เอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE80UGEyX3cxWjB6OEhCVHVFSTFjaXdxRHV5S1RGMzdXS0VzcVNrc2dMYUZiZUV2S2J4aGRSWUI2QS0xUXk1OE8wcm5taDNRd2JxZWRqb2pKRQ?oc=5)
-
----
-
-### [วันเอดส์โลก 2569 เมื่อ HIV ควบคุมได้ แต่การตีตรายังไม่หายไป - TNN Thailand](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRFYtb2xwb09KaFFHTldWSDhwSHBWWGN4QzgtMmxLSi1LRmNPZVN3X2VDQ2d5ZzlmLTlOdkh3eDRfcGk5TUMwSkNTSDF2ZXdzMDJsRmI0X25kc3Ja?oc=5)
-
-2026-12-01 <span class="news-indication-tag">เอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [TNN Thailand](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRFYtb2xwb09KaFFHTldWSDhwSHBWWGN4QzgtMmxLSi1LRmNPZVN3X2VDQ2d5ZzlmLTlOdkh3eDRfcGk5TUMwSkNTSDF2ZXdzMDJsRmI0X25kc3Ja?oc=5)
-
----
-
-### [สปสช. รณรงค์วันเอดส์โลก 2569 ชวนตรวจ ‘HIV’ รู้ผลเร็ว เข้าถึงการป้องกัน-รักษา - The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
-
-2026-12-01 <span class="news-indication-tag">เอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [The Coverage](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yd1ZpRTFQcmRtZjUtaFFJd1ExV2hxN21rdDZELVNmZXRNdzAtZWxqUnZHODJEVHFraXp6cDJERVFLY2c2Tml3VGRyaHFZNjdfZjZzQUViVnVURHM?oc=5)
 
 ---
 
