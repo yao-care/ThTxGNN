@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) บ้าง">
-ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (5 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -79,14 +79,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
----
-
-### [รพ.พระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัด รู้ทันก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
-
-2026-12-01
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
 
 ---
 

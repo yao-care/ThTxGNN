@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>35 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (36 ข่าว)
+## ข่าวที่เกี่ยวข้อง (35 ข่าว)
 
 ### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
 
@@ -400,16 +400,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">ความเกี่ยวข้อง: “ความดันโลหิตสูง” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEF3U2lGRExxNUoyYjMzbEZiUHdibm0wNU1oY21NTWs2eXFzQ2drNk9KY2N6ZnNBN1NZVzZtY2FaTkdpa0kwcjI0azkxaFMxcTVTT2laSkdGcWtGNGFrbUJRUkJmYjlldUIya3hOSl9VTnhzOXNqWkI3dkhSR3lHaG1aODVOWnBvUVZCSG0tQWU4UUNZUFVjWUktRV95bl9WazE4?oc=5)
-
----
-
-### [หมอเตือนภัยเงียบความดันสูง ชี้ปวดต้นคอไม่ใช่สัญญาณ ชี้กินยาตามอาการเสี่ยงอันตรายถึงชีวิต - LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ความดันสูง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ความดันสูง” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [LINE TODAY](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaWFLUlRwd2pUT3NaQXJ2bXh3OVZrZ29mNmhLYWJ1dHp4TmpVZGcwSG93U2JXZjJUejB2WW1BaGNCenQwclQwQ2Nvb3RuWVktTXRQWk5B?oc=5)
 
 ---
 

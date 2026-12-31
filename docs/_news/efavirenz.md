@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Efavirenz บ้าง">
-ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
+ขณะนี้ <strong>Efavirenz</strong> มีข่าวที่เกี่ยวข้อง <strong>32 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (32 ข่าว)
 
 ### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
 
@@ -360,16 +360,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
-
----
-
-### [รู้จักป้องกัน ตรวจไว รักษาเร็ว! รพ.สมเด็จพระนางเจ้าสิริกิติ์ จัดกิจกรรมวันเอดส์โลก](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHFGN2JzMFdMbU14aXFyNDVjdDF2RlBEellWTm52QWotWW9VTW5ra01ScFpFMVhaaVJJS2NZaFhfNmQ2VXRpV3ljZXBoWm8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">เอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [www.topnews.co.th](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VVHFGN2JzMFdMbU14aXFyNDVjdDF2RlBEellWTm52QWotWW9VTW5ra01ScFpFMVhaaVJJS2NZaFhfNmQ2VXRpV3ljZXBoWm8?oc=5)
 
 ---
 

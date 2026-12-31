@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Clopidogrel ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # ข่าวเกี่ยวกับ Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Clopidogrel บ้าง">
-ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>8 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Clopidogrel</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (8 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -108,16 +108,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
----
-
-### [รพ.พระรามเก้า จัด “THE KNEE SOLUTION ทางออกของคนปวดเข่า” แพทย์ชี้ข้อเข่าเสื่อมไม่จำเป็นต้องผ่าตัด รู้ทันก่อนกระทบคุณภาพชีวิต](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
-
-แหล่งที่มา: [แนวหน้า](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BOERaaUVqdEFaa25vQ25kOEJ5d1FUR212d3Y1b0g1cGQ4SmJJX2c1WV8zU0xiV1RmRDB1Wl9YNFl0bVJvV2VMbEtqOWo1WVh0dlpjTHNJWm1OVUxXT0ZmekRNNklDUmFuMldBSzRR?oc=5)
 
 ---
 
