@@ -48,8 +48,14 @@ class Cfg:
 
 # ---------------------------------------------------------------- 由證據包算出快照要存的分布
 
-def dedupe(records, source=None):
+def is_valid_default(r):
+    """預設的「現行有效」判定：license_status 寫 valid（Th 試點站的證據包就是這樣寫）。"""
+    return (r.get("license_status") or "") == "valid"
+
+
+def dedupe(records, source=None, valid=None):
     """同一張許可證只算一次（有任一列有效就算有效），規則同各站 sync_license_tables 的表。"""
+    ok = valid or is_valid_default
     by = {}
     for r in records or []:
         if source and r.get("source") != source:
@@ -57,18 +63,24 @@ def dedupe(records, source=None):
         lid = str(r.get("license_id") or "").strip()
         if not lid:
             continue
-        if lid not in by or (r.get("license_status") == "valid" and by[lid].get("license_status") != "valid"):
+        if lid not in by or (ok(r) and not ok(by[lid])):
             by[lid] = r
     return list(by.values())
 
 
-def local_block(records, fields, source=None):
-    """證據包紀錄 → 快照的 local 區塊。分布只數現行有效（license_status=valid）的許可證。"""
-    recs = dedupe(records, source)
+def local_block(records, fields, source=None, valid=None):
+    """證據包紀錄 → 快照的 local 區塊。分布只數現行有效的許可證。
+
+    valid：各站判定「現行有效」的函式（薄殼傳進來）。不給時用 is_valid_default（license_status=valid）。
+    2026-12-25：各站證據包的寫法不同——Hk／SA／In／Jp／Za 沒有 license_status 就是有效、只有 cancelled 才算註銷
+    （跟各站 sync_license_tables 的 is_cancelled 同一條規則），所以要讓薄殼指定；不給時行為與原本完全相同。
+    """
+    ok = valid or is_valid_default
+    recs = dedupe(records, source, valid)
     st = Counter((r.get("license_status") or "unknown") for r in recs)
-    out = {"total": len(recs), "valid": st.get("valid", 0), "cancelled": st.get("cancelled", 0),
+    out = {"total": len(recs), "valid": sum(1 for r in recs if ok(r)), "cancelled": st.get("cancelled", 0),
            "not_marketed": st.get("not_marketed", 0), "unknown": st.get("unknown", 0), "dist": {}}
-    valid = [r for r in recs if r.get("license_status") == "valid"]
+    valid = [r for r in recs if ok(r)]
     for f in fields:
         key = f[0] if isinstance(f, (tuple, list)) else f
         c = Counter(re.sub(r"\s+", " ", str(r.get(key) or "").strip()) for r in valid)
@@ -116,14 +128,24 @@ def rows_of(cfg, local):
     return rows
 
 
+def _counts(T, local):
+    """給模板用的數字；有單複數變化的語言用 T["units"] 另給 {valid_w} 等寫法。"""
+    kw = {k: f'{local[k]:,}' for k in ("total", "valid", "cancelled")}
+    for key in ("total", "valid", "cancelled"):
+        forms = (T.get("units") or {}).get(key)
+        if forms:
+            kw[key + "_w"] = "{} {}".format(kw[key], forms[0] if local[key] == 1 else forms[1])
+    return kw
+
+
 def build_block(cfg, name, local, accessed):
     T = cfg.text
-    lead = T["lead"].format(drug=name, country=T["country"], total=f'{local["total"]:,}',
-                            valid=f'{local["valid"]:,}', cancelled=f'{local["cancelled"]:,}')
+    cnt = _counts(T, local)
+    lead = T["lead"].format(drug=name, country=T["country"], **cnt)
     head = "| " + " | ".join(T["cols"]) + " |"
     sep = "|" + "------|" * len(T["cols"])
     body = [f"| {md_safe(a)} | {md_safe(b)} | {c:,} |" for a, b, c in rows_of(cfg, local)]
-    tail = T["tail"].format(country=T["country"], valid=f'{local["valid"]:,}', accessed=accessed)
+    tail = T["tail"].format(country=T["country"], accessed=accessed, **cnt)
     return f"{cfg.heading}\n\n{lead}\n\n" + "\n".join([head, sep] + body) + f"\n\n{tail}\n"
 
 
@@ -138,7 +160,7 @@ def make_record(cfg, stem, fname, name, local, before, date):
         "id": f"{cfg.prefix}-{date.replace('-', '')}-{stem}-1",
         "drug": stem, "file": fname, "action": "section", "before": before,
         "markdown": build_block(cfg, name, local, date),
-        "summary": T["summary"].format(country=T["country"], valid=f'{local["valid"]:,}'),
+        "summary": T["summary"].format(country=T["country"], **_counts(T, local)),
         "finding": T["finding"],
         "note": T["note"],
         "sources": [dict(T["source"], drug_name=name, accessed=date, local=local,
@@ -188,10 +210,16 @@ def records(cfg):
     return d["records"] if isinstance(d, dict) else d
 
 
+T_WITHDRAWN = "快照已經沒有可列的在地事實（本藥在本站資料裡沒有現行有效的登記），區塊撤下。"
+
+
+def is_live(cfg, r):
+    return (r.get("action") == "section" and r.get("id", "").startswith(cfg.prefix + "-")
+            and r.get("status") not in ("withdrawn", "superseded", "resolved_by_regeneration", "resolved_by_program"))
+
+
 def live_records(cfg):
-    return [r for r in records(cfg)
-            if r.get("action") == "section" and r.get("id", "").startswith(cfg.prefix + "-")
-            and r.get("status") not in ("withdrawn", "superseded", "resolved_by_regeneration", "resolved_by_program")]
+    return [r for r in records(cfg) if is_live(cfg, r)]
 
 
 def gate_errors(cfg):
@@ -262,32 +290,53 @@ def run(cfg, argv=None):
         sys.exit(f"找不到 {cfg.snapshot_path}（跑 scripts/build_license_snapshot.py）")
     if not any("local" in v for v in snap.values()):
         sys.exit("快照裡沒有 local 區塊：先用 --ws 重建快照（scripts/build_license_snapshot.py）")
-    recs = records(cfg)
-    by_file = {r["file"]: r for r in live_records(cfg)}
+    # 2026-12-25 修：--refresh 以前改的是另一份載入的紀錄，最後存檔時又重讀一次檔案，更新會整批丟掉
+    # （Th 試點時 refresh 剛好 0 筆沒發現；每週排程 build_license_snapshot → --refresh 等於沒作用，
+    # 只會讓 gate 擋「在地事實表跟許可證快照不一致」）。改成從頭到尾用同一份 d。
+    d = load_json(cfg.reviews_path, {"records": []})
+    recs = d["records"] if isinstance(d, dict) else d
+    by_file = {r["file"]: r for r in recs if is_live(cfg, r)}
     pages = [(p, t, fm) for p, t, fm in public_pages(cfg.root) if not a.drugs or p.stem in a.drugs]
-    added, updated, skipped = [], 0, 0
+    added, updated, skipped, retired = [], 0, 0, []
     for p, text, fm in pages:
         local = (snap.get(p.stem) or {}).get("local")
         if not local or not rows_of(cfg, local):
             skipped += 1
+            # 2027-01-01 修：快照已經沒有可列的在地事實，這頁的區塊要撤掉。以前只加不改，
+            # 紀錄留著、區塊也留在頁面上，gate 報「在地事實表跟許可證快照不一致（區塊要撤掉）」，
+            # 每週排程因此 exit 4（KrTxGNN pexidartinib 2027-01-01）。標 withdrawn 後 apply 會移除區塊。
+            old = by_file.get(p.name)
+            if a.refresh and old is not None:
+                old["status"] = "withdrawn"
+                old["withdrawn_on"] = a.date
+                old["withdrawn_note"] = T_WITHDRAWN
+                retired.append(p.name)
             continue
         name = front(fm, "title") or p.stem.replace("_", " ")
         old = by_file.get(p.name)
         if old is not None:
-            if a.refresh and old["sources"][0].get("local") != local:
-                new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
-                old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
-                updated += 1
+            # --refresh：快照的 local 變了、或字樣／欄位寫法改過（markdown 不等於依現行設定重算）就重寫這筆
+            # 2027-01-01 修：比對用的那份要沿用這筆原本的取用日期。原本拿「取用日期＝今天」的版本去比，
+            # 事實一字沒變也永遠判成有變，每週排程會把整站的事實表重寫一遍，停損（exit 3）每週都擋。
+            if a.refresh:
+                old_acc = ((old.get("sources") or [{}])[0].get("accessed")
+                           or old.get("checked") or a.date)
+                same = make_record(cfg, p.stem, p.name, name, local, old["before"], old_acc)
+                if (old["sources"][0].get("local") != local
+                        or old["markdown"].strip() != same["markdown"].strip()):
+                    new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
+                    old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
+                    updated += 1
             continue
         before = next((b for b in cfg.before if re.search(b, text, re.M)), None)
         if not before:
             print(f"  ✗ {p.name}：找不到插入位置", file=sys.stderr)
             continue
         added.append(make_record(cfg, p.stem, p.name, name, local, before, a.date))
-    print(f"公開頁 {len(pages)}；新區塊 {len(added)}；依快照更新 {updated}；沒有可列的在地事實 {skipped}")
+    print(f"公開頁 {len(pages)}；新區塊 {len(added)}；依快照更新 {updated}；"
+          f"撤掉區塊 {len(retired)}；沒有可列的在地事實 {skipped}")
     if a.dry_run:
         return 0
-    d = load_json(cfg.reviews_path, {"records": []})
-    (d["records"] if isinstance(d, dict) else d).extend(added)
+    recs.extend(added)
     dump_json(cfg.reviews_path, d)
     return 0
