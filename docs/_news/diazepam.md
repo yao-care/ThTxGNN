@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Diazepam ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/diazepam/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Diazepam บ้าง">
-ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Diazepam</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (24 ข่าว)
+## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+
+### [เมื่อ "คุณชวน" นอนไม่หลับ จะทำอย่างไร ? มาหาคำตอบไปพร้อมกัน ! #อายCLUB](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU1Nb0EyR1k3S3kwUzhEenlROTdwSEt5RFhHRktYR0M2akxORWoxUlBEWU1adm5MVjJHcFV4bzk4dUt4dTdtVDEySnZ2QjdsZnpzSnRMaVA3dVNKMGxTUUZsS1BYMGc5ODkxcEZSaDNJejQyaGpUMU5qa19lS0JMemZ0R3FTeFhL?oc=5)
+
+2026-12-31 <span class="news-indication-tag">นอนไม่หลับ</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นอนไม่หลับ” → ข้อบ่งใช้ที่คาดการณ์ “นอนไม่หลับ (insomnia (disease))” (L2)</span>
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU1Nb0EyR1k3S3kwUzhEenlROTdwSEt5RFhHRktYR0M2akxORWoxUlBEWU1adm5MVjJHcFV4bzk4dUt4dTdtVDEySnZ2QjdsZnpzSnRMaVA3dVNKMGxTUUZsS1BYMGc5ODkxcEZSaDNJejQyaGpUMU5qa19lS0JMemZ0R3FTeFhL?oc=5)
+
+---
 
 ### [คัดสรร 10 เรื่องผี เดอะโกสต์ ยอดวิวสูงสุดปี 2026 หลอนจนนอนไม่หลับ](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
 

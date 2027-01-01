@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นิ่วในไต (nephrolithiasis) ข่าว 6 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ นิ่วในไต (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นิ่วในไต (nephrolithiasis) บ้าง">
-ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>นิ่วในไต (nephrolithiasis)</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+
+### [ความผิดพลาดจากการเลือกรับประทานอาหารมังสวิรัติ ทำให้ชายชาวฮานอยคนหนึ่งค้นพบโดยไม่คาดคิดว่าตนเองเป็นนิ่วในไต](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQS1udjNwMV9yOEc3cERZejMwakI2dmgzc2V2cXZPT3ZkWW1vZ29KbWp4RjFyd3JpaUFOcENSZzNBSG94QmpURFVydzN5YkhNaHlXUDVJOVg1bFhpbzRndmZLU0JmVW5MdVN5T2xVTnpRcldDQkxRSXNuM1RBX1didmdmNkV0VG5qQWRYTVEzVnhYR25TZzZVR3N6blEwQkZnd0E?oc=5)
+
+2026-12-30
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQS1udjNwMV9yOEc3cERZejMwakI2dmgzc2V2cXZPT3ZkWW1vZ29KbWp4RjFyd3JpaUFOcENSZzNBSG94QmpURFVydzN5YkhNaHlXUDVJOVg1bFhpbzRndmZLU0JmVW5MdVN5T2xVTnpRcldDQkxRSXNuM1RBX1didmdmNkV0VG5qQWRYTVEzVnhYR25TZzZVR3N6blEwQkZnd0E?oc=5)
+
+---
 
 ### [เหตุใดผู้สูงอายุและผู้ที่เป็นโรคเบาหวานจึงต้องระมัดระวังเป็นพิเศษในการป้องกันนิ่วในไตในช่วงอากาศหนาวเย็น?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV1NaUERZNE1IeXluYVZtMEEwRzMtUS03THNUSmtkSWxuNDF2bzl1Wk5LdU92V1VyODRMN2Q1eTlWVUszQmU4WEg3VGtzLUUxX0t1Y1BtMzhqZkRmV01Tc0hnY2lZRGJRV0UwMWhZZFRLZld0SWx4VTU4WWkzM0J1TkRMZGZtVGtBVzdJMTdCQzU5aE1MVEVCNHdCY2FleTE3MV9NRFd4RDM?oc=5)
 

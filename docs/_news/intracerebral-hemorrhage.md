@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 30 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) ข่าว 29 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ เส้นเลือดในสมองแตก (intracerebral hemorrhage) บ้าง">
-ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>30 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>เส้นเลือดในสมองแตก (intracerebral hemorrhage)</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (30 ข่าว)
+## ข่าวที่เกี่ยวข้อง (29 ข่าว)
 
 ### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
 
@@ -271,14 +271,6 @@ last_modified_at: 2026-12-30
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
-
----
-
-### [ช็อก! นักสู้ MMA เสียชีวิตหลังโดนจับทุ่มจนเลือดออกในสมอง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
-
-2026-12-02
-
-แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ วัณโรค (tuberculosis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ วัณโรค (tuberculosis) ข่าว 1 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ วัณโรค (tuberculosis) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/tuberculosis/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ วัณโรค (tuberculosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ วัณโรค (tuberculosis) บ้าง">
-ขณะนี้ <strong>วัณโรค (tuberculosis)</strong> มีข่าวที่เกี่ยวข้อง <strong>1 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>วัณโรค (tuberculosis)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (1 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
+
+### [ศูนย์ควบคุมโรคประจำจังหวัดเกาบ๋างได้จัดการประชุมเพื่อทบทวนการประสานงานด้านการป้องกันและควบคุมโรคเอดส์และวัณโรคในปี 2026 และเพื่อดำเนินการตามภารกิจสำหรับปี 2027](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
+
+2026-12-30
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
+
+---
 
 ### [กรมควบคุมโรค กระทรวงสาธารณสุข. . 😷 วัณโรค ไอเกิน 2 สัปดาห์ ตรวจเร็วรักษาครบ หยุดวัณโรค
 

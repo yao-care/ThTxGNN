@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Lactulose ข้อบ่งใช้ที่คาดการณ์ 8 รายการ"
 permalink: /news/lactulose/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lactulose บ้าง">
-ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>6 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
+ขณะนี้ <strong>Lactulose</strong> มีข่าวที่เกี่ยวข้อง <strong>7 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 8 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (6 ข่าว)
+## ข่าวที่เกี่ยวข้อง (7 ข่าว)
+
+### [ความผิดพลาดจากการเลือกรับประทานอาหารมังสวิรัติ ทำให้ชายชาวฮานอยคนหนึ่งค้นพบโดยไม่คาดคิดว่าตนเองเป็นนิ่วในไต](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQS1udjNwMV9yOEc3cERZejMwakI2dmgzc2V2cXZPT3ZkWW1vZ29KbWp4RjFyd3JpaUFOcENSZzNBSG94QmpURFVydzN5YkhNaHlXUDVJOVg1bFhpbzRndmZLU0JmVW5MdVN5T2xVTnpRcldDQkxRSXNuM1RBX1didmdmNkV0VG5qQWRYTVEzVnhYR25TZzZVR3N6blEwQkZnd0E?oc=5)
+
+2026-12-30 <span class="news-indication-tag">นิ่วในไต</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “นิ่วในไต” → ข้อบ่งใช้ที่คาดการณ์ “นิ่วในไต (nephrolithiasis)” (L5)</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQS1udjNwMV9yOEc3cERZejMwakI2dmgzc2V2cXZPT3ZkWW1vZ29KbWp4RjFyd3JpaUFOcENSZzNBSG94QmpURFVydzN5YkhNaHlXUDVJOVg1bFhpbzRndmZLU0JmVW5MdVN5T2xVTnpRcldDQkxRSXNuM1RBX1didmdmNkV0VG5qQWRYTVEzVnhYR25TZzZVR3N6blEwQkZnd0E?oc=5)
+
+---
 
 ### [หญิงตั้งครรภ์วัย 36 ปี ละเลยการรักษาอาการนิ่วในถุงน้ำดี จนต้องเข้ารับการรักษาฉุกเฉินเนื่องจากท่อน้ำดีอุดตัน](https://news.google.com/rss/articles/CBMiowFBVV95cUxNak9aZE9kazJOZTNhaFl1WFRGQ2VnYmtId19wajZBNkxya0JyT3BUYUJvbXFHcFF3WkJaTjNWS3JUbTA3VXh5bDVrUkhCODFoN21sd1hFTjE5VW9QWkFvNXhsZEdZdWdCMXBIQ21LSjNPeTNmVVZwUnNWNEcxQ1BVUUh4OUhaaWhMbHJxWkp2bjQ4cDhjQnVoU3k1OTNnbmJwTXYw?oc=5)
 

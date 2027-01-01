@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 15 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) ข่าว 14 รายการ ยาที่เกี่ยวข้อง 5 รายการ"
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ ติดเชื้อเอชไอวี (hiv infectious disease) บ้าง">
-ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>15 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
+ขณะนี้ <strong>ติดเชื้อเอชไอวี (hiv infectious disease)</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และยาที่เกี่ยวข้อง 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (15 ข่าว)
+## ข่าวที่เกี่ยวข้อง (14 ข่าว)
 
 ### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
 
@@ -151,14 +151,6 @@ last_modified_at: 2026-12-29
 2026-12-03
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
-
----
-
-### [องค์การสหประชาชาติเตือนถึงความเป็นไปได้ที่การติดเชื้อเอชไอวีจะกลับมาแพร่ระบาดอีกครั้ง เริ่มตั้งแต่ปี 2027 เป็นต้นไป](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
-
-2026-12-02
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUR1eWhmdXA5UmFlbzZzWVVjeVVTTXA4aTlvVHBXZ1pGMTlxMzFmUlNMUDd0LTZqMExmRHZySUdNNGFlck00cWYyXzhIZTB3VkVhWnJndkJoa2xlUUUzWkhnZGVsejRhTUdveFlWR2ZkX2VpZVEwTXpHcW9pSFV0Yl91NXljSVlWVy1VbzJRb2xUaWM?oc=5)
 
 ---
 

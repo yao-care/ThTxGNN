@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Amlodipine ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Amlodipine บ้าง">
-ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Amlodipine</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (34 ข่าว)
+## ข่าวที่เกี่ยวข้อง (33 ข่าว)
 
 ### [คนขับรถโดยสารเกิดอาการเส้นเลือดในสมองแตกขณะขับรถ และถูกนำตัวส่งห้องฉุกเฉินอย่างเร่งด่วน](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcm9ZdXAzcjRKTGdPMXF0N3FfZFl4UTlOYm13V2ZXUEdLSHNYYUROZmd5UHlOZ3o0eFljS09QMkcxaTNtbEZMTU1vS0Q4OFB1SElTQXdSWDNKanlSdXZBbUFsdWlqMGVtT3lWRG0yeHdVd2VZdDV5OG5jcENDTHdYM25kSFJya1VCUklNTTctX1poWUxRQURUR2hnRVJPODJKeDlF?oc=5)
 
@@ -380,16 +380,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdUVaekRES1R4Vy1MNDlGWmtIV215TFNrVmhJWHZfSTRTNTNDR2JRYnFSZk9TZEdGdUVIemJrOG9zZ1NpMEdKSUYwN2NsdC1wZ1MwaHpJNTdMZw?oc=5)
-
----
-
-### [ช็อก! นักสู้ MMA เสียชีวิตหลังโดนจับทุ่มจนเลือดออกในสมอง](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">เลือดออกในสมอง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เลือดออกในสมอง” → ข้อบ่งใช้ที่คาดการณ์ “เลือดออกในสมอง (intracerebral hemorrhage)” (L2)</span>
-
-แหล่งที่มา: [เดลินิวส์](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTVzNfOHUwS3MwNlZ1emNpdy1jbld6VDJaVXhlR0lVbjlhRWpBd3BGaVJSaEhsTUxWTER0UWxCckJPUmZFRkE4QlFzU1lTYmhuSTc4?oc=5)
 
 ---
 

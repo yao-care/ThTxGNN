@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 19 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ นอนไม่หลับ (insomnia) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 2 รายการ"
 permalink: /news/insomnia/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ นอนไม่หลับ (insomnia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ นอนไม่หลับ (insomnia) บ้าง">
-ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>19 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
+ขณะนี้ <strong>นอนไม่หลับ (insomnia)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 2 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (19 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
+
+### [เมื่อ "คุณชวน" นอนไม่หลับ จะทำอย่างไร ? มาหาคำตอบไปพร้อมกัน ! #อายCLUB](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU1Nb0EyR1k3S3kwUzhEenlROTdwSEt5RFhHRktYR0M2akxORWoxUlBEWU1adm5MVjJHcFV4bzk4dUt4dTdtVDEySnZ2QjdsZnpzSnRMaVA3dVNKMGxTUUZsS1BYMGc5ODkxcEZSaDNJejQyaGpUMU5qa19lS0JMemZ0R3FTeFhL?oc=5)
+
+2026-12-31
+
+แหล่งที่มา: [www.ch7.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcU1Nb0EyR1k3S3kwUzhEenlROTdwSEt5RFhHRktYR0M2akxORWoxUlBEWU1adm5MVjJHcFV4bzk4dUt4dTdtVDEySnZ2QjdsZnpzSnRMaVA3dVNKMGxTUUZsS1BYMGc5ODkxcEZSaDNJejQyaGpUMU5qa19lS0JMemZ0R3FTeFhL?oc=5)
+
+---
 
 ### [คัดสรร 10 เรื่องผี เดอะโกสต์ ยอดวิวสูงสุดปี 2026 หลอนจนนอนไม่หลับ](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQ3l4UGVaYW9ETXlYbmJ3MU1ETld3eEtCcG1fNGw4X0xVTEhrN29IZzZJalVwRzNjT2g4MlpJdjVLRWNfWXVZMkJ4V3h3cjkw?oc=5)
 

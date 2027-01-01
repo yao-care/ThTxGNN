@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Rifampicin ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Rifampicin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## ข่าวที่เกี่ยวข้อง (50 ข่าว)
+
+### [ศูนย์ควบคุมโรคประจำจังหวัดเกาบ๋างได้จัดการประชุมเพื่อทบทวนการประสานงานด้านการป้องกันและควบคุมโรคเอดส์และวัณโรคในปี 2026 และเพื่อดำเนินการตามภารกิจสำหรับปี 2027](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">วัณโรค</span> <span class="news-indication-tag">โรคเอดส์</span>
+
+<span class="news-basis">ความเกี่ยวข้อง: “วัณโรค” → ข้อบ่งใช้เดิม</span>
+
+แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
+
+---
 
 ### [เอาหล่ะสิ รู้แล้ว ต้นเหตุทำ ทนายโรส ร่ำไห้จนตาแดงก่ำต่อหน้าสื่อ - Tnews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xeUFOZXU4c0NoUUJ3YURBV1R0NTRxQS1pVWZCdE94aEFuc3o2T3U2SzdBYUtzR0pWejZwTlB1VGpKbkRrUU1fcHNsQjlvSE92X2VvNzc3Vmh0dFRST0E?oc=5)
 
@@ -542,16 +552,6 @@ https://youtu.be/kgT9te34FWQ](https://news.google.com/rss/articles/CBMivwdBVV95c
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sYVJMaWhTQkQ0blBXUHdFcU1fMmRhb0pwT204Wk81NTlGVTN4QXhDSkJzbENlX0ozZHNJdEdOVmVLN3RfcEpzWUxDWno5RUN0UkY0Qnk0SzltZw?oc=5)
-
----
-
-### [รวมมิตร 10 Cleansing oil คลีนผิวสะอาดหมดจด ลดสิวอุดตัน รูปที่ 7](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFhvcHlZaktLcHRPaUZCSjNuckFLeGFMZVpCbnJtTmFELUhXZ3hJazQ0U0tfdmw2M29NamxrR2oyMHpyOXhPYVdvRnpHaVVSeXRaQ0xrcl9tQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">สิวอุดตัน</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิวอุดตัน” → ข้อบ่งใช้ที่คาดการณ์ “สิว (acne (disease))” (L4)</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BaFhvcHlZaktLcHRPaUZCSjNuckFLeGFMZVpCbnJtTmFELUhXZ3hJazQ0U0tfdmw2M29NamxrR2oyMHpyOXhPYVdvRnpHaVVSeXRaQ0xrcl9tQQ?oc=5)
 
 ---
 
