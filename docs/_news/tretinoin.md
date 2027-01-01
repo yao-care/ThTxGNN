@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>38 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (38 ข่าว)
+## ข่าวที่เกี่ยวข้อง (36 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -400,26 +400,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
----
-
-### [10 Insight ตลาดแผ่นแปะสิวและครีมแต้มสิว 2027 ที่แบรนด์ต้องรู้ก่อนลงสนาม](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">สิว</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
----
-
-### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
-
-2026-12-02 <span class="news-indication-tag">สิว</span> <span class="news-indication-tag">ผมร่วง</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
 
 ---
 

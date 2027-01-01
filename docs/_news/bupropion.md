@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Bupropion ข้อบ่งใช้ที่คาดการณ์ 10 รายการ"
 permalink: /news/bupropion/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Bupropion บ้าง">
-ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>25 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
+ขณะนี้ <strong>Bupropion</strong> มีข่าวที่เกี่ยวข้อง <strong>24 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 10 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (25 ข่าว)
+## ข่าวที่เกี่ยวข้อง (24 ข่าว)
 
 ### [รู้จัก ภาวะซึมเศร้ารุนแรง ที่มักถูกเข้าใจผิดว่าแค่ คิดมาก เช็ก 9 อาการ และสัญญาณเตือนที่ต้องรีบพบแพทย์ - TNN Thailand](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfY3lBMk40eWRUWlJHWkhxYWNLQkd1V3R4NnlYcWVWMm8zZkpvOUNTOXBCTUNuczRtZjVTREVhaXl6bmh4VHpXX1IwS3hPX2hBRWI4?oc=5)
 
@@ -281,16 +281,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">ความเกี่ยวข้อง: “สมาธิสั้น” → ข้อบ่งใช้ที่คาดการณ์ “โรคสมาธิสั้น (attention deficit-hyperactivity disorder)” (L2)</span>
 
 แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGV4WXRnTlJ6TG5TNXRYMm5IcFh3NUxRd20tb3M0bDdzOWZLcGxjQmItTGRzNElDRFJ3bzJOU0M0ODVvaUV1N2FFUm93MG9xWHowUXUxUFJPTERCVDY4UW1NMnZ5cFhMX1lBMld1RHhXYjJZRTNrVmtQWmJtZDdhbHNaVDl5RkhObmJxbE5nbTVJUnFXQkc5RE9Iak8zTTNtSDE3VF9Hc3YxMTVWYjFCN1pQNm1yMzlBTllncHJORVVCYVNrTUpmSXJIdUF1dWJRU2VSSk1KcThpR1A2TkY3d3JiczZaYldhaF9BaW1LdERyUQ?oc=5)
-
----
-
-### [AbbVie มียารักษาภาวะซึมเศร้าตัวใหม่หรือไม่? 🔼 หุ้นพุ่งเกือบ 30% ในรอบ 12 เดือน](https://news.google.com/rss/articles/CBMieEFVX3lxTE82SWdGZVhTZTVWeHFNaGlZelRRaG9RUWhsQ2lCVl8xelFTd0xObTB2V1pSLXd0dDdreU4wR2JndzdxdjhaTm5YNzM3SlNZb1pUbkFhVVVOT1JvRHZhZy1HVmc4YUdwWDJQak9RVHdoZmJQQzlIam5VSQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ซึมเศร้า</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ซึมเศร้า” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [XTB.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE82SWdGZVhTZTVWeHFNaGlZelRRaG9RUWhsQ2lCVl8xelFTd0xObTB2V1pSLXd0dDdreU4wR2JndzdxdjhaTm5YNzM3SlNZb1pUbkFhVVVOT1JvRHZhZy1HVmc4YUdwWDJQak9RVHdoZmJQQzlIam5VSQ?oc=5)
 
 ---
 

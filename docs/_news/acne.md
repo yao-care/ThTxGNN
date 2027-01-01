@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ สิวอักเสบ (acne)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ สิวอักเสบ (acne) ข่าว 33 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ สิวอักเสบ (acne) ข่าว 31 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/acne/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ สิวอักเสบ (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ สิวอักเสบ (acne) บ้าง">
-ขณะนี้ <strong>สิวอักเสบ (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>สิวอักเสบ (acne)</strong> มีข่าวที่เกี่ยวข้อง <strong>31 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (31 ข่าว)
 
 ### [สิวอักเสบและสิวอักเสบเรื้อรังที่ไม่หาย: อย่าพลาดโอกาสทองในการรักษาอย่างถูกวิธี!](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2ZwRXRLTXI4T1VVU2pkQ2ZMMXFTUmZ2RzFEbXlzWUVJeHA3VkxHNE03eURBRHhUTWJmaXBMMGNwRGcxT2tzNlhGckNSaWZtZDVxTURKYlNVeVlqUk02V0FFLVQwOU9JMWFjdXp2eE4yOUp4MzBrbUV3RXFfdmoxOG0xX2tNSFdHNEZPNzU3a0lhN0JlMGtUd1E3N1h5aTI5VUE?oc=5)
 
@@ -287,22 +287,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
-
----
-
-### [10 Insight ตลาดแผ่นแปะสิวและครีมแต้มสิว 2027 ที่แบรนด์ต้องรู้ก่อนลงสนาม](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
-2026-12-02
-
-แหล่งที่มา: [การตลาดวันละตอน](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbVVYcnJWZXpUUDI4UmVnZ2twRVRQUXhPMUFENXpicUNobXdRektDbllKTkJMN3dQNXZKSnNBclh6dHgycDlFY091bXpZeXFhVlBET1pzMk1Qekw4aDJvZU9DQ3BfaVpDM1hGeVdNVnFXN1R0ZTZDekZ5a2NQWXJselFrb21Ja1Y1dWdmYkJoUi1ocXlvX0NXVEhkVU9vQ3MwNlZQSXNlemZKWTJheDRJeUk3bGJhcWN6bkU1Vk4zd1BJQlhkNEltRGtxa0wwUXczSkZsOEFXemxPTmxBNHc3blI3Zks1OEFfemVqR3I3aw?oc=5)
-
----
-
-### [Zinc ยี่ห้อไหนดี ปี 2024 แล้วอาหารเสริมซิงค์ ลดสิว-แก้ผมร่วงได้ไหม ? รูปที่ 6](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
-
-2026-12-02
-
-แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc1AwQmdLcEhoQndHejBkNGVoUnRTSko5VW05WllyYXp4V0JTSTVNakptS2hIaXZ6SHppa3NMUVozV1V4SE5ud19GV3J1TURZc1JFQ3M4XzAtMW8?oc=5)
 
 ---
 

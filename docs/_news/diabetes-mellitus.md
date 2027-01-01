@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเบาหวาน (diabetes mellitus)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเบาหวาน (diabetes mellitus) ข่าว 21 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเบาหวาน (diabetes mellitus) ข่าว 20 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # ข่าวเกี่ยวกับ โรคเบาหวาน (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเบาหวาน (diabetes mellitus) บ้าง">
-ขณะนี้ <strong>โรคเบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>21 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>โรคเบาหวาน (diabetes mellitus)</strong> มีข่าวที่เกี่ยวข้อง <strong>20 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (21 ข่าว)
+## ข่าวที่เกี่ยวข้อง (20 ข่าว)
 
 ### [ควรเริ่มตรวจคัดกรองโรคเบาหวานตั้งแต่อายุ 35 ปี และไม่ควรรอจนกว่าระดับน้ำตาลในเลือดจะสูงจึงค่อยเริ่มรักษา](https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tJQ2FwZEFYdUNQTHR4T2QxWnpvZUlWU2Z0cDQ0eWp4ZXRtbVZTREpiUUFVb1E0OUNOS0d4aVZLTUZnYTdwTVRpcEsxcndFWndtbHdjeTVWYmRKX1VOZjFnQnNLdzZZbVluVldhMHZZb2RwSUoxZjJWM2hFQWtGa0ZFeVZfZGZVNl9uVE9GNVA0ZjJTM1hrTlhzRnlaMVR0Vnc?oc=5)
 
@@ -191,14 +191,6 @@ last_modified_at: 2026-12-29
 2026-12-05
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE45S0ZuZ2NpWGlsblBmMmFoai1HRS1UTXVFWVZtaUlEaW5TWXJWdHZiSzRQWUI5Y01lOXJ2aVhHTk1UQWRDdm45aEJTWXliV0ROWmZlSktOTUw0UQ?oc=5)
-
----
-
-### [โชว์โมเดล “คนกระนวนไร้พุง” 5 ปี ผู้ป่วยเบาหวานหยุดยา 350 คน ดึงชุมชนแก้ NCDs ตั้งแต่ต้นเหตุ](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81am44aU9kQXBDQU9NVWtUZGZHWlNCVWxpVjd4RExMWDZTN2hCN19hV2QyQzVaMlV6b3JUczZmNGNZOGhrN3pubVd2cVFUUTR2S0l2NGFiYw?oc=5)
-
-2026-12-02
-
-แหล่งที่มา: [Hfocus.org](https://news.google.com/rss/articles/CBMiV0FVX3lxTE81am44aU9kQXBDQU9NVWtUZGZHWlNCVWxpVjd4RExMWDZTN2hCN19hV2QyQzVaMlV6b3JUczZmNGNZOGhrN3pubVd2cVFUUTR2S0l2NGFiYw?oc=5)
 
 ---
 
