@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Lamivudine บ้าง">
-ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>31 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
+ขณะนี้ <strong>Lamivudine</strong> มีข่าวที่เกี่ยวข้อง <strong>29 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 5 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (31 ข่าว)
+## ข่าวที่เกี่ยวข้อง (29 ข่าว)
 
 ### [ศูนย์ควบคุมโรคประจำจังหวัดเกาบ๋างได้จัดการประชุมเพื่อทบทวนการประสานงานด้านการป้องกันและควบคุมโรคเอดส์และวัณโรคในปี 2026 และเพื่อดำเนินการตามภารกิจสำหรับปี 2027](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
 
@@ -332,26 +332,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">ความเกี่ยวข้อง: “เอชไอวี” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eHl1ZmtTNjljMzEzZ3N4WFFiYTdhYVJLRnBjbzlTanE0S1ZSbi1OWGo4OFFvMzdaZUhVNW1VdC1VcTU0OGpiTnlJakFYeDFwLXpPVF9kTEk2cUUxNDFEd05sWkpHdw?oc=5)
-
----
-
-### [ตำบลน้ำคำรานห์เปิดตัวโครงการเดือนแห่งการรณรงค์ระดับชาติเพื่อป้องกันและควบคุมโรคเอดส์ในปี 2026](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">โรคเอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคเอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFl0emU5bm5VY1k0UE8yc2ZxT1VReWpLR3lRZlBoZmxkMWtYc3VCVFVOM2pINlZLZ283UWdZZ05jZUdpTXZIRXdBOFBDVW5TQlNWd2JKYnlKSHcydWJMbHpOaFI2cFQ1M3l0WmlQUnFfRExpa2MxVENTaGtPcTJVZlFaQTZ1Sk9QaVRmeHJBUXJwdGF5a3dXM0laRnR6UmN3RHVGZEpENHQxUQ?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOem5FeWNHN1BJU1E0XzM5MnNoYzVNUDhORTJidWFYcllZTXJvUkNHbWhzbFFfdmRadEttdEdzQS1JNmd4b1NSZkpGWWEwQ001cU1BMFl1SlhqQUhGaXh4Ql9salJWMUQtUm5fdlhjUXhrcjdyQnRGQ2NFRTY1NGtSei1FUTlvMjhwbTg3QVVadFRZdXJIU2ZkalVqZllEb0prbFFZ?oc=5)
-
----
-
-### [UN เตือนยอดผู้ติดเชื้อเอดส์อาจพุ่งสูง หลังสหรัฐฯ ตัดงบช่วยเหลือหนัก-คนเข้าไม่ถึงการป้องกัน - ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdzBoU3NqUmNyM2ZzZWIxTzNnM1ZsMDZMSkVtUFFLY3dIN1lPMHlRMmJzRTVpVG9qa1NSU0RpakhqX1lOaGVVRWZkRkkxTVhwQ0JoS1dPOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">เอดส์</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “เอดส์” → ข้อบ่งใช้เดิม</span>
-
-แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdzBoU3NqUmNyM2ZzZWIxTzNnM1ZsMDZMSkVtUFFLY3dIN1lPMHlRMmJzRTVpVG9qa1NSU0RpakhqX1lOaGVVRWZkRkkxTVhwQ0JoS1dPOA?oc=5)
 
 ---
 

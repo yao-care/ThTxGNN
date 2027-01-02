@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Azathioprine ข้อบ่งใช้ที่คาดการณ์ 7 รายการ"
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ Azathioprine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Azathioprine บ้าง">
-ขณะนี้ <strong>Azathioprine</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
+ขณะนี้ <strong>Azathioprine</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 7 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -68,26 +68,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
-
----
-
-### [หลังจากทนทุกข์ทรมานจากโรคข้อเสื่อมมานาน 10 ปี ชายชาวเติร์กเมนิสถานคนหนึ่งจึงเดินทางไปเวียดนามเพื่อเข้ารับการผ่าตัด](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">โรคข้อเสื่อม</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
----
-
-### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
-
-แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
 
 ---
 

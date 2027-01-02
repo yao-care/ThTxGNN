@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Atorvastatin ข้อบ่งใช้ที่คาดการณ์ 4 รายการ"
 permalink: /news/atorvastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ Atorvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Atorvastatin บ้าง">
-ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>14 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
+ขณะนี้ <strong>Atorvastatin</strong> มีข่าวที่เกี่ยวข้อง <strong>13 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (14 ข่าว)
+## ข่าวที่เกี่ยวข้อง (13 ข่าว)
 
 ### [เมืองเว้ตั้งเป้าลดจำนวนผู้ติดเชื้อเอชไอวีรายใหม่และมุ่งมั่นที่จะยุติการระบาดของโรคเอดส์ภายในปี 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hoTXl1X2lhVUV5ZTFRWVI5QUxNbE9OVzh4bi1MMXBZRWJuWmx4N0lUSUhOdmZTNWY4VTdNd1JuaE9BQUtzMGhySWxsYkNxSDFmTzNqRE9RbGZudnFWN2N6eWluMXVZSEtUa3pJOHpJR29IbmhyVmlDeU9zeGprU1BJQmQwUGU3RmR4VGpGNXI2cGQtMVNWNkx2VQ?oc=5)
 
@@ -171,16 +171,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L2)</span>
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1pJQXMxUVR4VEx1OERBd2VyU281YUZrUU5CV1owVUY4MmpzSEM0MWVILU5SUFUyV1NZdXg3S3lRSnlnR2ltbGNpOHRPMFB2c2NKRW5XY2JETmsyUlNrLWVGTGVxLVFFWklmbllKX0xrTFpWS3cyOWExUDlHQl9hOFl0Q2JOUQ?oc=5)
-
----
-
-### [ปฏิบัติตามการรักษาด้วยยาต้านไวรัสอย่างเคร่งครัดเพื่อการมีสุขภาพที่ดีเมื่อติดเชื้อเอชไอวี](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ติดเชื้อเอชไอวี</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ติดเชื้อเอชไอวี” → ข้อบ่งใช้ที่คาดการณ์ “การติดเชื้อเอชไอวี (HIV infectious disease)” (L2)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZjVJZmozMzR3dm5pNFd5WEF1RVdrLS10bldtZV8wU2pqT2ZfZXpDbkJfYmJMZlY3b0RtVG85STdLUzRsMzZMdktSaHJjNTdfUEw1bkwtS2NxN1NSY2JuUG91RjNoRTNGZlc1T1B2SEFUcGQyNlJvM1N6dmNfQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 5 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 4 รายการ"
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคข้อเสื่อม (osteoarthritis) บ้าง">
-ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>5 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
+ขณะนี้ <strong>โรคข้อเสื่อม (osteoarthritis)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 4 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (5 ข่าว)
+## ข่าวที่เกี่ยวข้อง (3 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -63,22 +63,6 @@ last_modified_at: 2026-12-31
 2026-12-07
 
 แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQX1lxRHQ5V2RORlp4cWg3WkROUjhMWlVjN01GaFBvOFdDN21CWWZoOXpfWjRfX2I3cXNXOV9raFRpOWZab0IyaWxzSFVfS3hOWXhuWmZlbUx5Wk1CNlVnNnpYdnY0cVR0UmdnNjBRWm1yMWkxOWVxRWtTREdLMFo4OFcxZHVaVDNCSHNWZ1pESURJcWR6ZmxmdEY3VElfcEg1RFE?oc=5)
-
----
-
-### [หลังจากทนทุกข์ทรมานจากโรคข้อเสื่อมมานาน 10 ปี ชายชาวเติร์กเมนิสถานคนหนึ่งจึงเดินทางไปเวียดนามเพื่อเข้ารับการผ่าตัด](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
-2026-12-03
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
----
-
-### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
-2026-12-03
-
-แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
 
 ---
 

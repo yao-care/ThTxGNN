@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) ข่าว 3 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) ข่าว 2 รายการ ยาที่เกี่ยวข้อง 1 รายการ"
 permalink: /news/alopecia-areata/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคผมร่วงเป็นหย่อม (alopecia areata) บ้าง">
-ขณะนี้ <strong>โรคผมร่วงเป็นหย่อม (alopecia areata)</strong> มีข่าวที่เกี่ยวข้อง <strong>3 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
+ขณะนี้ <strong>โรคผมร่วงเป็นหย่อม (alopecia areata)</strong> มีข่าวที่เกี่ยวข้อง <strong>2 ข่าว</strong> และยาที่เกี่ยวข้อง 1 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (3 ข่าว)
+## ข่าวที่เกี่ยวข้อง (2 ข่าว)
 
 ### [โรคผมร่วงเป็นหย่อมคืออะไร? - ရမ်ခမ်းဟိုင် ဆေးရုံ ဗီဒီယိုမီဒီယာ](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGYzYtWVhEYkI0WmdTdFFMZmFsbGZ3WVBiaTBxODZtcFd1QWlkODdrZklwMFdYTDQwQzZ2UFBvTUY1YzNkdWM1NnZhWHNrWTBJa3RDMGJlei04Zw?oc=5)
 
@@ -45,14 +45,6 @@ last_modified_at: 2026-12-18
 2026-12-13
 
 แหล่งที่มา: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qcEdzWnhpWVB5aDVLeFNDNmtpR2s2SWRQUGM0dExXTGlxaGtsMi03Rk03SFJwbEswQmNGQ3pOQlNNX2RjQ2hXTVpQYlBQaWs?oc=5)
-
----
-
-### [ผมร่วงเป็นหย่อม](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTUhDLVVFLXJtcWNwcW03MFJBSWN2WXJRcnQyU0FneHZxNWRLM0FoZm4zT29lWC14aGh3MTdjQVZrWkhDcEo5M19ISVJFemhiZnQ5TkVuV1h3dU9GaW5GVUt6Z3RSVzJDdG4zZUV5bS1TWDB5SGRXSndoQjI1emtCdFVQWkw3NVU5aDJoUC1XSkhlWDM1c1VOVmVDTjV4SGlRcFlZRURsTmN1ZndaZHFHVjZoZmN3T1VkcnIwT1dWdnM1TlFhMW5VZHVEcTFzb3VXd2FVUkNGX0NybzNtSTNVZkpOelJRcmF2Sm9TeXpVQVVGQQ?oc=5)
-
-2026-12-03
-
-แหล่งที่มา: [Postjung.com](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTUhDLVVFLXJtcWNwcW03MFJBSWN2WXJRcnQyU0FneHZxNWRLM0FoZm4zT29lWC14aGh3MTdjQVZrWkhDcEo5M19ISVJFemhiZnQ5TkVuV1h3dU9GaW5GVUt6Z3RSVzJDdG4zZUV5bS1TWDB5SGRXSndoQjI1emtCdFVQWkw3NVU5aDJoUC1XSkhlWDM1c1VOVmVDTjV4SGlRcFlZRURsTmN1ZndaZHFHVjZoZmN3T1VkcnIwT1dWdnM1TlFhMW5VZHVEcTFzb3VXd2FVUkNGX0NybzNtSTNVZkpOelJRcmF2Sm9TeXpVQVVGQQ?oc=5)
 
 ---
 

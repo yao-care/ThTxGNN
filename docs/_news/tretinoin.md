@@ -5,7 +5,7 @@ parent: ข่าวสุขภาพ
 nav_exclude: true
 description: "ข่าวสุขภาพที่เกี่ยวข้องกับ Tretinoin ข้อบ่งใช้ที่คาดการณ์ 9 รายการ"
 permalink: /news/tretinoin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ Tretinoin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ Tretinoin บ้าง">
-ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>36 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
+ขณะนี้ <strong>Tretinoin</strong> มีข่าวที่เกี่ยวข้อง <strong>34 ข่าว</strong> และข้อบ่งใช้ที่คาดการณ์ 9 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/tretinoin/' | relative_url }}">ดูรายงานยาฉบับเต็ม →</a></p>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (36 ข่าว)
+## ข่าวที่เกี่ยวข้อง (34 ข่าว)
 
 ### [Longevity ไม่ใช่แค่อายุยืน แต่ต้องเดินให้ดีชีวิตมีความสุข! เริ่มต้นดูแลตัวเองได้ตั้งแต่วันนี้ ก่อนโรคข้อเสื่อมถามหา](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SdUhCeXBSWFp3MVBERjhkSGR2amJpQVBFclJKbHl0bjlQUTBQQTdoTl95a0M2YVdMajI1V0NJWnpndmJDakdYcEx3TQ?oc=5)
 
@@ -380,26 +380,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">ความเกี่ยวข้อง: “สิว” → ข้อบ่งใช้เดิม</span>
 
 แหล่งที่มา: [kapook.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EM2p5XzUxOUozMzBCdUZqaHB0UFhWVDBRQ3diVVRaN2QwX0xUNTN6dGxoUEltWDN5eUJGYy0yaWVHdFpLZU5XT05hdGJITnFnOGJFVHptcUxjUQ?oc=5)
-
----
-
-### [หลังจากทนทุกข์ทรมานจากโรคข้อเสื่อมมานาน 10 ปี ชายชาวเติร์กเมนิสถานคนหนึ่งจึงเดินทางไปเวียดนามเพื่อเข้ารับการผ่าตัด](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
-2026-12-03 <span class="news-indication-tag">โรคข้อเสื่อม</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “โรคข้อเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmlvWFN3MVBjblVsTzBUemFNS0NCQWNQdk56YmR2SlRtZTd4M21qekh2NGUtVXBEY2JkeEltYkd5ZHdQQ1NYc1lBODc1RWxrQlVmMjI1V3RpQWs2b3ducWNYc05LTmtUWmtwMDlxZ1dySHVBU2pOZENUN01nQzI5MERCbnVTZlBJVUQxblhFamxISkJ4ZUNDNUQyWXpaZDZLMUxrQkNNR0g5YTZ4?oc=5)
-
----
-
-### [ข้อเข่าเสื่อมคืออะไร อาการ ปัจจัยเสี่ยง และวิธีดูแลตามแนวทาง WHO - Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ข้อเข่าเสื่อม</span>
-
-<span class="news-basis">ความเกี่ยวข้อง: “ข้อเข่าเสื่อม” → ข้อบ่งใช้ที่คาดการณ์ “osteoarthritis” (L5)</span>
-
-แหล่งที่มา: [Head Topics](https://news.google.com/rss/articles/CBMibkFVX3lxTE90MkdRTjVqd3NaZHlGOHFFcUU1NEhvSk9ybkQzTDJ0aGJMTzFNczQyT1VaajdwUVBzZVJCODRYNmxBR0xIbjNEY1pRQnVDdGpncTVTMmR4cGV5OGZxMENYQXhsaVdnVEwxQ080d05B?oc=5)
 
 ---
 
