@@ -3,9 +3,9 @@ layout: default
 title: "ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)"
 parent: ข่าวสุขภาพ
 nav_exclude: true
-description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 33 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
+description: "ข่าวสุขภาพเกี่ยวกับ โรคเอดส์ (HIV infection) ข่าว 31 รายการ ยาที่เกี่ยวข้อง 3 รายการ"
 permalink: /news/hiv-infection/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # ข่าวเกี่ยวกับ โรคเอดส์ (HIV infection)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="มีข่าวอะไรเกี่ยวกับ โรคเอดส์ (HIV infection) บ้าง">
-ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>33 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
+ขณะนี้ <strong>โรคเอดส์ (HIV infection)</strong> มีข่าวที่เกี่ยวข้อง <strong>31 ข่าว</strong> และยาที่เกี่ยวข้อง 3 รายการ
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## ข่าวที่เกี่ยวข้อง (33 ข่าว)
+## ข่าวที่เกี่ยวข้อง (31 ข่าว)
 
 ### [ศูนย์ควบคุมโรคประจำจังหวัดเกาบ๋างได้จัดการประชุมเพื่อทบทวนการประสานงานด้านการป้องกันและควบคุมโรคเอดส์และวัณโรคในปี 2026 และเพื่อดำเนินการตามภารกิจสำหรับปี 2027](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEk5SGJ1T1ZIVjZUREJYdUhkM2pFUXd4MGc3QVE2ekp5RDZuNEQ3VWMxclRVZHBycDNyb1p0S0w5bkRXTUh2WEw4UGNSRUg5QXc4QjVqTS1nTzhPS3lHLVZXT1J6RVd2aFVnMG5xQTJ4QUFzYmJiNFg2UnVlMTFkaTlobU5Rd0tfZGJyN1lmU2VXdEFCbGotT1YybTNBOXVCODVRYVU4X1ZIeEQzYUFtS0Frb21QWldwdjljclN5Y1pTcWVHMUJvT3h4bWcweFJHOW9TYzZIZ1NUR2xJajFJM04wOGo4Tlp2R2dkZUI2ZUh2VDNKX2p6N2NEVFNtSGc?oc=5)
 
@@ -285,22 +285,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 แหล่งที่มา: [ประชาไท Prachatai.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JdzBoU3NqUmNyM2ZzZWIxTzNnM1ZsMDZMSkVtUFFLY3dIN1lPMHlRMmJzRTVpVG9qa1NSU0RpakhqX1lOaGVVRWZkRkkxTVhwQ0JoS1dPOA?oc=5)
-
----
-
-### [ศูนย์บำบัดผู้ติดยาเสพติดหมายเลข 3 เข้าร่วมกิจกรรมเดือนแห่งการรณรงค์ป้องกันและควบคุมโรคเอดส์ระดับชาติ ประจำปี 2026](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlFtX1RlR3U4NWdJNWE2eEVzRkhodE9wUDFHVUk3MnBYRnd1aEJWQlVOMnI1eF9NZzBfY1FuM3lRNHdvTVE3T2RiZmsyZEpBSjNwaFFZbVpRS0JmRFUzdWZGTURrZEZLbnNlRV9KZ1ZzVXF1ZDZRTkh5akdlb1ZVWEZfQUF0b05DbktkN3c1LVZLQm9OS0FheE9lelJEc3M2S2xnVGpCWWZNRy1xdEdqQVBOQm5raWgydnFV?oc=5)
-
-2026-12-03
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlFtX1RlR3U4NWdJNWE2eEVzRkhodE9wUDFHVUk3MnBYRnd1aEJWQlVOMnI1eF9NZzBfY1FuM3lRNHdvTVE3T2RiZmsyZEpBSjNwaFFZbVpRS0JmRFUzdWZGTURrZEZLbnNlRV9KZ1ZzVXF1ZDZRTkh5akdlb1ZVWEZfQUF0b05DbktkN3c1LVZLQm9OS0FheE9lelJEc3M2S2xnVGpCWWZNRy1xdEdqQVBOQm5raWgydnFV?oc=5)
-
----
-
-### [เอชไอวี/เอดส์: การต่อสู้ยังไม่จบสิ้น](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
-
-2026-12-03
-
-แหล่งที่มา: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE9ESUZ6ZFNkTU5rY25mbGdmYVNqNXY1bzdJMlJQNW9rbEFzWm5Cb2FKYjJTdWgwanVsNDhwZF9kVWN1dUhOR2F3LU9SSERETC1rdWFnczFNSzNmSXVFUEdIVEFKdEttT2tWb200?oc=5)
 
 ---
 
